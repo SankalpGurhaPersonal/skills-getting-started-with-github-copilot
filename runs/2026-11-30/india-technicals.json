@@ -1,0 +1,34 @@
+{
+  "agent": "india-technicals",
+  "generated_at_ist": "2026-11-30T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Nifty closed 25607.20 (-1.07%) below the 25694 pivot after a failed push toward 26000; range-bound and unconfirmed, with MA, breadth and midcap data not verified.",
+  "evidence": [
+    {"metric": "Nifty 50 previous session OHLC (O 25839.25, H 25909.15, L 25565.90) close - single source", "value": 25607.20, "change_pct": -1.07, "as_of_ist": "2026-11-27T15:31:37+05:30", "data_type": "close", "source": "Yahoo Finance chart API ^NSEI (change calculated from prior close 25884.50)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?range=1y&interval=1d"},
+    {"metric": "Bank Nifty previous session OHLC (O 63326.20, H 63931.65, L 62957.70) close - single source", "value": 63040.90, "change_pct": -0.78, "as_of_ist": "2026-11-27T15:31:37+05:30", "data_type": "close", "source": "Yahoo Finance chart API ^NSEBANK (change calculated from prior close 63535.30)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEBANK?range=1y&interval=1d"},
+    {"metric": "Sensex previous session OHLC (O 84093.24, H 84286.18, L 83208.33) close - single source", "value": 83339.26, "change_pct": -1.17, "as_of_ist": "2026-11-27T15:32:25+05:30", "data_type": "close", "source": "Yahoo Finance chart API ^BSESN (change calculated from prior close 84328.59)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?range=1y&interval=1d"},
+    {"metric": "Nifty 50 classic pivots (calculated): P 25694.08, R1 25822.27, R2 26037.33, S1 25479.02, S2 25350.83; inputs H 25909.15, L 25565.90, C 25607.20", "value": 25694.08, "change_pct": null, "as_of_ist": "2026-11-27T15:31:37+05:30", "data_type": "close", "source": "Calculated from Yahoo previous-session OHLC with P=(H+L+C)/3, R1=2P-L, S1=2P-H, R2=P+(H-L), S2=P-(H-L)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?range=1y&interval=1d"},
+    {"metric": "Bank Nifty classic pivots (calculated): P 63310.08, R1 63662.47, R2 64284.03, S1 62688.52, S2 62336.13; inputs H 63931.65, L 62957.70, C 63040.90", "value": 63310.08, "change_pct": null, "as_of_ist": "2026-11-27T15:31:37+05:30", "data_type": "close", "source": "Calculated from Yahoo previous-session OHLC with the classic formulas", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEBANK?range=1y&interval=1d"},
+    {"metric": "Sensex classic pivots (calculated): P 83611.26, R1 84014.18, R2 84689.11, S1 82936.33, S2 82533.41; inputs H 84286.18, L 83208.33, C 83339.26", "value": 83611.26, "change_pct": null, "as_of_ist": "2026-11-27T15:32:25+05:30", "data_type": "close", "source": "Calculated from Yahoo previous-session OHLC with the classic formulas", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EBSESN?range=1y&interval=1d"},
+    {"metric": "Nifty recent swing levels from daily bars: high 25992.60 (2026-11-23), low 25343.85 (2026-11-23), 26-Nov close 25884.50 - single source", "value": 25992.60, "change_pct": null, "as_of_ist": "2026-11-27T15:31:37+05:30", "data_type": "close", "source": "Yahoo Finance chart API ^NSEI daily bars", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?range=1y&interval=1d"}
+  ],
+  "india_read_through": "Nifty: 25694 (pivot) and 25822 (R1) cap rebounds; a close above 25822 would aim at 25975-26000 (recent highs) and turn bias mildly bullish. Support is 25566 (Friday low) and 25479 (S1); a break below 25479 opens 25351/25344 (23-Nov low) and turns bias mildly bearish. Bank Nifty: 63310 pivot and 63662 R1 are resistance; 62958 (Friday low) and 62689 S1 are support. Banks closed -0.78%, less weak than the Nifty. Both indices pulled back from their 20-23 Nov spikes. Moving-average position, RSI and breadth are not confirmed, so the signal stays neutral at low confidence.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Moving averages and RSI(14) were produced by a summarising tool from Yahoo closes (indicative Nifty SMA20 about 24870, SMA50 about 23660, SMA200 about 24003, RSI about 66; Bank Nifty RSI about 66; Sensex RSI about 67). I could not verify them or the full inputs, so they are excluded from evidence and not used for the score. If valid, price sits above all three averages, which would argue for +1.",
+    "The daily series has no 24-Nov bar and one null Bank Nifty close, so data gaps may affect any indicator.",
+    "Friday's reversal (-1.07%) followed a 23-Nov spike-and-fade, which suggests supply near 26000.",
+    "Single source (Yahoo) for all OHLC. The system clock was not run, so the generated time is the stated ~07:45 IST."
+  ],
+  "missing_data": [
+    "Verified 20/50/200 DMA for Nifty, Bank Nifty and Sensex: no tool to compute, and the summarised values were unverified",
+    "RSI(14): only unverified approximations, so left out of evidence",
+    "MACD: not available",
+    "NSE advance-decline ratio: nseindia.com 403",
+    "Nifty Midcap and Smallcap index trend: not fetched, since NSE was blocked and no sourced data was retrieved",
+    "Independently sourced support and resistance levels: only calculated pivots and swing levels are given"
+  ]
+}

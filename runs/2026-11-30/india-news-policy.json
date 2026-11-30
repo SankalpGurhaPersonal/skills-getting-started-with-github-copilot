@@ -1,0 +1,37 @@
+{
+  "agent": "india-news-policy",
+  "generated_at_ist": "2026-11-30T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No new RBI, SEBI, government or Nifty-constituent item found in the overnight window; India-US trade deal uncertainty and the upcoming RBI/FOMC decisions remain background risks.",
+  "evidence": [
+    {
+      "metric": "Nifty 50 previous close (context, Fri 27 Nov 2026; single source cluster, Upstox/Kotak Neo agree on 25,607.20)",
+      "value": 25607.2,
+      "change_pct": -1.07,
+      "as_of_ist": "2026-11-27T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Upstox market wrap",
+      "url": "https://upstox.com/news/market-news/stocks/market-wrap-nov-27-sensex-tanks-989-pts-nifty-50-ends-at-25-607-as-it-stock-drag-shriram-finance-top-loser/article-204099/"
+    }
+  ],
+  "india_read_through": "No scoreable new policy or regulatory fact was found. Friday's fall was attributed to IT and auto selling, higher crude on West Asia attacks and India-US trade deal uncertainty; these are already in the price. The RBI policy outcome and FOMC decision are scheduled events that could move rate-sensitive banks, NBFCs and autos, but no outcome has been published.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: Nifty 27 Nov change -0.75% (Bajaj Broking intraday, X post) vs -1.07% close 25,607.20 (Upstox/Kotak Neo, close); the close is the later value",
+    "India-US trade agreement uncertainty could produce a headline either way",
+    "Upcoming RBI policy and FOMC decisions are event risk; dates and outcomes not verified here",
+    "Crude oil upside from West Asia attacks hurts OMCs, paints, autos and the rupee",
+    "Search coverage of primary sources was thin, so a missed circular or filing is possible"
+  ],
+  "missing_data": [
+    "RBI press releases since 2026-11-27 15:30 IST: not found via search; rbi.org.in not fetched",
+    "SEBI circulars and orders since 2026-11-27 15:30 IST: not found via search; sebi.gov.in not fetched",
+    "PIB government policy, tax and tariff notices: none found",
+    "Nifty constituent filings, block deals, rating changes and management changes: no dated 30 Nov 2026 stocks-to-watch list found",
+    "nseindia.com 403 (blocked per caller)",
+    "RBI MPC date and outcome: not verified"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "agent": "gift-nifty-tracker",
+  "generated_at_ist": "2026-11-30T07:55:00+05:30",
+  "status": "complete",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "GIFT Nifty (Dec 2026) at 25,817.0 implies a gap-up of about +210 points (+0.82%) over the 25,607.20 Nifty close, but the move has faded from the high and the basis is unquantified, so mildly bullish at low confidence.",
+  "evidence": [
+    {
+      "metric": "GIFT Nifty last price, Dec 2026 contract (single source)",
+      "value": 25817.0,
+      "change_pct": -0.23,
+      "as_of_ist": "2026-11-30T07:41:00+05:30",
+      "data_type": "delayed",
+      "source": "NiftyTrader GIFT Nifty live snapshot (change -58.5 pts vs GIFT previous close 25,875.5)",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    },
+    {
+      "metric": "GIFT Nifty session high/low so far (single source)",
+      "value": "high 25907.5 / low 25815.5",
+      "change_pct": null,
+      "as_of_ist": "2026-11-30T07:41:00+05:30",
+      "data_type": "delayed",
+      "source": "NiftyTrader GIFT Nifty live snapshot",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    },
+    {
+      "metric": "GIFT Nifty last price cross-check (approx.; prev close 25,875.5), relayed by coordinator, not fetched by this agent",
+      "value": 25837.5,
+      "change_pct": null,
+      "as_of_ist": "2026-11-30T07:33:00+05:30",
+      "data_type": "delayed",
+      "source": "Kotak Neo GIFT Nifty page",
+      "url": "https://www.kotakneo.com/indices/global-indices/gift-nifty/"
+    },
+    {
+      "metric": "Nifty 50 previous close, 27 Nov 2026 (relayed by verifier; not independently fetched by this agent)",
+      "value": 25607.2,
+      "change_pct": null,
+      "as_of_ist": "2026-11-27T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Trading Economics, per verifier (also reported by india-technicals and derivatives-positioning)",
+      "url": "https://tradingeconomics.com/india/stock-market"
+    },
+    {
+      "metric": "Implied gap, raw (25,817.0 - 25,607.20)",
+      "value": "+209.8 points",
+      "change_pct": 0.82,
+      "as_of_ist": "2026-11-30T07:41:00+05:30",
+      "data_type": "delayed",
+      "source": "Computed from NiftyTrader GIFT last and 27 Nov Nifty close; using Kotak Neo 25,837.5 at 07:33 gives +230.3 points (+0.90%)",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    }
+  ],
+  "india_read_through": "Opening view: gap-up of roughly +0.8% (about +210 points, Nifty near 25,817) on the raw GIFT premium. Part of that premium is normal futures basis. GIFT's own previous close of 25,875.5 was already about 1.05% above the Nifty close, so the premium has narrowed overnight rather than widened. The move faded from the 25,907.5 high and sits at the bottom of the range, so the full gap is less likely to hold into the cash session. A partial gap-up with some give-back is the more likely path.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Normal Dec-contract basis is not quantified from a source; adjusted gap may be materially below the raw +0.82%. Raw +0.82% scores +2; stepped one level toward 0 for the fade, giving +1. Low confidence because the basis is unknown.",
+    "Contract month Dec 2026 is inferred by the source from the Nifty futures expiry (29 Dec 2026), not stated explicitly for GIFT Nifty.",
+    "GIFT prices are from third-party aggregators, not NSE IX; NiftyTrader labels its feed a snapshot that may be delayed.",
+    "conflict: GIFT Nifty last 25,817.0 (NiftyTrader, 07:41) vs ~25,837.5 (Kotak Neo, 07:33); the later NiftyTrader value is used.",
+    "conflict: Nifty 27 Nov value 25,607.20 stamped 11:46 IST on Yahoo (intraday) vs 25,607.20 close per Trading Economics via verifier; same number, so the close is accepted, but this agent did not fetch the Trading Economics page.",
+    "Overnight hold/fade judged only from last vs session high/low, not from the US-close level."
+  ],
+  "missing_data": [
+    "GIFT Nifty level at US close: not found",
+    "Primary-source GIFT Nifty quote from NSE IX (nseix.com): not retrieved",
+    "Futures basis estimate from a source: not found",
+    "Session status: source does not state which session; 07:41 IST falls within the 06:30-15:40 IST day session hours per search results, not confirmed live"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "agent": "india-earnings",
+  "generated_at_ist": "2026-11-30T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No Nifty 50 results found for the 28-30 Nov 2026 window, but no dated results calendar could be opened, so this is unverified and defaults to neutral.",
+  "evidence": [],
+  "india_read_through": "30 Nov falls outside the Indian results seasons: Q2 filings were due by mid-November, and Q3 starts mid-January. Nifty 50 results are unlikely today. No earnings-driven read-through for any heavyweight or sector was identified.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Absence of results is unverified: no dated calendar for 2026-11-28 to 2026-11-30 was opened, only web search snippets that returned 2025 and earlier-season pages.",
+    "Small or late filers and company-specific updates (guidance, management commentary) on 30 Nov would not be captured."
+  ],
+  "missing_data": [
+    "NSE board meetings and BSE results calendar: nseindia.com returned 403 (per caller); bseindia.com not retried because no shell was available.",
+    "moneycontrol.com results calendar: fetch blocked",
+    "trendlyne.com results calendar: HTTP 405",
+    "Economic Times, Business Standard, Tickertape calendars: web search returned no page dated for 2026-11-28 to 2026-11-30",
+    "Current IST time not checked with the date command because no shell tool was available; 07:50 IST is taken from the caller's stated time"
+  ]
+}

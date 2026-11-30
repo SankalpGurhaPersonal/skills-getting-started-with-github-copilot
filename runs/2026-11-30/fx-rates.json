@@ -1,0 +1,73 @@
+{
+  "agent": "fx-rates",
+  "generated_at_ist": "2026-11-30T07:55:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "Rupee roughly flat near 92.92, but a firmer dollar and US 10-year up about 9bp to 4.936% tilt mildly bearish for FPI flows.",
+  "evidence": [
+    {
+      "metric": "USD/INR spot (single source; change vs previous close 92.96; page gives no time of day)",
+      "value": 92.9248,
+      "change_pct": -0.04,
+      "as_of_ist": "2026-11-30T07:50:00+05:30",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/india/currency"
+    },
+    {
+      "metric": "US Dollar Index DXY (single source; change vs 104.01 prior daily close)",
+      "value": 104.245,
+      "change_pct": 0.23,
+      "as_of_ist": "2026-11-30T07:31:00+05:30",
+      "data_type": "live",
+      "source": "Yahoo Finance chart API DX-Y.NYB",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1d&range=5d"
+    },
+    {
+      "metric": "US 10-year Treasury yield % (single source; change vs 4.848 on 2026-11-25, prior session before US Thanksgiving holiday; +8.8bp)",
+      "value": 4.936,
+      "change_pct": 1.82,
+      "as_of_ist": "2026-11-28T01:30:00+05:30",
+      "data_type": "close",
+      "source": "Yahoo Finance chart API ^TNX",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1d&range=5d"
+    },
+    {
+      "metric": "USD/JPY (single source; change vs 159.281 on 2026-11-27)",
+      "value": 159.394,
+      "change_pct": 0.07,
+      "as_of_ist": "2026-11-30T07:41:00+05:30",
+      "data_type": "live",
+      "source": "Yahoo Finance chart API JPY=X",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/JPY=X?interval=1d&range=5d"
+    },
+    {
+      "metric": "USD/CNH (single source; change vs chart previous close 6.6542)",
+      "value": 6.653,
+      "change_pct": -0.02,
+      "as_of_ist": "2026-11-30T07:41:00+05:30",
+      "data_type": "live",
+      "source": "Yahoo Finance chart API CNH=X",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CNH=X?interval=1d&range=5d"
+    }
+  ],
+  "india_read_through": "The rupee is little changed, so the currency itself adds no extra pressure on FPI flows. A firmer dollar and US 10-year yield up about 9bp (below the 10bp threshold for a strong score) add mild headwinds. Rate-sensitive sectors (banks, NBFCs, realty, autos) face a modest headwind if higher US yields keep Indian bond yields elevated. IT and pharma exporters get little help from a flat rupee. Net score is mildly bearish with low confidence.",
+  "sectors_positive": [],
+  "sectors_negative": ["Banks", "NBFCs", "Realty", "Autos"],
+  "risks": [
+    "conflict: USD/INR change +0.57% (Yahoo Finance, 2026-11-29 20:18 IST, vs 92.4499 Friday close) vs -0.04% (Trading Economics, 2026-11-30, vs 92.96 previous close). Trading Economics prior close is used because the Yahoo reference close looked unreliable.",
+    "USD/INR is a single source with no time of day, and not confirmed against RBI or FBIL. The onshore market has not opened yet.",
+    "DXY change uses the last non-null daily close in the API output. The daily series was incomplete.",
+    "US 10-year change spans the US Thanksgiving holiday on 2026-11-26. Friday 2026-11-27 was a shortened session.",
+    "DXY, US yields, USD/JPY and USD/CNH come from one source (Yahoo Finance) and were not cross-checked against Treasury or other sources.",
+    "India 10-year yield and latest RBI decision could not be verified for the overnight window."
+  ],
+  "missing_data": [
+    "US 2-year Treasury yield: not retrieved. The only series fetched alongside was the 5-year (^FVX), which is not the 2-year.",
+    "India 10-year G-Sec yield: search only returned stale mid-November values (about 7.28% on 2026-11-17), outside the overnight window.",
+    "RBI latest policy decision, rate, stance and FX intervention: searches returned only Feb and Apr 2026 results (repo 5.25%). The latest decision could not be confirmed and no reputable intervention report was found.",
+    "USD/INR NDF: not found.",
+    "RBI reference rate and FBIL rate: not retrieved."
+  ]
+}

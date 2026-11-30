@@ -1,0 +1,44 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2026-11-30T07:45:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Mon 30 Nov: India GDP (Zerodha-listed, time unconfirmed), MSCI review effective at close, China PMIs, Germany/Italy prelim CPI; RBI policy is Dec 4 (not today).",
+  "evidence": [
+    {"metric": "RBI MPC next meeting", "value": "2026-12-02 to 2026-12-04 (decision 4 Dec)", "change_pct": null, "as_of_ist": "2026-11-30T07:45:00+05:30", "data_type": "close", "source": "RBI annual policy calendar (via search summary)", "url": "https://www.rbi.org.in/scripts/annualpolicy.aspx"},
+    {"metric": "India repo rate (secondary summary, not verified at RBI)", "value": "5.50 after 25bp hike, calibrated tightening", "change_pct": null, "as_of_ist": "2026-11-30T07:45:00+05:30", "data_type": "close", "source": "5paisa (single source)", "url": "https://www.5paisa.com/blog/rbi-mpc-meeting-schedule"}
+  ],
+  "events": [
+    {"time_ist": null, "region": "India", "event": "Real GDP YoY (unlabelled 'Real GDP', High, prev 7.8%; assumed India Q2 FY27, region not stated by source). MoSPI usually releases ~16:00 IST, i.e. after close, but time NOT confirmed", "impact": "high", "during_indian_hours": null, "source": "Zerodha economic calendar (no times listed)", "url": "http://zerodha.com/markets/calendar/"},
+    {"time_ist": null, "region": "India", "event": "Industrial Production YoY (unlabelled, prev 6.7%) and other India macro items (core/fiscal data, non-food credit) listed unlabelled; time unconfirmed", "impact": "medium", "during_indian_hours": null, "source": "Zerodha economic calendar", "url": "http://zerodha.com/markets/calendar/"},
+    {"time_ist": "15:30 (approx, closing-price based; unconfirmed)", "region": "Global/India", "event": "MSCI Index Review effective date (rebalancing flows at close of 30 Nov)", "impact": "high", "during_indian_hours": true, "source": "Zerodha economic calendar", "url": "http://zerodha.com/markets/calendar/"},
+    {"time_ist": null, "region": "China", "event": "Official Manufacturing PMI (prev 49.3), Non-Manufacturing (prev 49.7), Composite (prev 49.7). NBS normally publishes 09:30 Beijing (07:00 IST) but time not confirmed from source", "impact": "medium", "during_indian_hours": false, "source": "Zerodha economic calendar", "url": "http://zerodha.com/markets/calendar/"},
+    {"time_ist": null, "region": "Europe", "event": "Germany preliminary CPI YoY (prev 2.8%) and Italy provisional CPI (prev 5.4%); time not listed", "impact": "high", "during_indian_hours": null, "source": "Zerodha economic calendar", "url": "http://zerodha.com/markets/calendar/"},
+    {"time_ist": "11:30-12:30 (converted from ET, UTC-5; source times look inconsistent, treat as approximate)", "region": "Europe", "event": "Germany retail sales Oct, import prices; UK Nationwide house prices; Japan housing starts", "impact": "low", "during_indian_hours": true, "source": "RTTNews calendar (page 1 of 4 only; times in ET)", "url": "https://www.rttnews.com/corpinfo/economiccalendar.aspx?week=29-Nov-2026"},
+    {"time_ist": null, "region": "Asia", "event": "Japan industrial production (prev 1.32%), Korea industrial production, Indonesia/Thailand data", "impact": "medium", "during_indian_hours": null, "source": "Zerodha economic calendar", "url": "http://zerodha.com/markets/calendar/"},
+    {"time_ist": null, "region": "US/Canada/Mexico", "event": "Canada Q3 GDP (prev 3.32%), Mexico GDP; no major US release found for 30 Nov", "impact": "medium", "during_indian_hours": false, "source": "Zerodha economic calendar", "url": "http://zerodha.com/markets/calendar/"},
+    {"time_ist": null, "region": "Euro area", "event": "Tue 1 Dec: Euro area flash CPI (prev 4.0%), India GST collections, Japan unemployment", "impact": "high", "during_indian_hours": null, "source": "Zerodha economic calendar", "url": "http://zerodha.com/markets/calendar/"},
+    {"time_ist": null, "region": "India", "event": "RBI MPC decision on 4 Dec (meeting 2-4 Dec). Not today, but pre-policy positioning possible", "impact": "high", "during_indian_hours": false, "source": "RBI via search summary", "url": "https://www.rbi.org.in/scripts/annualpolicy.aspx"}
+  ],
+  "high_impact_during_market_hours": true,
+  "india_read_through": "Interpretation: MSCI rebalance effective at the close can add volatility and FPI-driven flows into the final minutes, direction depends on weight changes (not checked). India GDP: a print above consensus/prior 7.8% would support Nifty (especially financials, consumption), a miss would weigh; if released after 15:30 the reaction lands on 1 Dec. A weak China PMI (below 49.3) is mildly negative for metals, a firm one mildly positive. Hot Germany/Euro CPI would lift global yields and pressure risk assets modestly. RBI policy on 4 Dec with a tightening bias (per secondary source) may keep banks cautious into the week. F&O expiry for the month already passed (not verified).",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Event times for most items are not confirmed; only the Zerodha list (no times) and a partial RTTNews page were available.",
+    "Zerodha entries 'Real GDP' and 'Industrial Production' lack a region label; India attribution is an assumption.",
+    "RTTNews times (ET) look inconsistent with usual German release times; low reliability.",
+    "Geopolitical/election scan not completed; no unscheduled-event check done.",
+    "Could not run TZ=Asia/Kolkata date (no shell); time 07:45 IST taken from task message.",
+    "NSE site blocked (403); NSE corporate actions/index events not checked."
+  ],
+  "missing_data": [
+    "Release times for India GDP/IIP, China PMI, Germany/Italy CPI",
+    "Consensus forecasts for all events",
+    "RTTNews calendar pages 2-4",
+    "Central bank speeches today (Fed/ECB) not found",
+    "NSE index rebalancing and corporate events (nseindia.com 403)",
+    "Geopolitical and election developments not searched"
+  ]
+}

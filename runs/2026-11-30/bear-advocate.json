@@ -1,0 +1,61 @@
+{
+  "agent": "bear-advocate",
+  "generated_at_ist": "2026-11-30T08:10:00+05:30",
+  "status": "complete",
+  "signal": null,
+  "thesis": "The GIFT-implied gap-up of about +0.82% is already fading toward its overnight low and would open Nifty right at Friday's R1 resistance (25,822.27) after a failed push toward 26,000, while FII buying slowed sharply on 27 Nov; a gap-fill back below the 25,607.20 previous close is possible but is not the base case.",
+  "best_facts": [
+    {
+      "fact": "GIFT Nifty is fading overnight. The last price of 25,817.0 is -0.23% (-58.5 pts) below GIFT's own previous close of 25,875.5 and sits just above the session low of 25,815.5, well off the 25,907.5 high. The tracker notes the premium has narrowed overnight rather than widened and that part of the raw +0.82% premium is unquantified futures basis.",
+      "source_file": "runs/2026-11-30/gift-nifty-tracker.json",
+      "metric": "GIFT Nifty last price, Dec 2026 contract (single source); session high/low so far",
+      "value": 25817.0,
+      "as_of_ist": "2026-11-30T07:41:00+05:30"
+    },
+    {
+      "fact": "The implied open lands right at overhead resistance after a rejection. Nifty closed 25,607.20 (-1.07%) on 27 Nov, below the 25,694.08 pivot, after an intraday high of 25,909.15. Classic R1 is 25,822.27, which is almost exactly where GIFT points the open (25,817.0). The technicals report says the pivot and R1 'cap rebounds' and that Friday's reversal after the 23-Nov spike-and-fade 'suggests supply near 26000'.",
+      "source_file": "runs/2026-11-30/india-technicals.json",
+      "metric": "Nifty 50 classic pivots (calculated): P 25694.08, R1 25822.27; previous close 25607.20 (single source, Yahoo OHLC)",
+      "value": 25822.27,
+      "as_of_ist": "2026-11-27T15:31:37+05:30"
+    },
+    {
+      "fact": "FII buying momentum is fading. The 27 Nov FII provisional net cash buy was 1,634.33 cr, against 10,308.42 cr on 20 Nov and 5,843.33 cr on the previous session. The verifier confirmed this figure. The flows report itself says 'momentum may be fading' and 'the trend may be turning', and FII futures positioning is unavailable.",
+      "source_file": "runs/2026-11-30/institutional-flows.json",
+      "metric": "FII/FPI net cash provisional, 2026-11-27 (verified by data-verifier against Marketcalls and Wright Research)",
+      "value": 1634.33,
+      "as_of_ist": "2026-11-27T18:00:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "GIFT Nifty recovers back toward or above its overnight high of 25,907.5 before the 09:15 IST cash open. That would mean the fade has reversed (gift-nifty-tracker, high as of 07:41 IST).",
+    "Nifty holds above R1 25,822.27 through the first hour after the 09:15 IST open, and especially a close above 25,822.27 at 15:30 IST. india-technicals says this aims at 25,975-26,000 and turns the bias bullish.",
+    "Nifty never trades back to the 25,607.20 previous close (27 Nov, 15:30 IST) during the session. The bear forecast needs a full gap-fill of about 210 points. Any close above 25,607.20 at 15:30 IST proves the primary bear call wrong.",
+    "US index futures stay positive through the Indian session. The latest readings are ES +0.59% and NQ +0.80% at 07:31 IST (us-markets).",
+    "Asian tech leadership holds into the Indian session: Kospi +3.42% (07:21 IST), Taiex +2.58% (07:21 IST), Nikkei +1.42% (07:26 IST) (asia-markets).",
+    "Bear confirmation levels, for reference: a break below the Friday low of 25,565.90, then S1 at 25,479.02. india-technicals says a break below 25,479 turns the bias bearish."
+  ],
+  "counter_arguments": [
+    "Composite score is +34 Bullish with 100% coverage and estimated_probability_up 60.2 (uncalibrated) (score.json, scored 07:45:50 IST). It matters less than it looks because most of the positive weight comes from one overnight risk-on move (see double_counting_notes). Still, the bear side has no scored agent at -2 and only one at -1.",
+    "GIFT Nifty at 25,817.0 (07:41 IST) implies a raw gap-up of +209.8 pts (+0.82%) over the 25,607.20 close; Kotak Neo showed 25,837.5 at 07:33 IST (+0.90%). This is the strongest bull fact and it is verified. To close below the previous close, Nifty must give back the whole gap. VIX of 16.55 implies a daily move of roughly 1.0%, about 260 points (derivatives-positioning arithmetic, not a reported figure), so a full fill is plausible but not likely.",
+    "Wall Street rallied strongly on 27 Nov: S&P 500 +1.60%, Nasdaq 100 +2.61%, SOX +4.69%, VIX -11.16% to 23.81 (us-markets, 23:30 IST close). It matters less because it was a thin Thanksgiving half-day session and is already in the GIFT price. us-markets itself says the incremental surprise for the open may be smaller than the headline moves.",
+    "FIIs have been net buyers every November session: MTD +1,29,578.87 cr, 5-session +27,938.15 cr (institutional-flows, 27 Nov 18:00 IST). This is a real structural tailwind. It matters somewhat less because the latest day shrank sharply and the data come from one secondary aggregator. The 27 Nov daily figures were verified, but the MTD total was not.",
+    "Asia is broadly higher: 7 of 8 indices are up and 4 are up more than 1% (asia-markets, about 07:20-07:26 IST). It matters less because leadership is narrow (Korea and Taiwan chips), China is flat (CSI 300 -0.21%), and the move shares the same cause as the US tech rally.",
+    "Brent is no longer a headwind. The corrected commodities rerun (08:05 IST) shows Brent about 91.0-91.2, +0.4% to +1.0%, with a neutral signal. The earlier -4.43% Brent fall (a data-verifier critical issue) has been corrected and is not used here in either direction.",
+    "The rupee is flat: USD/INR is 92.9248, -0.04% (fx-rates, 07:50 IST, verified level). That removes the FX-weakness argument. The remaining fx-rates -1 rests only on DXY +0.23% and the US 10-year at 4.936% (+8.8bp, verified against the US Treasury), which is below fx-rates' own 10bp threshold for a strong score.",
+    "Derivatives are neutral, not bearish. Max pain is 25,700 (above the previous close), the major put OI floor is at 25,000, and the low PCR of 0.5874 is unverified and of unknown expiry mix, so it cannot carry a contrarian-bear argument."
+  ],
+  "double_counting_notes": [
+    "The US Friday rally (S&P, Nasdaq, SOX), US futures, the Asian tech rally (Kospi, Taiex, Nikkei) and the GIFT Nifty premium are all one overnight risk-on / chip-led event. On the bull side they count once, not four times. In score.json they together contribute +31.5 of the +34 score (us-markets +15, gift-nifty-tracker +10, asia-markets +5, europe-markets +1.5), so the composite overstates independent bullish evidence.",
+    "On the bear side, the US 10-year yield rise (+8.8bp) and the firmer DXY (+0.23%) share one cause (US rates and dollar) and are treated as a single minor headwind. They were left out of best_facts because the rupee is flat.",
+    "Friday's -1.07% Nifty fall, the causes india-news-policy gives for it (IT and auto selling, crude on West Asia attacks, India-US trade-deal uncertainty) and the technical rejection below the pivot are one event (27 Nov price action). They count once, as best fact 2. The news causes are already in the 25,607.20 close and are not cited separately.",
+    "The GIFT fade (best fact 1) and the R1 resistance (best fact 2) are both price-based. They are kept separate because one is overnight GIFT trading on 30 Nov and the other is the structure of Friday's cash session. They point to the same scenario (gap fades into resistance), so they reinforce each other rather than counting as fully independent reasons.",
+    "The FII slowdown (best fact 3) is 27 Nov data and is partly reflected in Friday's close. It is used only as a momentum argument, not as new overnight information."
+  ],
+  "case_strength": "weak",
+  "notes": [
+    "generated_at_ist is approximate. No shell was available to run `TZ=Asia/Kolkata date`, so the time was set just after the latest child file (commodities, 08:05 IST).",
+    "Both data-verifier critical issues were addressed by reruns after the verifier's 08:00 IST check. commodities (08:05 IST) dropped the bad Brent -4.43% figure and moved its signal to 0. gift-nifty-tracker (07:55 IST) now uses the verified 25,607.20 close and gives signal +1. Neither flagged value is used in this file.",
+    "Timestamp inconsistency: score.json is stamped 07:45:50 IST, but its contributions (gift-nifty-tracker +1, commodities 0) match the rerun files stamped 07:55 and 08:05 IST, not the values the verifier saw at 08:00 IST. Confirm score.json was regenerated after the reruns."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "agent": "us-markets",
+  "generated_at_ist": "2026-11-30T07:45:00+05:30",
+  "status": "complete",
+  "signal": 2,
+  "signal_confidence": "low",
+  "headline": "Wall Street ended the holiday-shortened Friday session with broad gains (S&P +1.60%, Nasdaq 100 +2.61%, SOX +4.69%) as VIX fell 11%, and US futures are still higher, so the read for Nifty is strongly bullish, led by IT.",
+  "evidence": [
+    {"metric": "S&P 500 close (single source)", "value": 7297.49, "change_pct": 1.60, "as_of_ist": "2026-11-27T23:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API (^GSPC)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=1d&range=5d"},
+    {"metric": "Nasdaq 100 close (single source)", "value": 26726.39, "change_pct": 2.61, "as_of_ist": "2026-11-27T23:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API (^NDX)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=1d&range=5d"},
+    {"metric": "Dow Jones Industrial Average close (single source)", "value": 50774.94, "change_pct": 1.18, "as_of_ist": "2026-11-27T23:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API (^DJI)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?interval=1d&range=5d"},
+    {"metric": "Russell 2000 close (single source)", "value": 2750.30, "change_pct": 1.71, "as_of_ist": "2026-11-27T23:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API (^RUT)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ERUT?interval=1d&range=5d"},
+    {"metric": "Philadelphia Semiconductor Index (SOX) close (single source)", "value": 9186.71, "change_pct": 4.69, "as_of_ist": "2026-11-27T23:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API (^SOX)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?interval=1d&range=5d"},
+    {"metric": "CBOE VIX close, change in points (single source)", "value": 23.81, "change_pct": -11.16, "as_of_ist": "2026-11-27T23:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API (^VIX); change -2.99 pts vs prior listed close 26.80", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=1d&range=5d"},
+    {"metric": "S&P 500 futures (ES Dec 26), change vs 13:00 ET Nov 27 bar +43.25 pts (single source)", "value": 7351.5, "change_pct": 0.59, "as_of_ist": "2026-11-30T07:31:14+05:30", "data_type": "live", "source": "Yahoo Finance chart API (ES=F)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/ES%3DF?interval=1h&range=2d"},
+    {"metric": "Nasdaq 100 futures (NQ Dec 26), change vs 13:00 ET Nov 27 +214.5 pts (single source)", "value": 26979.5, "change_pct": 0.80, "as_of_ist": "2026-11-30T07:31:17+05:30", "data_type": "live", "source": "Yahoo Finance chart API (NQ=F)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQ%3DF?interval=1h&range=2d"},
+    {"metric": "Dow futures (YM Dec 26), change vs 13:00 ET Nov 27 +188 pts (single source)", "value": 51009.0, "change_pct": 0.37, "as_of_ist": "2026-11-30T07:31:14+05:30", "data_type": "live", "source": "Yahoo Finance chart API (YM=F)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/YM%3DF?interval=1h&range=2d"},
+    {"metric": "Technology Select Sector SPDR (XLK) close (single source)", "value": 160.15, "change_pct": 2.80, "as_of_ist": "2026-11-27T23:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API (XLK)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLK?interval=1d&range=5d"},
+    {"metric": "Financial Select Sector SPDR (XLF) close (single source)", "value": 57.16, "change_pct": 1.15, "as_of_ist": "2026-11-27T23:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API (XLF)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLF?interval=1d&range=5d"},
+    {"metric": "Energy Select Sector SPDR (XLE) close (single source)", "value": 61.67, "change_pct": 1.26, "as_of_ist": "2026-11-27T23:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API (XLE)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/XLE?interval=1d&range=5d"},
+    {"metric": "Infosys ADR (INFY) close (single source)", "value": 13.07, "change_pct": 0.38, "as_of_ist": "2026-11-27T23:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API (INFY)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/INFY?interval=1d&range=5d"},
+    {"metric": "Wipro ADR (WIT) close (single source)", "value": 2.21, "change_pct": 1.84, "as_of_ist": "2026-11-27T23:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API (WIT)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/WIT?interval=1d&range=5d"},
+    {"metric": "HDFC Bank ADR (HDB) close (single source)", "value": 28.53, "change_pct": 0.63, "as_of_ist": "2026-11-27T23:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API (HDB)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/HDB?interval=1d&range=5d"},
+    {"metric": "ICICI Bank ADR (IBN) close (single source)", "value": 36.29, "change_pct": -0.58, "as_of_ist": "2026-11-27T23:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API (IBN)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/IBN?interval=1d&range=5d"},
+    {"metric": "Dr Reddy's ADR (RDY) close (single source)", "value": 15.12, "change_pct": -1.50, "as_of_ist": "2026-11-27T23:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API (RDY)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/RDY?interval=1d&range=5d"}
+  ],
+  "india_read_through": "Strongly supportive for the Nifty session. IT: Nasdaq 100 +2.61%, XLK +2.80% and SOX +4.69% point to a firm Nifty IT open; INFY +0.38% and WIT +1.84% confirm it, though the ADR gains are smaller than the Nasdaq move. Private banks: HDB +0.63% but IBN -0.58%, so the read is mixed, with HDFC Bank slightly positive and ICICI Bank flat to soft; US financials (XLF +1.15%) help sentiment. Pharma: RDY -1.50% is a negative read for Dr Reddy's and possibly large-cap pharma despite the strong market. Risk appetite: broad US gains, a VIX drop of about 11% to 23.81 and futures still higher (ES +0.59%, NQ +0.80%, YM +0.37%) favour risk-on. GIFT Nifty may already price part of this, since the US close came before the Asian session, so the incremental surprise for the open may be smaller than the headline moves suggest.",
+  "sectors_positive": ["Technology", "Semiconductors", "Financials", "Energy", "Small caps", "IT services (Nifty IT)"],
+  "sectors_negative": ["Pharma (RDY ADR -1.50%)"],
+  "risks": [
+    "Friday 2026-11-27 was a half-day session (early 13:00 ET close after Thanksgiving) with thin volume, which can exaggerate moves; the cash index change is measured against the 2026-11-25 close.",
+    "VIX is still elevated at 23.81, and the prior daily values (26.36 to 28.29) show recent volatility; a reversal is possible.",
+    "SOX +4.69% and Nasdaq 100 +2.61% are very large one-day moves and may partly mean-revert.",
+    "Futures changes are measured against the last 13:00 ET bar on Nov 27 in the Yahoo hourly data, not an official CME settlement price.",
+    "Yahoo daily timestamps for the VIX series do not align with the equity series dates, so the -2.99 point change relies on the prior listed value (26.80).",
+    "single source: all figures come from Yahoo Finance; no independent confirmation was fetched.",
+    "Mid-November news mentioned a five-day S&P losing streak, Nvidia earnings and a pending Anthropic IPO as drivers, so the sentiment backdrop was weak before this rebound."
+  ],
+  "missing_data": [
+    "Could not run `TZ=Asia/Kolkata date` (no shell available); used the run time of about 07:45 IST given by the caller, and futures timestamps indicate 07:31 IST.",
+    "No second source for any value; official exchange and index-provider data were not fetched."
+  ]
+}

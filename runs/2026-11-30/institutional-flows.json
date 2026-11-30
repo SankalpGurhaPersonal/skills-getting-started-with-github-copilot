@@ -1,0 +1,36 @@
+{
+  "agent": "institutional-flows",
+  "generated_at_ist": "2026-11-30T07:45:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "FIIs net buyers all month (about +1.30 lakh crore MTD, +27,938 cr over last 5 sessions) while DIIs net sold, but the Nov 27 FII buy shrank to 1,634 cr and futures positioning is unavailable.",
+  "evidence": [
+    {"metric": "FII/FPI net cash provisional, 2026-11-27 (single source)", "value": 1634.33, "change_pct": null, "as_of_ist": "2026-11-27T18:00:00+05:30", "data_type": "close", "source": "Tapetide (compiled from exchange disclosures)", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-11"},
+    {"metric": "DII net cash provisional, 2026-11-27 (single source)", "value": -556.42, "change_pct": null, "as_of_ist": "2026-11-27T18:00:00+05:30", "data_type": "close", "source": "Tapetide (compiled from exchange disclosures)", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-11"},
+    {"metric": "FII/FPI net cash provisional, 5-session total 20-27 Nov (10308.42, 5672.99, 4479.08, 5843.33, 1634.33; sum computed; single source)", "value": 27938.15, "change_pct": null, "as_of_ist": "2026-11-27T18:00:00+05:30", "data_type": "close", "source": "Tapetide (compiled from exchange disclosures)", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-11"},
+    {"metric": "DII net cash provisional, 5-session total 20-27 Nov (-4859.80, -2760.12, 4018.72, 5630.72, -556.42; sum computed; single source)", "value": 1473.10, "change_pct": null, "as_of_ist": "2026-11-27T18:00:00+05:30", "data_type": "close", "source": "Tapetide (compiled from exchange disclosures)", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-11"},
+    {"metric": "FII/FPI net cash provisional, November MTD, 19 sessions (single source)", "value": 129578.87, "change_pct": null, "as_of_ist": "2026-11-27T18:00:00+05:30", "data_type": "close", "source": "Tapetide (compiled from exchange disclosures)", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-11"},
+    {"metric": "DII net cash provisional, November MTD, 19 sessions (single source)", "value": -55454.13, "change_pct": null, "as_of_ist": "2026-11-27T18:00:00+05:30", "data_type": "close", "source": "Tapetide (compiled from exchange disclosures)", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-11"}
+  ],
+  "india_read_through": "FIIs have bought every session in November while DIIs were net sellers for most of it, so foreign money is driving the market. In the last week DIIs turned buyers on Nov 25-26, but FII buying fell sharply on Nov 27 (1,634 cr vs 10,308 cr on Nov 20), which suggests momentum may be fading. Large caps and private banks, which carry the heaviest FII weights, are the likeliest beneficiaries of this foreign buying. Sustained FII inflows also support the rupee. Without futures or participant OI data, conviction is limited, so the signal is mildly bullish only.",
+  "sectors_positive": ["Private banks", "Large-cap financials", "Nifty 50 heavyweights"],
+  "sectors_negative": [],
+  "risks": [
+    "NSE provisional data is provisional and may differ from final NSDL numbers.",
+    "single source: all cash flow figures come from Tapetide, a secondary aggregator. NSE (403) and NSDL could not be reached to verify them.",
+    "conflict: FII November cash net buying about 94,230 cr over 13 sessions (5paisa, ~19 Nov 2026) is a different cut-off date, not directly comparable with 129,579 cr over 19 sessions (Tapetide, 27 Nov 2026).",
+    "FII buying slowed sharply on Nov 27, so a large single-day reading would deserve less weight and the trend may be turning.",
+    "FII index futures and options positioning is not available, so the +2 condition (rising index futures longs) cannot be confirmed.",
+    "The Tapetide table has no rows for Nov 7, 10, 24 or 30 in the daily list (Nov 8 appears, which is a Sunday, possibly a special session), so the MTD total depends on that aggregator's coverage.",
+    "The system clock could not be run in this environment, so the generation time is taken from the task brief (about 07:45 IST)."
+  ],
+  "missing_data": [
+    "FII index futures net long/short and change: NSE participant-wise data not reachable (nseindia.com 403)",
+    "FII index options positioning: nseindia.com 403",
+    "Participant-wise open interest (FII, DII, Pro, Client): nseindia.com 403",
+    "NSE primary provisional cash data: nseindia.com 403",
+    "NSDL FPI daily/MTD data: not retrieved",
+    "trendlyne.com cash-month page: HTTP 405"
+  ]
+}

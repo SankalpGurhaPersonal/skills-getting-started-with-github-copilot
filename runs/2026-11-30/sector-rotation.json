@@ -1,0 +1,68 @@
+{
+  "agent": "sector-rotation",
+  "generated_at_ist": "2026-11-30T07:45:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Metals and OMCs favoured (copper up, Brent down); pharma, upstream energy and rate-sensitive realty lag; IT cue mixed.",
+  "evidence": [
+    {"metric": "Nasdaq 100 close (27 Nov vs 25 Nov, two sessions, US holiday 26 Nov)", "value": 26726.39, "change_pct": 2.61, "as_of_ist": "2026-11-27T23:46:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API ^NDX", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENDX?interval=1d&range=5d"},
+    {"metric": "Infosys ADR (INFY) 27 Nov vs 25 Nov", "value": 13.07, "change_pct": 0.38, "as_of_ist": "2026-11-27T20:00:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API INFY (daily bar; early-close time not verified)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/INFY?interval=1d&range=5d"},
+    {"metric": "HDFC Bank ADR (HDB) 27 Nov vs 25 Nov", "value": 28.53, "change_pct": 0.63, "as_of_ist": "2026-11-27T20:00:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API HDB", "url": "https://query1.finance.yahoo.com/v8/finance/chart/HDB?interval=1d&range=5d"},
+    {"metric": "Dr Reddy's ADR (RDY) 27 Nov vs 25 Nov", "value": 15.12, "change_pct": -1.50, "as_of_ist": "2026-11-27T20:00:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API RDY", "url": "https://query1.finance.yahoo.com/v8/finance/chart/RDY?interval=1d&range=5d"},
+    {"metric": "Brent futures (BZ=F) latest quote vs 27 Nov bar; second value is a weekend-stamped quote (29 Nov 21:00 UTC), as-of single source", "value": 91.21, "change_pct": -4.43, "as_of_ist": "2026-11-30T02:30:57+05:30", "data_type": "delayed", "source": "Yahoo Finance chart API BZ=F (single source)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ%3DF?interval=1d&range=5d"},
+    {"metric": "COMEX copper (HG=F) latest vs 27 Nov bar (LME not obtained; single source)", "value": 5.605, "change_pct": 1.60, "as_of_ist": "2026-11-30T07:30:56+05:30", "data_type": "delayed", "source": "Yahoo Finance chart API HG=F", "url": "https://query1.finance.yahoo.com/v8/finance/chart/HG%3DF?interval=1d&range=5d"},
+    {"metric": "US 10-year yield (^TNX) 27 Nov vs 25 Nov, percent", "value": 4.936, "change_pct": 1.81, "as_of_ist": "2026-11-27T20:00:00+05:30", "data_type": "delayed", "source": "Yahoo Finance chart API ^TNX (last bar may be intraday)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=1d&range=5d"},
+    {"metric": "Nifty 50 close 27 Nov", "value": 25607.20, "change_pct": -1.07, "as_of_ist": "2026-11-27T15:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API ^NSEI", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?interval=1d&range=5d"},
+    {"metric": "Nifty IT close 27 Nov", "value": 32758.10, "change_pct": -1.88, "as_of_ist": "2026-11-27T15:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API ^CNXIT", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ECNXIT?interval=1d&range=5d"},
+    {"metric": "Nifty Bank close 27 Nov", "value": 63040.90, "change_pct": -0.78, "as_of_ist": "2026-11-27T15:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API ^NSEBANK", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEBANK?interval=1d&range=5d"},
+    {"metric": "Nifty Metal close 27 Nov", "value": 11878.00, "change_pct": 1.41, "as_of_ist": "2026-11-27T15:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API ^CNXMETAL", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ECNXMETAL?interval=1d&range=5d"},
+    {"metric": "Nifty Auto close 27 Nov", "value": 28199.90, "change_pct": -1.48, "as_of_ist": "2026-11-27T15:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API ^CNXAUTO", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ECNXAUTO?interval=1d&range=5d"},
+    {"metric": "Nifty Pharma close 27 Nov", "value": 28973.55, "change_pct": -0.40, "as_of_ist": "2026-11-27T15:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API ^CNXPHARMA", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ECNXPHARMA?interval=1d&range=5d"},
+    {"metric": "Nifty FMCG close 27 Nov", "value": 49212.45, "change_pct": -0.93, "as_of_ist": "2026-11-27T15:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API ^CNXFMCG", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ECNXFMCG?interval=1d&range=5d"}
+  ],
+  "india_read_through": "Likely leaders: metals (COMEX copper +1.6%, Nifty Metal +1.41% on 27 Nov) and oil marketing companies (Brent down about 4.4% on a single-source quote). Likely laggards: pharma (Dr Reddy's ADR -1.5%), upstream energy (lower Brent), and realty (US 10-year yield up about 9bp to 4.94%). IT has a conflicting cue: Nasdaq 100 +2.6% over two sessions and Infosys ADR +0.4% against Nifty IT -1.88% on 27 Nov, so a bounce is plausible but unconfirmed. Banks, financials, auto, FMCG and defence have no clear overnight cue. Auto and FMCG fell 1.5% and 0.9% on 27 Nov with the Nifty down 1.07%, and mean reversion is possible but not sourced.",
+  "sectors_positive": [
+    "metals: COMEX copper +1.6% and Nifty Metal +1.41% prev session (medium)",
+    "oil marketing companies: Brent -4.4% lowers input costs (low, single-source quote)",
+    "IT: Nasdaq 100 +2.6% over two sessions, Infosys ADR +0.4%, offsetting Nifty IT -1.88% (low)"
+  ],
+  "sectors_negative": [
+    "pharma: Dr Reddy's ADR -1.5%, Nifty Pharma -0.40% (low)",
+    "energy (upstream): Brent -4.4% (low, single source)",
+    "realty: US 10-year yield up to 4.936%; Nifty Realty data stale (low)"
+  ],
+  "risks": [
+    "neutral: banks - HDFC Bank ADR +0.6% but US 10-year yield up and Nifty Bank -0.78% (low)",
+    "neutral: financials (NBFCs, insurers) - no sourced cue (low)",
+    "neutral: auto - no global cue, Nifty Auto -1.48% prev session (low)",
+    "neutral: FMCG - no global cue, Nifty FMCG -0.93% prev session (low)",
+    "neutral: defence - no cue found (low)",
+    "Brent second value is a weekend-stamped Yahoo quote (29 Nov 21:00 UTC); treat the 4.4% drop as unverified until a Reuters or CNBC check",
+    "Yahoo is the only source used; Reuters, CNBC and niftyindices.com were not queried, and LME prices and China news were not obtained",
+    "Other child reports were not read, so there are no cross-references"
+  ],
+  "missing_data": [
+    "nseindia.com 403 (blocked)",
+    "Nifty Realty latest close: Yahoo returned only 23-24 Nov, which is stale",
+    "LME copper and aluminium, China policy news: not obtained",
+    "Philadelphia Semiconductor Index, Wipro ADR, ICICI Bank ADR, US and European bank indices: not fetched",
+    "Defence and financials sector index closes: not fetched",
+    "FDA actions and sector news: not searched",
+    "Exact as-of timestamps for ADR daily bars are approximate",
+    "Current IST time taken from the task message (no shell available to run date)"
+  ],
+  "sector_map": [
+    {"sector": "IT", "cue": "Nasdaq 100 +2.6% over two sessions; Infosys ADR +0.4%; Nifty IT -1.88% prev session", "direction": "positive", "confidence": "low", "evidence_ref": "Nasdaq 100 close; Infosys ADR; Nifty IT close"},
+    {"sector": "banks", "cue": "HDFC Bank ADR +0.6% vs US 10-year yield up to 4.936%; Nifty Bank -0.78%", "direction": "neutral", "confidence": "low", "evidence_ref": "HDFC Bank ADR; US 10-year yield; Nifty Bank close"},
+    {"sector": "financials", "cue": "No sourced cue; follows banks and rates", "direction": "neutral", "confidence": "low", "evidence_ref": "US 10-year yield"},
+    {"sector": "auto", "cue": "Nifty Auto -1.48% prev session; no global cue", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty Auto close"},
+    {"sector": "pharma", "cue": "Dr Reddy's ADR -1.5%; Nifty Pharma -0.40%", "direction": "negative", "confidence": "low", "evidence_ref": "Dr Reddy's ADR; Nifty Pharma close"},
+    {"sector": "metals", "cue": "COMEX copper +1.6%; Nifty Metal +1.41% prev session", "direction": "positive", "confidence": "medium", "evidence_ref": "COMEX copper; Nifty Metal close"},
+    {"sector": "energy", "cue": "Brent -4.4% (single-source quote) hurts upstream realisations", "direction": "negative", "confidence": "low", "evidence_ref": "Brent futures"},
+    {"sector": "oil marketing companies", "cue": "Brent -4.4% (single-source quote) lowers under-recoveries", "direction": "positive", "confidence": "low", "evidence_ref": "Brent futures"},
+    {"sector": "FMCG", "cue": "Nifty FMCG -0.93% prev session; no global cue", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty FMCG close"},
+    {"sector": "realty", "cue": "US 10-year yield up about 9bp to 4.936%; index data stale", "direction": "negative", "confidence": "low", "evidence_ref": "US 10-year yield"},
+    {"sector": "defence", "cue": "No cue found", "direction": "neutral", "confidence": "low", "evidence_ref": "none (missing_data)"}
+  ]
+}

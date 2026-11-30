@@ -1,0 +1,33 @@
+{
+  "agent": "asia-markets",
+  "generated_at_ist": "2026-11-30T07:45:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "Asia mostly higher on a tech-led rally (Kospi +3.4%, Taiex +2.6%, Nikkei +1.4%, ASX +1.0%) while China and Hong Kong are only marginally positive; mildly bullish for India.",
+  "evidence": [
+    {"metric": "Nikkei 225 (single source)", "value": 59542.34, "change_pct": 1.42, "as_of_ist": "2026-11-30T07:26:00+05:30", "data_type": "live", "source": "Yahoo Finance chart API", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EN225?interval=1m&range=1d"},
+    {"metric": "Kospi (single source)", "value": 5083.65, "change_pct": 3.42, "as_of_ist": "2026-11-30T07:21:00+05:30", "data_type": "live", "source": "Yahoo Finance chart API", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11?interval=1m&range=1d"},
+    {"metric": "Hang Seng (single source)", "value": 22751.77, "change_pct": 0.25, "as_of_ist": "2026-11-30T07:26:08+05:30", "data_type": "live", "source": "Yahoo Finance chart API", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI?interval=1m&range=1d"},
+    {"metric": "Shanghai Composite (single source)", "value": 3615.6982, "change_pct": 0.25, "as_of_ist": "2026-11-30T07:26:10+05:30", "data_type": "live", "source": "Yahoo Finance chart API", "url": "https://query1.finance.yahoo.com/v8/finance/chart/000001.SS?interval=1m&range=1d"},
+    {"metric": "CSI 300 (single source)", "value": 4054.583, "change_pct": -0.21, "as_of_ist": "2026-11-30T07:26:10+05:30", "data_type": "live", "source": "Yahoo Finance chart API", "url": "https://query1.finance.yahoo.com/v8/finance/chart/000300.SS?interval=1m&range=1d"},
+    {"metric": "Taiex (single source)", "value": 40323.44, "change_pct": 2.58, "as_of_ist": "2026-11-30T07:21:10+05:30", "data_type": "live", "source": "Yahoo Finance chart API", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETWII?interval=1m&range=1d"},
+    {"metric": "ASX 200 (single source)", "value": 8926.1, "change_pct": 1.05, "as_of_ist": "2026-11-30T07:20:44+05:30", "data_type": "live", "source": "Yahoo Finance chart API", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EAXJO?interval=1m&range=1d"},
+    {"metric": "Straits Times Index (single source)", "value": 5012.2, "change_pct": 0.34, "as_of_ist": "2026-11-30T07:26:11+05:30", "data_type": "live", "source": "Yahoo Finance chart API", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESTI?interval=1m&range=1d"}
+  ],
+  "india_read_through": "Breadth is positive (7 of 8 tracked indices up, 4 above 1%) but leadership is tech and semiconductor heavy (Korea, Taiwan, Japan), while China and Hong Kong are muted. That supports risk appetite and modestly better odds of foreign flows into emerging markets, and is a positive for Indian IT and electronics via Taiwan and Korea. China is flat to slightly mixed (Shanghai +0.25%, CSI 300 -0.21%), so there is no strong lift for Indian metals. Regional breadth keeps this from being only a Japan-specific move.",
+  "sectors_positive": ["IT services", "Electronics and EMS", "Semiconductor-linked"],
+  "sectors_negative": [],
+  "risks": [
+    "Intraday values as of about 07:20-07:26 IST; Hong Kong and China sessions are still open and Japan, Korea and Taiwan may move before India opens.",
+    "Kospi +3.4% and Taiex +2.6% are large single-day moves that may reflect concentrated chip gains and could reverse.",
+    "All values come from a single source (Yahoo Finance), so confidence is capped at low.",
+    "Yahoo returned a human-readable ASX time dated 2026-11-29 although its epoch maps to 2026-11-30 01:50 UTC; the epoch was used.",
+    "The run time of 07:45 IST was taken from the caller; no shell was available to run the date command."
+  ],
+  "missing_data": [
+    "TOPIX: Yahoo chart endpoint for ^TOPX returned 404; no other source tried",
+    "Hang Seng Tech: not retrieved",
+    "Exchange primary sites (jpx, hkex, krx, sse, twse) not queried; web search returned only undated or old reports"
+  ]
+}

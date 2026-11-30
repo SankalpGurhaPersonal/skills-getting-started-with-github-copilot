@@ -1,0 +1,62 @@
+{
+  "agent": "bull-advocate",
+  "generated_at_ist": "2026-11-30T08:10:00+05:30",
+  "status": "complete",
+  "signal": null,
+  "thesis": "A global risk-on rebound, reflected in GIFT Nifty about +0.82% above the 25,607.20 Nifty close, gives the session a roughly 210-point cushion at the open. November's steady FII cash buying is a separate, domestic source of demand that supports holding that cushion into a close above 25,607.20.",
+  "best_facts": [
+    {
+      "fact": "GIFT Nifty (Dec 2026) at 25,817.0 implies a raw gap-up of +209.8 points (+0.82%) over the 27 Nov Nifty close of 25,607.20. Kotak Neo showed 25,837.5 at 07:33 IST (+0.90%), and data-verifier marked GIFT Nifty verified. This one fact stands for the whole overnight global rally (US close, US futures, Asia tech, Europe); see double_counting_notes.",
+      "source_file": "runs/2026-11-30/gift-nifty-tracker.json",
+      "metric": "Implied gap, raw (25,817.0 - 25,607.20); GIFT Nifty last price, Dec 2026 contract (single source)",
+      "value": 0.82,
+      "as_of_ist": "2026-11-30T07:41:00+05:30"
+    },
+    {
+      "fact": "FIIs were net cash buyers of 129,578.87 cr in November MTD (19 sessions) and 27,938.15 cr over the last 5 sessions. They also bought 1,634.33 cr on 27 Nov, a day Nifty fell 1.07%. Data-verifier verified the 27 Nov figure (1,634.33) against Marketcalls and Wright Research. This flow does not come from the overnight global move.",
+      "source_file": "runs/2026-11-30/institutional-flows.json",
+      "metric": "FII/FPI net cash provisional, November MTD, 19 sessions (single source)",
+      "value": 129578.87,
+      "as_of_ist": "2026-11-27T18:00:00+05:30"
+    },
+    {
+      "fact": "India VIX closed at 16.55 on 27 Nov (-1.72%), even though Nifty fell 1.07% that day. Hedging demand did not rise on the sell-off, and max pain of 25,700 sits above the 25,607.20 close. Caveat: data-verifier lists India VIX as a warning (no independent second source; not a critical issue), and the expiry behind max pain is not shown.",
+      "source_file": "runs/2026-11-30/derivatives-positioning.json",
+      "metric": "India VIX close (single source)",
+      "value": 16.55,
+      "as_of_ist": "2026-11-27T16:10:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "GIFT Nifty falls to or below 25,607.20 (the 27 Nov Nifty close) before the 09:15 IST cash open. That erases the gap that is the core of this case.",
+    "In the cash session after 09:15 IST, Nifty cannot hold above the 25,694.08 pivot and then trades below 25,565.90 (27 Nov low). A break below S1 25,479.02 would confirm the bearish bias defined in india-technicals.",
+    "Nifty opens near R1 25,822.27 but falls back below 25,694.08 by about 10:30 IST, repeating the 23 Nov and 27 Nov pattern of spiking and then fading near 25,900 to 26,000.",
+    "US futures turn negative from the 07:31 IST readings (ES 7,351.5 +0.59%, NQ 26,979.5 +0.80%) before or during the Indian session.",
+    "Kospi (+3.42% at 07:21 IST) and Taiex (+2.58% at 07:21 IST) reverse most of their gains before 09:15 IST. That would signal the chip-led risk-on move is unwinding.",
+    "Brent rises more than 1% above about 91 during the Indian session, or the rupee weakens clearly when the onshore market opens (USD/INR 92.9248 at 07:50 IST), or the US 10-year climbs further from 4.936%.",
+    "A negative India-US trade headline, a West Asia escalation, or an RBI/FOMC surprise appears during 09:15-15:30 IST."
+  ],
+  "counter_arguments": [
+    "Nifty reversed -1.07% on 27 Nov from a 25,909.15 high, after a 23 Nov spike to 25,992.60 that also faded. This suggests sellers near 26,000. Why it matters less: the 25,607.20 close is the reference level, not 26,000. A close above the previous close needs only a small gain, and the open is expected to start about 210 points higher.",
+    "The GIFT premium has narrowed overnight. GIFT's own previous close of 25,875.5 was about 1.05% above the Nifty close, and at 07:41 IST GIFT traded near its session low (25,815.5) after a 25,907.5 high. The Dec-contract basis is not quantified, so the true gap may be smaller than +0.82%. This is the strongest counter-argument. It matters less only because even a basis-adjusted gap is still likely positive while US futures were still rising at 07:31 IST. It does lower my confidence that the gap holds into the close.",
+    "The US moves came from a thin half-day session after Thanksgiving (SOX +4.69%, NQ +2.61%), so some of them may reverse. Why it matters less: US futures added further gains overnight (ES +0.59%, NQ +0.80% at 07:31 IST), and Asian tech confirmed the move. The risk is a fade, which the invalidation levels cover.",
+    "FII buying slowed sharply to 1,634.33 cr on 27 Nov, from 10,308.42 cr on 20 Nov, and no FII futures positioning data is available. Why it matters less: FIIs still bought on a -1.07% day and have not had a net-selling session this month, according to the aggregator.",
+    "The US 10-year rose about 9bp to 4.936% and DXY rose 0.23% to 104.245, which gives fx-rates a -1 signal. Why it matters less: the rupee is flat (-0.04%). The verifier's USD/INR warning was about the earlier +0.57% figure, which fx-rates has now replaced, so the rupee itself is not under pressure.",
+    "The Nifty PCR of 0.5874 is low, which can be read as bearish crowding in calls. Why it matters less: the expiry mix is unknown, the data has no second source, and derivatives-positioning itself scores it neutral.",
+    "Background risks are unresolved: India-US trade deal uncertainty, crude upside from West Asia, and the RBI/FOMC decisions. Why it matters less: india-news-policy found no new item in the overnight window, and the corrected Brent change is only +0.4% to +1.0%.",
+    "The evidence is thin. Almost every input is single-source and low confidence, and Yahoo is the source for most of it. The score of +34 rests on the overnight cluster plus flows. Four of the eleven scored agents are at 0 or negative."
+  ],
+  "double_counting_notes": [
+    "Global risk-on cluster counted once: the US cash close on 27 Nov (S&P +1.60%, NQ +2.61%, SOX +4.69%, VIX -11.16%), US futures at 07:31 IST, Asian tech gains at 07:20-07:26 IST (Kospi +3.42%, Taiex +2.58%, Nikkei +1.42%), and the European close on 27 Nov (STOXX 600 +1.08%) share one cause. GIFT Nifty at 07:41 IST already reflects them. In score.json they count separately (us-markets +15, gift-nifty +10, asia +5, europe +1.5 = +31.5 of the +34). Here they count as one fact (GIFT Nifty).",
+    "Europe closed before the US session ended and is about 3 days old. It is part of the same Friday risk-on move, not separate evidence.",
+    "The 25,607.20 previous close appears in gift-nifty-tracker, derivatives-positioning, india-technicals and india-news-policy. It is one reference value, not corroborating evidence.",
+    "The commodities correction (Brent from -4.43% to +0.4%/+1.0%) removes a bullish crude argument rather than adding one. Falling crude is not used here."
+  ],
+  "case_strength": "moderate",
+  "notes": [
+    "Data-verifier critical issues: (1) The Brent -4.43% fall: commodities has corrected it in its 08:05 IST report and the corrected value is not used here. That rerun is later than the verifier's 08:00 IST file and has not been re-verified. (2) The missing previous Nifty close: gift-nifty-tracker now uses 25,607.20, which the verifier itself confirmed, and its signal is now +1. The verifier text still describes the tracker's old signal of 0 although the tracker file is stamped 07:55 IST, so the timestamps do not line up.",
+    "score.json is stamped 07:45:50 IST but already shows the rerun signals (gift-nifty +1, commodities 0). Those reruns are stamped 07:55 and 08:05 IST. Timestamps in the run folder look inconsistent and should be checked by market-chief.",
+    "The case covers the primary forecast (close above 25,607.20). The opening view the case supports is gap-up, with a real risk of give-back.",
+    "generated_at_ist is approximate: no shell was available to run TZ=Asia/Kolkata date. It is set after the latest file in the run folder (08:05 IST)."
+  ]
+}

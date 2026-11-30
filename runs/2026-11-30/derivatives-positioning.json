@@ -1,0 +1,35 @@
+{
+  "agent": "derivatives-positioning",
+  "generated_at_ist": "2026-11-30T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Nifty fell 1.07% to 25,607 on Friday with VIX easing to 16.55, but a low PCR of 0.59 with put OI at 25,000 and call OI at 27,000 gives no clear direction.",
+  "evidence": [
+    {"metric": "India VIX close (single source)", "value": 16.55, "change_pct": -1.72, "as_of_ist": "2026-11-27T16:10:00+05:30", "data_type": "close", "source": "NiftyTrader option chain page (change -0.29 points); Yahoo Finance agrees on 16.55 close", "url": "https://www.niftytrader.in/nse-option-chain/nifty"},
+    {"metric": "Nifty PCR by OI (single source)", "value": 0.5874, "change_pct": null, "as_of_ist": "2026-11-27T16:10:00+05:30", "data_type": "close", "source": "NiftyTrader", "url": "https://www.niftytrader.in/nse-option-chain/nifty"},
+    {"metric": "Nifty change-in-OI PCR (single source)", "value": -0.0451, "change_pct": null, "as_of_ist": "2026-11-27T16:10:00+05:30", "data_type": "close", "source": "NiftyTrader", "url": "https://www.niftytrader.in/nse-option-chain/nifty"},
+    {"metric": "Nifty highest call OI strike (single source; expiry not shown on page)", "value": 27000, "change_pct": null, "as_of_ist": "2026-11-27T16:10:00+05:30", "data_type": "close", "source": "NiftyTrader", "url": "https://www.niftytrader.in/nse-option-chain/nifty"},
+    {"metric": "Nifty highest put OI strike (single source; expiry not shown on page)", "value": 25000, "change_pct": null, "as_of_ist": "2026-11-27T16:10:00+05:30", "data_type": "close", "source": "NiftyTrader", "url": "https://www.niftytrader.in/nse-option-chain/nifty"},
+    {"metric": "Nifty max pain (single source; expiry not shown on page)", "value": 25700, "change_pct": null, "as_of_ist": "2026-11-27T16:10:00+05:30", "data_type": "close", "source": "NiftyTrader", "url": "https://www.niftytrader.in/nse-option-chain/nifty"},
+    {"metric": "Nifty 50 spot close", "value": 25607.20, "change_pct": -1.07, "as_of_ist": "2026-11-27T15:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API (previous close 25,884.50 on 2026-11-26)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?range=5d&interval=1d"}
+  ],
+  "india_read_through": "Option OI on the NiftyTrader page, with the expiry not shown, puts the widest support at 25,000 and the widest resistance at 27,000. Max pain at 25,700 is close to Friday's close of 25,607. The PCR of 0.59 is low, which usually means call writers dominate. It sits next to a 1.07% fall and a VIX that eased to 16.55 from 17.70 on 23 Nov, so it is not a clear bearish or bullish setup. A VIX of 16.55 implies a daily move of about 1.0% (16.55/sqrt(252)), or roughly 260 points. That is arithmetic on the VIX, not a reported figure. Flat to a mild rebound toward 25,700 is plausible, with 25,000 as the major floor.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Single source for PCR, OI strikes and max pain; the page does not show which expiry it covers, so the 27,000 and 25,000 extremes may be monthly or far-dated strikes.",
+    "Low PCR could mean crowded calls (contrarian bearish) or be an artefact of the expiry mix.",
+    "NiftyTrader says weekly and monthly Nifty expiries fall on Tuesday, so 2026-12-01 would be the next weekly expiry. I did not confirm this on an official NSE calendar. 2026-11-30 (Monday) is not an expiry day on that basis.",
+    "Pre-market data is from Friday's close; the weekend may bring global news that changes positioning."
+  ],
+  "missing_data": [
+    "Bank Nifty PCR, OI strikes and max pain: not found",
+    "OI change at key strikes: only the aggregate change-in-OI PCR was found, no per-strike figures",
+    "Nifty futures premium/discount to spot: not found",
+    "Futures build-up classification (long/short build-up, covering, unwinding): not found",
+    "Confirmed weekly and monthly expiry dates from NSE: not verified",
+    "nseindia.com: blocked (403)",
+    "Run time not checked with TZ=Asia/Kolkata date: no shell tool available, so generated_at_ist is approximate"
+  ]
+}

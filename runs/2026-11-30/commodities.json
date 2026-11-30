@@ -1,0 +1,40 @@
+{
+  "agent": "commodities",
+  "generated_at_ist": "2026-11-30T08:05:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Corrected: Brent is about 91.0-91.2, up 0.4% (Yahoo) to 1.0% (Trading Economics) on the day, not down 4.4%, so the crude signal is neutral to slightly bearish and sources conflict.",
+  "evidence": [
+    {"metric": "Brent front-month (BZ=F) USD/bbl vs Yahoo previousClose 90.84", "value": 91.2, "change_pct": 0.4, "as_of_ist": "2026-11-30T07:34:05+05:30", "data_type": "delayed", "source": "Yahoo Finance chart API (1h)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ=F?interval=1h&range=5d"},
+    {"metric": "Brent USD/bbl (CFD, not official settle)", "value": 91.02, "change_pct": 1.02, "as_of_ist": "2026-11-30 (page gives no time of day)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/brent-crude-oil"},
+    {"metric": "WTI USD/bbl (CFD, not official NYMEX settle)", "value": 83.29, "change_pct": 0.25, "as_of_ist": "2026-11-30 (page gives no time of day)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/crude-oil"},
+    {"metric": "WTI front-month (CL=F) USD/bbl, level only; Yahoo daily-bar change not trusted", "value": 83.51, "change_pct": null, "as_of_ist": "2026-11-30T07:31:01+05:30", "data_type": "delayed", "source": "Yahoo Finance chart API", "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL=F?interval=1d&range=5d"},
+    {"metric": "Gold USD/oz (CFD, not official benchmark)", "value": 3663.51, "change_pct": 0.53, "as_of_ist": "2026-11-30 (page gives no time of day)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/gold"},
+    {"metric": "Gold (GC=F) USD/oz, level only; Yahoo daily-bar change not trusted", "value": 3694.7, "change_pct": null, "as_of_ist": "2026-11-30T07:31:02+05:30", "data_type": "delayed", "source": "Yahoo Finance chart API", "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?interval=1d&range=5d"},
+    {"metric": "Copper USD/lb", "value": 5.5148, "change_pct": -0.06, "as_of_ist": "2026-11-30 (page gives no time of day)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/copper"},
+    {"metric": "Copper (HG=F) USD/lb, level only; Yahoo daily-bar change not trusted", "value": 5.605, "change_pct": null, "as_of_ist": "2026-11-30T07:30:56+05:30", "data_type": "delayed", "source": "Yahoo Finance chart API", "url": "https://query1.finance.yahoo.com/v8/finance/chart/HG=F?interval=1d&range=5d"},
+    {"metric": "Natural gas (NG=F) USD/mmBtu, level only; single source", "value": 3.432, "change_pct": null, "as_of_ist": "2026-11-30T07:31:00+05:30", "data_type": "delayed", "source": "Yahoo Finance chart API", "url": "https://query1.finance.yahoo.com/v8/finance/chart/NG=F?interval=1d&range=5d"},
+    {"metric": "Silver (SI=F) USD/oz, level only; single source", "value": 44.31, "change_pct": null, "as_of_ist": "2026-11-30T07:31:02+05:30", "data_type": "delayed", "source": "Yahoo Finance chart API", "url": "https://query1.finance.yahoo.com/v8/finance/chart/SI=F?interval=1d&range=5d"},
+    {"metric": "Aluminium (ALI=F) USD/tonne, level only; single source", "value": 2772.25, "change_pct": null, "as_of_ist": "2026-11-30T06:58:50+05:30", "data_type": "delayed", "source": "Yahoo Finance chart API", "url": "https://query1.finance.yahoo.com/v8/finance/chart/ALI=F?interval=1d&range=5d"}
+  ],
+  "india_read_through": "Brent is roughly flat to slightly higher (+0.4% to +1.0%) near 91, so crude gives little net relief or pressure for India's trade deficit, the rupee and inflation. The guide gives 0 on the Yahoo change and -1 on the Trading Economics change, so I use 0 with low confidence. OMCs (BPCL, HPCL, IOC), paints, aviation and tyres see no clear margin change; a Brent move above 1% would start to weigh on them. Upstream ONGC and Oil India get a small benefit from firm prices near 91. Copper is flat to slightly up and aluminium is unverified, so the metals read is neutral. Gold near 3,660 to 3,695 supports gold financiers' collateral values but adds to the import bill.",
+  "sectors_positive": ["Upstream oil (ONGC, Oil India)", "Gold financiers"],
+  "sectors_negative": ["OMCs (BPCL, HPCL, IOC) if Brent keeps rising", "Paints", "Aviation", "Tyres"],
+  "risks": [
+    "Correction: the earlier -4.43% Brent change used a bad 95.44 daily bar from the Yahoo 1d chart. The Yahoo previousClose is 90.84 and the hourly bars show Friday near 90.4-91.1.",
+    "conflict: Brent change +0.40% (Yahoo, 07:34 IST) vs +1.02% (Trading Economics, no time given). Guide bands: 0 vs -1. Trading Economics also shows 91.13 (+1.14%) and 91.05 (+1.06%) elsewhere on the same page.",
+    "conflict: gold 3694.7 (Yahoo GC=F futures, 07:31 IST) vs 3663.51 (Trading Economics CFD, no time given). Part of the gap may be futures vs spot.",
+    "conflict: copper 5.605 (Yahoo HG=F, 07:30 IST) vs 5.5148 (Trading Economics, no time given). Part of the gap may be futures vs spot.",
+    "conflict: WTI 83.51 (Yahoo, 07:31 IST) vs 83.29 (Trading Economics, no time given).",
+    "Trading Economics prices are CFD/OTC, not official settles, and show no time of day.",
+    "Brent front-month roll or expiry around Nov 30 may distort single-source changes."
+  ],
+  "missing_data": [
+    "Reliable prior-close changes for natural gas, silver and aluminium: the Yahoo daily bars proved unreliable, so change_pct is null.",
+    "Reliable change_pct for the Yahoo WTI, gold and copper futures levels, for the same reason.",
+    "Time of day for the Trading Economics quotes: the pages show only the date.",
+    "Second source for natural gas, silver and aluminium.",
+    "Could not run `TZ=Asia/Kolkata date` (no shell tool); Yahoo as-of times were derived from epoch timestamps."
+  ]
+}

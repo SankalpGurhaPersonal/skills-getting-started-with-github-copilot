@@ -1,0 +1,59 @@
+{
+  "agent": "nifty-levels",
+  "generated_at_ist": "2026-11-30T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Nifty pivot map built from Fri 27 Nov OHLC (single source, Yahoo); option OI, max pain, GIFT Nifty, 50/200 DMA not found.",
+  "evidence": [
+    {"metric": "Nifty 50 previous session OHLC 2026-11-27 (single source): O 25839.25 H 25909.15 L 25565.90 C 25607.20", "value": 25607.20, "change_pct": null, "as_of_ist": "2026-11-27T15:31:37+05:30", "data_type": "close", "source": "Yahoo Finance chart API ^NSEI (not official NSE; NSE blocked 403)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?range=3mo&interval=1d"},
+    {"metric": "Bank Nifty previous session OHLC 2026-11-27 (single source): O 63326.20 H 63931.65 L 62957.70 C 63040.90", "value": 63040.90, "change_pct": null, "as_of_ist": "2026-11-27T15:31:37+05:30", "data_type": "close", "source": "Yahoo Finance chart API ^NSEBANK (not official NSE; NSE blocked 403)", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEBANK?range=3mo&interval=1d"},
+    {"metric": "Nifty classic pivots, inputs H 25909.15 L 25565.90 C 25607.20; P=(25909.15+25565.90+25607.20)/3=25694.08; R1=2P-L=25822.27; S1=2P-H=25479.02; R2=P+(H-L)=P+343.25=26037.33; S2=P-343.25=25350.83; R3=H+2(P-L)=25909.15+256.37=26165.52; S3=L-2(H-P)=25565.90-430.13=25135.77", "value": 25694.08, "change_pct": null, "as_of_ist": "2026-11-30T07:50:00+05:30", "data_type": "close", "source": "calculated", "url": ""},
+    {"metric": "Bank Nifty classic pivots, inputs H 63931.65 L 62957.70 C 63040.90; P=189930.25/3=63310.08; R1=63662.47; S1=62688.52; R2=P+973.95=64284.03; S2=62336.13; R3=63931.65+704.77=64636.42; S3=62957.70-1243.13=61714.57", "value": 63310.08, "change_pct": null, "as_of_ist": "2026-11-30T07:50:00+05:30", "data_type": "close", "source": "calculated", "url": ""},
+    {"metric": "Nifty swings: 5-session high 25992.60 (23 Nov) low 25343.85 (23 Nov); 20-session high 25992.60 low 22656.75 (29 Oct); 20-day SMA of closes 24869.72 (single source, calculated)", "value": 24869.72, "change_pct": null, "as_of_ist": "2026-11-27T15:31:37+05:30", "data_type": "close", "source": "calculated from Yahoo daily bars", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?range=3mo&interval=1d"},
+    {"metric": "Bank Nifty swings: 5-session high 65193.40 low 62546.20; 20-session high 65193.40 low 54047.90; 20-day SMA of closes 60122.46 (single source, calculated)", "value": 60122.46, "change_pct": null, "as_of_ist": "2026-11-27T15:31:37+05:30", "data_type": "close", "source": "calculated from Yahoo daily bars", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEBANK?range=3mo&interval=1d"}
+  ],
+  "india_read_through": "Nifty closed 25607.20, below the 25694 pivot and near the lower part of Friday's range, so the day starts with sellers slightly in control. Likely Nifty range 25480-25820 and Bank Nifty range 62690-63660. A break below Nifty 25479 (S1, with the strong 25344-25351 zone just under it) would most change the day to bearish. A move above the 25694 pivot and then 25822 would shift the bias up.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "single source: OHLC from Yahoo, not official NSE values; verify against NSE when reachable",
+    "expected open unknown without GIFT Nifty; levels are ranked against the previous close",
+    "Option OI levels are missing, so no strong/normal confirmation from OI; strength rests on pivots and swings only"
+  ],
+  "missing_data": [
+    "nseindia.com 403 (official OHLC, option chain OI, max pain)",
+    "GIFT Nifty last price and implied open: not found in one web search",
+    "Highest put/call OI strikes and max pain for nearest expiry (Nifty and Bank Nifty): not found",
+    "50 and 200 day moving averages: only 25 sessions of history fetched"
+  ],
+  "levels": {
+    "nifty": {
+      "previous_close": 25607.20,
+      "expected_open": null,
+      "supports": [
+        {"level": 25565.90, "strength": "normal", "methods": ["previous session low"], "if_broken": "weakness extends toward S1 25479"},
+        {"level": 25479.02, "strength": "normal", "methods": ["pivot S1"], "if_broken": "bearish day; next is strong zone 25344-25351 (S2 and 5-day low)"}
+      ],
+      "resistances": [
+        {"level": 25694.08, "strength": "normal", "methods": ["pivot P"], "if_broken": "recovery toward R1 25822"},
+        {"level": 25822.27, "strength": "normal", "methods": ["pivot R1", "near previous open 25839.25"], "if_broken": "bullish; retest of previous high 25909"}
+      ],
+      "pivots": {"P": 25694.08, "R1": 25822.27, "R2": 26037.33, "R3": 26165.52, "S1": 25479.02, "S2": 25350.83, "S3": 25135.77},
+      "likely_range": [25480, 25820]
+    },
+    "banknifty": {
+      "previous_close": 63040.90,
+      "supports": [
+        {"level": 62957.70, "strength": "normal", "methods": ["previous session low"], "if_broken": "opens path to S1 62689"},
+        {"level": 62688.52, "strength": "strong", "methods": ["pivot S1", "5-day low 62546.20 within 0.3%"], "if_broken": "bearish; next S2 62336"}
+      ],
+      "resistances": [
+        {"level": 63310.08, "strength": "normal", "methods": ["pivot P"], "if_broken": "recovery toward R1 63662"},
+        {"level": 63662.47, "strength": "normal", "methods": ["pivot R1"], "if_broken": "bullish; retest of previous high 63932"}
+      ],
+      "pivots": {"P": 63310.08, "R1": 63662.47, "R2": 64284.03, "R3": 64636.42, "S1": 62688.52, "S2": 62336.13, "S3": 61714.57},
+      "likely_range": [62690, 63660]
+    }
+  }
+}
