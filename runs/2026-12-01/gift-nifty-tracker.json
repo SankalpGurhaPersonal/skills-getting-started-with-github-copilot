@@ -1,0 +1,81 @@
+{
+  "agent": "gift-nifty-tracker",
+  "generated_at_ist": "2026-12-01T07:58:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "GIFT Nifty (Dec 2026) near 26,082, about 68.5 points (-0.26%) below the 26,150.55 Nifty close, pointing to a mild gap-down; single aggregator source.",
+  "evidence": [
+    {
+      "metric": "GIFT Nifty last price, Dec 2026 contract (single source)",
+      "value": 26082.0,
+      "change_pct": -0.23,
+      "as_of_ist": "2026-12-01T07:40:53+05:30",
+      "data_type": "delayed",
+      "source": "bazaarwatch.in",
+      "url": "https://bazaarwatch.in/"
+    },
+    {
+      "metric": "GIFT Nifty previous settle/close (single source)",
+      "value": 26142.5,
+      "change_pct": null,
+      "as_of_ist": "2026-12-01T07:40:53+05:30",
+      "data_type": "close",
+      "source": "bazaarwatch.in",
+      "url": "https://bazaarwatch.in/"
+    },
+    {
+      "metric": "GIFT Nifty overnight high (single source)",
+      "value": 26139.5,
+      "change_pct": null,
+      "as_of_ist": "2026-12-01T07:40:53+05:30",
+      "data_type": "delayed",
+      "source": "bazaarwatch.in",
+      "url": "https://bazaarwatch.in/"
+    },
+    {
+      "metric": "GIFT Nifty overnight low (single source)",
+      "value": 26078.0,
+      "change_pct": null,
+      "as_of_ist": "2026-12-01T07:40:53+05:30",
+      "data_type": "delayed",
+      "source": "bazaarwatch.in",
+      "url": "https://bazaarwatch.in/"
+    },
+    {
+      "metric": "Nifty 50 previous close (30 Nov 2026), per parent and bazaarwatch.in",
+      "value": 26150.55,
+      "change_pct": 2.12,
+      "as_of_ist": "2026-11-30T15:30:00+05:30",
+      "data_type": "close",
+      "source": "bazaarwatch.in (matches figure from other agents)",
+      "url": "https://bazaarwatch.in/"
+    },
+    {
+      "metric": "Implied gap vs previous close, points (computed: 26082.00 - 26150.55)",
+      "value": -68.55,
+      "change_pct": -0.262,
+      "as_of_ist": "2026-12-01T07:40:53+05:30",
+      "data_type": "delayed",
+      "source": "computed from bazaarwatch.in",
+      "url": "https://bazaarwatch.in/"
+    }
+  ],
+  "india_read_through": "Raw implied gap is about -69 points (-0.26%); the site's own model implies about 26,010 (-0.54%), but its method is unexplained. Basis is not published, so no premium adjustment was made. Expect a mild gap-down after Monday's +2.12% rally. The price sits near the overnight low, so the dip looks likely to persist into the open, but the range is narrow (about 60 points) and profit-taking after a big rally could add to it.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: GIFT Nifty last 26,095.00 (bazaarwatch.in outlook, 07:37 IST) vs 26,082.00 (bazaarwatch.in header, 07:40 IST); change -0.23% vs +0.01%",
+    "conflict: overnight range 26,078.00-26,139.50 (intraday panel) vs 26,072.00-26,127.50 (chart summary), both bazaarwatch.in",
+    "Futures basis not available, so the premium was not adjusted. A normal small premium would make the true discount larger.",
+    "Page says data may be delayed; single aggregator, no NSE IX confirmation",
+    "Session status per source: Session 1 (morning) open, break at 15:40 IST; contract Dec 2026, expiry 29 Dec, inferred from page"
+  ],
+  "missing_data": [
+    "nseix.com 503, no primary NSE IX quote",
+    "moneycontrol blocked",
+    "investing.com GIFT Nifty page about 90 days stale, discarded",
+    "US-close-level GIFT Nifty snapshot not found",
+    "futures basis not found"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "agent": "europe-markets",
+  "generated_at_ist": "2026-12-01T07:55:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Europe ended Monday flat to mixed (STOXX 600 about 0.0%, FTSE 100 -0.03%, CAC 40 -0.07%) as early gains faded, so the signal is neutral and low confidence because the data is single source and conflicting.",
+  "evidence": [
+    {
+      "metric": "STOXX 600 close (single source, CFD-based)",
+      "value": 643.92,
+      "change_pct": 0.01,
+      "as_of_ist": "2026-11-30T22:00:00+05:30",
+      "data_type": "close",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/euro-area/stock-market"
+    },
+    {
+      "metric": "FTSE 100 close (single source, CFD-based)",
+      "value": 10695.16,
+      "change_pct": -0.03,
+      "as_of_ist": "2026-11-30T22:00:00+05:30",
+      "data_type": "close",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/united-kingdom/stock-market"
+    },
+    {
+      "metric": "CAC 40 close (single source, CFD-based)",
+      "value": 8150,
+      "change_pct": -0.07,
+      "as_of_ist": "2026-11-30T22:00:00+05:30",
+      "data_type": "close",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/france/stock-market"
+    },
+    {
+      "metric": "Euro Stoxx 50 index CFD, page dated 2026-12-01 (not a futures contract; single source)",
+      "value": 6108.7,
+      "change_pct": 0.21,
+      "as_of_ist": "2026-12-01T07:45:00+05:30",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/euro-area/stock-market"
+    }
+  ],
+  "india_read_through": "Neutral. Europe's flat close adds little to the Nifty call and the US session should take priority. Banks: European banks were reported weak on Monday (the FTSE 100 and euro-area summaries both cite bank weakness, with no sector percentage found), a mild sentiment drag for Indian private banks. Energy: Shell and BP rose over 1% as crude firmed, which is a small positive for upstream names such as ONGC and Oil India and a mild cost concern for oil marketing companies. Exporters: luxury, autos and software were weak (Kering -3.3%, Stellantis -4.4%, SAP down on job-cut reports), which is a slight negative for auto-component makers and IT services firms with large European revenue. AI-infrastructure and capital goods names in Europe were strong (Infineon, Schneider, Siemens Energy), a small positive for Indian capital-goods and power-equipment exporters.",
+  "sectors_positive": ["energy (Shell, BP up over 1%; no sector percentage found)", "miners", "AI-infrastructure and semiconductors"],
+  "sectors_negative": ["banks (no sector percentage found)", "luxury", "autos (Stellantis)", "housebuilders", "aerospace and defence", "software (SAP)"],
+  "risks": [
+    "conflict: DAX close 25,462, -0.27% (Trading Economics headline, 2026-12-01) vs +0.34% in the same page's stats table and news-item closes of 25,362 and 25,411; DAX excluded from evidence and left in missing_data",
+    "conflict: STOXX 600 643.92, +0.01% (Trading Economics table, 2026-11-30) vs 645, +0.2% (Trading Economics news summary)",
+    "conflict: CAC 40 8,150, -0.07% (Trading Economics, 2026-11-30) vs 8,169, +0.15% (Trading Economics headline); the news text says the index erased its gains, which supports the -0.07% figure",
+    "All values come from a single source whose index figures are CFD-based rather than official exchange values; the as-of time is the assumed 22:00 IST European close, not a stated timestamp",
+    "Event risk: S&P cut France's rating outlook to negative; Spain's election result; Nvidia CEO testimony to US Congress on China chip access",
+    "The US session after the European close was not checked, so any later reversal is unknown"
+  ],
+  "missing_data": [
+    "DAX close and percent change: conflicting values on the only source reached (see risks)",
+    "STOXX Europe 600 banks sector percent change: no sector index figure found, only qualitative reports of weakness",
+    "STOXX Europe 600 energy sector percent change: no sector index figure found, only Shell and BP stock moves",
+    "Euro Stoxx 50 futures: no futures quote found, only the index CFD",
+    "hl.co.uk Europe close article: 404, and the market reports page had no index figures",
+    "Primary or second reputable source for index closes (Reuters, STOXX, exchanges): not reached, search returned only older-dated articles"
+  ]
+}

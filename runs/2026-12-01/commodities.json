@@ -1,0 +1,30 @@
+{
+  "agent": "commodities",
+  "generated_at_ist": "2026-12-01T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Brent roughly flat at about $90.80 (+0.39%, single source, no clock time) so crude is neutral for India; gold and silver slipped while base metals edged up.",
+  "evidence": [
+    {"metric": "Brent crude (CFD, single source; page also shows 90.70, +0.29%)", "value": 90.797, "change_pct": 0.39, "as_of_ist": "2026-12-01 (time of day not stated by source)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/brent-crude-oil"},
+    {"metric": "WTI crude (CFD, single source; page text also shows 82.57, +0.21%)", "value": 82.65, "change_pct": 0.30, "as_of_ist": "2026-12-01 (time of day not stated by source)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/crude-oil"},
+    {"metric": "Natural gas USD/MMBtu (single source; stats section shows +0.37%)", "value": 3.3995, "change_pct": 0.49, "as_of_ist": "2026-12-01 (time of day not stated by source)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/natural-gas"},
+    {"metric": "Gold USD/oz (single source; stats section shows 3592.24, -0.96%)", "value": 3596.48, "change_pct": -0.84, "as_of_ist": "2026-12-01 (time of day not stated by source)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/gold"},
+    {"metric": "Silver USD/oz (single source; stats section shows 42.66, -0.74%)", "value": 42.707, "change_pct": -0.63, "as_of_ist": "2026-12-01 (time of day not stated by source)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/silver"},
+    {"metric": "Copper USD/lb (single source; stats section shows 5.44, -0.36%)", "value": 5.4677, "change_pct": 0.10, "as_of_ist": "2026-12-01 (time of day not stated by source)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/copper"},
+    {"metric": "Aluminium USD/t (single source; quote dated 2026-11-30)", "value": 2791.0, "change_pct": 0.30, "as_of_ist": "2026-11-30 (time of day not stated by source)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/aluminum"}
+  ],
+  "india_read_through": "Brent moved less than 0.5%, so the crude rule gives 0 and there is no fresh pressure on the trade deficit, rupee or inflation from oil. Brent is still near $91, a high level that keeps import-bill and CPI risk in the background. OMCs (BPCL, HPCL, IOC) and aviation, paints and tyres see no change in input costs on the day. Upstream (ONGC, Oil India) is steady. Slightly firmer copper and aluminium are mildly supportive for metals (Hindalco, Vedanta, NALCO, Hindustan Copper) but matter less than crude. A lower gold price is a small negative for gold financiers (Muthoot, Manappuram) through collateral values, and gold is a minor drag on the import bill.",
+  "sectors_positive": ["metals (mild)"],
+  "sectors_negative": ["gold financiers (mild)"],
+  "risks": [
+    "All values come from one aggregator (Trading Economics) with indicative CFD/OTC prices rather than exchange settlements, and the pages show no time of day, so as-of times are date-only.",
+    "The same pages show internally inconsistent figures (for example Brent +0.39% vs +0.29%). Brent +0.29% would give the same signal 0, and a move above 0.5% would change the signal.",
+    "Brent is about $91, so an oil spike would hit India quickly because it is a large net crude importer.",
+    "The aluminium quote is dated 2026-11-30, so it is a day older than the others."
+  ],
+  "missing_data": [
+    "Exchange or primary-source settlements (ICE Brent, NYMEX WTI, COMEX, LME) not retrieved: web search was rate-limited and only generic search results were available.",
+    "Clock time of every quote is missing: Trading Economics pages state only the date."
+  ]
+}

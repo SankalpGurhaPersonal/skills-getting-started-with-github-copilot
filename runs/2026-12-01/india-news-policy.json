@@ -1,0 +1,52 @@
+{
+  "agent": "india-news-policy",
+  "generated_at_ist": "2026-12-01T08:05:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Only routine RBI regulatory finalisations (UCB on-tap licensing, call money directions) found; no index-moving policy or Nifty-constituent news identified.",
+  "evidence": [
+    {
+      "metric": "RBI final guidelines on on-tap licensing of urban co-operative banks (PR 2026-2027/1603); release time not shown, date only",
+      "value": "Final guidelines issued with repeal document; draft was 2026-08-05",
+      "change_pct": null,
+      "as_of_ist": "2026-11-30 (time not stated)",
+      "data_type": "close",
+      "source": "RBI press release",
+      "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64081"
+    },
+    {
+      "metric": "RBI final Call, Notice and Term Money Markets Directions, 2026 (PR 2026-2027/1599); time not shown, date only",
+      "value": "Final directions issued after draft of 2026-06-25",
+      "change_pct": null,
+      "as_of_ist": "2026-11-30 (time not stated)",
+      "data_type": "close",
+      "source": "RBI press release",
+      "url": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64076"
+    },
+    {
+      "metric": "RBI other 30 Nov releases: Q2 FY27 private corporate sector performance, sectoral bank credit Oct 2026, house price index Q2; contents not read",
+      "value": "Listed only, figures not retrieved",
+      "change_pct": null,
+      "as_of_ist": "2026-11-30 (time not stated)",
+      "data_type": "close",
+      "source": "RBI press release listing",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx"
+    }
+  ],
+  "india_read_through": "The RBI items are procedural: money-market directions finalised (limited impact on bank funding), and UCB licensing opens a new entrant route (negligible for Nifty). No new SEBI item in the window; the latest listed SEBI circular (FPI participation in exchange-traded commodity derivatives) is dated 2026-11-27, before the window. Nifty's +2.12% close on 2026-11-30 is already in price. Net signal 0.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Search could not find dated 30 Nov/1 Dec 2026 media wraps; government, tariff, trade, and corporate (deals, ratings, block deals) news for the window was not verified, so a missed catalyst for the +2.12% move or the next session is possible.",
+    "RBI release timestamps are not shown on the pages, so exact IST publication times are unknown.",
+    "SEBI listing showed only the first 25 of 4,239 records; items after 27 Nov may exist."
+  ],
+  "missing_data": [
+    "Government policy, tax, trade, tariff news for 2026-11-30 15:30 to 2026-12-01 08:00: no dated sources found",
+    "Nifty constituent corporate developments (large deals, rating changes, block deals, management changes): not found",
+    "PIB and NSE/BSE announcements: not checked",
+    "Exact IST release times for RBI press releases: not shown on pages",
+    "Reason for the Nifty +2.12% move on 2026-11-30: not found"
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "agent": "india-technicals",
+  "generated_at_ist": "2026-12-01T07:55:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "Nifty closed 2.12% higher at 26,150.55 just below the 26,373 record with midcaps up 1.8%, but OHLC, moving averages, RSI and pivots could not be sourced.",
+  "evidence": [
+    {
+      "metric": "Nifty 50 close (single source for close level per outlet cluster; secondary media)",
+      "value": 26150.55,
+      "change_pct": 2.12,
+      "as_of_ist": "2026-11-30T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Incred Money market highlights (also Bajaj Broking commentary via EquityBulls: 26,150, +2.1%)",
+      "url": "https://www.incredmoney.com/blog/stock-market-today-highlights-30-november-2026/"
+    },
+    {
+      "metric": "Sensex close",
+      "value": 85021.02,
+      "change_pct": 2.02,
+      "as_of_ist": "2026-11-30T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Incred Money market highlights; Bajaj Broking via EquityBulls agrees (85,021, +2.0%)",
+      "url": "https://www.incredmoney.com/blog/stock-market-today-highlights-30-november-2026/"
+    },
+    {
+      "metric": "Sensex open (single source)",
+      "value": 83979.03,
+      "change_pct": null,
+      "as_of_ist": "2026-11-30T09:15:00+05:30",
+      "data_type": "close",
+      "source": "Incred Money market highlights",
+      "url": "https://www.incredmoney.com/blog/stock-market-today-highlights-30-november-2026/"
+    },
+    {
+      "metric": "Bank Nifty close, approximate as stated (single source)",
+      "value": 64800,
+      "change_pct": null,
+      "as_of_ist": "2026-11-30T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Bajaj Broking closing commentary via EquityBulls (says 'around 64,800')",
+      "url": "https://www.equitybulls.com/news/379876/closing-market-commentary-30th-november-2026-bajaj-broking"
+    },
+    {
+      "metric": "Nifty resistance: 26,000 (uptrend extension if sustained above); prior all-time high 26,373 (single source)",
+      "value": 26373,
+      "change_pct": null,
+      "as_of_ist": "2026-11-30T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Bajaj Broking closing commentary via EquityBulls",
+      "url": "https://www.equitybulls.com/news/379876/closing-market-commentary-30th-november-2026-bajaj-broking"
+    },
+    {
+      "metric": "Nifty support: 25,565 (Friday low); broader support 25,000-25,300 (single source)",
+      "value": 25565,
+      "change_pct": null,
+      "as_of_ist": "2026-11-30T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Bajaj Broking closing commentary via EquityBulls",
+      "url": "https://www.equitybulls.com/news/379876/closing-market-commentary-30th-november-2026-bajaj-broking"
+    },
+    {
+      "metric": "Nifty near-term support 26,000-26,050 and resistance 26,300-26,350 (single source)",
+      "value": "support 26,000-26,050; resistance 26,300-26,350",
+      "change_pct": null,
+      "as_of_ist": "2026-11-30T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Incred Money market highlights",
+      "url": "https://www.incredmoney.com/blog/stock-market-today-highlights-30-november-2026/"
+    },
+    {
+      "metric": "Bank Nifty levels: resistance 66,200; support 64,000 and 61,500-62,000 (single source)",
+      "value": "R 66,200; S 64,000, 61,500-62,000",
+      "change_pct": null,
+      "as_of_ist": "2026-11-30T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Bajaj Broking closing commentary via EquityBulls",
+      "url": "https://www.equitybulls.com/news/379876/closing-market-commentary-30th-november-2026-bajaj-broking"
+    },
+    {
+      "metric": "NSE advance-decline (advancing 2,288, declining 1,993, unchanged 241; ratio calculated 2,288/1,993 = 1.15; single source)",
+      "value": 1.15,
+      "change_pct": null,
+      "as_of_ist": "2026-11-30T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Incred Money market highlights; ratio calculated from stated counts",
+      "url": "https://www.incredmoney.com/blog/stock-market-today-highlights-30-november-2026/"
+    },
+    {
+      "metric": "Nifty Midcap index change (Incred: Nifty Midcap +1.83%; Bajaj: Midcap 100 +1.8%)",
+      "value": 1.83,
+      "change_pct": 1.83,
+      "as_of_ist": "2026-11-30T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Incred Money market highlights; Bajaj Broking via EquityBulls",
+      "url": "https://www.incredmoney.com/blog/stock-market-today-highlights-30-november-2026/"
+    },
+    {
+      "metric": "Nifty Smallcap index change (Incred: nearly +1%; Bajaj: Smallcap 100 +0.9%)",
+      "value": 0.9,
+      "change_pct": 0.9,
+      "as_of_ist": "2026-11-30T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Bajaj Broking via EquityBulls; Incred Money",
+      "url": "https://www.equitybulls.com/news/379876/closing-market-commentary-30th-november-2026-bajaj-broking"
+    }
+  ],
+  "india_read_through": "Nifty ended at 26,150.55, just above the 26,000 to 26,050 zone and about 220 points under the 26,373 record. Holding 26,000 and clearing 26,300 to 26,350 then 26,373 would extend the uptrend. A close below 26,000 would turn the 2% gap-up into a failed breakout, with 25,565 (Friday low) next and 25,000-25,300 as broader support. For Bank Nifty, around 64,800 sits between support at 64,000 and resistance at 66,200. A hold above 64,000 is constructive, a break of 64,000 opens 61,500-62,000, and a move above 66,200 signals continued financials leadership. Signal is +1 with low confidence because it rests on price location and breadth only. Moving averages, RSI and pivots are unavailable, so the guide's +2 conditions cannot be verified. After a 2% one-day jump, a pullback is plausible. GDP data today and the RBI decision on 4 December are event risks.",
+  "sectors_positive": ["Banking", "Financial Services", "Realty", "Pharma"],
+  "sectors_negative": ["Media"],
+  "risks": [
+    "conflict: Bank Nifty change +2.77% (search summary of market wraps, 2026-11-30 close) vs +1.67% (Incred Money, 2026-11-30 close); unresolved, so change_pct left null",
+    "Single-source technical levels from Bajaj Broking and Incred Money; values differ slightly (support 25,565 vs 26,000-26,050)",
+    "Nifty 2% one-day rally leaves it extended and prone to profit booking near the 26,373 record",
+    "Event risk: India Q2 GDP data on 2026-12-01 and RBI policy decision on 2026-12-04",
+    "Reported index figures come from secondary media, as the NSE and the aggregator pages returned 403"
+  ],
+  "missing_data": [
+    "Nifty 50 previous-session open, high, low: not stated by any reachable source",
+    "Sensex high and low: not stated by any reachable source",
+    "Bank Nifty open, high, low and exact close: only approximate close (around 64,800) found",
+    "Classic pivots (P, R1, R2, S1, S2) for Nifty, Sensex and Bank Nifty: not calculated because no sourced high and low",
+    "20, 50 and 200 day moving averages: no value found",
+    "RSI(14) and MACD: no value found",
+    "nseindia.com/api/allIndices 403",
+    "thehawk.in 403",
+    "ticker.finology.in 403",
+    "WebSearch rate limited (too_many_requests) on first two attempts"
+  ]
+}

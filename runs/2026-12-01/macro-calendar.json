@@ -1,0 +1,31 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2026-12-01T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No confirmed high-impact India event in market hours on 1 Dec; RBI decision is Fri 4 Dec; Euro-area flash CPI and GST collections are the main items, and times could not be confirmed.",
+  "evidence": [],
+  "events": [
+    {"time_ist": null, "region": "India", "event": "GST Collections (Nov) - listed on 1 Dec; release time not given", "impact": "medium", "during_indian_hours": null, "source": "Zerodha economic calendar (no time or timezone listed)", "url": "http://zerodha.com/markets/calendar/"},
+    {"time_ist": null, "region": "Euro area", "event": "Inflation (Preliminary), Euro area and Germany", "impact": "high", "during_indian_hours": null, "source": "Zerodha economic calendar (no time or timezone listed)", "url": "http://zerodha.com/markets/calendar/"},
+    {"time_ist": null, "region": "Asia", "event": "Japan unemployment rate; Korea industrial production; Indonesia inflation; Australia current account", "impact": "medium", "during_indian_hours": null, "source": "Zerodha economic calendar (no time or timezone listed)", "url": "http://zerodha.com/markets/calendar/"},
+    {"time_ist": null, "region": "Other EM", "event": "Real GDP: Mexico, Poland, South Africa, Turkiye", "impact": "low", "during_indian_hours": null, "source": "Zerodha economic calendar (no time or timezone listed)", "url": "http://zerodha.com/markets/calendar/"},
+    {"time_ist": null, "region": "India", "event": "RBI policy rate decision is on Fri 4 Dec 2026 (not today); pre-policy positioning possible", "impact": "high", "during_indian_hours": false, "source": "Zerodha economic calendar (date only)", "url": "http://zerodha.com/markets/calendar/"}
+  ],
+  "high_impact_during_market_hours": false,
+  "india_read_through": "No confirmed high-impact event falls inside 09:15-15:30 IST today. Euro-area flash CPI is the one high-rated global print, but its time is unconfirmed. A hot print would raise ECB-hawkish and global-yield risk, which is mildly negative for the Nifty. A soft print would be mildly positive. Month-start Indian data (GST collections, and auto sales and PMI if released) could move autos and sector stocks. These are not confirmed. The real near-term catalyst is the RBI decision on 4 Dec. A cut or dovish surprise would help banks, autos and real estate, and a hawkish hold would hurt them. Conviction cap: modest, because US ISM manufacturing, India manufacturing PMI and auto sales could not be confirmed for today.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "RBI policy decision Fri 4 Dec 2026 (high impact) could cause pre-event caution",
+    "Unconfirmed: India/US manufacturing PMI, US ISM, monthly auto sales, and any US Fed speakers or F&O/index events today",
+    "Undated Geojit snippet mentioned Fed hike concerns for December; not verified, treat as unreliable"
+  ],
+  "missing_data": [
+    "Event times and time zones: Zerodha calendar lists none, so no IST conversion was possible",
+    "India and US manufacturing PMI and ISM for 1 Dec 2026: no 2026 source found (search results were for 2025)",
+    "RBI MPC schedule from rbi.org.in: page fetched did not contain it; date taken from Zerodha only (single source)",
+    "Index rebalancing, corporate events, elections and geopolitics: not searched successfully (search rate-limited)"
+  ]
+}

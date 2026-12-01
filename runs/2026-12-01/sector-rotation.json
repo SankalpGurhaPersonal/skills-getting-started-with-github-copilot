@@ -1,0 +1,199 @@
+{
+  "agent": "sector-rotation",
+  "generated_at_ist": "2026-12-01T07:55:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Nasdaq +1.4% and Brent's 19% November drop favour IT and OMCs, but a 4.94% US 10-year yield and the Nifty's +2.1% prior session cap banks and realty.",
+  "evidence": [
+    {
+      "metric": "Nasdaq Composite close (Nov 30 US session)",
+      "value": 24479.21,
+      "change_pct": 1.4,
+      "as_of_ist": "2026-12-01T03:00:00+05:30",
+      "data_type": "close",
+      "source": "BNN Bloomberg (AP) markets wrap",
+      "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/11/30/world-stocks-advance-following-last-weeks-recovery-on-wall-street/"
+    },
+    {
+      "metric": "S&P 500 close (Nov 30 US session)",
+      "value": 7344.73,
+      "change_pct": 0.6,
+      "as_of_ist": "2026-12-01T03:00:00+05:30",
+      "data_type": "close",
+      "source": "BNN Bloomberg (AP) markets wrap",
+      "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/11/30/world-stocks-advance-following-last-weeks-recovery-on-wall-street/"
+    },
+    {
+      "metric": "US 10-year Treasury yield, % (unchanged from Friday late; 2-year rose to 4.76% from 4.69%)",
+      "value": 4.94,
+      "change_pct": 0,
+      "as_of_ist": "2026-12-01T03:00:00+05:30",
+      "data_type": "close",
+      "source": "BNN Bloomberg (AP) markets wrap",
+      "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/11/30/world-stocks-advance-following-last-weeks-recovery-on-wall-street/"
+    },
+    {
+      "metric": "Brent crude (AP, single source for this figure)",
+      "value": 90.84,
+      "change_pct": -0.9,
+      "as_of_ist": "2026-12-01T03:00:00+05:30",
+      "data_type": "close",
+      "source": "BNN Bloomberg (AP) markets wrap",
+      "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/11/30/world-stocks-advance-following-last-weeks-recovery-on-wall-street/"
+    },
+    {
+      "metric": "Brent Feb contract settle (Jan contract expiring settled 95.66, +0.23%); Brent down just under 19% in November, first monthly loss since June",
+      "value": 90.44,
+      "change_pct": -0.44,
+      "as_of_ist": "2026-12-01T01:51:00+05:30",
+      "data_type": "close",
+      "source": "Reuters via Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
+    },
+    {
+      "metric": "Nifty 50 close, Nov 30 (previous Indian session)",
+      "value": 26150.55,
+      "change_pct": 2.12,
+      "as_of_ist": "2026-11-30T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Kotak Neo Closing Bell, 30 Nov 2026 (single source)",
+      "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-in-green-as-bulls-return-to-dalal-street/"
+    },
+    {
+      "metric": "Nifty Bank close change, Nov 30 (Private Bank +2.69%, Financial Services +2.49%)",
+      "value": null,
+      "change_pct": 2.77,
+      "as_of_ist": "2026-11-30T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Kotak Neo Closing Bell, 30 Nov 2026 (single source)",
+      "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-in-green-as-bulls-return-to-dalal-street/"
+    },
+    {
+      "metric": "Nifty IT close change, Nov 30",
+      "value": null,
+      "change_pct": 2.09,
+      "as_of_ist": "2026-11-30T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Kotak Neo Closing Bell, 30 Nov 2026 (single source)",
+      "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-in-green-as-bulls-return-to-dalal-street/"
+    },
+    {
+      "metric": "Nifty Realty close change, Nov 30",
+      "value": null,
+      "change_pct": 2.73,
+      "as_of_ist": "2026-11-30T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Kotak Neo Closing Bell, 30 Nov 2026 (single source)",
+      "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-in-green-as-bulls-return-to-dalal-street/"
+    }
+  ],
+  "india_read_through": "Likely leaders: IT (Nasdaq +1.4% led by chips and storage; Nifty IT already +2.09%, so follow-through may be smaller) and oil marketing companies (Brent down almost 19% in November, about 90-91 on Feb contract, lowers under-recovery risk). Banks and financials have momentum (Nifty Bank +2.77% on Nov 30, ICICI Bank was the top Nifty gainer), but the US 10-year at 4.94% and a 2-year rising to 4.76% limit upside, and a +2.1% Nifty day raises profit-booking risk. Likely laggards: upstream energy (ONGC was a Nifty loser on Nov 30 and Brent is falling), pharma (Dr Reddy's was a Nifty loser), FMCG (Tata Consumer was a Nifty loser; no fresh cue). Realty was +2.73% on Nov 30 and is rate-sensitive, so it is most exposed to a pullback given the high US yields. Metals and defence have no sourced cue for this window, so they are neutral with low confidence. Auto has no sourced cue for Nov 30.",
+  "sectors_positive": [
+    "IT: Nasdaq Composite +1.4% to 24,479.21 on chip/storage rally (medium)",
+    "oil marketing companies: Brent down about 19% in November, 90.44-90.84 (medium)"
+  ],
+  "sectors_negative": [
+    "energy/upstream: Brent falling, ONGC a Nifty 50 loser on Nov 30 (low)",
+    "realty: US 10-year at 4.94% against a +2.73% prior-day rally, pullback risk (low)",
+    "pharma: Dr Reddy's among Nifty 50 losers on Nov 30, no US FDA or ADR data found (low)"
+  ],
+  "risks": [
+    "neutral: banks and financials, positive momentum (Nifty Bank +2.77%) against US 10-year 4.94%, confidence low",
+    "neutral: metals, no LME copper/aluminium or China data found for the window, confidence low",
+    "neutral: auto, FMCG, defence, no sourced overnight cue, confidence low",
+    "conflict: Brent 90.84 (BNN Bloomberg/AP, 2026-12-01 03:00 IST) vs 95.66 expiring Jan contract and 90.44 Feb contract (Reuters via Yahoo, 2026-12-01 01:51 IST); likely contract difference, Feb is the active contract",
+    "conflict: Brent 91.88 Feb futures (Kotak Neo, Indian close 2026-11-30) vs 90.44-90.84 US close; different times, not a true conflict",
+    "Prior Nifty session +2.12% to 26,150.55 raises mean-reversion risk for the sectors that led",
+    "Middle East supply risk (Hormuz tanker attacks, Saudi-Houthi fighting) could reverse the Brent decline and hurt OMCs",
+    "Kotak Neo and the Reuters/AP pages were each single-source for most numbers"
+  ],
+  "missing_data": [
+    "Infosys, Wipro, HDFC Bank, ICICI Bank and Dr Reddy's ADR closes not retrieved",
+    "SOX / Philadelphia Semiconductor Index not retrieved",
+    "LME copper and aluminium, China market and policy news not retrieved",
+    "US and European bank indices not retrieved",
+    "Nifty Auto, Pharma, Metal, FMCG, Energy, PSU and defence index moves for Nov 30 not in the Kotak article; niftyindices.com not queried",
+    "US FDA actions not searched",
+    "Pre-existing child reports in runs/2026-12-01 not checked, since no directory listing tool was available"
+  ],
+  "sector_map": [
+    {
+      "sector": "IT",
+      "cue": "Nasdaq Composite +1.4% to 24,479.21 (US close); Nifty IT +2.09% on Nov 30",
+      "direction": "positive",
+      "confidence": "medium",
+      "evidence_ref": "Nasdaq Composite close (Nov 30 US session); Nifty IT close change, Nov 30"
+    },
+    {
+      "sector": "banks",
+      "cue": "US 10-year 4.94% unchanged; Nifty Bank +2.77% and Private Bank +2.69% on Nov 30",
+      "direction": "neutral",
+      "confidence": "low",
+      "evidence_ref": "US 10-year Treasury yield; Nifty Bank close change, Nov 30"
+    },
+    {
+      "sector": "financials",
+      "cue": "Nifty Financial Services +2.49% on Nov 30; US 2-year yield up to 4.76%",
+      "direction": "neutral",
+      "confidence": "low",
+      "evidence_ref": "Nifty Bank close change, Nov 30; US 10-year Treasury yield"
+    },
+    {
+      "sector": "auto",
+      "cue": "No sourced Nov 30 Nifty Auto move or global cue found",
+      "direction": "neutral",
+      "confidence": "low",
+      "evidence_ref": "missing_data"
+    },
+    {
+      "sector": "pharma",
+      "cue": "Dr Reddy's a Nifty 50 loser on Nov 30; no ADR or FDA data",
+      "direction": "negative",
+      "confidence": "low",
+      "evidence_ref": "Nifty 50 close, Nov 30 (Kotak Neo article)"
+    },
+    {
+      "sector": "metals",
+      "cue": "No LME or China data found",
+      "direction": "neutral",
+      "confidence": "low",
+      "evidence_ref": "missing_data"
+    },
+    {
+      "sector": "energy",
+      "cue": "Brent about 90.4-90.8, down almost 19% in November; ONGC a Nifty 50 loser on Nov 30",
+      "direction": "negative",
+      "confidence": "low",
+      "evidence_ref": "Brent Feb contract settle; Brent crude (AP)"
+    },
+    {
+      "sector": "oil marketing companies",
+      "cue": "Brent 90.44 (Feb) and down just under 19% in November, first monthly loss since June",
+      "direction": "positive",
+      "confidence": "medium",
+      "evidence_ref": "Brent Feb contract settle; Brent crude (AP)"
+    },
+    {
+      "sector": "FMCG",
+      "cue": "Tata Consumer a Nifty 50 loser on Nov 30; no sector index figure",
+      "direction": "neutral",
+      "confidence": "low",
+      "evidence_ref": "Nifty 50 close, Nov 30 (Kotak Neo article)"
+    },
+    {
+      "sector": "realty",
+      "cue": "Nifty Realty +2.73% on Nov 30 against US 10-year 4.94%; pullback risk",
+      "direction": "negative",
+      "confidence": "low",
+      "evidence_ref": "Nifty Realty close change, Nov 30; US 10-year Treasury yield"
+    },
+    {
+      "sector": "defence",
+      "cue": "No sourced cue found",
+      "direction": "neutral",
+      "confidence": "low",
+      "evidence_ref": "missing_data"
+    }
+  ]
+}

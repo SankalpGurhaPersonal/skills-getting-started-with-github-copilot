@@ -1,0 +1,57 @@
+{
+  "agent": "asia-markets",
+  "generated_at_ist": "2026-12-01T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Asia mixed in early trade, with Kospi up 0.9% and Nikkei down 0.6%; Hong Kong and mainland China live data not found, so the read is low confidence and neutral.",
+  "evidence": [
+    {
+      "metric": "Kospi intraday (single source)",
+      "value": 5268.78,
+      "change_pct": 0.91,
+      "as_of_ist": "2026-12-01T06:19:00+05:30",
+      "data_type": "delayed",
+      "source": "JBizNews (reading at 09:49 Seoul)",
+      "url": "https://jbiznews.com/kospi-gains-0-9-nikkei-slips-0-6-in-early-tuesday-trading-after-nasdaqs-1-45-monday-advance/"
+    },
+    {
+      "metric": "Nikkei 225 intraday (single source)",
+      "value": 59691.85,
+      "change_pct": -0.63,
+      "as_of_ist": "2026-12-01T06:19:00+05:30",
+      "data_type": "delayed",
+      "source": "JBizNews (reading at 09:49 Tokyo; prior close 60,070.75)",
+      "url": "https://jbiznews.com/kospi-gains-0-9-nikkei-slips-0-6-in-early-tuesday-trading-after-nasdaqs-1-45-monday-advance/"
+    },
+    {
+      "metric": "Hang Seng previous close, 2026-11-30 (single source)",
+      "value": 26570.78,
+      "change_pct": 0.49,
+      "as_of_ist": "2026-11-30 close (source gives no exact time)",
+      "data_type": "close",
+      "source": "The Library (Hong Kong pre-market briefing)",
+      "url": "https://thelibraryestate.com/hong-kong-markets-pre-market-briefing-small-caps-swing-wildly-as-hang-seng-edges-higher-dec-1-2026/"
+    }
+  ],
+  "india_read_through": "Only a partial, mixed picture: Korea (chip-led) is firmer while Japan is softer, so there is no region-wide risk-on or risk-off signal for emerging-market flows. The Nikkei dip may be Japan-specific. The Kospi gain after Nasdaq's +1.45% on Monday is mildly supportive for Indian IT and electronics, but Taiwan data is missing. Without a live China print, the read-through for Indian metals is unknown. A modestly positive Hang Seng close on Nov 30 is neutral for FPI flows.",
+  "sectors_positive": ["IT (via Korea/Nasdaq tech strength, low confidence)"],
+  "sectors_negative": [],
+  "risks": [
+    "Nikkei and Kospi values are from 06:19 IST, about 1.5 hours old at generation, and may have moved.",
+    "Hang Seng value is the previous close, not live; a Bloomberg pre-open wrap (as summarised by search) said Hong Kong futures fell on a Trump administration warning about China's business environment, which could mean a weaker open. Not verified against a primary page.",
+    "Conflict: Kospi 5,305.31 +1.61% (ScanX ticker snapshot, no timestamp) vs 5,268.78 +0.91% (JBizNews, 06:19 IST). Compare as-of times; the ScanX snapshot has none.",
+    "Every evidence item rests on a single source, so confidence is low."
+  ],
+  "missing_data": [
+    "TOPIX: not found",
+    "Hang Seng Tech: no close or level found",
+    "Hang Seng live today: not found; only the previous close is available",
+    "Shanghai Composite and CSI 300: no December 1, 2026 value found",
+    "Taiex: no December 1, 2026 value found",
+    "ASX 200: no December 1, 2026 value found",
+    "Straits Times Index: no December 1, 2026 value found",
+    "investing.com major indices page returned undated values, so it was not used",
+    "cnbc.com world-markets page had no index data"
+  ]
+}

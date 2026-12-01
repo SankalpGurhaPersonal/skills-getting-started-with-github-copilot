@@ -1,0 +1,60 @@
+{
+  "agent": "nifty-levels",
+  "generated_at_ist": "2026-12-01T08:05:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "30 Nov high/low not found, so pivots not calculated; only close and analyst-cited levels are available.",
+  "evidence": [
+    {"metric": "Nifty 50 close 30 Nov 2026 (+543.35 pts, +2.12%); single source", "value": 26150.55, "change_pct": 2.12, "as_of_ist": "2026-11-30T15:30:00+05:30", "data_type": "close", "source": "Zeebiz via web search summary", "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-jumps-1682-points-nifty-closes-above-26000-for-first-time-since-january-7-banks-lead-rally-406182"},
+    {"metric": "Nifty Bank close 30 Nov 2026 (approximate, article says ~64,800, +2.77%); single source", "value": 64800, "change_pct": 2.77, "as_of_ist": "2026-11-30T15:30:00+05:30", "data_type": "close", "source": "Airnews", "url": "https://www.airnews.in/articles/ac8b6720bf-nifty-leaps-543-points-past-26-150-mark-as-bank-rally-drives-10-month-high?feed=stocks"},
+    {"metric": "Nifty resistance: all-time high 26,373 (Jan 2026), targets 26,500 and 27,000 (analyst-cited, single method)", "value": 26373, "change_pct": null, "as_of_ist": "2026-11-30T15:30:00+05:30", "data_type": "close", "source": "Airnews", "url": "https://www.airnews.in/articles/ac8b6720bf-nifty-leaps-543-points-past-26-150-mark-as-bank-rally-drives-10-month-high?feed=stocks"},
+    {"metric": "Nifty support: 26,000 (Angel One 25,800-26,000 buffer), 25,800 and 25,500 (LKP), 25,550-25,600 (HDFC Securities); analyst-cited", "value": 26000, "change_pct": null, "as_of_ist": "2026-11-30T15:30:00+05:30", "data_type": "close", "source": "Airnews", "url": "https://www.airnews.in/articles/ac8b6720bf-nifty-leaps-543-points-past-26-150-mark-as-bank-rally-drives-10-month-high?feed=stocks"},
+    {"metric": "Bank Nifty support 64,000-64,100 (SBI Securities); resistance 65,000 and 65,200; analyst-cited", "value": 64000, "change_pct": null, "as_of_ist": "2026-11-30T15:30:00+05:30", "data_type": "close", "source": "Airnews", "url": "https://www.airnews.in/articles/ac8b6720bf-nifty-leaps-543-points-past-26-150-mark-as-bank-rally-drives-10-month-high?feed=stocks"}
+  ],
+  "india_read_through": "Nifty closed above 26,000 after a 2.12% jump, about 0.8% below the 26,373 record. 26,000 is the level that most changes the day: a hold keeps a test of 26,373 in play, and a close below it would make the breakout look failed. Bank Nifty holds above 64,000-64,100 while it stays constructive. No pivot-based range is given because the 30 Nov high and low were not found.",
+  "sectors_positive": ["Banks"],
+  "sectors_negative": [],
+  "risks": [
+    "Nifty close is from a single source; Bank Nifty close is only approximate (~64,800).",
+    "Support and resistance levels are analyst-cited, not independently calculated, so none is ranked strong.",
+    "Earlier search results suggest the 5paisa Bank Nifty figures for 27 Nov (about 63,040) may be a live snapshot, not an official close."
+  ],
+  "missing_data": [
+    "Nifty 50 and Bank Nifty 30 Nov open, high and low (not stated in any retrievable source); pivots not calculated",
+    "zeebiz.com article fetch returned HTTP 402",
+    "Option OI levels and max pain for the nearest expiry not found",
+    "5 and 20 session swing highs and lows not found",
+    "20, 50 and 200 DMA not found",
+    "GIFT Nifty last price and implied open not found in this run"
+  ],
+  "levels": {
+    "nifty": {
+      "previous_close": 26150.55,
+      "expected_open": null,
+      "supports": [
+        {"level": 26000, "strength": "normal", "methods": ["analyst-cited (former resistance)"], "if_broken": "breakout fails; opens 25,800"},
+        {"level": 25800, "strength": "normal", "methods": ["analyst-cited (LKP, Angel One)"], "if_broken": "opens 25,500-25,600 floor"}
+      ],
+      "resistances": [
+        {"level": 26373, "strength": "normal", "methods": ["all-time high (Jan 2026), analyst-cited"], "if_broken": "fresh record, targets 26,500 then 27,000"},
+        {"level": 26500, "strength": "normal", "methods": ["analyst target (LKP)"], "if_broken": "opens 27,000"}
+      ],
+      "pivots": {"P": null, "R1": null, "R2": null, "R3": null, "S1": null, "S2": null, "S3": null},
+      "likely_range": [null, null]
+    },
+    "banknifty": {
+      "previous_close": 64800,
+      "supports": [
+        {"level": 64100, "strength": "normal", "methods": ["analyst-cited (SBI Securities zone top)"], "if_broken": "tests 64,000"},
+        {"level": 64000, "strength": "normal", "methods": ["analyst-cited (SBI Securities zone bottom)"], "if_broken": "rally momentum lost"}
+      ],
+      "resistances": [
+        {"level": 65000, "strength": "normal", "methods": ["analyst-cited"], "if_broken": "opens 65,200"},
+        {"level": 65200, "strength": "normal", "methods": ["analyst-cited"], "if_broken": "new highs, momentum continues"}
+      ],
+      "pivots": {"P": null, "R1": null, "R2": null, "R3": null, "S1": null, "S2": null, "S3": null},
+      "likely_range": [null, null]
+    }
+  }
+}

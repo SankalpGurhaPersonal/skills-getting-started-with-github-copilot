@@ -1,0 +1,55 @@
+{
+  "agent": "fx-rates",
+  "generated_at_ist": "2026-12-01T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Only US Treasury data is verified (10-year flat at 4.93%, 2-year up 5bp to 4.74%), and USD/INR and DXY could not be confirmed with timestamps, so the read is neutral with low confidence.",
+  "evidence": [
+    {
+      "metric": "US 10-year Treasury par yield (%), prior day 27 Nov 4.94",
+      "value": 4.93,
+      "change_pct": null,
+      "as_of_ist": "2026-11-30 US close (published after US close, before 2026-12-01 IST morning)",
+      "data_type": "close",
+      "source": "US Treasury daily par yield curve (change vs 27 Nov: -1bp)",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    },
+    {
+      "metric": "US 2-year Treasury par yield (%), prior day 27 Nov 4.69",
+      "value": 4.74,
+      "change_pct": null,
+      "as_of_ist": "2026-11-30 US close (published after US close, before 2026-12-01 IST morning)",
+      "data_type": "close",
+      "source": "US Treasury daily par yield curve (change vs 27 Nov: +5bp)",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+    },
+    {
+      "metric": "RBI policy repo rate (%), stance calibrated tightening (raised 25bp from 5.25 at 5-7 Oct 2026 MPC; SDF 5.25, MSF/Bank Rate 5.75; 4-2 vote on stance); next MPC 2-4 Dec 2026",
+      "value": 5.5,
+      "change_pct": null,
+      "as_of_ist": "2026-10-07 decision; minutes published 2026-10-21",
+      "data_type": "close",
+      "source": "RBI, Minutes of MPC Meeting October 5 to 7, 2026",
+      "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63839"
+    }
+  ],
+  "india_read_through": "US yields are mixed: the 10-year is flat while the 2-year is up 5bp, so the front end is repricing hawkishly. That is a mild negative for FPI debt appetite and rate-sensitive sectors (banks, NBFCs, realty, autos). The RBI is in a calibrated-tightening stance and the MPC meets 2-4 Dec, so rate-sensitive sectors may stay cautious ahead of the decision. A weaker rupee would help IT and pharma exporters, but the current rupee and dollar level could not be verified. The net effect on the Nifty is neutral and low-confidence.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "RBI MPC decision due 2-4 Dec 2026 (rate path after October hike) is a near-term event risk for banks, NBFCs and realty.",
+    "Unverified, undated Investing.com snapshots showed USD/INR 92.459 and DXY 104.37. They were left out of evidence because their as-of times could not be confirmed.",
+    "Last dated rupee close found was 92.92 on 23 Nov (PTI via Business Standard/Telangana Today), which is stale. A report from 27 Nov puts the DXY near 103.81 (22-month high), which is also stale and was not independently confirmed.",
+    "Brent crude near USD 92 per barrel (23 Nov report) is a rupee risk."
+  ],
+  "missing_data": [
+    "USD/INR: no dated onshore close or RBI/FBIL reference rate found for 30 Nov or 1 Dec (Investing.com page showed 92.459 with no date, so it was not used)",
+    "USD/INR NDF: not found",
+    "DXY: Investing.com showed 104.37 (-0.06%) with no date or time zone, so it was not used",
+    "USD/JPY: not searched successfully",
+    "USD/CNH: not searched successfully",
+    "India 10-year G-sec yield: not searched successfully (CCIL, Investing.com and Trading Economics were not reached)",
+    "RBI FX intervention: no reputable report found for the overnight window"
+  ]
+}

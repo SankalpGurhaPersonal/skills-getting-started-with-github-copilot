@@ -1,0 +1,120 @@
+{
+  "agent": "derivatives-positioning",
+  "generated_at_ist": "2026-12-01T07:55:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "Put-heavy Nifty positioning (weekly PCR 1.25, falling VIX 16.16) leans mildly bullish, but today is weekly expiry so confidence is low and call walls at 26,500-27,000 cap upside.",
+  "evidence": [
+    {
+      "metric": "India VIX close (single source for niftytrader change of -0.39 points; marketcalls gives -2.39%)",
+      "value": 16.16,
+      "change_pct": -2.39,
+      "as_of_ist": "2026-11-30T15:30:00+05:30",
+      "data_type": "close",
+      "source": "MarketCalls post-market report 30 Nov 2026 (corroborated by NiftyTrader)",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html"
+    },
+    {
+      "metric": "Nifty PCR (OI), weekly expiry 1 Dec 2026",
+      "value": 1.25,
+      "change_pct": null,
+      "as_of_ist": "2026-11-30T16:10:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader (also MarketCalls post-market 1.25)",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    },
+    {
+      "metric": "Nifty PCR (OI), monthly expiry 29 Dec 2026",
+      "value": 1.17,
+      "change_pct": null,
+      "as_of_ist": "2026-11-30T15:30:00+05:30",
+      "data_type": "close",
+      "source": "MarketCalls post-market report 30 Nov 2026 (single source)",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html"
+    },
+    {
+      "metric": "Highest call OI strikes, weekly expiry: 27,000 then 26,500 (single source)",
+      "value": 27000,
+      "change_pct": null,
+      "as_of_ist": "2026-11-30T15:30:00+05:30",
+      "data_type": "close",
+      "source": "MarketCalls post-market report 30 Nov 2026",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html"
+    },
+    {
+      "metric": "Highest put OI strikes, weekly expiry: 25,800 then 25,000 (single source)",
+      "value": 25800,
+      "change_pct": null,
+      "as_of_ist": "2026-11-30T15:30:00+05:30",
+      "data_type": "close",
+      "source": "MarketCalls post-market report 30 Nov 2026",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html"
+    },
+    {
+      "metric": "Highest OI strikes, monthly expiry: calls 27,000 and 26,000; puts 25,500 and 25,000 (single source)",
+      "value": 27000,
+      "change_pct": null,
+      "as_of_ist": "2026-11-30T15:30:00+05:30",
+      "data_type": "close",
+      "source": "MarketCalls post-market report 30 Nov 2026",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html"
+    },
+    {
+      "metric": "Nifty max pain (single source; expiry assumed to be current weekly)",
+      "value": 25900,
+      "change_pct": null,
+      "as_of_ist": "2026-11-30T16:10:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    },
+    {
+      "metric": "Nifty 50 close (context)",
+      "value": 26150.55,
+      "change_pct": 2.12,
+      "as_of_ist": "2026-11-30T15:30:00+05:30",
+      "data_type": "close",
+      "source": "MarketCalls post-market report 30 Nov 2026",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html"
+    },
+    {
+      "metric": "Bank Nifty close (context)",
+      "value": 64787.15,
+      "change_pct": 2.77,
+      "as_of_ist": "2026-11-30T15:30:00+05:30",
+      "data_type": "close",
+      "source": "MarketCalls post-market report 30 Nov 2026",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html"
+    },
+    {
+      "metric": "Expiry status: nearest weekly expiry 2026-12-01 (Tue, today); monthly expiry 2026-12-29",
+      "value": 1,
+      "change_pct": null,
+      "as_of_ist": "2026-11-30T15:30:00+05:30",
+      "data_type": "close",
+      "source": "MarketCalls post-market report 30 Nov 2026",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-30-november-2026.html"
+    }
+  ],
+  "india_read_through": "Likely Nifty range from OI is about 25,800 (put OI peak, support) to 26,500 (call OI wall, resistance), with 25,000 and 27,000 as outer bounds. Spot closed at 26,150.55, above max pain of 25,900, so expiry-day pinning could pull it down toward 25,900 intraday. Falling VIX at 16.16 after a 2% rally shows hedging demand easing, but the level is not low. It implies a daily move of about 1% (16.16/sqrt(252)), roughly 260 points. This is derived from the VIX level and is not a sourced number. The Nifty weekly PCR was 0.58-0.59 before Monday's rally and is 1.25 now, so put writing has built up below the market. That is mildly bullish. Weekly PCR above 1.2 after a sharp rally is not extreme enough to signal crowded positioning. Expiry-day noise limits conviction.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Today (1 Dec) is weekly expiry, so OI and PCR can change fast and the signal is low confidence",
+    "conflict: India VIX intraday 15.85 (early-session article, 30 Nov intraday) vs 16.16 (MarketCalls close, 2026-11-30 15:30); intraday value is stale, close used",
+    "conflict: Nifty weekly PCR 0.58-0.59 (Zee Business and MarketCalls pre-market, 30 Nov morning) vs 1.25 (MarketCalls post-market and NiftyTrader, 30 Nov close); the pre-market figure was before Monday's 2% rally, so close used",
+    "Most data comes from secondary sources and a single post-market blog, with no NSE verification",
+    "The 25,800 put OI peak is only about 350 points below spot, so a break lower could trigger quick put unwinding",
+    "Q2 GDP data was released after the 30 Nov close and could drive the gap at the open"
+  ],
+  "missing_data": [
+    "nseindia.com option chain API 403 on first attempt (not retried via API; fallbacks used)",
+    "Bank Nifty PCR, highest call/put OI strikes and max pain: not found",
+    "Open interest change at key strikes: not found in any source",
+    "Nifty futures premium or discount to spot: not found",
+    "Nifty futures build-up classification (long build-up, short build-up, short covering, long unwinding): not found",
+    "Exact as-of timestamps for the MarketCalls report are not stated; 15:30 IST close is assumed",
+    "Pre-open or live data for 2026-12-01 not available at 07:45 IST"
+  ]
+}

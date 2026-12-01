@@ -1,0 +1,66 @@
+{
+  "agent": "bear-advocate",
+  "generated_at_ist": "2026-12-01 (clock time unavailable: no shell tool to run TZ=Asia/Kolkata date; written after data-verifier 08:25 IST)",
+  "status": "complete",
+  "signal": null,
+  "thesis": "GIFT Nifty is trading below the 26,150.55 Nifty close even after pricing in a positive US close, which points to a mild gap-down after a +2.12% one-day rally. On weekly expiry day, with max pain at 25,900, FIIs heavily net short in index futures and DIIs selling, profit-taking could keep Nifty below its previous close. The evidence is thin and small in size, so this is a weak bear case against a composite score of +15 (Bullish).",
+  "best_facts": [
+    {
+      "fact": "GIFT Nifty (Dec 2026 contract) at 26,082.00 implies a gap of -68.55 points (-0.262%) against the 26,150.55 Nifty close, and the price is near its overnight low of 26,078.0. data-verifier confirmed the last price (26,082.0 on NiftyTrader at 07:42 IST). This is the highest-weighted input (20) and already nets in the positive US session.",
+      "source_file": "runs/2026-12-01/gift-nifty-tracker.json",
+      "metric": "Implied gap vs previous close, points (computed: 26082.00 - 26150.55); GIFT Nifty last price single source, verified by data-verifier",
+      "value": -68.55,
+      "as_of_ist": "2026-12-01T07:40:53+05:30"
+    },
+    {
+      "fact": "FIIs remain heavily net short in index futures: long 39,197 vs short 125,816 contracts. The short narrowed by 6,253 contracts on 30 Nov, but the long share is only 23.8%, so derivatives positioning is not bullish despite cash buying.",
+      "source_file": "runs/2026-12-01/institutional-flows.json",
+      "metric": "FII index futures net contracts (single source, Tapetide participant-wise OI)",
+      "value": -86619,
+      "as_of_ist": "2026-11-30T15:30:00+05:30 session"
+    },
+    {
+      "fact": "Today (1 Dec) is weekly expiry and Nifty max pain is 25,900, about 250 points below the 26,150.55 close. The derivatives agent itself notes that expiry-day pinning could pull the index toward 25,900 intraday.",
+      "source_file": "runs/2026-12-01/derivatives-positioning.json",
+      "metric": "Nifty max pain (single source; expiry assumed to be current weekly)",
+      "value": 25900,
+      "as_of_ist": "2026-11-30T16:10:00+05:30"
+    }
+  ],
+  "supporting_context_not_counted_separately": [
+    "Nifty rose +2.12% to 26,150.55 on 30 Nov, about 220 points below the 26,373 record (india-technicals.json, 2026-11-30T15:30:00+05:30). The agent flags it as extended and prone to profit booking. This is the likely cause of the GIFT discount, so it is grouped with fact 1 and not counted as a separate reason.",
+    "DII net cash was -2,305.55 cr on 30 Nov and -57,759.68 cr for November (institutional-flows.json, 2026-11-30T15:30:00+05:30 session), so there is less domestic cushion if FII buying pauses. data-verifier marks the 30 Nov figure verified (NSE standalone -2,505.58, same sign).",
+    "US 2-year yield rose 5bp to 4.74% (fx-rates.json, 2026-11-30 US close). The RBI is in a calibrated-tightening stance at a 5.5% repo rate, and the MPC meets 2-4 Dec. This is event risk for rate-sensitive sectors, not a directional fact for today."
+  ],
+  "invalidation": [
+    "GIFT Nifty or the Nifty pre-open (09:00-09:08 IST) at or above the 26,150.55 previous close (30 Nov, 15:30 IST) removes the gap-down premise.",
+    "Nifty holding the 26,000-26,050 support zone (Incred Money, india-technicals.json) through the session, and especially trading above the 26,300-26,350 resistance before the 15:30 IST close, would show the rally extending rather than unwinding.",
+    "If Nifty holds above 26,150.55 into the expiry close (15:30 IST 1 Dec) despite the 25,900 max pain, the expiry-pinning argument fails.",
+    "A strong India Q2 GDP release (due 1 Dec per the run files; release time not stated in the run files) that sparks a rally above the previous close.",
+    "India VIX falling further from 16.16 (30 Nov close) during the session, with the weekly PCR staying at or above 1.25, would confirm that put writers are defending lower strikes.",
+    "Evidence after the open that FII cash buying continued on 1 Dec (the provisional figure is published after the 15:30 IST close, so it can only confirm afterward, not act as a pre-close invalidation)."
+  ],
+  "counter_arguments": [
+    "The composite score is +15.0 (Bullish, estimated_probability_up 54.5, heuristic and uncalibrated) at 100% coverage. Four of the 11 scored agents are +1 and only GIFT Nifty is -1. This matters less than it looks because every agent is partial and low-confidence, and US +1 overlaps with GIFT, which already prices it in.",
+    "FII cash buying was Rs 6,305.37 cr on 30 Nov (verified) for a sixth straight session, and Rs 1,35,884 cr in November. This is the strongest bullish fact. It matters less for a single session because the futures book is still net short (-86,619), and the cash figure is backward-looking.",
+    "The weekly PCR rose to 1.25 (verified) from 0.58-0.59 before the rally, and VIX fell to 16.16 (verified), which shows put writing below the market. Against this: on expiry day the OI can change fast, and the highest put OI is at 25,800, which still leaves room below 26,150.",
+    "The gap is small: -0.26%. The derivatives agent's derived (not sourced) VIX-implied daily range is about 260 points, so a 68-point discount can easily reverse intraday. This is the main reason the case is weak: an opening gap-down does not imply a close below the previous close.",
+    "The GIFT reading is a single delayed aggregator with no NSE IX confirmation. Its own conflicts include 26,095 at 07:37 IST, a +0.01% change on one panel, and a previous close of 26,142.5 vs 26,092 per data-verifier. The last price, though, is verified at 26,082.",
+    "US tech led overnight (Nasdaq Composite +1.4%, S&P 500 +0.6%) and Kospi rose 0.91%, which supports Nifty IT. This matters less because GIFT already includes it and still trades lower. The Nasdaq level is unverified per data-verifier.",
+    "The rupee strengthened about 0.7% to about 92.27-92.31 on 30 Nov per data-verifier's check. fx-rates reported this as missing, so it is not in the scored signal, but it is mildly bullish for flows."
+  ],
+  "double_counting_notes": [
+    "GIFT Nifty (fact 1) already reflects the US close (S&P 500 +0.6%, Nasdaq +1.4%), early Asia (Nikkei -0.63%, Kospi +0.91%) and the unverified report that Hong Kong futures fell. So I did not count the Nikkei dip or Hong Kong futures weakness as separate bear reasons. Equally, the bullish US +1 signal overlaps with GIFT and should not be read as independent from it.",
+    "The +2.12% rally and 'extended, prone to profit booking' (india-technicals) is grouped with the GIFT discount as one cause (post-rally profit-taking), not counted as a second reason.",
+    "Max pain 25,900 (fact 3) and the expiry-day risk flagged in derivatives-positioning, india-technicals and the 25,800 put OI note all come from one cause, weekly expiry on 1 Dec, so I count them once.",
+    "RBI MPC 2-4 Dec and Q2 GDP event risk appear in fx-rates, india-technicals, india-earnings and derivatives-positioning. This is one event cluster, counted once and only as context, not as a best fact.",
+    "The Nifty previous close of 26,150.55 appears in gift-nifty-tracker, derivatives-positioning and india-technicals. It is a single reference value, verified by data-verifier, not three facts.",
+    "FII futures short (fact 2) and DII cash selling both come from institutional-flows but measure different participants and instruments. I keep them separate, and only the FII futures figure is a best fact."
+  ],
+  "data_verifier_notes": [
+    "No critical issues were flagged by data-verifier, so no value used here is excluded.",
+    "GIFT Nifty previous close warning (26,142.5 vs 26,092): the bear fact uses the gap against the Nifty cash close (-68.55), which data-verifier says is unaffected.",
+    "Max pain and FII index futures are single-source and were not independently checked by data-verifier."
+  ],
+  "case_strength": "weak"
+}

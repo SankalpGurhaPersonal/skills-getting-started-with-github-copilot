@@ -1,0 +1,69 @@
+{
+  "agent": "us-markets",
+  "generated_at_ist": "2026-12-01T07:55:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "Wall Street ended November's last session higher led by tech (Nasdaq Composite +1.4%, S&P 500 +0.6%), but futures, VIX, SOX and Indian ADR data could not be found, so the mild positive read is low confidence.",
+  "evidence": [
+    {
+      "metric": "S&P 500 close (single source)",
+      "value": 7344.73,
+      "change_pct": 0.6,
+      "as_of_ist": "2026-12-01T02:30:00+05:30",
+      "data_type": "close",
+      "source": "AP via La Nacion, How major US stock indexes fared Monday 11/30/2026",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-11302026-nid30112026/"
+    },
+    {
+      "metric": "Dow Jones Industrial Average close (single source)",
+      "value": 50823.73,
+      "change_pct": 0.1,
+      "as_of_ist": "2026-12-01T02:30:00+05:30",
+      "data_type": "close",
+      "source": "AP via La Nacion, How major US stock indexes fared Monday 11/30/2026",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-11302026-nid30112026/"
+    },
+    {
+      "metric": "Nasdaq Composite close (Nasdaq 100 not found; single source)",
+      "value": 24479.21,
+      "change_pct": 1.4,
+      "as_of_ist": "2026-12-01T02:30:00+05:30",
+      "data_type": "close",
+      "source": "AP via La Nacion, How major US stock indexes fared Monday 11/30/2026",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-11302026-nid30112026/"
+    },
+    {
+      "metric": "Russell 2000 close (single source; change reported only as less than +0.1%)",
+      "value": 2751.26,
+      "change_pct": null,
+      "as_of_ist": "2026-12-01T02:30:00+05:30",
+      "data_type": "close",
+      "source": "AP via La Nacion, How major US stock indexes fared Monday 11/30/2026",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-11302026-nid30112026/"
+    }
+  ],
+  "india_read_through": "Technology led the US session, with the Nasdaq Composite up 1.4%. That is mildly supportive for Nifty IT at the open. This is unconfirmed, because the INFY and WIT ADR moves and the SOX were not found. HDB, IBN and RDY closes were also not found, so there is no direct read on private banks or pharma. Dow +0.1% and Russell 2000 flat suggest the gains were narrow, concentrated in tech, so risk appetite is only modestly positive. Futures and VIX are unknown, so any reversal after the close cannot be checked. GIFT Nifty may already price in this move, so check it before acting on the signal.",
+  "sectors_positive": ["Technology"],
+  "sectors_negative": [],
+  "risks": [
+    "Live US index futures not found, so a reversal of the close cannot be ruled out.",
+    "VIX not found, so the signal rules for a VIX spike cannot be applied.",
+    "Nasdaq figure is the Composite, not the Nasdaq 100.",
+    "Sector breakdown beyond 'technology led' not found, including financials and energy.",
+    "Russell 2000 percent change reported only as less than +0.1%, so the numeric change is left null.",
+    "Narrow breadth: Dow and Russell 2000 near flat while the Nasdaq rallied."
+  ],
+  "missing_data": [
+    "Philadelphia Semiconductor Index (SOX) close and change: not found in searches",
+    "CBOE VIX close and change: not found for 2026-11-30 (only an untimestamped widget value on a 2025 page, rejected)",
+    "S&P 500, Nasdaq 100 and Dow futures current price and change: search for Dec 1 2026 futures returned rate-limit error and no results",
+    "Nasdaq 100 close and change: not found, only Nasdaq Composite",
+    "Sector moves for financials and energy: not found",
+    "INFY close and change for 2026-11-30: not found (latest found was 13 Nov 2026)",
+    "WIT close and change: not found",
+    "HDB close and change: not found",
+    "IBN close and change: not found",
+    "RDY close and change: not found"
+  ]
+}

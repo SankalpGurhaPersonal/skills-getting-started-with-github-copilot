@@ -1,0 +1,25 @@
+{
+  "agent": "india-earnings",
+  "generated_at_ist": "2026-12-01T08:05:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No material Nifty 50 results found for the 30 Nov to 1 Dec window (outside the Q2 season, which ended mid-Nov), but no results calendar could be opened to confirm.",
+  "evidence": [],
+  "india_read_through": "No results-driven catalyst identified for Nifty heavyweights. Business Standard's 'stocks to watch' lists from 25-30 Nov carried only corporate actions (ITC Hotels block deal by BAT, auto price hikes from 1 Dec by Tata Motors PV and Hyundai, Lenskart block deals, Bosch split/bonus record date 23 Dec), not Nifty 50 earnings. Mild stock-specific moves possible in ITC Hotels, Tata Motors PV and Maruti, but none is an earnings surprise.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Absence of results is inferred from search snippets only. No results calendar was opened, so a small or mid-cap result today could be missed.",
+    "No Business Standard 'stocks to watch' edition dated 1 Dec 2026 was found; the latest were dated 30 Nov and earlier.",
+    "Event risks that are not earnings: RBI policy decision on 4 Dec and GDP data this week (per Business Standard snippet)."
+  ],
+  "missing_data": [
+    "NSE board meetings / BSE results calendar: not opened (the first attempt returned BSE 403; NSE not retried successfully)",
+    "Trendlyne 405 and Moneycontrol blocked (first attempt)",
+    "economictimes.indiatimes.com, livemint.com and ndtvprofit.com are not accessible to the search tool",
+    "business-standard.com pages returned 403 on direct fetch; only search snippets were available",
+    "Stocks to watch for 1 Dec 2026: not found on any source",
+    "Results scheduled for 1 Dec 2026 with timings: not found"
+  ]
+}
