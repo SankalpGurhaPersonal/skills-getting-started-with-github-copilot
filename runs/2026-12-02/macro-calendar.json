@@ -1,0 +1,63 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2026-12-02T07:45:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "2026-12-02 looks like a normal NSE trading day. RBI MPC meets Dec 2-4 and the decision is due Dec 4, so it is not today. No confirmed high-impact event falls in Indian hours today.",
+  "trading_day_check": {
+    "is_normal_trading_day": true,
+    "confidence": "medium",
+    "basis": "Wednesday. The only December 2026 NSE holiday in the lists found is Christmas on Fri Dec 25. The NSE circular itself was not read, and the generated_at time is the caller's approximate time because no shell was available to run date."
+  },
+  "evidence": [
+    {
+      "metric": "RBI MPC meeting window",
+      "value": "Dec 2-4, 2026; decision expected Dec 4 (secondary source, unconfirmed)",
+      "change_pct": null,
+      "as_of_ist": "2026-12-02T07:45:00+05:30",
+      "data_type": "close",
+      "source": "RBI MPC schedule and press release via web search; Univest preview for the Dec 4 decision date",
+      "url": "https://rbi.org.in/scripts/Annualpolicy.aspx"
+    },
+    {
+      "metric": "NSE December 2026 holidays (Christmas Dec 25 only)",
+      "value": "Dec 2 not a holiday",
+      "change_pct": null,
+      "as_of_ist": "2026-12-02T07:45:00+05:30",
+      "data_type": "close",
+      "source": "Angel One and ICICIdirect holiday lists; not the NSE circular",
+      "url": "https://www.angelone.in/nse-holidays"
+    }
+  ],
+  "events": [
+    {
+      "time_ist": null,
+      "region": "India",
+      "event": "RBI MPC meeting day 1 of 3 (Dec 2-4). No decision today. Decision is expected Dec 4, and the time is not confirmed.",
+      "impact": "medium",
+      "during_indian_hours": false,
+      "source": "RBI MPC schedule",
+      "url": "https://rbi.org.in/scripts/Annualpolicy.aspx"
+    }
+  ],
+  "high_impact_during_market_hours": false,
+  "india_read_through": "No confirmed high-impact scheduled event falls in Indian hours today, but this rests on incomplete data. The calendar search for US, Europe and Asia data was rate-limited, so those releases are unverified. The RBI decision on Dec 4 is a build-up risk. A hawkish tone, or a hike surprise given the reported calibrated-tightening stance, would hurt rate-sensitive sectors (banks, autos, realty). A dovish tone would help them. Conviction should be capped modestly because of the data gaps and the pending RBI event.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "RBI MPC decision on Dec 4 may cause positioning ahead of it",
+    "Today's US, European and Asian data releases are unverified",
+    "Monthly or weekly F&O expiry for today is unverified",
+    "Geopolitical, election and index rebalancing events were not checked"
+  ],
+  "missing_data": [
+    "US, Europe and Asia data calendar for Dec 2: search returned too_many_requests",
+    "India data releases for Dec 2 (PMI, auctions): not found",
+    "Central bank speeches and minutes for Dec 2: not searched",
+    "F&O expiry for Dec 2: not confirmed",
+    "Index rebalancing and corporate events: not searched",
+    "NSE official holiday circular not read",
+    "Current IST time not verified because no shell tool was available"
+  ]
+}

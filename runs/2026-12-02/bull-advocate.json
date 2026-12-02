@@ -1,0 +1,57 @@
+{
+  "agent": "bull-advocate",
+  "generated_at_ist": "2026-12-02 (time of day not verified: no shell available to run TZ=Asia/Kolkata date; written after the latest run file, commodities.json at 08:45 IST)",
+  "status": "complete",
+  "signal": null,
+  "thesis": "Nifty can close above 25,893.25 because foreign investors are still buying Indian shares in cash, India VIX is falling, and the global tech rally provides a mild tailwind. After the 0.98% drop on 1 Dec, the index sits on put-OI and max-pain support at 25,900. This case is weak: GIFT Nifty points flat to slightly lower, and the aggregate score is only +7.5, with about 52% heuristic probability.",
+  "best_facts": [
+    {
+      "fact": "FIIs stayed net cash buyers on 1 Dec, extending heavy November buying. Both daily figures were verified by data-verifier against Groww (NSE provisional). The November total was +135,884.24 cr (as of 2026-11-30T00:00:00+05:30), but it comes from a single source and shares a cause with the daily figure, so it is not counted as a separate fact.",
+      "source_file": "runs/2026-12-02/institutional-flows.json",
+      "metric": "FII/FPI net cash provisional, 1 Dec 2026 (INR crore) - single source",
+      "value": 604.06,
+      "as_of_ist": "2026-12-01T00:00:00+05:30"
+    },
+    {
+      "fact": "The US tech rally carried into the close. Nasdaq Composite closed +1.31% on 1 Dec, a figure verified by data-verifier. The report gives no index level (value null), so the percent change is the fact used here. This is grouped with Nikkei +1.85% (asia-markets.json) as one global chip and AI move, counted once.",
+      "source_file": "runs/2026-12-02/us-markets.json",
+      "metric": "Nasdaq Composite close (Dec 1 session, single source), change_pct",
+      "value": 1.31,
+      "as_of_ist": "2026-12-02T02:30:00+05:30"
+    },
+    {
+      "fact": "India VIX eased 0.39 points to 15.77 even as Nifty fell 0.98%. Implied volatility did not rise with the drop, which hints that 1 Dec was profit-booking after the +2.12% rally on 30 Nov rather than panic. Data-verifier matched the value within 0.1% (Investing.com 15.7875), but that check's as-of time is unconfirmed.",
+      "source_file": "runs/2026-12-02/derivatives-positioning.json",
+      "metric": "India VIX (single source)",
+      "value": 15.77,
+      "as_of_ist": "2026-12-01T16:10:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "Nifty trades and holds below 25,812.68 (calculated S1) and the 25,800 analyst support (india-technicals.json, as of 2026-12-02T08:10 IST and 2026-12-01T16:43 IST) during the 09:15-15:30 IST session. A break of 25,732.12 (S2) would show the 30 Nov rally being unwound.",
+    "Nifty fails to get back above the 25,944.92 pivot by early afternoon (about 13:00 IST) and closes below the 25,900 put-OI and max-pain base (derivatives-positioning.json, as of 2026-12-01T16:10 IST). That base is unverified and possibly expiry-distorted.",
+    "The GIFT Nifty implied gap of -22.75 points (gift-nifty-tracker.json, 2026-12-02T07:39 IST) widens into a clear gap-down by the 09:15 IST open, or the 09:15-09:30 IST opening range sets the day low and is not recovered.",
+    "NSE provisional FII/DII data for 2 Dec, released after the close (evening IST), shows FIIs turning net sellers. That would remove the main pillar of the case, even if only after the fact.",
+    "Brent is confirmed back at or above about 95 (Trading Economics 95.03 vs Yahoo 92.32 at 07:34 IST is unresolved), or Strait of Hormuz tanker-attack headlines escalate during IST hours.",
+    "Nasdaq 100 futures extend the -0.2% drop (us-markets.json, 2026-12-02T07:45 IST), or the US 10-year yield climbs further above 5.056% (fx-rates.json, 2026-12-01T14:26 IST).",
+    "The rupee keeps weakening past the 92.49 USD/INR level that data-verifier timestamped at 2026-12-02T07:40 IST (1 Dec close 92.2693)."
+  ],
+  "counter_arguments": [
+    "GIFT Nifty, the highest-weighted input (20), implies -22.75 points (-0.088%) vs the 25,893.25 close as of 2026-12-02T07:39 IST, and the gap would be more negative after basis adjustment. This is the strongest bear point. It matters somewhat less because the forecast is about the close, not the open, the gap is small, and the overnight range of 25,856-25,915 is narrow. But GIFT Nifty already prices the US rally, and the rally did not lift it. That undercuts fact 2.",
+    "The US 10-year yield rose about 13 bp to 5.056% (fx-rates.json, 2026-12-01T14:26 IST; verifier matched the 5.054 close). That is a real headwind for FPI flows. It matters less only because FIIs bought on 1 Dec despite the yield move, and US equities still rallied.",
+    "The rupee weakened from 92.2693 (1 Dec close) to 92.49 (data-verifier, 2026-12-02T07:40 IST). This fits the yield headwind and cuts against the FII thesis. No bull rebuttal beyond the move being small.",
+    "FII buying slowed sharply: +604 cr on 1 Dec vs a November daily average of about 6,800 cr (institutional-flows risks). DIIs were net sellers in November (-57,759.68 cr) and on 1 Dec (-119.36 cr). Bull view: FIIs are still net positive. But fading momentum is a valid concern.",
+    "Profit-booking after the +2.12% rally on 30 Nov may continue. Nifty closed at 25,893.25, near the 25,864.35 day low. Bull view: the close is still inside the 25,350-26,150 range, and VIX fell rather than rose.",
+    "Asia is mixed. Hang Seng was -1.45% (CFD, untimed) against Nikkei +1.85%. Asia's signal is 0, so the Asian tech strength is partly offset.",
+    "The RBI MPC decision is due on 4 Dec (india-news-policy.json). Banks and rate-sensitive stocks may stay cautious through the session.",
+    "The score is fragile. score.json (scored 2026-12-02T07:46:53 IST) shows +7.5, and 5.0 of that comes from commodities at +2. Data-verifier (08:30 IST) flagged Brent as a critical mismatch. Commodities revised to the Yahoo 92.32 quote at 08:45 IST, after score.json was written, but that is still a single source, and the WTI +0.14% divergence suggests a possible contract roll. Without the commodities contribution the score is about +2.5, which is barely bullish. Lower crude would help India, but I did not use it as a best fact because of the critical flag."
+  ],
+  "double_counting_notes": [
+    "Nasdaq Composite +1.31%, Nikkei +1.85% and the reported Kospi strength come from one global chip and AI rally. Counted once (fact 2). GIFT Nifty should already reflect this rally, and it is flat to lower, so the US/Asia tailwind is not added on top of the GIFT reading.",
+    "FII 1 Dec net buying (+604.06 cr), the 5-session sum (+18,866.17 cr), the November total (+135,884.24 cr) and December MTD (+604.06 cr) are one flow series. Counted once (fact 1).",
+    "The Brent drop, rupee support and lower inflation pressure would all stem from one crude move. It is not used as a best fact because data-verifier flagged Brent as a critical issue and the value is still single-source and possibly roll-affected.",
+    "Put-OI base at 25,900 and max pain at 25,900 come from the same single-source option-chain snapshot. They are treated as one support reference, not two, and only in invalidation.",
+    "US 10-year yield up, USD/INR weaker and slowing FII buying probably share one cause (higher US rates). Treated as one bear theme when weighing counter-arguments."
+  ],
+  "case_strength": "weak"
+}

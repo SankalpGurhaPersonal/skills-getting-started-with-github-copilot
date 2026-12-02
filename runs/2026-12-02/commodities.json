@@ -1,0 +1,34 @@
+{
+  "agent": "commodities",
+  "generated_at_ist": "2026-12-02T08:45:00+05:30",
+  "status": "partial",
+  "signal": 2,
+  "signal_confidence": "low",
+  "headline": "Brent fell about 3.5% to 92.32 USD per the timestamped Yahoo quote (07:34 IST), a bullish crude signal for India, but the untimed Trading Economics quote and WTI do not confirm the drop.",
+  "evidence": [
+    {"metric": "Brent crude BZ=F, change vs 30 Nov close 95.66 (1 Dec close null in source) (single timestamped source)", "value": 92.32, "change_pct": -3.49, "as_of_ist": "2026-12-02T07:34:03+05:30", "data_type": "live", "source": "Yahoo Finance chart API BZ=F", "url": "https://query1.finance.yahoo.com/v8/finance/chart/BZ=F?range=5d&interval=1d"},
+    {"metric": "WTI crude CL=F, change vs 1 Dec close 86.41", "value": 86.53, "change_pct": 0.14, "as_of_ist": "2026-12-02T07:35:59+05:30", "data_type": "live", "source": "Yahoo Finance chart API CL=F", "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL=F?range=5d&interval=1d"},
+    {"metric": "Natural gas NG=F USD/MMBtu, change vs 30 Nov close 3.383 (1 Dec close null in source)", "value": 3.537, "change_pct": 4.55, "as_of_ist": "2026-12-02T07:35:08+05:30", "data_type": "live", "source": "Yahoo Finance chart API NG=F", "url": "https://query1.finance.yahoo.com/v8/finance/chart/NG=F?range=5d&interval=1d"},
+    {"metric": "Gold GC=F USD/oz, change vs 1 Dec close 3627.7", "value": 3605.1, "change_pct": -0.62, "as_of_ist": "2026-12-02T07:36:03+05:30", "data_type": "live", "source": "Yahoo Finance chart API GC=F", "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?range=5d&interval=1d"},
+    {"metric": "Silver SI=F USD/oz, change vs 30 Nov close 42.918 (1 Dec close null in source)", "value": 42.72, "change_pct": -0.46, "as_of_ist": "2026-12-02T07:36:02+05:30", "data_type": "live", "source": "Yahoo Finance chart API SI=F", "url": "https://query1.finance.yahoo.com/v8/finance/chart/SI=F?range=5d&interval=1d"},
+    {"metric": "Copper HG=F USD/lb, change vs 1 Dec close 5.504", "value": 5.554, "change_pct": 0.91, "as_of_ist": "2026-12-02T07:36:02+05:30", "data_type": "live", "source": "Yahoo Finance chart API HG=F", "url": "https://query1.finance.yahoo.com/v8/finance/chart/HG=F?range=5d&interval=1d"},
+    {"metric": "Aluminium ALI=F USD/t, change vs 1 Dec close 2856.0 (single source)", "value": 2819.25, "change_pct": -1.29, "as_of_ist": "2026-12-02T06:43:26+05:30", "data_type": "live", "source": "Yahoo Finance chart API ALI=F", "url": "https://query1.finance.yahoo.com/v8/finance/chart/ALI=F?range=5d&interval=1d"},
+    {"metric": "Brent crude, Trading Economics CFD quote (untimed, date 2 Dec only)", "value": 95.03, "change_pct": 0.25, "as_of_ist": "2026-12-02 (time of day not given by source)", "data_type": "delayed", "source": "Trading Economics (CFD-based quote)", "url": "https://tradingeconomics.com/commodity/brent-crude-oil"}
+  ],
+  "india_read_through": "On the timestamped Yahoo quote Brent is down more than 2%, which scores +2 on the crude rule: it would ease the trade deficit, support the rupee and cut inflation pressure. That would help OMCs (BPCL, HPCL, IOC) through better marketing margins, and help paints, aviation and tyres through lower input costs. It would weigh on upstream (ONGC, Oil India) realisations. Gold is slightly lower (mildly negative for gold financiers' collateral values, small relief for the import bill). Copper is up 0.9% and aluminium down 1.3%, which is mixed for metals and matters less for the index than crude. Natural gas is up about 4.5%. Confidence is low because the crude drop is not confirmed by a second source.",
+  "sectors_positive": ["OMCs (BPCL, HPCL, IOC)", "Paints", "Aviation", "Tyres"],
+  "sectors_negative": ["Upstream oil (ONGC, Oil India)", "Gold financiers (lower gold)"],
+  "risks": [
+    "conflict: Brent 92.32 (Yahoo Finance BZ=F, 2026-12-02 07:34 IST) vs 95.03 (Trading Economics CFD, 2026-12-02, no time of day). Yahoo kept because it has an explicit timestamp; the Trading Economics quote may be older or reflect a different contract.",
+    "Brent and WTI disagree: Brent -3.49% vs WTI +0.14% on Yahoo at the same time. The BZ=F drop may partly reflect a front-month contract roll rather than a pure price fall, so the +2 score may overstate the move.",
+    "Brent 1 Dec close is null in the Yahoo chart data, so the change uses the 30 Nov close of 95.66. Yahoo's own chartPreviousClose field shows 94.61, which would give about -2.43%, still below the -2% threshold.",
+    "Headline reports of tanker attacks in the Strait of Hormuz (per Trading Economics text) could reverse crude quickly.",
+    "No second independent source with a timestamp was found for Brent: a web search returned only undated or stale pages.",
+    "Silver and natural gas changes are measured against 30 Nov because the 1 Dec close is null in the source."
+  ],
+  "missing_data": [
+    "Second timestamped source for Brent and other commodities: web search returned only undated or stale pages",
+    "Brent 1 Dec settlement: null in Yahoo chart data",
+    "Aluminium confirmation: single source (Yahoo ALI=F), quote time 06:43 IST"
+  ]
+}

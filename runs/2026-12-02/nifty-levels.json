@@ -1,0 +1,78 @@
+{
+  "agent": "nifty-levels",
+  "generated_at_ist": "2026-12-02T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Only the Nifty previous close (25,893.25) and analyst S/R levels were found; no H/L, so no pivots, OI, MAs or GIFT Nifty.",
+  "evidence": [
+    {
+      "metric": "Nifty 50 previous close (2026-12-01), down 257.30 pts; single source; open/high/low not in source",
+      "value": 25893.25,
+      "change_pct": -0.98,
+      "as_of_ist": "2026-12-01T16:43:00+05:30",
+      "data_type": "close",
+      "source": "BusinessToday closing bell",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-slides-538-points-nifty-settles-below-25900-whats-weighing-on-markets-570551-2026-12-01"
+    },
+    {
+      "metric": "Nifty analyst support 25,800 then 25,500 (LKP Securities, Vatsal Bhuva); single source",
+      "value": [25800, 25500],
+      "change_pct": null,
+      "as_of_ist": "2026-12-01T16:43:00+05:30",
+      "data_type": "close",
+      "source": "BusinessToday closing bell",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-slides-538-points-nifty-settles-below-25900-whats-weighing-on-markets-570551-2026-12-01"
+    },
+    {
+      "metric": "Nifty analyst resistance 26,000 then 26,500 (LKP Securities); single source",
+      "value": [26000, 26500],
+      "change_pct": null,
+      "as_of_ist": "2026-12-01T16:43:00+05:30",
+      "data_type": "close",
+      "source": "BusinessToday closing bell",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-slides-538-points-nifty-settles-below-25900-whats-weighing-on-markets-570551-2026-12-01"
+    }
+  ],
+  "india_read_through": "Nifty closed below 25,900 after a fall of about 1%. Analyst levels put 25,800 and 25,500 as support, and 26,000 and 26,500 as resistance. No pivots, option OI, GIFT Nifty or Bank Nifty levels could be sourced, so no range is given.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Pivots not calculated: previous-session high and low (and open) not found for Nifty or Bank Nifty.",
+    "Analyst levels are a single source and have not been cross-checked against OI or pivots, so all are rated normal strength.",
+    "Search results returned a Zeebiz item (Nifty 26,150.55, Nifty Bank 64,787.15) with no clear date. It was not used. It is likely the 30 Nov 2026 session but is unconfirmed."
+  ],
+  "missing_data": [
+    "Nifty previous session open/high/low",
+    "Bank Nifty previous session OHLC",
+    "Classic pivots for Nifty and Bank Nifty (OHLC missing)",
+    "Option OI max put/call strikes and max pain for nearest expiry (only stale snapshots found, from other dates)",
+    "5 and 20 session swing highs/lows",
+    "20/50/200 DMA",
+    "GIFT Nifty last price and implied open (no 2 Dec 2026 source found)",
+    "Bank Nifty analyst levels for 2 Dec 2026"
+  ],
+  "levels": {
+    "nifty": {
+      "previous_close": 25893.25,
+      "expected_open": null,
+      "supports": [
+        {"level": 25800, "strength": "normal", "methods": ["analyst level (LKP Securities)"], "if_broken": "Opens the way to 25,500."},
+        {"level": 25500, "strength": "normal", "methods": ["analyst level (LKP Securities)"], "if_broken": "Deeper correction, trend turns weak."}
+      ],
+      "resistances": [
+        {"level": 26000, "strength": "normal", "methods": ["analyst level (LKP Securities)"], "if_broken": "Sustained trade above it could lead to 26,500."},
+        {"level": 26500, "strength": "normal", "methods": ["analyst level (LKP Securities)"], "if_broken": "Fresh breakout leg."}
+      ],
+      "pivots": {"P": null, "R1": null, "R2": null, "R3": null, "S1": null, "S2": null, "S3": null},
+      "likely_range": [null, null]
+    },
+    "banknifty": {
+      "previous_close": null,
+      "supports": [],
+      "resistances": [],
+      "pivots": {"P": null, "R1": null, "R2": null, "R3": null, "S1": null, "S2": null, "S3": null},
+      "likely_range": [null, null]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "agent": "asia-markets",
+  "generated_at_ist": "2026-12-02T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Asia is mixed on thin, CFD-based data: Nikkei up about 1.9% and Kospi reportedly up about 3%, Hang Seng down about 1.5% and Shanghai flat.",
+  "evidence": [
+    {
+      "metric": "Nikkei 225 (JP225 CFD quote, single source)",
+      "value": 61471,
+      "change_pct": 1.85,
+      "as_of_ist": "2026-12-02 (time of day not stated; page fetched about 07:45 IST)",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/japan/stock-market"
+    },
+    {
+      "metric": "Hang Seng (HK50 CFD quote, single source)",
+      "value": 22471,
+      "change_pct": -1.45,
+      "as_of_ist": "2026-12-02 (time of day not stated; page fetched about 07:45 IST)",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/hong-kong/stock-market"
+    },
+    {
+      "metric": "Shanghai Composite (CFD quote, single source)",
+      "value": 3657.43,
+      "change_pct": 0.12,
+      "as_of_ist": "2026-12-02 (time of day not stated; page fetched about 07:45 IST)",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/china/stock-market"
+    },
+    {
+      "metric": "Kospi previous close 2026-12-01 (single source; quote box may be stale)",
+      "value": 5284.58,
+      "change_pct": 1.21,
+      "as_of_ist": "2026-12-01 close (exact time not stated)",
+      "data_type": "close",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/south-korea/stock-market"
+    }
+  ],
+  "india_read_through": "Region-wide risk appetite is not clear. Tech and semiconductor strength in Japan and Korea is a mild positive for Indian IT and electronics sentiment. Hong Kong weakness and a flat mainland market give no lift to Chinese-linked metals, and weak Hong Kong can point to EM foreign outflows that favour China-light markets or hurt them. Overall this is neutral for FII flows into EM. Confidence is low because the data is CFD-based with no timestamps.",
+  "sectors_positive": ["IT", "electronics and semiconductors"],
+  "sectors_negative": ["metals"],
+  "risks": [
+    "conflict: Kospi 5,284.58 +1.21% (Trading Economics quote box, 2026-12-01) vs about 5,454 +3.17% on 2026-12-02 (Trading Economics news text, time not stated); the 5,454 figure is approximate and not used as evidence",
+    "conflict: Hang Seng 22,471 -1.45% (Trading Economics headline quote) vs 22,522 -1.22% (same page stats section, time not stated)",
+    "conflict: 2026-12-01 Kospi close up 2.9% to 5,374.16 vs up 1.2% (two AP versions, 2026-12-01)",
+    "All current quotes are CFD-based, not official exchange index values, and carry no time of day. Single source for every item.",
+    "Most markets (Taiwan, Singapore, Australia) were not found, so breadth is based on 4 markets only. Nikkei and Kospi moves may be tech and AI-driven, and Japan-specific moves are less relevant to India."
+  ],
+  "missing_data": [
+    "TOPIX: no current-session value found",
+    "Kospi 2026-12-02 value: only an approximate figure in news text, no precise level",
+    "Hang Seng Tech: not found",
+    "CSI 300: not found",
+    "Taiex: not found",
+    "ASX 200: not found",
+    "Straits Times Index: not found",
+    "Exchange sites (jpx, hkex, krx, sse, twse) and Reuters, Bloomberg, Investing.com: not retrieved via search or fetch; no live exchange quotes obtained",
+    "No Asian holiday closures identified; not confirmed for any market",
+    "Current IST time could not be verified with TZ=Asia/Kolkata date (no shell available); 07:45 IST taken from the caller"
+  ]
+}

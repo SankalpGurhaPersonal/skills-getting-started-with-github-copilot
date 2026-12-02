@@ -1,0 +1,142 @@
+{
+  "agent": "sector-rotation",
+  "generated_at_ist": "2026-12-02T08:10:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Sector map is low-conviction: chip-led Nasdaq supports IT, a 10y yield above 5% pressures realty and financials, Hang Seng weakness weighs on metals; Brent and LME data were not found.",
+  "evidence": [
+    {
+      "metric": "Nifty 50 close, 1 Dec (single source)",
+      "value": 25893.25,
+      "change_pct": -0.98,
+      "as_of_ist": "2026-12-01T15:30:00+05:30",
+      "data_type": "close",
+      "source": "HDFC Sky news page (market wrap)",
+      "url": "https://hdfcsky.com/news"
+    },
+    {
+      "metric": "Bank Nifty close, 1 Dec (single source)",
+      "value": 64168.05,
+      "change_pct": -0.96,
+      "as_of_ist": "2026-12-01T15:30:00+05:30",
+      "data_type": "close",
+      "source": "HDFC Sky news page (SBI -2.47%, ICICI -2.32%, Kotak +1.59%, Axis +1.39%)",
+      "url": "https://hdfcsky.com/news"
+    },
+    {
+      "metric": "Nifty Financial Services close, 1 Dec (single source)",
+      "value": 28823.70,
+      "change_pct": -0.75,
+      "as_of_ist": "2026-12-01T15:30:00+05:30",
+      "data_type": "close",
+      "source": "HDFC Sky news page (Bajaj Finserv -2.39%)",
+      "url": "https://hdfcsky.com/news"
+    },
+    {
+      "metric": "IT stocks 1 Dec: Tech Mahindra, Infosys (single source; index level not given)",
+      "value": null,
+      "change_pct": -2.74,
+      "as_of_ist": "2026-12-01T15:30:00+05:30",
+      "data_type": "close",
+      "source": "HDFC Sky news page (Tech Mahindra -2.74%, Infosys -0.65%, TCS +0.84%)",
+      "url": "https://hdfcsky.com/news"
+    },
+    {
+      "metric": "Bharat Electronics 1 Dec (defence proxy, single source)",
+      "value": null,
+      "change_pct": 2.17,
+      "as_of_ist": "2026-12-01T15:30:00+05:30",
+      "data_type": "close",
+      "source": "HDFC Sky news page",
+      "url": "https://hdfcsky.com/news"
+    },
+    {
+      "metric": "FMCG proxies 1 Dec: Tata Consumer, HUL (single source)",
+      "value": null,
+      "change_pct": 2.14,
+      "as_of_ist": "2026-12-01T15:30:00+05:30",
+      "data_type": "close",
+      "source": "HDFC Sky news page (Tata Consumer +2.14%, HUL +1.36%)",
+      "url": "https://hdfcsky.com/news"
+    },
+    {
+      "metric": "Auto and pharma proxies 1 Dec (mixed, single source)",
+      "value": null,
+      "change_pct": null,
+      "as_of_ist": "2026-12-01T15:30:00+05:30",
+      "data_type": "close",
+      "source": "HDFC Sky news page (Hero -4.92%, Bajaj Auto -3.00%, Tata Motors PV +3.45%; Sun Pharma -2.87%, Dr Reddy's +0.83%)",
+      "url": "https://hdfcsky.com/news"
+    },
+    {
+      "metric": "Nasdaq Composite close, 1 Dec (relayed from caller, chip-led; HDFC Sky headline says +1.45%)",
+      "value": null,
+      "change_pct": 1.3,
+      "as_of_ist": "2026-12-02T07:55:00+05:30",
+      "data_type": "close",
+      "source": "Caller brief from other agents; HDFC Sky news page",
+      "url": "https://hdfcsky.com/news"
+    },
+    {
+      "metric": "US 10y yield (relayed from caller: jumped ~13bp above 5%; not independently verified)",
+      "value": null,
+      "change_pct": null,
+      "as_of_ist": "2026-12-02T07:55:00+05:30",
+      "data_type": "close",
+      "source": "Caller brief from other agents",
+      "url": "n/a"
+    },
+    {
+      "metric": "Hang Seng (relayed from caller, -1.5%; not independently verified)",
+      "value": null,
+      "change_pct": -1.5,
+      "as_of_ist": "2026-12-02T07:55:00+05:30",
+      "data_type": "delayed",
+      "source": "Caller brief from other agents",
+      "url": "n/a"
+    }
+  ],
+  "sector_map": [
+    {"sector": "IT", "cue": "Nasdaq +1.3% chip-led on 1 Dec, but Nasdaq 100 futures -0.2% and 10y yield above 5%; Nifty IT was weak on 1 Dec", "direction": "positive", "confidence": "low", "evidence_ref": "Nasdaq Composite close; IT stocks 1 Dec"},
+    {"sector": "Banks", "cue": "Bank Nifty -0.96% on 1 Dec with SBI/ICICI weak, private banks mixed; yield spike a two-way cue; no bank ADR or index data found", "direction": "neutral", "confidence": "low", "evidence_ref": "Bank Nifty close, 1 Dec"},
+    {"sector": "Financials (NBFCs, insurers)", "cue": "Nifty Fin Services -0.75% and Bajaj Finserv -2.39% on 1 Dec; US 10y above 5% raises funding-cost worry", "direction": "negative", "confidence": "low", "evidence_ref": "Nifty Financial Services close, 1 Dec"},
+    {"sector": "Auto", "cue": "Mixed 1 Dec (Tata Motors PV +3.45%, Hero -4.92%, Bajaj Auto -3.00%); no sector index number found", "direction": "neutral", "confidence": "low", "evidence_ref": "Auto and pharma proxies 1 Dec"},
+    {"sector": "Pharma", "cue": "Mixed 1 Dec (Sun -2.87%, Dr Reddy's +0.83%); Dr Reddy's ADR and FDA news not found", "direction": "neutral", "confidence": "low", "evidence_ref": "Auto and pharma proxies 1 Dec"},
+    {"sector": "Metals", "cue": "Hang Seng -1.5% points to China risk-off; LME copper and aluminium for the window not found; Coal India +0.73% on 1 Dec", "direction": "negative", "confidence": "low", "evidence_ref": "Hang Seng (caller)"},
+    {"sector": "Energy", "cue": "Power Grid -2.93% and NTPC -2.39% on 1 Dec; no dated Brent price for the overnight window", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "Oil marketing companies", "cue": "No dated Brent figure for the overnight window found (an undated page snippet showed $96.19, not used)", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "FMCG", "cue": "Defensive outperformance on 1 Dec (Tata Consumer +2.14%, HUL +1.36%) while the Nifty fell 0.98%", "direction": "positive", "confidence": "low", "evidence_ref": "FMCG proxies 1 Dec"},
+    {"sector": "Realty", "cue": "US 10y yield jumped about 13bp above 5%, a rate-sensitive negative; no realty index number found", "direction": "negative", "confidence": "medium", "evidence_ref": "US 10y yield (caller)"},
+    {"sector": "Defence", "cue": "Bharat Electronics +2.17% on 1 Dec on a down day; only one stock proxy", "direction": "positive", "confidence": "low", "evidence_ref": "Bharat Electronics 1 Dec"}
+  ],
+  "india_read_through": "Likely leaders: IT (chip-led Nasdaq bounce, oversold after 1 Dec), FMCG and defence (relative strength on 1 Dec). Likely laggards: realty and financials/NBFCs (US 10y above 5%) and metals (Hang Seng -1.5%). Banks, auto, pharma, energy and OMCs are neutral for lack of a clear cue. GIFT Nifty is roughly flat at 25,870.5 (-0.09%, relayed from caller), so sector dispersion matters more than direction. All Indian figures come from one source (HDFC Sky) and Nasdaq futures are slightly negative.",
+  "sectors_positive": [
+    "IT: Nasdaq +1.3% chip-led on 1 Dec, tempered by 10y above 5% (low)",
+    "FMCG: defensive strength on 1 Dec, Tata Consumer +2.14%, HUL +1.36% (low)",
+    "Defence: Bharat Electronics +2.17% on 1 Dec (low)"
+  ],
+  "sectors_negative": [
+    "Realty: US 10y yield up ~13bp above 5% (medium)",
+    "Financials: Nifty Fin Services -0.75% on 1 Dec, yield spike (low)",
+    "Metals: Hang Seng -1.5%, no LME data (low)"
+  ],
+  "risks": [
+    "neutral: Banks - Bank Nifty -0.96% on 1 Dec, mixed private vs PSU, no bank ADR data (low)",
+    "neutral: Auto - mixed stock moves on 1 Dec (low)",
+    "neutral: Pharma - mixed, no ADR or FDA data (low)",
+    "neutral: Energy - no overnight Brent figure (low)",
+    "neutral: Oil marketing companies - no overnight Brent figure (low)",
+    "single source: all Indian sector numbers come from the HDFC Sky news page, whose wrap lacks per-headline timestamps",
+    "unverified: Nasdaq, US 10y, Hang Seng and GIFT Nifty values were relayed by the caller, not independently sourced by this agent"
+  ],
+  "missing_data": [
+    "Brent crude overnight price: searches returned only undated or older figures",
+    "LME copper and aluminium for 1-2 Dec 2026: not found",
+    "Infosys, Wipro, HDFC Bank, ICICI Bank and Dr Reddy's ADR closes: not found",
+    "SOX index and US/European bank indices: not found",
+    "NSE sector index closes for 1 Dec (niftyindices.com) beyond Bank Nifty and Fin Services: not fetched",
+    "stooq.com Brent page returned no values",
+    "runs/2026-12-02 directory read failed (EISDIR); other child reports were not read"
+  ]
+}

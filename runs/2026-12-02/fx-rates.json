@@ -1,0 +1,50 @@
+{
+  "agent": "fx-rates",
+  "generated_at_ist": "2026-12-02T07:50:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "US 10-year yield jumped about 13 bps back above 5% on Dec 1, a mildly bearish pressure on FPI flows. Rupee and DXY could not be verified.",
+  "evidence": [
+    {
+      "metric": "US 10-year Treasury yield (intraday, single source)",
+      "value": 5.056,
+      "change_pct": null,
+      "change_bps": 13,
+      "as_of_ist": "2026-12-01T14:26:00+05:30",
+      "data_type": "delayed",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
+    },
+    {
+      "metric": "US 2-year Treasury yield (intraday, single source)",
+      "value": 4.843,
+      "change_pct": null,
+      "change_bps": 10,
+      "as_of_ist": "2026-12-01T14:26:00+05:30",
+      "data_type": "delayed",
+      "source": "CNBC (change given as 'more than 10 bps')",
+      "url": "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html"
+    }
+  ],
+  "india_read_through": "A US 10-year yield back above 5% (up about 13 bps) narrows the yield gap with Indian bonds and raises the cost of carry for FPIs, so debt and equity outflow pressure is likely. Rate-sensitive sectors (banks, NBFCs, realty, autos) are exposed if Indian yields follow US yields higher. If the rupee is weak, IT and pharma exporters gain, but the overall Nifty effect is scored mildly negative. The yield reading is from the Dec 1 Asian afternoon, so the later US session and the rupee/DXY reaction are unconfirmed.",
+  "sectors_positive": ["IT exporters (if rupee weak)", "Pharma exporters (if rupee weak)"],
+  "sectors_negative": ["Banks", "NBFCs", "Realty", "Autos"],
+  "risks": [
+    "conflict: USD/INR 92.778 (Investing.com page, undated 17:00 timestamp, prior close 92.500) vs 92.49 (bazaarwatch.in, undated); neither has a usable date, so neither is used in evidence",
+    "DXY 104.77 (Investing.com, undated) and 104.7 (bazaarwatch.in, undated) were seen but not dated, so they are excluded",
+    "US yield figures are intraday from a Dec 1 CNBC article, not the Treasury close; they may have moved since",
+    "Signal rests on one metric (US yields), so confidence is low"
+  ],
+  "missing_data": [
+    "USD/INR: no dated RBI/FBIL reference rate or onshore close found; Investing.com and bazaarwatch.in values had no date",
+    "USD/INR NDF: not found",
+    "DXY: no dated value found",
+    "USD/JPY: not retrieved",
+    "USD/CNH: not retrieved",
+    "India 10-year government bond yield: not retrieved",
+    "RBI latest policy decision, rate, stance and FX intervention: not retrieved",
+    "home.treasury.gov par yield curve: page showed no Dec 2026 values; CSV URL returned 404",
+    "Current IST time not verified with the date command (no shell tool available); 07:50 IST taken from the task brief"
+  ]
+}

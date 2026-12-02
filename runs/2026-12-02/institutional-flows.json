@@ -1,0 +1,103 @@
+{
+  "agent": "institutional-flows",
+  "generated_at_ist": "2026-12-02T07:45:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "FIIs remained net cash buyers (+604 cr on 1 Dec, +135,884 cr in Nov) while DIIs turned modest net sellers, a mildly supportive but low-confidence read with no derivatives positioning available.",
+  "evidence": [
+    {
+      "metric": "FII/FPI net cash provisional, 1 Dec 2026 (INR crore) - single source",
+      "value": 604.06,
+      "change_pct": null,
+      "as_of_ist": "2026-12-01T00:00:00+05:30",
+      "data_type": "close",
+      "source": "Tapetide FII/DII flows December 2026 (aggregator of NSE data)",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
+    },
+    {
+      "metric": "DII net cash provisional, 1 Dec 2026 (INR crore) - single source",
+      "value": -119.36,
+      "change_pct": null,
+      "as_of_ist": "2026-12-01T00:00:00+05:30",
+      "data_type": "close",
+      "source": "Tapetide FII/DII flows December 2026 (aggregator of NSE data)",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
+    },
+    {
+      "metric": "FII/FPI net cash provisional, last 5 listed sessions 25 Nov-1 Dec (sum, INR crore; 24 Nov not in source) - single source",
+      "value": 18866.17,
+      "change_pct": null,
+      "as_of_ist": "2026-12-01T00:00:00+05:30",
+      "data_type": "close",
+      "source": "Tapetide FII/DII flows Nov and Dec 2026 (sum computed from daily rows: 4479.08, 5843.33, 1634.33, 6305.37, 604.06)",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-11"
+    },
+    {
+      "metric": "DII net cash provisional, last 5 listed sessions 25 Nov-1 Dec (sum, INR crore) - single source",
+      "value": 6668.11,
+      "change_pct": null,
+      "as_of_ist": "2026-12-01T00:00:00+05:30",
+      "data_type": "close",
+      "source": "Tapetide FII/DII flows Nov and Dec 2026 (sum computed from daily rows: 4018.72, 5630.72, -556.42, -2305.55, -119.36)",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-11"
+    },
+    {
+      "metric": "FII/FPI net cash provisional, November 2026 month total (INR crore, 20 sessions) - single source",
+      "value": 135884.24,
+      "change_pct": null,
+      "as_of_ist": "2026-11-30T00:00:00+05:30",
+      "data_type": "close",
+      "source": "Tapetide FII/DII flows November 2026",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-11"
+    },
+    {
+      "metric": "DII net cash provisional, November 2026 month total (INR crore, 20 sessions) - single source",
+      "value": -57759.68,
+      "change_pct": null,
+      "as_of_ist": "2026-11-30T00:00:00+05:30",
+      "data_type": "close",
+      "source": "Tapetide FII/DII flows November 2026",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-11"
+    },
+    {
+      "metric": "FII/FPI net cash provisional, December 2026 month-to-date (INR crore, 1 session) - single source",
+      "value": 604.06,
+      "change_pct": null,
+      "as_of_ist": "2026-12-01T00:00:00+05:30",
+      "data_type": "close",
+      "source": "Tapetide FII/DII flows December 2026",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
+    },
+    {
+      "metric": "DII net cash provisional, December 2026 month-to-date (INR crore, 1 session) - single source",
+      "value": -119.36,
+      "change_pct": null,
+      "as_of_ist": "2026-12-01T00:00:00+05:30",
+      "data_type": "close",
+      "source": "Tapetide FII/DII flows December 2026",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
+    }
+  ],
+  "india_read_through": "FIIs have been persistent net cash buyers through November and into December, a supportive backdrop for large caps and especially private banks, which carry the heaviest FPI weight. The trend is stronger than the small 1 Dec figure (+604 cr), which shows buying slowing sharply from the November pace. DIIs have been net sellers for most of November (about -57,760 cr), so they are not absorbing foreign flows. Domestic selling may be profit-booking against FII demand. Sustained FPI inflows are generally rupee-supportive, but the slowdown on 1 Dec and the lack of futures data limit conviction.",
+  "sectors_positive": ["Private banks", "Large-cap financials"],
+  "sectors_negative": [],
+  "risks": [
+    "Flow figures are NSE provisional data relayed by an aggregator (Tapetide) and may be revised. Not confirmed on nseindia.com or NSDL. Single source.",
+    "FII buying slowed sharply on 1 Dec (+604 cr vs November daily average of about 6,800 cr). Momentum may be fading.",
+    "DIIs net sold in November (-57,760 cr) and again on 1 Dec, so domestic support is weaker than usual.",
+    "The tracker's 5-session window skips 24 Nov (not listed in source). The 5-session sums cover 25 Nov-1 Dec.",
+    "FII index futures and options positioning and participant-wise OI for 1 Dec are unavailable. Positioning may contradict the cash buying. A tracker snippet showed FII index futures only 11.7% long (28 Oct 2026, stale) and FII net OI falling since 13 Nov 2026. Both are unverified and excluded from evidence.",
+    "The November FII total is very large relative to the typical pace. Verify against NSDL or NSE before relying on magnitudes.",
+    "Run time was taken from the task brief (about 07:45 IST). The `date` command could not be run in this environment."
+  ],
+  "missing_data": [
+    "nseindia.com/reports/fii-dii 403 (primary source blocked)",
+    "trendlyne.com cash-pastmonth 405",
+    "FII index futures net long/short and change for 1 Dec 2026: no current source found (latest found was 28 Oct 2026, stale)",
+    "FII index options positioning: not found",
+    "Participant-wise open interest (FII, DII, Pro, Client) for 1 Dec 2026: not found from NSE (only stale third-party snippet)",
+    "NSDL FPI figures: not checked or not retrieved",
+    "24 Nov 2026 daily FII/DII row: absent from source"
+  ]
+}

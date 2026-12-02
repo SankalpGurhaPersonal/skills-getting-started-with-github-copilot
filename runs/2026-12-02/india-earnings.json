@@ -1,0 +1,22 @@
+{
+  "agent": "india-earnings",
+  "generated_at_ist": "2026-12-02T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No material results found for the 1 Dec post-close or 2 Dec window; early December is outside the results seasons, but no dated calendar could be opened to confirm.",
+  "evidence": [],
+  "india_read_through": "No earnings catalyst identified for the Nifty today. Expect no results-driven move in heavyweights. This is unverified, because the calendar sources were blocked.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Absence of results is inferred from the off-season timing (Q2 season ended mid-November) and from web searches that found no dated 1-2 Dec 2026 results. It is not confirmed from an exchange calendar.",
+    "An off-cycle Nifty 50 filing, such as a pre-announced business update, would not show up in this check."
+  ],
+  "missing_data": [
+    "Results calendar for 2026-12-01 and 2026-12-02: trendlyne.com results calendar returned HTTP 405",
+    "moneycontrol.com earnings calendar: fetch blocked",
+    "nseindia.com and bseindia.com board meetings: not retrieved in this run (no shell or retry done)",
+    "Web searches for 'Q2 results today 2 Dec 2026' and 'results announced 1 Dec 2026' returned only older-period articles"
+  ]
+}

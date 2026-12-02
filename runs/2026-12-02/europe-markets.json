@@ -1,0 +1,25 @@
+{
+  "agent": "europe-markets",
+  "generated_at_ist": "2026-12-02T08:05:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Europe closed higher on 1 Dec per a Hargreaves Lansdown headline (banks and basic resources up, eurozone inflation eased), but no verified index closes were found, so the signal is held at neutral.",
+  "evidence": [],
+  "india_read_through": "Direction only, magnitude unverified. A broad European gain led by banks is mildly supportive for Indian private and PSU banks. Easing eurozone inflation is a small positive for IT and pharma exporters with large European revenue. The energy read-through cannot be assessed because no sector figure was found. The US close should take precedence over this.",
+  "sectors_positive": ["European banks (qualitative, no figure)", "European basic resources (qualitative, no figure)"],
+  "sectors_negative": [],
+  "risks": [
+    "Qualitative only: HL 'Europe close' report dated Tue 01 Dec 2026 15:01 headlined 'Stocks rise as banks, basic resources advance' (https://www.hl.co.uk/shares/stock-market-news/market-reports). It gave no index levels or percent changes.",
+    "Unverified: tradingeconomics.com/stocks, fetched about 08:00 IST on 2 Dec, showed DAX 25,558 (0.00%), CAC 8,218 (+0.83%), FTSE 10,785 (+0.84%). It did not say whether these are closes or live values, and the page was dated 2 Dec. They are left out of evidence under data rule 2 and the stale-data rule.",
+    "Signal 0 is a default because the +/-0.3% and +/-1% thresholds cannot be applied without verified percent changes. If the unverified figures are the 1 Dec close, the signal would be +1.",
+    "Possible reversal by the US session is unknown."
+  ],
+  "missing_data": [
+    "STOXX 600 close and % change: no verified source. tradingeconomics.com/stocks quotes table showed Loading, and stooq.com returned empty.",
+    "DAX, FTSE 100 and CAC 40 close and % change for 1 Dec: only unverified figures with an unclear as-of time (see risks).",
+    "European banks and energy sector % change: HL gave only a qualitative banks-up note, with no energy data.",
+    "Euro Stoxx 50 futures: not found.",
+    "marketscreener.com latest news page returned no content. The web search returned only 2025 and older articles."
+  ]
+}

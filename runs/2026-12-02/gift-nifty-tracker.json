@@ -1,0 +1,64 @@
+{
+  "agent": "gift-nifty-tracker",
+  "generated_at_ist": "2026-12-02T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "GIFT Nifty at 25,870.5 is about 23 points (-0.09%) below the previous Nifty close of 25,893.25, a flat-to-slightly-lower implied open, with basis and hold/fade unverified.",
+  "evidence": [
+    {
+      "metric": "GIFT Nifty last price (contract month not labelled by source; single source)",
+      "value": 25870.5,
+      "change_pct": -0.03,
+      "as_of_ist": "2026-12-02T07:39:00+05:30",
+      "data_type": "delayed",
+      "source": "Nifty Trader (public snapshot; change -8.50 vs GIFT previous close 25,879)",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    },
+    {
+      "metric": "GIFT Nifty session-day high / low / open (25,915 / 25,856 / 25,900; single source, not labelled overnight)",
+      "value": 25870.5,
+      "change_pct": null,
+      "as_of_ist": "2026-12-02T07:39:00+05:30",
+      "data_type": "delayed",
+      "source": "Nifty Trader (public snapshot)",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    },
+    {
+      "metric": "Nifty 50 previous close, 1 Dec 2026 (single source)",
+      "value": 25893.25,
+      "change_pct": -0.98,
+      "as_of_ist": "2026-12-01T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Business Standard (market close report; not the NSE page)",
+      "url": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-1-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126120100091_1.html"
+    },
+    {
+      "metric": "Implied gap, GIFT Nifty minus previous Nifty close (unadjusted for basis): -22.75 points, -0.088%",
+      "value": -22.75,
+      "change_pct": -0.088,
+      "as_of_ist": "2026-12-02T07:39:00+05:30",
+      "data_type": "delayed",
+      "source": "Computed from the two items above",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    }
+  ],
+  "india_read_through": "Implied opening gap for the Nifty 50 is about -23 points (-0.09%) unadjusted, which is flat to marginally lower. The overnight range (25,856 to 25,915) is narrow and the price sits near the middle, so there is no sign of a large gap that could fade. A near-month premium would make the basis-adjusted gap more negative, but no basis figure was found, so none was applied. Opening view: flat. This follows a 0.98% fall on 1 Dec on rising oil prices, and the gap alone gives no clear direction for the close.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Basis not adjusted: the source page shows a Nifty futures price of 26,066 (29 Dec 2026), which is not comparable to the 25,893.25 spot close, and no verified fair-basis figure was found. If a normal premium applies, the adjusted gap would be more negative than -0.09%.",
+    "Hold or fade not established: the day high/low is not labelled as overnight, and no US-close level for GIFT Nifty was found.",
+    "Source page marks Session 1 as Closed while its schedule (06:30 to 15:40 IST) would have it open at 07:39. Session status is unverified.",
+    "Source is a public snapshot, labelled delayed. GIFT Nifty contract month is not stated.",
+    "Oil-price risk flagged in the previous session's close report (Business Standard)."
+  ],
+  "missing_data": [
+    "GIFT Nifty contract month: not labelled on the source page",
+    "Normal futures basis: no verified figure found, so the premium was not adjusted",
+    "GIFT Nifty level at US close and verified overnight high/low: not found",
+    "Session status: sources conflict (page shows Closed, schedule implies open)",
+    "NSE IX official page nseix.com: 403 Forbidden",
+    "NSE official Nifty 50 close from nseindia.com: not fetched, so the Business Standard figure is the only source"
+  ]
+}

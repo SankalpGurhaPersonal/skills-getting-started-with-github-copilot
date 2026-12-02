@@ -1,0 +1,53 @@
+{
+  "agent": "india-technicals",
+  "generated_at_ist": "2026-12-02T08:10:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Nifty fell 0.98% to 25,893.25 on 1 Dec after a 2% rally, closing near the lower half of the day's range inside a 25,350-26,150 five-session range; MAs, RSI and breadth are unavailable, so the call is neutral.",
+  "evidence": [
+    {"metric": "Nifty 50 open (1 Dec) - single source", "value": 26032.95, "change_pct": null, "as_of_ist": "2026-12-01T15:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API ^NSEI daily bar", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?range=5d&interval=1d"},
+    {"metric": "Nifty 50 high (1 Dec) - single source", "value": 26077.15, "change_pct": null, "as_of_ist": "2026-12-01T15:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API ^NSEI daily bar", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?range=5d&interval=1d"},
+    {"metric": "Nifty 50 low (1 Dec) - single source", "value": 25864.35, "change_pct": null, "as_of_ist": "2026-12-01T15:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API ^NSEI daily bar", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?range=5d&interval=1d"},
+    {"metric": "Nifty 50 close (1 Dec)", "value": 25893.25, "change_pct": -0.98, "as_of_ist": "2026-12-01T16:43:00+05:30", "data_type": "close", "source": "BusinessToday closing bell (down 257.30 pts); matches Yahoo Finance header quote", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-slides-538-points-nifty-settles-below-25900-whats-weighing-on-markets-570551-2026-12-01"},
+    {"metric": "Sensex close (1 Dec); OHLC not found", "value": 84483.08, "change_pct": -0.63, "as_of_ist": "2026-12-01T16:43:00+05:30", "data_type": "close", "source": "BusinessToday closing bell (down 537.94 pts)", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-slides-538-points-nifty-settles-below-25900-whats-weighing-on-markets-570551-2026-12-01"},
+    {"metric": "Bank Nifty open (1 Dec) - single source", "value": 64361.25, "change_pct": null, "as_of_ist": "2026-12-01T15:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API ^NSEBANK daily bar", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEBANK?range=5d&interval=1d"},
+    {"metric": "Bank Nifty high (1 Dec) - single source", "value": 64663.00, "change_pct": null, "as_of_ist": "2026-12-01T15:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API ^NSEBANK daily bar", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEBANK?range=5d&interval=1d"},
+    {"metric": "Bank Nifty low (1 Dec) - single source", "value": 64015.15, "change_pct": null, "as_of_ist": "2026-12-01T15:30:00+05:30", "data_type": "close", "source": "Yahoo Finance chart API ^NSEBANK daily bar", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEBANK?range=5d&interval=1d"},
+    {"metric": "Bank Nifty close (1 Dec) - single source", "value": 64168.05, "change_pct": -0.96, "as_of_ist": "2026-12-01T15:31:15+05:30", "data_type": "close", "source": "Yahoo Finance ^NSEBANK header quote (change -619.10 vs 30 Nov close 64,787.15)", "url": "https://finance.yahoo.com/quote/%5ENSEBANK/history/"},
+    {"metric": "Nifty 50 close (30 Nov, prior session)", "value": 26150.55, "change_pct": 2.12, "as_of_ist": "2026-11-30T15:30:00+05:30", "data_type": "close", "source": "Zee Business closing bell (+543.35 pts); matches Yahoo daily bar", "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-jumps-1682-points-nifty-closes-above-26000-for-first-time-since-january-7-banks-lead-rally-406182"},
+    {"metric": "Nifty support levels 25,800 then 25,500 (LKP Securities, Vatsal Bhuva)", "value": 25800, "change_pct": null, "as_of_ist": "2026-12-01T16:43:00+05:30", "data_type": "close", "source": "BusinessToday closing bell, analyst view", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-slides-538-points-nifty-settles-below-25900-whats-weighing-on-markets-570551-2026-12-01"},
+    {"metric": "Nifty resistance 26,000, then 26,500 on sustained move above (LKP Securities)", "value": 26000, "change_pct": null, "as_of_ist": "2026-12-01T16:43:00+05:30", "data_type": "close", "source": "BusinessToday closing bell, analyst view", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-slides-538-points-nifty-settles-below-25900-whats-weighing-on-markets-570551-2026-12-01"},
+    {"metric": "Nifty Midcap 100 (1 Dec)", "value": null, "change_pct": -0.40, "as_of_ist": "2026-12-01T16:43:00+05:30", "data_type": "close", "source": "BusinessToday closing bell (level not given)", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-slides-538-points-nifty-settles-below-25900-whats-weighing-on-markets-570551-2026-12-01"},
+    {"metric": "Nifty Smallcap 100 (1 Dec)", "value": null, "change_pct": 0.79, "as_of_ist": "2026-12-01T16:43:00+05:30", "data_type": "close", "source": "BusinessToday closing bell (level not given)", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-slides-538-points-nifty-settles-below-25900-whats-weighing-on-markets-570551-2026-12-01"},
+    {"metric": "Nifty classic pivot P (calculated from H 26077.15, L 25864.35, C 25893.25)", "value": 25944.92, "change_pct": null, "as_of_ist": "2026-12-02T08:10:00+05:30", "data_type": "close", "source": "Calculated per CLAUDE.md formula: P=(H+L+C)/3", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?range=5d&interval=1d"},
+    {"metric": "Nifty R1 (calculated, 2P-L)", "value": 26025.48, "change_pct": null, "as_of_ist": "2026-12-02T08:10:00+05:30", "data_type": "close", "source": "Calculated from the Nifty inputs above", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?range=5d&interval=1d"},
+    {"metric": "Nifty R2 (calculated, P+(H-L))", "value": 26157.72, "change_pct": null, "as_of_ist": "2026-12-02T08:10:00+05:30", "data_type": "close", "source": "Calculated from the Nifty inputs above", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?range=5d&interval=1d"},
+    {"metric": "Nifty S1 (calculated, 2P-H)", "value": 25812.68, "change_pct": null, "as_of_ist": "2026-12-02T08:10:00+05:30", "data_type": "close", "source": "Calculated from the Nifty inputs above", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?range=5d&interval=1d"},
+    {"metric": "Nifty S2 (calculated, P-(H-L))", "value": 25732.12, "change_pct": null, "as_of_ist": "2026-12-02T08:10:00+05:30", "data_type": "close", "source": "Calculated from the Nifty inputs above", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEI?range=5d&interval=1d"},
+    {"metric": "Bank Nifty classic pivot P (calculated from H 64663.00, L 64015.15, C 64168.05)", "value": 64282.07, "change_pct": null, "as_of_ist": "2026-12-02T08:10:00+05:30", "data_type": "close", "source": "Calculated per CLAUDE.md formula: P=(H+L+C)/3", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEBANK?range=5d&interval=1d"},
+    {"metric": "Bank Nifty R1 (calculated, 2P-L)", "value": 64548.98, "change_pct": null, "as_of_ist": "2026-12-02T08:10:00+05:30", "data_type": "close", "source": "Calculated from the Bank Nifty inputs above", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEBANK?range=5d&interval=1d"},
+    {"metric": "Bank Nifty R2 (calculated, P+(H-L))", "value": 64929.92, "change_pct": null, "as_of_ist": "2026-12-02T08:10:00+05:30", "data_type": "close", "source": "Calculated from the Bank Nifty inputs above", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEBANK?range=5d&interval=1d"},
+    {"metric": "Bank Nifty S1 (calculated, 2P-H)", "value": 63901.13, "change_pct": null, "as_of_ist": "2026-12-02T08:10:00+05:30", "data_type": "close", "source": "Calculated from the Bank Nifty inputs above", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEBANK?range=5d&interval=1d"},
+    {"metric": "Bank Nifty S2 (calculated, P-(H-L))", "value": 63634.22, "change_pct": null, "as_of_ist": "2026-12-02T08:10:00+05:30", "data_type": "close", "source": "Calculated from the Bank Nifty inputs above", "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ENSEBANK?range=5d&interval=1d"}
+  ],
+  "india_read_through": "Nifty: 25,800-25,812 (analyst support and calculated S1) is the first line; a close below it opens 25,732 (S2) and 25,500, and would signal the 30 Nov rally is being unwound. 25,945 (pivot) and 26,000-26,025 (analyst resistance and R1) cap the upside; a sustained move above 26,000 targets 26,157 (R2) and 26,500 per LKP. Bank Nifty: 64,282 pivot and 64,549 R1 above; 63,901 S1 and 63,634 S2 below. A hold above S1 keeps banks in the post-rally range, and a break below it adds pressure to Nifty. The RBI policy decision is a near-term catalyst. Breadth was mixed, with midcaps down 0.40% and smallcaps up 0.79%. Moving averages, RSI and the advance-decline ratio were not found, so the signal rests on price action only and is held at 0.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "RBI policy decision upcoming; event risk for banks and Nifty",
+    "Profit-booking after a roughly 2% rally on 30 Nov may continue",
+    "Intraday OHLC for Nifty and Bank Nifty comes from a single source (Yahoo Finance); the Nifty close is confirmed by BusinessToday, but the Bank Nifty close is single source",
+    "Yahoo's daily history table omitted the 1 Dec row, so the OHLC came from the chart API bar. The high, low and open are unverified against NSE",
+    "Pivot levels are only as reliable as those single-source H and L values"
+  ],
+  "missing_data": [
+    "Sensex 1 Dec open/high/low: not found in any reachable source; pivots not calculated for Sensex",
+    "20/50/200 DMA for Nifty, Sensex, Bank Nifty: no sourced values found; not calculated because no verified price history beyond 5 sessions was obtained",
+    "RSI(14) and MACD: no sourced values found",
+    "NSE advance-decline ratio: not in the BusinessToday article; no other source obtained",
+    "Nifty Midcap and Smallcap index levels and trend vs DMAs: only 1 Dec percentage moves found (Midcap 100 and Smallcap 100)",
+    "niftyindices.com live-index-watch: timeout",
+    "nseindia.com, bseindia.com, moneycontrol, economictimes, livemint, business-standard, investing.com, stooq: not reached because Yahoo and BusinessToday supplied the core data"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "agent": "derivatives-positioning",
+  "generated_at_ist": "2026-12-02T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Single-source snapshot shows VIX easing to 15.77 and Nifty PCR 0.78 with put OI base at 25,900 and call OI wall at 27,000, which is balanced to mildly cautious, so signal 0 at low confidence.",
+  "evidence": [
+    {
+      "metric": "India VIX (single source)",
+      "value": 15.77,
+      "change_pct": null,
+      "change_points": -0.39,
+      "as_of_ist": "2026-12-01T16:10:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader option chain",
+      "url": "https://www.niftytrader.in/nse-option-chain/nifty"
+    },
+    {
+      "metric": "Nifty PCR by OI (single source)",
+      "value": 0.78,
+      "change_pct": null,
+      "as_of_ist": "2026-12-01T16:10:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader option chain",
+      "url": "https://www.niftytrader.in/nse-option-chain/nifty"
+    },
+    {
+      "metric": "Nifty highest call OI strike (single source)",
+      "value": 27000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-01T16:10:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader option chain",
+      "url": "https://www.niftytrader.in/nse-option-chain/nifty"
+    },
+    {
+      "metric": "Nifty highest put OI strike (single source)",
+      "value": 25900,
+      "change_pct": null,
+      "as_of_ist": "2026-12-01T16:10:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader option chain",
+      "url": "https://www.niftytrader.in/nse-option-chain/nifty"
+    },
+    {
+      "metric": "Nifty max pain (single source; expiry not stated by page)",
+      "value": 25900,
+      "change_pct": null,
+      "as_of_ist": "2026-12-01T16:10:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader option chain",
+      "url": "https://www.niftytrader.in/nse-option-chain/nifty"
+    }
+  ],
+  "india_read_through": "Indicative OI range is 25,900 (put OI base and max pain) to 27,000 (call OI wall), but the expiry behind these strikes is not stated and spot was not retrieved, so the range is unanchored. PCR of 0.78 is below 1, which means more call than put open interest. That is not clearly directional and is mildly cautious without a trend reference. VIX of 15.77 and falling implies roughly 1 percent daily expected move (15.77/sqrt(252)), and the drop in VIX is mildly supportive. Net read is balanced.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "single source for all figures; the page does not state which expiry the OI, PCR and max pain relate to",
+    "Dec 1 2026 was a Tuesday, which may have been a weekly expiry day, so the snapshot may be expiry-distorted or may already be rolled to the next expiry",
+    "Highest call OI strike 27,000 is far from highest put OI strike 25,900, so the strike data may span a mixed or monthly expiry; spot is unknown, so the position of strikes relative to the market is unverified",
+    "Expiry dates were not verified from an exchange source"
+  ],
+  "missing_data": [
+    "nseindia.com option chain 403 on two attempts",
+    "Bank Nifty PCR, OI strikes: not retrieved (web search rate limited, no fallback attempted)",
+    "OI change at key strikes: not available on fetched page",
+    "Nifty futures premium or discount to spot: not retrieved",
+    "Nifty futures build-up classification (long build-up, short build-up, short covering, long unwinding): not retrieved",
+    "Nifty spot close: not retrieved",
+    "Expiry status (nearest weekly and monthly expiry dates, whether today is expiry day): not verified from a source",
+    "Second source for India VIX and PCR: web search returned too_many_requests"
+  ]
+}

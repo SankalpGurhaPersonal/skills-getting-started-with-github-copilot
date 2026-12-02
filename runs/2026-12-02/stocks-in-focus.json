@@ -1,0 +1,161 @@
+{
+  "agent": "stocks-in-focus",
+  "generated_at_ist": "2026-12-02T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Nifty fell 0.98% on 1 Dec on profit booking, crude and RBI rate-hike worries; Realty and Bank weakest, and no 2 Dec overnight company filings could be verified.",
+  "evidence": [
+    {
+      "metric": "Nifty 50 close 1 Dec 2026",
+      "value": 25893.25,
+      "change_pct": -0.98,
+      "as_of_ist": "2026-12-01T16:27:00+05:30",
+      "data_type": "close",
+      "source": "Kotak Neo market wrap",
+      "url": "https://www.kotakneo.com/news/market-news/stock-market-falls-amid-domestic-and-global-headwinds/"
+    },
+    {
+      "metric": "Nifty Realty close 1 Dec 2026",
+      "value": null,
+      "change_pct": -1.67,
+      "as_of_ist": "2026-12-01T16:27:00+05:30",
+      "data_type": "close",
+      "source": "Kotak Neo market wrap",
+      "url": "https://www.kotakneo.com/news/market-news/stock-market-falls-amid-domestic-and-global-headwinds/"
+    },
+    {
+      "metric": "Nifty Bank close 1 Dec 2026",
+      "value": null,
+      "change_pct": -0.96,
+      "as_of_ist": "2026-12-01T16:27:00+05:30",
+      "data_type": "close",
+      "source": "Kotak Neo market wrap",
+      "url": "https://www.kotakneo.com/news/market-news/stock-market-falls-amid-domestic-and-global-headwinds/"
+    },
+    {
+      "metric": "Nifty IT close 1 Dec 2026",
+      "value": null,
+      "change_pct": -0.45,
+      "as_of_ist": "2026-12-01T16:27:00+05:30",
+      "data_type": "close",
+      "source": "Kotak Neo market wrap",
+      "url": "https://www.kotakneo.com/news/market-news/stock-market-falls-amid-domestic-and-global-headwinds/"
+    },
+    {
+      "metric": "Nifty Media close 1 Dec 2026",
+      "value": null,
+      "change_pct": 0.70,
+      "as_of_ist": "2026-12-01T16:27:00+05:30",
+      "data_type": "close",
+      "source": "Kotak Neo market wrap",
+      "url": "https://www.kotakneo.com/news/market-news/stock-market-falls-amid-domestic-and-global-headwinds/"
+    },
+    {
+      "metric": "Brent crude Feb 2027 futures",
+      "value": 91.70,
+      "change_pct": null,
+      "as_of_ist": "2026-12-01T15:37:00+05:30",
+      "data_type": "delayed",
+      "source": "Kotak Neo market wrap",
+      "url": "https://www.kotakneo.com/news/market-news/stock-market-falls-amid-domestic-and-global-headwinds/"
+    }
+  ],
+  "india_read_through": "Rate-sensitive Banks and Realty look likely to lag while the RBI policy meeting (reported as 2-4 Dec) and a possible rate hike are priced in; with Brent near $91.70, oil-sensitive consumers and aviation stay under pressure, and Media and defence (BEL) showed relative strength. Bank heavyweights (HDFC Bank, ICICI Bank, Kotak) matter most for the index, because Nifty Bank fell 0.96% on 1 Dec and the RBI decision is the main risk.",
+  "sectors_positive": ["Nifty Media (+0.70% on 1 Dec, close)"],
+  "sectors_negative": ["Nifty Realty (-1.67% on 1 Dec, close)", "Nifty Bank (-0.96% on 1 Dec, close)", "Nifty IT (-0.45% on 1 Dec, close)"],
+  "stocks": [
+    {
+      "rank": 1,
+      "symbol": "TMPV",
+      "name": "Tata Motors Passenger Vehicles",
+      "index": "Nifty 50",
+      "catalyst": "Listed among Nifty 50 gainers on 1 Dec; Tata Motors commercial vehicle sales rose 18% y/y to 42,028 units in November 2026 (pairing of the gainers table is ambiguous in the source, and the CV sales figure belongs to the CV business).",
+      "catalyst_type": "previous-day move",
+      "source": "Kotak Neo market wrap",
+      "url": "https://www.kotakneo.com/news/market-news/stock-market-falls-amid-domestic-and-global-headwinds/",
+      "as_of_ist": "2026-12-01T16:27:00+05:30",
+      "bias": "positive",
+      "confidence": "low"
+    },
+    {
+      "rank": 2,
+      "symbol": "BEL",
+      "name": "Bharat Electronics",
+      "index": "Nifty 50",
+      "catalyst": "Listed among Nifty 50 gainers on 1 Dec while the Nifty fell 0.98%.",
+      "catalyst_type": "previous-day move",
+      "source": "Kotak Neo market wrap",
+      "url": "https://www.kotakneo.com/news/market-news/stock-market-falls-amid-domestic-and-global-headwinds/",
+      "as_of_ist": "2026-12-01T16:27:00+05:30",
+      "bias": "positive",
+      "confidence": "low"
+    },
+    {
+      "rank": 3,
+      "symbol": "BAJAJ-AUTO",
+      "name": "Bajaj Auto",
+      "index": "Nifty 50",
+      "catalyst": "Listed among Nifty 50 losers on 1 Dec (percent change not given in the source).",
+      "catalyst_type": "previous-day move",
+      "source": "Kotak Neo market wrap",
+      "url": "https://www.kotakneo.com/news/market-news/stock-market-falls-amid-domestic-and-global-headwinds/",
+      "as_of_ist": "2026-12-01T16:27:00+05:30",
+      "bias": "negative",
+      "confidence": "low"
+    },
+    {
+      "rank": 4,
+      "symbol": "POWERGRID",
+      "name": "Power Grid Corporation of India",
+      "index": "Nifty 50",
+      "catalyst": "Listed among Nifty 50 losers on 1 Dec (percent change not given in the source).",
+      "catalyst_type": "previous-day move",
+      "source": "Kotak Neo market wrap",
+      "url": "https://www.kotakneo.com/news/market-news/stock-market-falls-amid-domestic-and-global-headwinds/",
+      "as_of_ist": "2026-12-01T16:27:00+05:30",
+      "bias": "negative",
+      "confidence": "low"
+    }
+  ],
+  "india_headlines": [
+    {
+      "headline": "Sensex slides 538 points, Nifty settles below 25,900 on profit booking after a 2% rally on 30 Nov; RBI policy and a possible 25 bp hike in focus",
+      "affects": "Banks, NBFCs, Realty, Nifty",
+      "bias": "negative",
+      "source": "BusinessToday",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-slides-538-points-nifty-settles-below-25900-whats-weighing-on-markets-570551-2026-12-01",
+      "published_ist": "2026-12-01T16:39:00+05:30"
+    },
+    {
+      "headline": "Brent crude near $91.70 on Strait of Hormuz shipping concerns",
+      "affects": "OMCs (BPCL, HPCL, IOC), paints, aviation (IndiGo), upstream (ONGC)",
+      "bias": "mixed",
+      "source": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/market-news/stock-market-falls-amid-domestic-and-global-headwinds/",
+      "published_ist": "2026-12-01T16:27:00+05:30"
+    },
+    {
+      "headline": "Tata Motors commercial vehicle sales up 18% y/y to 42,028 units in November 2026",
+      "affects": "TMPV / Tata Motors CV",
+      "bias": "positive",
+      "source": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/market-news/stock-market-falls-amid-domestic-and-global-headwinds/",
+      "published_ist": "2026-12-01T16:27:00+05:30"
+    }
+  ],
+  "risks": [
+    "RBI policy meeting reported as 2-4 Dec; a possible 25 bp hike was cited by analysts (BusinessToday, 1 Dec 16:39 IST). The exact decision date was not confirmed from rbi.org.in. Unconfirmed expectation.",
+    "Unconfirmed: media reports of a possible Tata Sons listing (BusinessToday, 1 Dec) that could lift Tata group stocks; no primary filing was verified and the item pre-dates the overnight window.",
+    "Unconfirmed: a report that Adani Group is exploring entry into the airline business (Kotak Neo, 1 Dec), which dented IndiGo by about 2%; no primary filing was verified.",
+    "Crude is elevated (Brent about $91.70) on Hormuz shipping concerns."
+  ],
+  "missing_data": [
+    "No 2 Dec pre-market or stocks-to-watch report found, and the overnight window was not covered",
+    "Nifty 50 gainers and losers: percent changes not available, and the table pairing is ambiguous",
+    "No results, orders, bulk or block deals, F&O build-up, 52-week highs and lows, or delivery data verified",
+    "Overnight global cues (US ADRs, US tech, LME metals, FDA actions) not searched or verified",
+    "nseindia.com and bseindia.com filings not accessed; economictimes.indiatimes.com and moneycontrol.com blocked for search",
+    "Could not run TZ=Asia/Kolkata date (no shell tool); generated_at_ist is the time stated in the task"
+  ]
+}
