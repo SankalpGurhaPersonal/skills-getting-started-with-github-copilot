@@ -1,0 +1,60 @@
+{
+  "agent": "nifty-levels",
+  "generated_at_ist": "2026-12-03T07:55:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Nifty hinges on 25,537-25,543 support and 25,791 resistance; Bank Nifty on 63,356 and 64,102. OI strikes, GIFT Nifty and moving averages not found.",
+  "evidence": [
+    {"metric": "Nifty 50 previous session OHLC (2026-12-02): O 25785.10, H 25785.10, L 25537.35, C 25670.00; single source", "value": 25670.0, "change_pct": -0.86, "as_of_ist": "2026-12-02T15:30:00+05:30", "data_type": "close", "source": "Investing.com historical data (close -223.25 pts and low about 25,536 also in Business Today closing bell and Markets Today wrap)", "url": "https://www.investing.com/indices/s-p-cnx-nifty-historical-data"},
+    {"metric": "Nifty classic pivots, calculated from H 25785.10, L 25537.35, C 25670.00: P=(25785.10+25537.35+25670.00)/3=76992.45/3=25664.15; range=247.75; R1=2P-L=51328.30-25537.35=25790.95; S1=2P-H=51328.30-25785.10=25543.20; R2=P+range=25911.90; S2=P-range=25416.40; R3=H+2(P-L)=25785.10+2*126.80=26038.70; S3=L-2(H-P)=25537.35-2*120.95=25295.45", "value": 25664.15, "change_pct": null, "as_of_ist": "2026-12-03T07:55:00+05:30", "data_type": "close", "source": "calculated", "url": "https://www.investing.com/indices/s-p-cnx-nifty-historical-data"},
+    {"metric": "Bank Nifty previous session OHLC (2026-12-02): O 63988.50, H 63988.50, L 63242.40, C 63785.55; single source", "value": 63785.55, "change_pct": null, "as_of_ist": "2026-12-02T15:30:00+05:30", "data_type": "close", "source": "Investing.com historical data", "url": "https://www.investing.com/indices/bank-nifty-historical-data"},
+    {"metric": "Bank Nifty classic pivots, calculated from H 63988.50, L 63242.40, C 63785.55: P=191016.45/3=63672.15; range=746.10; R1=127344.30-63242.40=64101.90; S1=127344.30-63988.50=63355.80; R2=64418.25; S2=62926.05; R3=63988.50+2*429.75=64848.00; S3=63242.40-2*316.35=62609.70", "value": 63672.15, "change_pct": null, "as_of_ist": "2026-12-03T07:55:00+05:30", "data_type": "close", "source": "calculated", "url": "https://www.investing.com/indices/bank-nifty-historical-data"},
+    {"metric": "Nifty swings from daily highs/lows: last 5 sessions (Nov 26-Dec 2) high 26150.55 (Nov 30), low 25537.35 (Dec 2); last 20 sessions (Nov 4-Dec 2) high 26150.55, low 23696.15 (Nov 4); single source", "value": null, "change_pct": null, "as_of_ist": "2026-12-02T15:30:00+05:30", "data_type": "close", "source": "calculated from Investing.com historical data", "url": "https://www.investing.com/indices/s-p-cnx-nifty-historical-data"},
+    {"metric": "Bank Nifty swings: last 5 sessions high 64787.15 (Nov 30), low 62957.70 (Nov 27); last 20 sessions high 65193.40 (Nov 23), low 55294.50 (Nov 4); single source", "value": null, "change_pct": null, "as_of_ist": "2026-12-02T15:30:00+05:30", "data_type": "close", "source": "calculated from Investing.com historical data", "url": "https://www.investing.com/indices/bank-nifty-historical-data"},
+    {"metric": "Nifty max pain (running expiry; expiry date not stated on page); single source", "value": 25700, "change_pct": null, "as_of_ist": "2026-12-02T15:30:00+05:30", "data_type": "close", "source": "Niftytrader.in (latest trading session 02 Dec 2026)", "url": "https://www.niftytrader.in/options-max-pain-chart-live/NIFTY"}
+  ],
+  "india_read_through": "Nifty closed 25,670 after two down sessions, below the 26,150 high of Nov 30. Likely range today is 25,543-25,791 (S1 to R1), roughly 25,416-25,912 on an extended day. The level whose break most changes the day is 25,537-25,543: a close below it confirms the sell-off and opens 25,416 and 25,295. A move above 25,791 would signal a recovery toward 25,912. Bank Nifty likely range is 63,356-64,102. A break below 63,242-63,356 would turn bank stocks weak and drag Nifty. Ranking is relative to the previous close, since no GIFT Nifty value was found for an expected open. Open interest strikes were not found, so no strike was cross-checked against the pivots.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "RBI policy announcement and rate-hike worries are cited in Dec 2 closing reports (Business Today, Kotak Neo), so gap risk around the open is higher than usual. Level reliability is lower on event days.",
+    "Investing.com open equals high for both indices on Dec 2, which may be a data quirk; verify against NSE when reachable.",
+    "Nifty max pain 25,700 has no stated expiry, so it may not be the nearest expiry."
+  ],
+  "missing_data": [
+    "GIFT Nifty last price and implied open: no 2026-12-03 value found, so expected_open is null",
+    "Option OI: highest put and call OI strikes for Nifty and Bank Nifty not found; Bank Nifty max pain not found",
+    "20/50/200 day moving averages not found; not calculated because the history available is only 20 sessions",
+    "nseindia.com unreliable; finance.yahoo.com rate-limits (429); second source for OHLC not obtained (single source)"
+  ],
+  "levels": {
+    "nifty": {
+      "previous_close": 25670.0,
+      "expected_open": null,
+      "supports": [
+        {"level": 25543.2, "strength": "strong", "methods": ["pivot S1", "Dec 2 low 25537.35 / 5-day swing low"], "if_broken": "Confirms the down move; opens 25,416"},
+        {"level": 25416.4, "strength": "normal", "methods": ["pivot S2"], "if_broken": "Selling deepens toward 25,295"}
+      ],
+      "resistances": [
+        {"level": 25700.0, "strength": "normal", "methods": ["max pain (expiry unstated)"], "if_broken": "Frees a rebound to the 25,791 area"},
+        {"level": 25790.95, "strength": "strong", "methods": ["pivot R1", "Dec 2 high 25785.10"], "if_broken": "Recovery toward 25,912"}
+      ],
+      "pivots": {"P": 25664.15, "R1": 25790.95, "R2": 25911.9, "R3": 26038.7, "S1": 25543.2, "S2": 25416.4, "S3": 25295.45},
+      "likely_range": [25543.2, 25790.95]
+    },
+    "banknifty": {
+      "previous_close": 63785.55,
+      "supports": [
+        {"level": 63355.8, "strength": "strong", "methods": ["pivot S1", "Dec 2 low 63242.40"], "if_broken": "Bank weakness deepens; opens 62,926"},
+        {"level": 62926.05, "strength": "strong", "methods": ["pivot S2", "5-day swing low 62957.70"], "if_broken": "Opens 62,610 and a lower range"}
+      ],
+      "resistances": [
+        {"level": 64101.9, "strength": "strong", "methods": ["pivot R1", "Nov 26 high 64104.75"], "if_broken": "Recovery toward 64,418"},
+        {"level": 64418.25, "strength": "normal", "methods": ["pivot R2"], "if_broken": "Retest of the 64,787 swing high"}
+      ],
+      "pivots": {"P": 63672.15, "R1": 64101.9, "R2": 64418.25, "R3": 64848.0, "S1": 63355.8, "S2": 62926.05, "S3": 62609.7},
+      "likely_range": [63355.8, 64101.9]
+    }
+  }
+}

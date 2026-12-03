@@ -1,0 +1,83 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2026-12-03T07:55:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "RBI MPC is mid-meeting (day 2 of 3) with the decision due 4 Dec, not today; no confirmed high-impact event falls in Indian hours on 3 Dec, but RBI and US NFP on 4 Dec cap conviction.",
+  "events": [
+    {
+      "time_ist": "2026-12-03 (all day, no decision today; meeting day 2 of 3)",
+      "region": "India",
+      "event": "RBI MPC meeting day 2 (Dec 2-4). Repo rate is 5.50% after the Oct 25 bp hike, with a calibrated tightening stance. No decision or announcement is scheduled today.",
+      "impact": "medium",
+      "during_indian_hours": false,
+      "source": "RBI MPC schedule (primary)",
+      "url": "https://rbi.org.in/scripts/Annualpolicy.aspx"
+    },
+    {
+      "time_ist": "2026-12-04 (time not confirmed; the RBI page gives no decision time)",
+      "region": "India",
+      "event": "RBI MPC policy decision (next day). The 4 Dec date comes from the Univest preview and the last day of the RBI schedule; the RBI page does not state a decision date separately. Pre-event positioning and caution can build today.",
+      "impact": "high",
+      "during_indian_hours": false,
+      "source": "Univest preview (secondary) and RBI schedule",
+      "url": "https://univest.in/blogs/rbi-policy-december-2026-preview"
+    },
+    {
+      "time_ist": "2026-12-04 19:00 IST (source time 08:30 US Eastern, converted at UTC-5 = 13:30 UTC)",
+      "region": "US",
+      "event": "November Employment Situation (non-farm payrolls). Falls after the 3 Dec session, so it can drive positioning today.",
+      "impact": "high",
+      "during_indian_hours": false,
+      "source": "BLS release schedule",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+    },
+    {
+      "time_ist": "2026-12-16 to 2026-12-17 (ECB press conference on day 2)",
+      "region": "Europe",
+      "event": "ECB monetary policy meeting. Not today; listed for context only.",
+      "impact": "medium",
+      "during_indian_hours": false,
+      "source": "ECB meeting calendar",
+      "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+    }
+  ],
+  "high_impact_during_market_hours": false,
+  "evidence": [
+    {
+      "metric": "RBI MPC December meeting dates (Dec 2, 3, 4 2026)",
+      "value": "2026-12-02 to 2026-12-04",
+      "change_pct": null,
+      "as_of_ist": "2026-12-03T07:50:00+05:30",
+      "data_type": "close",
+      "source": "RBI",
+      "url": "https://rbi.org.in/scripts/Annualpolicy.aspx"
+    },
+    {
+      "metric": "US November NFP release date (2026-12-04 08:30 ET)",
+      "value": "2026-12-04",
+      "change_pct": null,
+      "as_of_ist": "2026-12-03T07:52:00+05:30",
+      "data_type": "close",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+    }
+  ],
+  "india_read_through": "No confirmed high-impact scheduled release falls inside 09:15-15:30 IST today. The main risk is positioning ahead of the RBI decision on 4 Dec. The RBI last hiked 25 bp and moved to calibrated tightening. A hawkish surprise (another hike or a hawkish tone) would hurt rate-sensitive sectors (banks, NBFCs, autos, realty) and the Nifty. A dovish surprise would help them. Both are tomorrow's risk, so expect cautious, range-bound trade. US NFP on 4 Dec at 19:00 IST is after today's close. A strong print would push US yields up and be mildly negative for foreign flows into India. A weak print would be mildly positive. The monthly F&O expiry is not in this window, and I did not verify it. US weekly jobless claims and ISM services were likely due on 3 Dec, but I could not confirm the dates or times. They would land after the Indian close in any case. Cap conviction because of the RBI decision tomorrow.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "RBI decision on 4 Dec (date taken from a secondary preview; the RBI page lists only the meeting window Dec 2-4)",
+    "US NFP on 4 Dec 19:00 IST",
+    "Unscheduled geopolitical or tariff headlines not checked beyond calendar sources"
+  ],
+  "missing_data": [
+    "US 3 Dec releases (jobless claims, ISM services) not confirmed: search rate-limited, DOL PDF unreadable, ISM page redirected to login",
+    "Asian data releases for 3 Dec not checked",
+    "Indian auctions, index rebalancing and corporate events for 3 Dec not checked",
+    "Election and geopolitical scan not done",
+    "Exact RBI announcement time not confirmed",
+    "nseindia.com not used (unreliable here)"
+  ]
+}

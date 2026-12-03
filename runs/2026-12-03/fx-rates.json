@@ -1,0 +1,59 @@
+{
+  "agent": "fx-rates",
+  "generated_at_ist": "2026-12-03T07:55:00+05:30",
+  "status": "partial",
+  "signal": -2,
+  "signal_confidence": "low",
+  "headline": "Rupee closed at a record low 92.97 (-0.6%) with the dollar index at a 21-month high ahead of an expected RBI hike on Dec 4; US yield levels could not be sourced.",
+  "evidence": [
+    {
+      "metric": "USD/INR onshore interbank close, 2 Dec (provisional record low; previous close 92.42; change computed from the two reported closes; single source)",
+      "value": 92.97,
+      "change_pct": 0.60,
+      "as_of_ist": "2026-12-02T15:30:00+05:30",
+      "data_type": "close",
+      "source": "The Morning Voice (tmv.in), PTI-style report; same headline carried by Deccan Herald",
+      "url": "https://tmv.in/article/rupee-slides-to-9297-against-dollar-ahead-of-crucial-rbi-policy-decision"
+    },
+    {
+      "metric": "USD/INR 2 Dec intraday range: open 92.70, low (rupee weakest) 93.20, high (rupee strongest) 92.65",
+      "value": 93.20,
+      "change_pct": null,
+      "as_of_ist": "2026-12-02T15:30:00+05:30",
+      "data_type": "close",
+      "source": "The Morning Voice (tmv.in)",
+      "url": "https://tmv.in/article/rupee-slides-to-9297-against-dollar-ahead-of-crucial-rbi-policy-decision"
+    },
+    {
+      "metric": "Brent crude (context for rupee), as reported with the 2 Dec rupee close",
+      "value": 95.78,
+      "change_pct": 1.04,
+      "as_of_ist": "2026-12-02T15:30:00+05:30",
+      "data_type": "close",
+      "source": "The Morning Voice (tmv.in)",
+      "url": "https://tmv.in/article/rupee-slides-to-9297-against-dollar-ahead-of-crucial-rbi-policy-decision"
+    }
+  ],
+  "india_read_through": "A record-low rupee, a dollar index reported at a 21-month high, and crude near $96 raise the cost of holding rupee assets for foreign investors, so FPI selling is likely to continue. Nifty fell 223 points on 2 Dec. A 25 to 50 bp RBI hike on Dec 4 is widely expected. That would pressure rate-sensitive sectors: banks (through bond mark-to-market, though margins may benefit later), NBFCs, realty and autos, which depend on financing costs. IT and pharma exporters gain from the weaker rupee. Oil marketing companies, airlines and import-heavy sectors lose. Without US yield figures, the full pressure on flows cannot be gauged.",
+  "sectors_positive": ["IT services", "Pharma"],
+  "sectors_negative": ["NBFCs", "Realty", "Autos", "Banks (bond mark-to-market)", "Oil marketing companies", "Airlines"],
+  "risks": [
+    "RBI policy decision due Fri 4 Dec (MPC meeting began Wed 2 Dec); a hike is widely expected, with some analysts projecting 50 bp. Repo rate and stance were not stated in the sources found. Earlier reporting says the rate was raised to 5.50% with a 'calibrated tightening' stance, but I could not confirm that figure for the current date.",
+    "RBI partially eased special FX arrangements for state-run oil companies, which now buy half of their dollar needs from the market. Market estimates put the dollar demand outside the arrangement at USD 10-12 billion a month. This is reported as a source of rupee pressure.",
+    "Possible RBI intervention near 93 could cause a sharp rupee reversal. Analysts quoted by iux24 see downside capped near 93.",
+    "The 2 Dec rupee value comes from a single secondary source, not the RBI or FBIL. The Dec 3 onshore open was not yet available."
+  ],
+  "missing_data": [
+    "US Dollar Index (DXY) numeric value: only the qualitative '21-month high' was found (iux24.com, 2 Dec). An Investing.com page showed 104.91 with no date or timezone, which was rejected as unverifiable.",
+    "US 10-year Treasury yield: treasury.gov page did not load data (shows 'Loading selected Treasury rates'), CSV URL returned 404, CNBC page returned no quote.",
+    "US 2-year Treasury yield: same reasons as the 10-year yield.",
+    "USD/JPY: not retrieved, no source returned a value.",
+    "USD/CNH: not retrieved, no source returned a value.",
+    "India 10-year government bond yield: only a stale 11 Nov value (7.18%) appeared in search snippets, so it was excluded as outside the overnight window.",
+    "USD/INR NDF: not found.",
+    "RBI reference rate / FBIL rate: fbil.org.in returned only the page title, with no rate.",
+    "RBI latest policy repo rate and stance: not stated in the retrieved 2-3 Dec articles. Decision due 4 Dec.",
+    "Reported RBI FX intervention (spot dollar sales): no reputable report found. Only the oil-company arrangement change was found.",
+    "deccanherald.com 403 on fetch; finance.yahoo.com not tried (rate-limited per the task note)."
+  ]
+}

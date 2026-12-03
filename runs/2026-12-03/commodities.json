@@ -1,0 +1,33 @@
+{
+  "agent": "commodities",
+  "generated_at_ist": "2026-12-03T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Brent is flat (+0.19%, about $95.5) so crude gives no tilt; gold and silver are firmer and copper is up, with all data from one source (Trading Economics) and no timestamps.",
+  "evidence": [
+    {"metric": "Brent crude USD/bbl (single source; CFD, not ICE settlement)", "value": 95.51, "change_pct": 0.19, "as_of_ist": "2026-12-03 (page gives date only, no time; fetched ~07:45 IST)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/brent-crude-oil"},
+    {"metric": "WTI crude USD/bbl (single source; CFD, not NYMEX settlement)", "value": 87.13, "change_pct": 0.16, "as_of_ist": "2026-12-03 (page gives date only, no time; fetched ~07:45 IST)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/crude-oil"},
+    {"metric": "Natural gas USD/MMBtu (single source)", "value": 3.50, "change_pct": -1.39, "as_of_ist": "2026-12-03 (page gives date only, no time; fetched ~07:45 IST)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/natural-gas"},
+    {"metric": "Gold USD/oz (single source)", "value": 3669.24, "change_pct": 0.23, "as_of_ist": "2026-12-03 (page gives date only, no time; fetched ~07:45 IST)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/gold"},
+    {"metric": "Silver USD/oz (single source)", "value": 45.554, "change_pct": 2.32, "as_of_ist": "2026-12-03 (page gives date only, no time; fetched ~07:45 IST)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/silver"},
+    {"metric": "Copper USD/lb (single source)", "value": 5.64, "change_pct": 0.89, "as_of_ist": "2026-12-03 (page gives date only, no time; fetched ~07:45 IST)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/copper"},
+    {"metric": "Aluminium USD/tonne (single source; page header change shows 0%, stats text says +0.76%; as-of is Dec 2 per page)", "value": 2853.45, "change_pct": 0.0, "as_of_ist": "2026-12-02 (page gives date only, no time)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/aluminum"}
+  ],
+  "india_read_through": "Brent is within +/-0.5%, so the crude signal is 0 under the guide. At about $95 Brent, the level stays high for a net importer. It keeps pressure on the trade deficit, the rupee and fuel-linked inflation, but there was no fresh move overnight. OMCs (BPCL, HPCL, IOC) stay under margin pressure if retail prices are held. Upstream names (ONGC, Oil India) benefit from elevated prices. Paints, tyres and aviation face high input and fuel costs, with no new change today. Silver is up 2.3%, gold is firm at about $3,669 and copper is up 0.9%, which supports metal stocks mildly. Firm gold supports gold financiers (Muthoot, Manappuram). Natural gas is down 1.4% and matters little for the index.",
+  "sectors_positive": ["Upstream oil (ONGC, Oil India)", "Metals", "Gold financiers"],
+  "sectors_negative": ["OMCs (BPCL, HPCL, IOC) given high crude level", "Paints", "Aviation", "Tyres"],
+  "risks": [
+    "single source: all values come from Trading Economics, and none carry a time of day.",
+    "Prices are CFD/OTC references, not ICE or NYMEX settlements.",
+    "conflict: Brent 95.51 (Trading Economics headline, 2026-12-03) vs 95.54 (Trading Economics stats section, same page, same date)",
+    "conflict: WTI 87.13 (Trading Economics headline, 2026-12-03) vs 87.19 / 87.08 (same page, other sections)",
+    "conflict: aluminium change 0% (page header) vs +0.76% (stats text), and its as-of date is Dec 2; London futures near 2870 per the page's news text",
+    "The crude level is high, so any further rise would hit India hard even though today's signal is 0."
+  ],
+  "missing_data": [
+    "Exact as-of times for all items: Trading Economics pages gave dates only.",
+    "Primary-source settlements (ICE Brent, NYMEX WTI, COMEX, LME): not fetched.",
+    "WebSearch for gold/silver/copper/gas returned too_many_requests."
+  ]
+}

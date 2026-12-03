@@ -1,0 +1,33 @@
+{
+  "agent": "us-markets",
+  "generated_at_ist": "2026-12-03T07:55:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "US closed mixed (Dow +0.75%, Nasdaq -0.6%, Nvidia -3%) and futures reversed lower (Nasdaq 100 -0.7%, S&P/Dow -0.5%) on a Salesforce guidance miss, a mild negative for Nifty IT.",
+  "evidence": [
+    {"metric": "Dow Jones Industrial Average close (single source, article text)", "value": 51316, "change_pct": 0.75, "as_of_ist": "2026-12-03T04:30:00+05:30", "data_type": "close", "source": "Trading Economics (news text, Dec 2 close)", "url": "https://tradingeconomics.com/united-states/stock-market"},
+    {"metric": "Russell 2000 proxy (US Small-cap 2000 CFD, Dec 2; single source)", "value": 2782.74, "change_pct": 0.60, "as_of_ist": "2026-12-03T07:50:00+05:30", "data_type": "delayed", "source": "Trading Economics (CFD reference, not official index)", "url": "https://tradingeconomics.com/united-states/stock-market"},
+    {"metric": "CBOE VIX (Dec 2; single source, CFD reference)", "value": 18.38, "change_pct": -0.88, "as_of_ist": "2026-12-03T07:50:00+05:30", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/united-states/stock-market"},
+    {"metric": "Nasdaq close, text only: down about 0.6% (single source, no level)", "value": null, "change_pct": -0.6, "as_of_ist": "2026-12-03T04:30:00+05:30", "data_type": "close", "source": "Trading Economics (news text)", "url": "https://tradingeconomics.com/united-states/stock-market"},
+    {"metric": "S&P 500 close, text only: nearly flat (single source, no level)", "value": null, "change_pct": 0.0, "as_of_ist": "2026-12-03T04:30:00+05:30", "data_type": "close", "source": "Trading Economics (news text)", "url": "https://tradingeconomics.com/united-states/stock-market"},
+    {"metric": "Nasdaq 100 futures change (single source, no price level)", "value": null, "change_pct": -0.7, "as_of_ist": "2026-12-03T07:50:00+05:30", "data_type": "live", "source": "Trading Economics (news text)", "url": "https://tradingeconomics.com/united-states/stock-market"},
+    {"metric": "S&P 500 and Dow futures change, each roughly (single source, no price level)", "value": null, "change_pct": -0.5, "as_of_ist": "2026-12-03T07:50:00+05:30", "data_type": "live", "source": "Trading Economics (news text)", "url": "https://tradingeconomics.com/united-states/stock-market"}
+  ],
+  "india_read_through": "Nasdaq weakness, chipmaker rotation (Nvidia about -3%) and futures down 0.7% for the Nasdaq 100 point to a soft start for Nifty IT. Salesforce fell more than 10% after hours on weak guidance, which adds software-spending sentiment risk for Indian IT services. Indian ADR moves (INFY, WIT, HDB, IBN, RDY) could not be retrieved, so there is no direct read on IT, private banks or pharma. Dow strength and a VIX near 18 suggest risk appetite is not stressed. GIFT Nifty may already price part of this move.",
+  "sectors_positive": ["Industrials/Dow components (Amgen, IBM, McDonald's)"],
+  "sectors_negative": ["Semiconductors (Nvidia, about -3%)", "Software/Technology (Alphabet, Salesforce)"],
+  "risks": [
+    "conflict: S&P 500 level 7,404.30 -0.04% vs 7,397.06 -0.06% (Trading Economics header vs stats section, same page, undated)",
+    "Index levels on the source are CFD reference prices, not official exchange values; as-of times are approximate (page gave date only).",
+    "Futures have only percentage moves, no price levels; the source text may be stale or intraday-specific.",
+    "Jobless claims today and Friday's jobs report may move US futures before the Indian open."
+  ],
+  "missing_data": [
+    "S&P 500, Nasdaq 100 official close levels: search tool rate-limited (too_many_requests); only text percentages found",
+    "SOX close and change: not found",
+    "Dow, S&P 500 and Nasdaq 100 futures price levels: not found",
+    "Sector ETF moves (tech, financials, energy): not found",
+    "INFY, WIT, HDB, IBN, RDY ADR closes: not found (search rate-limited; finance.yahoo.com 429 per brief)"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "agent": "bear-advocate",
+  "generated_at_ist": "",
+  "status": "complete",
+  "signal": null,
+  "thesis": "US index futures fell after the Salesforce guidance miss and the Nasdaq/Nvidia weakness, while Nifty closed below its 20 and 50 DMA with negative momentum, so the 3 Dec session is more likely to close below 25,670.00 than above it. The edge is thin, though: the evidence is all low-confidence and single-source, and the heaviest bearish input (the rupee narrative) is disputed.",
+  "best_facts": [
+    {
+      "fact": "US index futures reversed lower in Asian hours after the Salesforce guidance miss (Salesforce fell more than 10% after hours). Nasdaq 100 futures were down 0.7%, and S&P 500 and Dow futures were each down about 0.5%. This came on top of a Nasdaq cash close about 0.6% lower, with Nvidia about 3% lower. This is the freshest data in the run and the single overnight driver of the bear case.",
+      "source_file": "runs/2026-12-03/us-markets.json",
+      "metric": "Nasdaq 100 futures change % (single source, no price level; S&P 500 and Dow futures each roughly -0.5%)",
+      "value": -0.7,
+      "as_of_ist": "2026-12-03T07:50:00+05:30"
+    },
+    {
+      "fact": "Nifty closed at 25,670.00 (-0.86%) on 2 Dec, below SMA20 25,826.48 and SMA50 25,769.79, with RSI(14) 45.026 and MACD -45.729. That makes two straight down sessions (-0.98% and -0.86%) after the +2.12% on 30 Nov. The previous close is verified by data-verifier against Trading Economics. The 20/50 DMA cluster now acts as overhead resistance.",
+      "source_file": "runs/2026-12-03/india-technicals.json",
+      "metric": "Nifty 50 close 2026-12-02 (verified) vs SMA20 25,826.48 / SMA50 25,769.79 (SMA, RSI and MACD as of 2026-12-02T17:45:00+05:30, single source)",
+      "value": 25670.00,
+      "as_of_ist": "2026-12-02T15:30:00+05:30"
+    },
+    {
+      "fact": "USD/INR closed at 92.97 on 2 Dec, up 0.60% from 92.42, with an intraday low for the rupee of 93.20. An RBI rate hike of 25 to 50 bp is widely expected on 4 Dec. Brent stays near $95.5 (commodities 95.51, verified). The level is verified by data-verifier within 0.02%. The 'record low' narrative is NOT verified, because data-verifier cites Trading Economics describing the rupee as retreating from a near 9-month high at about 92.90. Use this as rupee and rate-hike pressure on banks, NBFCs, realty and autos, not as a record-low panic signal.",
+      "source_file": "runs/2026-12-03/fx-rates.json",
+      "metric": "USD/INR onshore interbank close, 2 Dec (single source; level verified, narrative flagged as a warning by data-verifier)",
+      "value": 92.97,
+      "as_of_ist": "2026-12-02T15:30:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "Nifty 50 trades and holds above the previous close of 25,670.00 after the 09:15 IST open and through the 15:30 IST close. That is the primary forecast boundary.",
+    "Nifty reclaims R1 25,790.95 and the SMA50/SMA20 cluster at 25,769.79-25,826.48 on a closing basis by 15:30 IST. india-technicals says this would favour a bounce toward R2 25,911.90 and the 26,150.55 swing high.",
+    "gift-nifty-tracker's quote-basis review confirms that GIFT Nifty 25,893 (07:30 IST) is the same-month contract comparable to spot. data-verifier notes this would imply about +0.87% over the 25,670.00 close, which is a gap-up and directly contradicts the bear case.",
+    "US index futures recover to flat or positive before the 09:15 IST open (they were -0.5% to -0.7% at 07:50 IST), for example after today's US jobless claims. The release time is not given in the run files.",
+    "USD/INR moves back toward or below 92.90, or RBI intervenes near 93. fx-rates cites analysts who see rupee downside capped near 93. Either would remove the rupee pressure in fact 3.",
+    "Asia stays firm on 3 Dec. data-verifier reports Nikkei +1.47% (61,524) for the 3 Dec session, and the asia-markets risks mention an undated Kospi +2% snippet. Broad Asian strength holding into Indian hours would undercut the risk-off read."
+  ],
+  "counter_arguments": [
+    "FII cash buying: FIIs were net buyers for five straight sessions, 15,675.49 crore over 26 Nov to 2 Dec, with 1,288.40 crore on 2 Dec. DIIs also bought 2,268.03 crore on 2 Dec (institutional-flows, 2026-12-02T20:00 IST). This is the strongest bullish point. It matters less because it is single-source (tapetide) and unverified by data-verifier, it is backward-looking, and FII index futures net short widened to -90,204 contracts (-5,087 vs 1 Dec), which suggests the cash buying is partly hedged.",
+    "GIFT Nifty level: data-verifier computes that 25,893 against the 25,670.00 close implies about +0.87%, which would mean a gap-up. It matters less only because the same quote shows -0.24% against its own prior close, and the contract month and basis are unresolved. Until that is resolved, this is the biggest risk to the bear case, and the heaviest-weighted agent (20) is sitting at signal 0.",
+    "Europe closed sharply higher on 2 Dec: STOXX 600 +1.12%, CAC 40 +1.72%, FTSE 100 at a record 10,924.1 (europe-markets, 2026-12-02T21:00-22:00 IST). Banks and energy were strong. It matters less because it closed before the US session, which then turned mixed and saw futures fall. The europe-markets agent itself says the US tone supersedes Europe.",
+    "Fresh Asian strength: data-verifier reports Nikkei +1.47% for the 3 Dec session against the stale +0.5% in asia-markets, with Hang Seng -0.47%. This is a live counterpoint that the score does not reflect. It matters somewhat less because the asia-markets agent notes yen weakness past 160 makes the Japan move less relevant to India, and Hong Kong is still lower.",
+    "US risk appetite is not stressed: Dow +0.75% to 51,316, Russell 2000 proxy +0.60%, CBOE VIX 18.38 (-0.88%). The selling is concentrated in tech and semis, so the damage may be confined to Nifty IT rather than the whole index. The weaker rupee also helps IT and pharma exporters.",
+    "The bear tilt in the score is fragile. The score is -10.71 with estimated_probability_up 46.79 (uncalibrated), close to a coin flip. fx-rates alone contributes -7.14 of the -10.71, and its signal of -2 rests on a 'record low' narrative that data-verifier says conflicts with another source. With fx-rates at 0, the score would be roughly -3.6 (my arithmetic from score.json). That is essentially neutral.",
+    "The pullback sits inside a larger uptrend: Nifty is well above SMA200 24,523.52. The previous close of 25,670.00 sits right on the pivot of 25,664.15 and near max pain at 25,700 (derivatives-positioning), so a small move either way decides the call. India VIX is 16.10 and PCR is 0.6828, which derivatives-positioning rates neutral (signal 0)."
+  ],
+  "double_counting_notes": [
+    "US cash close (Nasdaq -0.6%, Nvidia -3%), US futures (-0.5% to -0.7%), the Salesforce miss, and the GIFT Nifty -0.24% move against its own prior close are treated as ONE overnight driver (US tech sell-off). GIFT trades through US hours and almost certainly already reflects the US futures move, so the GIFT -0.24% is not used as a separate bear fact.",
+    "Rupee weakness, Brent near $95.5 (fx-rates 95.78 at 2 Dec close; commodities 95.51 on 3 Dec) and the expected RBI hike on 4 Dec are grouped as one macro and rupee pressure item (fact 3). Crude was flat overnight (+0.19%), so it is not counted as a separate fresh negative.",
+    "The two Nifty down days (-0.98%, -0.86%) and the technical damage (below SMA20/SMA50, negative MACD, RSI 45) are one price-action fact. The rupee/RBI-hike worry cited by fx-rates as a reason for the 223-point fall on 2 Dec is already embedded in that price action, so the two only partly overlap as independent evidence.",
+    "FII index futures net short (-90,204) is mentioned only to weaken the bullish FII cash argument, not as an extra bear fact, because it comes from the same single source and the same flow story."
+  ],
+  "case_strength": "weak",
+  "notes": [
+    "generated_at_ist left blank: this agent had no shell access to run TZ=Asia/Kolkata date, and a time is not estimated. The latest input file is data-verifier.json at 2026-12-03T08:15:00+05:30.",
+    "Files read: score.json, data-verifier.json and the 11 scored child reports (us-markets, fx-rates, institutional-flows, india-technicals, europe-markets, asia-markets, commodities, derivatives-positioning, gift-nifty-tracker, india-news-policy, india-earnings). The directory could not be listed, so any unscored child reports in the run folder were not reviewed.",
+    "data-verifier has no critical issues. Warnings that affect this case: the fx-rates record-low narrative (fact 3 is used for its verified level only), GIFT Nifty basis inconsistency, and stale asia-markets data."
+  ]
+}

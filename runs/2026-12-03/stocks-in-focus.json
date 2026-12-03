@@ -1,0 +1,163 @@
+{
+  "agent": "stocks-in-focus",
+  "generated_at_ist": "2026-12-03T08:00:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Nifty closed 25,670 (-0.86%) on 2 Dec 2026 led by IT, realty and aviation weakness; no 3 Dec pre-market stock list, filings or ADR data could be retrieved.",
+  "evidence": [
+    {
+      "metric": "Nifty 50 close 2 Dec 2026 (single source)",
+      "value": 25670,
+      "change_pct": -0.86,
+      "as_of_ist": "2026-12-02T16:22:00+05:30",
+      "data_type": "close",
+      "source": "Kotak Neo closing bell",
+      "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-lower-for-second-day/"
+    },
+    {
+      "metric": "Nifty IT index 2 Dec 2026 (single source)",
+      "value": null,
+      "change_pct": -2.24,
+      "as_of_ist": "2026-12-02T16:22:00+05:30",
+      "data_type": "close",
+      "source": "Kotak Neo closing bell",
+      "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-lower-for-second-day/"
+    },
+    {
+      "metric": "Nifty Realty index 2 Dec 2026 (single source)",
+      "value": null,
+      "change_pct": -1.02,
+      "as_of_ist": "2026-12-02T16:22:00+05:30",
+      "data_type": "close",
+      "source": "Kotak Neo closing bell",
+      "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-lower-for-second-day/"
+    },
+    {
+      "metric": "Brent Feb 2027 futures USD/bbl (single source)",
+      "value": 96.31,
+      "change_pct": null,
+      "as_of_ist": "2026-12-02T15:36:00+05:30",
+      "data_type": "delayed",
+      "source": "Kotak Neo closing bell",
+      "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-lower-for-second-day/"
+    }
+  ],
+  "india_read_through": "IT (TCS, HCLTech), realty and aviation led losses on 2 Dec and are likely to stay the focus; with Brent near 96 after its biggest daily gain in nearly two months on Persian Gulf tanker attacks, oil-sensitive names (aviation, paints, OMCs) are exposed. TCS is the single stock that matters most for the index because the IT index fell 2.24%. This list rests on previous-session moves only; no overnight filings, results or ADR data were verified.",
+  "sectors_positive": [],
+  "sectors_negative": ["Nifty IT", "Nifty Realty"],
+  "stocks": [
+    {
+      "rank": 1,
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services",
+      "index": "Nifty 50",
+      "catalyst": "TCS was the top Nifty 50 loser on 2 Dec 2026 as Nifty IT fell 2.24% (stock percent change not given in source).",
+      "catalyst_type": "previous-day move",
+      "source": "Kotak Neo closing bell",
+      "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-lower-for-second-day/",
+      "as_of_ist": "2026-12-02T16:22:00+05:30",
+      "bias": "negative",
+      "confidence": "low"
+    },
+    {
+      "rank": 2,
+      "symbol": "HCLTECH",
+      "name": "HCL Technologies",
+      "index": "Nifty 50",
+      "catalyst": "HCLTech was among the top Nifty 50 losers on 2 Dec 2026 alongside the 2.24% fall in Nifty IT.",
+      "catalyst_type": "previous-day move",
+      "source": "Kotak Neo closing bell",
+      "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-lower-for-second-day/",
+      "as_of_ist": "2026-12-02T16:22:00+05:30",
+      "bias": "negative",
+      "confidence": "low"
+    },
+    {
+      "rank": 3,
+      "symbol": "INDIGO",
+      "name": "InterGlobe Aviation",
+      "index": "Nifty 50",
+      "catalyst": "IndiGo was a top Nifty 50 loser on 2 Dec 2026 while Brent held near $96.31 after its biggest daily gain in nearly two months.",
+      "catalyst_type": "previous-day move",
+      "source": "Kotak Neo closing bell",
+      "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-lower-for-second-day/",
+      "as_of_ist": "2026-12-02T16:22:00+05:30",
+      "bias": "negative",
+      "confidence": "low"
+    },
+    {
+      "rank": 4,
+      "symbol": "ADANIPORTS",
+      "name": "Adani Ports and SEZ",
+      "index": "Nifty 50",
+      "catalyst": "Adani Ports was a top Nifty 50 gainer on 2 Dec 2026, and MUFG is syndicating its loan commitment for the company's EUR 2.56 billion Evos B.V. acquisition.",
+      "catalyst_type": "previous-day move",
+      "source": "Kotak Neo closing bell",
+      "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-lower-for-second-day/",
+      "as_of_ist": "2026-12-02T16:22:00+05:30",
+      "bias": "positive",
+      "confidence": "low"
+    },
+    {
+      "rank": 5,
+      "symbol": "TRENT",
+      "name": "Trent",
+      "index": "Nifty 50",
+      "catalyst": "Trent was a top Nifty 50 gainer on 2 Dec 2026 in a falling market.",
+      "catalyst_type": "previous-day move",
+      "source": "Kotak Neo closing bell",
+      "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-lower-for-second-day/",
+      "as_of_ist": "2026-12-02T16:22:00+05:30",
+      "bias": "positive",
+      "confidence": "low"
+    },
+    {
+      "rank": 6,
+      "symbol": "HINDALCO",
+      "name": "Hindalco Industries",
+      "index": "Nifty 50",
+      "catalyst": "Hindalco was a top Nifty 50 gainer on 2 Dec 2026 while Nifty Metal slipped only 0.16%.",
+      "catalyst_type": "previous-day move",
+      "source": "Kotak Neo closing bell",
+      "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-lower-for-second-day/",
+      "as_of_ist": "2026-12-02T16:22:00+05:30",
+      "bias": "positive",
+      "confidence": "low"
+    }
+  ],
+  "india_headlines": [
+    {
+      "headline": "Sensex and Nifty fall for second straight day; Nifty IT down 2.24%, Realty down 1.02%, broader markets also lower",
+      "affects": "Nifty IT, Nifty Realty, TCS, HCLTECH, INDIGO",
+      "bias": "negative",
+      "source": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-lower-for-second-day/",
+      "published_ist": "2026-12-02T16:22:00+05:30"
+    },
+    {
+      "headline": "MUFG syndicating loan commitments for Adani Ports' EUR 2.56 billion Evos B.V. acquisition",
+      "affects": "ADANIPORTS",
+      "bias": "positive",
+      "source": "Kotak Neo (citing report)",
+      "url": "https://www.kotakneo.com/news/market-news/sensex-nifty-close-lower-for-second-day/",
+      "published_ist": "2026-12-02T16:22:00+05:30"
+    }
+  ],
+  "risks": [
+    "conflict: Nifty close 25,670 (Kotak Neo closing bell, 2026-12-02 16:22) vs 25,649.30 (WellsTrack repost of Kotak Neo early-trade update, time not stated); closing bell figure used",
+    "Brent near $96 after its biggest daily gain in nearly two months on reported Persian Gulf tanker attacks; further spikes would pressure aviation, paints and OMCs (data as of 15:36 IST 2 Dec)",
+    "unconfirmed: block deals reported as possible on 2 Dec in Meesho, Paytm and Lenskart (CNBC-TV18 via secondary pages); not verified on exchange data and outside the overnight window",
+    "RBI policy uncertainty was cited as a drag on Nifty Bank on 2 Dec by a secondary summary; not verified against rbi.org.in"
+  ],
+  "missing_data": [
+    "No 3 Dec 2026 stocks-to-watch article found; searches returned only 2 Dec 2026 or 2025 pages",
+    "Nifty 50 gainer and loser percent changes not available in the source",
+    "F&O build-up, delivery, 52-week highs and lows, bulk and block deals (exchange-confirmed) and promoter pledge changes not retrieved; nseindia.com unreliable",
+    "Indian ADR closes (Infosys, Wipro, HDFC Bank, ICICI Bank, Dr Reddy's) for 2 Dec 2026 not found",
+    "US tech, bank and LME metal overnight cues, US FDA actions and GIFT Nifty for 3 Dec 2026 not found",
+    "NSE and BSE filings, results after close on 2 Dec and results scheduled for 3 Dec not retrieved",
+    "Broker rating and target changes inside the overnight window not verified",
+    "Best sector indices on 2 Dec (other than Auto +0.08% and Healthcare +0.03%) and Bank, Pharma, FMCG, Energy and PSU Bank moves not retrieved; sectors_positive left empty"
+  ]
+}

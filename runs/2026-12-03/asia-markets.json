@@ -1,0 +1,30 @@
+{
+  "agent": "asia-markets",
+  "generated_at_ist": "2026-12-03T07:55:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Only 2 Dec Asian closes found (Kospi +1.2%, Nikkei +0.5%, Shanghai +0.4%, Hang Seng -0.6%); no timestamped 3 Dec data, so the read is mixed and stale.",
+  "evidence": [
+    {"metric": "Nikkei 225 change, 2 Dec session close (single source; level not given)", "value": null, "change_pct": 0.5, "as_of_ist": "2026-12-02T17:38:00+05:30", "data_type": "close", "source": "SquawkNews Asian Markets Close (published 12:08 UTC)", "url": "https://squawknews.com/news/1006201-asian-markets-close-nikkei-0-5-hang-seng-0-6-shanghai-0-4-kospi-1-2"},
+    {"metric": "Kospi change, 2 Dec session close (single source; level not given)", "value": null, "change_pct": 1.2, "as_of_ist": "2026-12-02T17:38:00+05:30", "data_type": "close", "source": "SquawkNews Asian Markets Close (published 12:08 UTC)", "url": "https://squawknews.com/news/1006201-asian-markets-close-nikkei-0-5-hang-seng-0-6-shanghai-0-4-kospi-1-2"},
+    {"metric": "Hang Seng change, 2 Dec session close (single source; level not given)", "value": null, "change_pct": -0.6, "as_of_ist": "2026-12-02T17:38:00+05:30", "data_type": "close", "source": "SquawkNews Asian Markets Close (published 12:08 UTC)", "url": "https://squawknews.com/news/1006201-asian-markets-close-nikkei-0-5-hang-seng-0-6-shanghai-0-4-kospi-1-2"},
+    {"metric": "Shanghai Composite change, 2 Dec session close (single source; level not given)", "value": null, "change_pct": 0.4, "as_of_ist": "2026-12-02T17:38:00+05:30", "data_type": "close", "source": "SquawkNews Asian Markets Close (published 12:08 UTC)", "url": "https://squawknews.com/news/1006201-asian-markets-close-nikkei-0-5-hang-seng-0-6-shanghai-0-4-kospi-1-2"}
+  ],
+  "india_read_through": "The 2 Dec closes show Korea and Japan firm on a chip and AI rebound, mainland China slightly up and Hong Kong lower. That is mixed and does not clearly point to foreign flows into emerging markets. A Kospi gain suggests mild support for Indian IT and electronics via Korea and Taiwan, but Taiwan data is missing. A small Shanghai gain is neutral for Indian metals. None of this reflects the 3 Dec open.",
+  "sectors_positive": ["IT", "electronics"],
+  "sectors_negative": [],
+  "risks": [
+    "stale: all values are the 2 Dec session; 3 Dec live data was not found",
+    "A related-stories snippet on the SquawkNews page mentions Kospi up 2% on 3 Dec, but it had no timestamp or index level, so it is not used as evidence",
+    "Search snippets without timestamps showed other 2 Dec figures (Hang Seng -0.68% to -1.16%, Kospi +1.4%, Nikkei +0.68% to +0.95%); these may be intraday captures, not a conflict",
+    "Mixed regional picture with China-specific weakness in Hong Kong; yen reportedly past 160 per dollar, which makes the Japan move less relevant to India"
+  ],
+  "missing_data": [
+    "3 Dec live or timestamped values for Nikkei 225, TOPIX, Kospi, Hang Seng, Hang Seng Tech, Shanghai, CSI 300, Taiex, ASX 200 and STI: not found in search results",
+    "Index levels for all four markets: the source gives percentage changes only",
+    "cnbc.com/markets/asia-markets: page returned an empty indexes section",
+    "TOPIX, Hang Seng Tech, CSI 300, Taiex, ASX 200, STI: no value found at all",
+    "Holiday status: not confirmed for any market"
+  ]
+}

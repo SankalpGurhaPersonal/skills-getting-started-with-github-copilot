@@ -1,0 +1,72 @@
+{
+  "agent": "europe-markets",
+  "generated_at_ist": "2026-12-03T08:05:00+05:30",
+  "status": "partial",
+  "signal": 2,
+  "signal_confidence": "low",
+  "headline": "Europe closed sharply higher on 2 Dec (STOXX 600 +1.12%, CAC +1.72%, FTSE record close +1.29%, DAX ~+1%), but the US closed mixed so the read is low confidence.",
+  "evidence": [
+    {
+      "metric": "STOXX Europe 600 close (single source)",
+      "value": 656.02,
+      "change_pct": 1.12,
+      "as_of_ist": "2026-12-02T22:00:00+05:30",
+      "data_type": "close",
+      "source": "Trading Economics (euro-area stock market page, updated 3 Dec 2026)",
+      "url": "https://tradingeconomics.com/euro-area/stock-market"
+    },
+    {
+      "metric": "Euro Stoxx 50 level (cash index, not futures; single source)",
+      "value": 6210.5,
+      "change_pct": 1.16,
+      "as_of_ist": "2026-12-02T22:00:00+05:30",
+      "data_type": "close",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/euro-area/stock-market"
+    },
+    {
+      "metric": "DAX close (single source)",
+      "value": 25804.4,
+      "change_pct": 0.95,
+      "as_of_ist": "2026-12-02T22:00:00+05:30",
+      "data_type": "close",
+      "source": "Trading Economics (Germany stock market page; news text says about 25,815, about +1%)",
+      "url": "https://tradingeconomics.com/germany/stock-market"
+    },
+    {
+      "metric": "FTSE 100 close, record closing high (single source)",
+      "value": 10924.1,
+      "change_pct": 1.29,
+      "as_of_ist": "2026-12-02T21:00:00+05:30",
+      "data_type": "close",
+      "source": "Trading Economics (UK stock market page)",
+      "url": "https://tradingeconomics.com/united-kingdom/stock-market"
+    },
+    {
+      "metric": "CAC 40 close (single source)",
+      "value": 8359.09,
+      "change_pct": 1.72,
+      "as_of_ist": "2026-12-02T22:00:00+05:30",
+      "data_type": "close",
+      "source": "Trading Economics (France stock market page)",
+      "url": "https://tradingeconomics.com/france/stock-market"
+    }
+  ],
+  "india_read_through": "Broad, strong European gains are mildly supportive for Indian sentiment. Banks rose (UniCredit and BNP Paribas up more than 2%, HSBC and Societe Generale higher), which is a modest positive for Indian private banks and financials with foreign flows. Energy majors Shell, BP and TotalEnergies rose as crude gained for a second session, which helps ONGC and Oil India but adds an input-cost headwind for OMCs and the import bill. Europe-revenue exporters (IT services, pharma, auto components) get a mild positive from the risk-on tone and lower French yields. The 2 Dec Europe close came before the US session, which was mixed (Dow +0.75%, Nasdaq -0.6% on a Salesforce guidance miss). The US tone supersedes Europe, and the Salesforce miss is a risk for Indian IT services.",
+  "sectors_positive": ["European banks (UniCredit, BNP Paribas, Societe Generale, HSBC)", "European energy majors (Shell, BP, TotalEnergies)", "Aerospace (Airbus +6%)"],
+  "sectors_negative": ["UK homebuilders (Berkeley guidance cut)", "Autos (Volkswagen -2.8%)"],
+  "risks": [
+    "US closed mixed on 2 Dec (Nasdaq -0.6%, Dow +0.75%, per another agent), so Europe's gains were only partly confirmed; confidence is low",
+    "conflict: DAX change +0.95% (Trading Economics quote, 3 Dec) vs +0.01% (same site's summary table, no timestamp); the quote and news text agree on about +1%, so the quote was used",
+    "conflict: FTSE 100 close 10,924.10 (Trading Economics quote) vs about 10,936-10,939 (+1.4%) (Trading Economics news items)",
+    "conflict: CAC 40 close 8,359.09 (+1.72%) (Trading Economics quote) vs about 8,368-8,370 (+1.8%) (Trading Economics news text)",
+    "All index figures come from Trading Economics only; as-of times are approximate close times, since the page gives no exact timestamps",
+    "Sector moves are from news text only and are not index percentage changes"
+  ],
+  "missing_data": [
+    "STOXX Europe 600 banks sector index percent change: not found; the source only says eurozone banks rose, with UniCredit and BNP Paribas up more than 2%",
+    "STOXX Europe 600 energy (oil and gas) sector index percent change: not found; the source only says Shell, BP and TotalEnergies rose",
+    "Euro Stoxx 50 futures: not found; only the cash index was available",
+    "Second source for the index closes: web search returned only 2025 and older articles"
+  ]
+}

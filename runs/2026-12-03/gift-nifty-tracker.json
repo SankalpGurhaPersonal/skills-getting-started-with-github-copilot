@@ -1,0 +1,37 @@
+{
+  "agent": "gift-nifty-tracker",
+  "generated_at_ist": "2026-12-03T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "GIFT Nifty quoted 25,893 (-0.24% vs its prior close) but the previous Nifty close and contract month could not be confirmed, so the implied gap is not computable.",
+  "evidence": [
+    {
+      "metric": "GIFT Nifty last price (single source; contract month not stated)",
+      "value": 25893,
+      "change_pct": -0.24,
+      "as_of_ist": "2026-12-03T07:30:00+05:30",
+      "data_type": "delayed",
+      "source": "Angel One GIFT Nifty page (change -62.0 points; time zone not stated on page, assumed IST)",
+      "url": "https://www.angelone.in/indices/gift-nifty"
+    }
+  ],
+  "india_read_through": "GIFT Nifty is about 0.24% below its own prior close, which hints at a mildly soft open. Without the NSE official Nifty close for 2026-12-02, the implied gap in points and percent cannot be stated, and the basis adjustment cannot be applied. Whether the gap will hold into the cash session cannot be judged.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "The -0.24% change is relative to the prior GIFT Nifty close, not the Nifty 50 spot close. It is not the implied gap.",
+    "The contract month is unclear, so the futures basis cannot be adjusted.",
+    "The quote time zone is assumed to be IST and the quote may be delayed.",
+    "No overnight high/low or US-close level was found, so hold/fade is unknown.",
+    "Signal set to 0 because the adjusted gap cannot be computed. The raw change would map to -1."
+  ],
+  "missing_data": [
+    "Previous Nifty 50 close (2026-12-02): searches returned only 2025 data; nseindia.com unreliable",
+    "Implied gap in points and percent: needs the previous Nifty close",
+    "Active GIFT Nifty contract month: not stated on the source page",
+    "Overnight high/low and level at US close for GIFT Nifty: not found",
+    "Session status (which session is trading): not confirmed by a source",
+    "Second source for GIFT Nifty price: search results were undated or stale"
+  ]
+}

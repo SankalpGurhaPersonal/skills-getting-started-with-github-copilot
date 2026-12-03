@@ -1,0 +1,56 @@
+{
+  "agent": "derivatives-positioning",
+  "generated_at_ist": "2026-12-03T07:55:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Nifty PCR is low at 0.68 (call OI heavier) while India VIX ticked up to 16.10, a balanced-to-slightly-cautious read with strike data missing.",
+  "evidence": [
+    {
+      "metric": "India VIX (single source)",
+      "value": 16.10,
+      "change_pct": null,
+      "change_abs": 0.33,
+      "as_of_ist": "2026-12-02T16:10:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    },
+    {
+      "metric": "Nifty OI PCR, 8 Dec 2026 expiry (single source)",
+      "value": 0.6828,
+      "change_pct": null,
+      "as_of_ist": "2026-12-02T16:10:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    },
+    {
+      "metric": "Nifty max pain, nearest weekly expiry 8 Dec 2026 (single source)",
+      "value": 25700,
+      "change_pct": null,
+      "as_of_ist": "2026-12-02T16:10:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    }
+  ],
+  "india_read_through": "Low PCR (0.68) means call OI exceeds put OI, which leans cautious but can also mark crowded calls or oversold positioning. VIX at 16.10 and rising slightly implies an expected daily move of about 1 percent (16.10 / sqrt(252)), not a calm tape. Max pain at 25,700 is a magnet reference only. Support/resistance strikes could not be sourced, so no OI-based range is given.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Strike-wise OI, OI change, Bank Nifty PCR, futures basis and build-up data were not found, so the signal rests on PCR, VIX and max pain only.",
+    "PCR is not directional alone; the data is from the 2 Dec close and may shift at open.",
+    "Weekly expiry appears to be Tuesday 8 Dec 2026 (from NiftyTrader table), so today (Thursday) is not an expiry day."
+  ],
+  "missing_data": [
+    "nseindia.com option chain: 403 Forbidden",
+    "Highest call OI and highest put OI strikes: not on NiftyTrader PCR page, nifty-open-interest page 404, no dated 2 Dec/3 Dec article found",
+    "OI change at key strikes: not found",
+    "Bank Nifty PCR: not found",
+    "Nifty futures premium/discount to spot: not found",
+    "Futures build-up classification (long build-up, short covering etc.): not found",
+    "Nifty monthly expiry date: not verified from a source",
+    "India VIX percent change: only absolute change found"
+  ]
+}

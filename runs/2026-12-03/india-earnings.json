@@ -1,0 +1,24 @@
+{
+  "agent": "india-earnings",
+  "generated_at_ist": "2026-12-03T08:00:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No results calendar or results news for 2-3 Dec 2026 could be opened, so earnings impact is unassessed.",
+  "evidence": [],
+  "india_read_through": "Unknown. 3 December is outside the main Indian results seasons (Q2 ended mid-November), so few or no Nifty 50 results are expected. This is a seasonal expectation, not a verified finding.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Absence of data is not confirmation that no material results were released; the calendar was not checked."
+  ],
+  "missing_data": [
+    "moneycontrol.com results calendar: fetch blocked",
+    "trendlyne.com results calendar: HTTP 405",
+    "business-standard.com quarterly results: HTTP 403",
+    "economictimes.indiatimes.com earnings: fetch blocked",
+    "Web search 'results today 3 December 2026': only 2025 or older articles returned, no dated calendar for the window",
+    "Web search 'Q2 results announced 2 December 2026': nothing for the window",
+    "Not tried in this retry: nseindia.com, bseindia.com, screener.in, chittorgarh.com, tickertape"
+  ]
+}

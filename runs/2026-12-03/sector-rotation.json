@@ -1,0 +1,65 @@
+{
+  "agent": "sector-rotation",
+  "generated_at_ist": "2026-12-03T07:55:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Oil near $96 and a weak AI/chip tape favour defensives (pharma) over IT, OMCs and rate-sensitives; most cues are single-source.",
+  "evidence": [
+    {"metric": "Nifty 50 close, single source", "value": 25670.0, "change_pct": -0.86, "as_of_ist": "2026-12-02T15:30:00+05:30", "data_type": "close", "source": "Marketcalls post-market report", "url": "https://www.marketcalls.in/futures-and-options/post-market-report-2-december-2026.html"},
+    {"metric": "Nifty IT, previous session, single source", "value": null, "change_pct": -2.24, "as_of_ist": "2026-12-02T15:30:00+05:30", "data_type": "close", "source": "Marketcalls", "url": "https://www.marketcalls.in/futures-and-options/post-market-report-2-december-2026.html"},
+    {"metric": "Nifty FMCG, previous session, single source", "value": null, "change_pct": -1.45, "as_of_ist": "2026-12-02T15:30:00+05:30", "data_type": "close", "source": "Marketcalls", "url": "https://www.marketcalls.in/futures-and-options/post-market-report-2-december-2026.html"},
+    {"metric": "Nifty Realty, previous session, single source", "value": null, "change_pct": -1.01, "as_of_ist": "2026-12-02T15:30:00+05:30", "data_type": "close", "source": "Marketcalls", "url": "https://www.marketcalls.in/futures-and-options/post-market-report-2-december-2026.html"},
+    {"metric": "Nifty Energy, previous session, single source", "value": null, "change_pct": -0.86, "as_of_ist": "2026-12-02T15:30:00+05:30", "data_type": "close", "source": "Marketcalls", "url": "https://www.marketcalls.in/futures-and-options/post-market-report-2-december-2026.html"},
+    {"metric": "Nifty Metal, previous session, single source", "value": null, "change_pct": -0.18, "as_of_ist": "2026-12-02T15:30:00+05:30", "data_type": "close", "source": "Marketcalls", "url": "https://www.marketcalls.in/futures-and-options/post-market-report-2-december-2026.html"},
+    {"metric": "Nifty Private Bank, previous session, single source", "value": null, "change_pct": -0.43, "as_of_ist": "2026-12-02T15:30:00+05:30", "data_type": "close", "source": "Marketcalls", "url": "https://www.marketcalls.in/futures-and-options/post-market-report-2-december-2026.html"},
+    {"metric": "Nifty Pharma, previous session, single source", "value": null, "change_pct": 0.05, "as_of_ist": "2026-12-02T15:30:00+05:30", "data_type": "close", "source": "Marketcalls", "url": "https://www.marketcalls.in/futures-and-options/post-market-report-2-december-2026.html"},
+    {"metric": "Nifty Auto, previous session, single source", "value": null, "change_pct": 0.08, "as_of_ist": "2026-12-02T15:30:00+05:30", "data_type": "close", "source": "Marketcalls", "url": "https://www.marketcalls.in/futures-and-options/post-market-report-2-december-2026.html"},
+    {"metric": "Brent crude, single source", "value": 96.20, "change_pct": 1.49, "as_of_ist": "2026-12-02T23:59:00+05:30", "data_type": "delayed", "source": "Marketcalls (timestamp approximate, tied to Dec 2 report)", "url": "https://www.marketcalls.in/futures-and-options/post-market-report-2-december-2026.html"},
+    {"metric": "Nasdaq Composite, US session of 1 Dec (Dec 2 US close not confirmed)", "value": 24800.05, "change_pct": 1.31, "as_of_ist": "2026-12-02T02:00:00+05:30", "data_type": "close", "source": "Marketcalls", "url": "https://www.marketcalls.in/futures-and-options/post-market-report-2-december-2026.html"},
+    {"metric": "Nasdaq Composite, 2 Dec US session, conflicting/after-hours snapshot", "value": 24689.01, "change_pct": -0.45, "as_of_ist": "2026-12-03T06:00:00+05:30", "data_type": "delayed", "source": "JournalArta via web search summary", "url": "https://journalarta.com/en/2026/12/03/stock-market-today-dow-rises-as-nasdaq-falls-at-the-close/"}
+  ],
+  "india_read_through": "Likely leaders: pharma, auto (resilient on Dec 2), and possibly metals. Likely laggards: IT (Nasdaq fell and chips dragged on Dec 2 US session after TCS and the IT index sold off), OMCs (Brent about $96 on Hormuz tension), FMCG and realty (oil-driven cost and rates worry, RBI MPC decision due Dec 4). Banks and financials are neutral to mildly negative while they wait for the RBI decision. Direction is cue-based and low confidence overall.",
+  "sectors_positive": [
+    "pharma: held flat-to-up (+0.05%) while Nifty fell 0.86%; defensive (low)",
+    "metals: only -0.18% on a down day, relative strength (low)"
+  ],
+  "sectors_negative": [
+    "IT: Nifty IT -2.24% on Dec 2, US Nasdaq down and chips weak on Dec 2 (medium)",
+    "oil marketing companies: Brent $96.20 up 1.49% on Hormuz tanker mine report, squeezes margins (medium)",
+    "FMCG: -1.45% on Dec 2, input-cost pressure from oil (low)",
+    "realty: -1.01% on Dec 2, rate-hike worries ahead of RBI MPC on Dec 4 (low)"
+  ],
+  "risks": [
+    "neutral: banks (private bank -0.43%, RBI MPC decision due Dec 4, no US 10-year or ADP data collected) (low)",
+    "neutral: financials NBFC/insurers, no sourced cue (low)",
+    "neutral: auto (+0.08% on Dec 2; no other cue) (low)",
+    "neutral: energy/upstream, Brent up supports upstream but Nifty Energy fell 0.86% (low)",
+    "neutral: defence, no sourced cue (low)",
+    "conflict: Nifty close 25,670 (Marketcalls, 2026-12-02 close) vs 25,893.25 (Kotak Neo page, likely stale or erroneous)",
+    "conflict: Nasdaq 24,800.05 +1.31% (Marketcalls, Dec 1 US close) vs 24,689.01 -0.45% (JournalArta, Dec 2 US session snapshot); different sessions",
+    "single source: all Indian sector numbers come from one report",
+    "event risk: RBI MPC decision Dec 4; US-Iran/Hormuz headlines"
+  ],
+  "missing_data": [
+    "nseindia.com / niftyindices.com not used (unreliable from this environment)",
+    "Infosys/Wipro ADR, SOX, HDFC Bank/ICICI ADR, Dr Reddy's ADR moves not retrieved",
+    "US 10-year yield not retrieved",
+    "LME copper/aluminium and China cues not retrieved",
+    "Nifty Financial Services, Nifty Defence, PSU bank and OMC index changes not retrieved",
+    "Other child reports in runs/2026-12-03 not checked (listing failed)"
+  ],
+  "sector_map": [
+    {"sector": "IT", "cue": "Nasdaq weak on Dec 2 US session, Nifty IT -2.24%", "direction": "negative", "confidence": "medium", "evidence_ref": "Nifty IT, previous session, single source"},
+    {"sector": "banks", "cue": "Private bank -0.43%, RBI MPC Dec 4", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty Private Bank, previous session, single source"},
+    {"sector": "financials", "cue": "No sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "auto", "cue": "Nifty Auto +0.08% Dec 2", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty Auto, previous session, single source"},
+    {"sector": "pharma", "cue": "Nifty Pharma +0.05% against a -0.86% Nifty", "direction": "positive", "confidence": "low", "evidence_ref": "Nifty Pharma, previous session, single source"},
+    {"sector": "metals", "cue": "Nifty Metal -0.18% relative strength; no LME data", "direction": "positive", "confidence": "low", "evidence_ref": "Nifty Metal, previous session, single source"},
+    {"sector": "energy", "cue": "Brent $96.20 but Nifty Energy -0.86%", "direction": "neutral", "confidence": "low", "evidence_ref": "Brent crude, single source"},
+    {"sector": "oil marketing companies", "cue": "Brent $96.20 +1.49%", "direction": "negative", "confidence": "medium", "evidence_ref": "Brent crude, single source"},
+    {"sector": "FMCG", "cue": "Nifty FMCG -1.45%, oil cost pressure", "direction": "negative", "confidence": "low", "evidence_ref": "Nifty FMCG, previous session, single source"},
+    {"sector": "realty", "cue": "Nifty Realty -1.01%, rate-hike worry", "direction": "negative", "confidence": "low", "evidence_ref": "Nifty Realty, previous session, single source"},
+    {"sector": "defence", "cue": "No sourced cue (Hormuz tension is a qualitative supporter only)", "direction": "neutral", "confidence": "low", "evidence_ref": "none"}
+  ]
+}

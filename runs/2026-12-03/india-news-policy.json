@@ -1,0 +1,52 @@
+{
+  "agent": "india-news-policy",
+  "generated_at_ist": "2026-12-03T07:55:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No index-moving RBI, SEBI or government news found; only minor RBI draft directions (wilful defaulters, NBFC/HFC deposit norms) dated 2 Dec.",
+  "evidence": [
+    {
+      "metric": "RBI draft Directions on Treatment of Wilful Defaulters and Large Defaulters 2026 issued for public comment (press release dated 2026-12-02, time not shown; single source)",
+      "value": "draft, comments invited",
+      "change_pct": null,
+      "as_of_ist": "2026-12-02T00:00:00+05:30",
+      "data_type": "close",
+      "source": "RBI press releases page",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx"
+    },
+    {
+      "metric": "RBI draft amendment directions on deposit acceptance norms for NBFCs and HFCs (dated 2026-12-02, time not shown; single source)",
+      "value": "draft, comments invited",
+      "change_pct": null,
+      "as_of_ist": "2026-12-02T00:00:00+05:30",
+      "data_type": "close",
+      "source": "RBI press releases page",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx"
+    },
+    {
+      "metric": "RBI overnight VRR auction scheduled 2026-12-03 (liquidity operation; single source)",
+      "value": "scheduled",
+      "change_pct": null,
+      "as_of_ist": "2026-12-02T00:00:00+05:30",
+      "data_type": "close",
+      "source": "RBI press releases page",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx"
+    }
+  ],
+  "india_read_through": "Nothing new that is likely to move the index. The RBI drafts are consultative. The wilful-defaulter draft is a mild negative for stressed borrowers and lenders with such exposure. The NBFC/HFC deposit-norm draft could affect deposit-taking NBFCs and HFCs only at the margin. Daily VRR auctions point to ongoing liquidity management and are not a policy change.",
+  "sectors_positive": [],
+  "sectors_negative": ["NBFCs/HFCs (marginal)"],
+  "risks": [
+    "Coverage is thin: SEBI listing showed nothing newer than 1 Dec; web search returned no dated 3 Dec news.",
+    "Corporate actions, block deals, rating changes and government/tariff news for Nifty constituents were not verified.",
+    "Unverified: a search snippet mentions an RBI 25bp repo hike in Oct 2026. It is from an unreliable aggregator, so it is not used as evidence."
+  ],
+  "missing_data": [
+    "Government/PIB/tariff/tax news since 15:30 IST on 2 Dec: no usable source (search returned nothing dated)",
+    "Corporate filings, block deals and rating changes for Nifty constituents: bseindia.com not queried; nseindia.com unreliable; search found nothing",
+    "RBI MPC December 2026 decision: search rate-limited, so unconfirmed",
+    "Exact IST publication times for RBI releases: the page lists dates only",
+    "SEBI circulars for 2-3 Dec: none listed on the first page of the SEBI listing"
+  ]
+}
