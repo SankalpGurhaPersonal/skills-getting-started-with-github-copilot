@@ -1,0 +1,38 @@
+{
+  "agent": "fx-rates",
+  "generated_at_ist": "2026-12-04T07:40:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "Rupee weaker (USD/INR 93.13, +0.21%) with a slightly firmer dollar and US 10-year at 5.10%, a mild drag on FPI flows.",
+  "evidence": [
+    {"metric": "USD/INR (single source)", "value": 93.1341, "change_pct": 0.21, "as_of_ist": "2026-12-04 (time of day not stated)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/india/currency"},
+    {"metric": "US Dollar Index DXY (single source; page shows 105.111 to 105.1287 in other sections)", "value": 105.119, "change_pct": 0.07, "as_of_ist": "2026-12-04 (time of day not stated)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/united-states/currency"},
+    {"metric": "USD/JPY (single source)", "value": 161.077, "change_pct": 0.12, "as_of_ist": "2026-12-04 (time of day not stated)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/japan/currency"},
+    {"metric": "USD/CNY onshore, not CNH (single source)", "value": 6.664, "change_pct": 0.05, "as_of_ist": "2026-12-04 (time of day not stated)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/china/currency"},
+    {"metric": "US 10-year Treasury yield, % (single source; change is +0.01 pct point, about +1 bp)", "value": 5.10, "change_pct": null, "as_of_ist": "2026-12-04 (time of day not stated)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/united-states/government-bond-yield"},
+    {"metric": "US 2-year Treasury yield, % (single source; change is +0.01 pct point, about +1 bp)", "value": 4.894, "change_pct": null, "as_of_ist": "2026-12-04 (time of day not stated)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/united-states/2-year-note-yield"},
+    {"metric": "India 10-year G-sec yield, % (single source; change is -0.02 pct point, about -2 bp)", "value": 7.30, "change_pct": null, "as_of_ist": "2026-12-03 (page updated 2026-12-04)", "data_type": "close", "source": "Trading Economics", "url": "https://tradingeconomics.com/india/government-bond-yield"},
+    {"metric": "RBI repo rate, % (single source; last decision 2026-10-07, a 25 bp hike, first since Feb 2023; stance not stated for that decision, Aug 2026 stance was neutral)", "value": 5.50, "change_pct": null, "as_of_ist": "2026-10-07", "data_type": "close", "source": "Trading Economics", "url": "https://tradingeconomics.com/india/interest-rate"}
+  ],
+  "india_read_through": "A weaker rupee, a marginally firmer dollar and US yields near highs (10-year 5.10%, up about 0.96 pt year on year) keep pressure on FPI flows, so the net effect is mildly negative for the Nifty. Moves are small, so confidence is low. Rate-sensitive sectors (banks, NBFCs, realty, autos) are held back by a high-yield backdrop: India 10-year at 7.30% and a repo rate reported at 5.50% after an October hike. A weaker rupee helps IT and pharma exporters.",
+  "sectors_positive": ["IT", "Pharma"],
+  "sectors_negative": ["Banks", "NBFCs", "Realty", "Autos"],
+  "risks": [
+    "Treasury page did not load data, so US yields come from a single secondary source",
+    "Time-of-day stamps are missing, so some values may be intraday or the previous close",
+    "RBI repo rate comes from one source and no December 2026 policy outcome was found; verify at rbi.org.in",
+    "USD/JPY at about 161 raises BoJ or Japan MoF intervention risk, which could trigger a sharp dollar move",
+    "Rate sensitivity: a further rise in the US 10-year above 5.10% would add FPI outflow pressure"
+  ],
+  "missing_data": [
+    "USD/CNH: not found; only onshore USD/CNY was available",
+    "USD/INR NDF: not found",
+    "RBI reference rate (rbi.org.in) and FBIL rate: not fetched",
+    "RBI FX intervention reports: no reputable source found",
+    "RBI December 2026 policy decision and current stance: not found in search",
+    "US Treasury par yield curve (home.treasury.gov): page showed 'Loading selected Treasury rates', no data",
+    "CCIL India 10-year yield: not fetched",
+    "Web search rate-limited (too_many_requests) during the run"
+  ]
+}

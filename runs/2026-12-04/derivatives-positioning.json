@@ -1,0 +1,37 @@
+{
+  "agent": "derivatives-positioning",
+  "generated_at_ist": "2026-12-04T08:05:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "India VIX fell 0.79 to 15.31 and Nifty closed at 25,648.50 with max pain at 25,700, but PCR readings conflict (0.75 to 0.96) and OI is wide (25,000 to 26,000/27,000), so positioning is balanced.",
+  "evidence": [
+    {"metric": "India VIX (single source)", "value": 15.31, "change_pct": null, "change_abs": -0.79, "as_of_ist": "2026-12-03T16:08:00+05:30", "data_type": "close", "source": "NiftyTrader", "url": "https://www.niftytrader.in/live-nifty-open-interest"},
+    {"metric": "Nifty 50 spot close (single source)", "value": 25648.5, "change_pct": -0.08, "as_of_ist": "2026-12-03T16:08:00+05:30", "data_type": "close", "source": "NiftyTrader", "url": "https://www.niftytrader.in/live-nifty-open-interest"},
+    {"metric": "Nifty PCR (OI page headline figure, single source)", "value": 0.963, "change_pct": null, "as_of_ist": "2026-12-03T16:08:00+05:30", "data_type": "close", "source": "NiftyTrader", "url": "https://www.niftytrader.in/live-nifty-open-interest"},
+    {"metric": "Nifty PCR (option chain page, single source)", "value": 0.7514, "change_pct": null, "as_of_ist": "2026-12-03T16:10:00+05:30", "data_type": "close", "source": "NiftyTrader", "url": "https://www.niftytrader.in/nse-option-chain/nifty"},
+    {"metric": "Nifty change-in-OI PCR (single source)", "value": 1.7428, "change_pct": null, "as_of_ist": "2026-12-03T16:10:00+05:30", "data_type": "close", "source": "NiftyTrader", "url": "https://www.niftytrader.in/nse-option-chain/nifty"},
+    {"metric": "Nifty highest call OI strike, option chain page (single source)", "value": 26000, "change_pct": null, "as_of_ist": "2026-12-03T16:10:00+05:30", "data_type": "close", "source": "NiftyTrader", "url": "https://www.niftytrader.in/nse-option-chain/nifty"},
+    {"metric": "Nifty highest call OI strike, OI page (single source)", "value": 27000, "change_pct": null, "as_of_ist": "2026-12-03T16:08:00+05:30", "data_type": "close", "source": "NiftyTrader", "url": "https://www.niftytrader.in/live-nifty-open-interest"},
+    {"metric": "Nifty highest put OI strike (single source)", "value": 25000, "change_pct": null, "as_of_ist": "2026-12-03T16:10:00+05:30", "data_type": "close", "source": "NiftyTrader", "url": "https://www.niftytrader.in/nse-option-chain/nifty"},
+    {"metric": "Nifty max pain (single source, expiry not stated on page)", "value": 25700, "change_pct": null, "as_of_ist": "2026-12-03T16:10:00+05:30", "data_type": "close", "source": "NiftyTrader", "url": "https://www.niftytrader.in/options-max-pain-chart-live/nifty"}
+  ],
+  "india_read_through": "Spot closed just below max pain of 25,700. Heaviest put OI at 25,000 and heaviest call OI at 26,000 (27,000 on the other page) suggest a working range of roughly 25,400 to 26,000, with 25,000 as the major floor and 26,000 as the nearest ceiling. VIX at 15.31 and falling implies an expected move of about 0.97% a day (15.31/sqrt(252)), roughly 250 points, which is no stress. The change-in-OI PCR of 1.74 hints at fresh put writing, mildly supportive. The OI PCR is unclear (0.75 or 0.96), so the signal stays neutral and low confidence.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: Nifty PCR 0.963 (NiftyTrader OI page, 2026-12-03 16:08 IST) vs 0.7514 (NiftyTrader option chain page, 2026-12-03 16:10 IST); probably different definitions (current expiry vs all expiries)",
+    "conflict: highest call OI strike 27,000 (NiftyTrader OI page, 2026-12-03 16:08 IST) vs 26,000 (NiftyTrader option chain page, 2026-12-03 16:10 IST)",
+    "conflict: India VIX 15.31 (NiftyTrader, close 2026-12-03) vs 15.55 (NiftyTrader option chain, 14:33 IST intraday); intraday vs close, not a true conflict",
+    "All values come from one aggregator, not NSE; the page does not state the expiry the OI and max pain refer to. Per search snippets, max pain 25,700 was for the 8 Dec weekly expiry, but this is unconfirmed.",
+    "Today (Fri 2026-12-04) does not appear to be an expiry day: the page says Nifty expiries fall on Tuesday, and the snippet points to Tue 8 Dec. Confidence is low because no NSE circular was seen."
+  ],
+  "missing_data": [
+    "nseindia.com 503 (previous attempt); NSE fallbacks blocked in first attempt",
+    "Bank Nifty PCR, highest OI strikes and max pain: no dated 3 Dec 2026 source found",
+    "Per-strike OI change at key strikes: NiftyTrader pages show only the aggregate change-in-OI PCR",
+    "Nifty futures premium or discount to spot: futures price not shown on any page fetched",
+    "Futures build-up classification (long/short build-up, short covering, long unwinding): no source found",
+    "Confirmed weekly and monthly expiry dates: not verified from NSE; monthly expiry not found"
+  ]
+}

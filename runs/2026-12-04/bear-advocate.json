@@ -1,0 +1,57 @@
+{
+  "agent": "bear-advocate",
+  "generated_at_ist": "2026-12-04 (time of day not checked: this agent has no shell access to run TZ=Asia/Kolkata date; written after institutional-flows 08:40 IST update)",
+  "status": "complete",
+  "signal": null,
+  "thesis": "The bear case is that foreign investors are leaning short into a 10:00 IST RBI decision expected to raise rates, while financials (the largest Nifty weight) are already weak overseas and at home, so a hawkish surprise could push the Nifty back below its 25,648.50 close after three straight down sessions. The case is weak: it mostly rests on event risk and one sector, and the scorer reads +1.5 (near-neutral bullish).",
+  "best_facts": [
+    {
+      "fact": "FII index futures net short widened by 4,310 contracts to -94,514 on Dec 3 (long 37,638 vs short 132,152), per NSE participant-wise OI. This is a primary-source sign of hedged or bearish foreign positioning. It is backed by an approximate FII cash net sale of about Rs 1,096 cr on Dec 3, the first in about a month, with DIIs buying only about Rs 18 cr (Kotak Neo headline only, single source, provisional, value marked 'about'; as_of 2026-12-03T15:30:00+05:30). Note: data-verifier's critical issue was the stale +1,288.40 cr Dec 2 figure, not this Dec 3 value. The Dec 3 value is the verifier's own check value, but it is still unconfirmed against NSE.",
+      "source_file": "runs/2026-12-04/institutional-flows.json",
+      "metric": "FII index futures net position, 3 Dec 2026 (contracts)",
+      "value": -94514,
+      "as_of_ist": "2026-12-03T15:30:00+05:30"
+    },
+    {
+      "fact": "Indian bank ADRs fell sharply overnight: HDB -1.79% (close 27.97 USD) and IBN -1.82% (close 36.66 USD, as_of 2026-12-04T02:30:02+05:30). HDFC Bank and ICICI Bank are the two largest Nifty weights. This matches STOXX 600 banks -1.4% (europe-markets, 2026-12-03T23:20:00+05:30), Nifty Bank -0.80% and Nifty PSU Bank -1.76% on Dec 3 (sector-rotation and india-technicals, 2026-12-03T15:30:00+05:30). It is counted once as one financials-weakness theme.",
+      "source_file": "runs/2026-12-04/us-markets.json",
+      "metric": "HDFC Bank HDB close, change -0.51 USD (single source), change_pct -1.79",
+      "value": 27.97,
+      "as_of_ist": "2026-12-04T02:30:03+05:30"
+    },
+    {
+      "fact": "RBI MPC decision at 10:00 IST today, 45 minutes into the session, from a repo rate of 5.50% after an October hike. The reported consensus is a 25 bp hike to 5.75%, and 9 of 40 economists expect 50 bp. Context: October CPI above 6% and WPI 12.2%, both unsourced figures in the macro-calendar read-through. The consensus figures were NOT confirmed by data-verifier (warning, not critical). The event is binary, and the hawkish tail falls on banks, NBFCs, realty and autos.",
+      "source_file": "runs/2026-12-04/macro-calendar.json",
+      "metric": "RBI MPC repo rate before decision (Angel One, single source); event time 2026-12-04T10:00:00+05:30",
+      "value": 5.5,
+      "as_of_ist": "2026-12-03T00:00:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "RBI decision at 10:00 IST on 2026-12-04 is a hold, or a 25 bp hike with softer or neutral guidance and no higher inflation projection. That removes the main bearish trigger and likely lifts banks.",
+    "Nifty holds above the 25,649.75 pivot / 25,648.50 previous close through the post-policy window (about 10:00 to 11:00 IST) and closes above 25,648.50 at 15:30 IST. That falsifies the primary bearish forecast by definition.",
+    "Nifty breaks and holds above 25,820 (Dec 3 high, R1 25,818.75) during the session, which would end the three-day slide and open 25,989-26,000.",
+    "Bank Nifty reclaims 63,800 to 64,000 after the 10:00 IST decision, showing the financials overhang has cleared.",
+    "A live NSE IX GIFT Nifty quote at or before the 09:15 IST open confirms a premium near the 25,745.50 (niftytrader, 07:39 IST) to 25,774 (HDFC Sky, Dec 3) readings over the 25,648.50 close, and the open holds that premium.",
+    "NSE provisional FII/DII data for Dec 3, confirmed at two-decimal precision, shows a net FII buy, removing the flow-reversal leg."
+  ],
+  "counter_arguments": [
+    "Brent settled -2.51% at $92.94 (commodities.json, 2026-12-04T03:41:00+05:30), and data-verifier verified this. It is the only scored +2 signal and a real macro positive for India: import bill, rupee and inflation. It matters less because Brent was flat at $93.00 in early Asia (07:01 IST) and is still high in absolute terms, and today's RBI decision dominates rate-sensitive pricing.",
+    "The aggregate score is +1.5 Bullish (score.json, 07:46:30 IST), with 100% coverage. It matters less because the heuristic probability is 50.45%, essentially a coin flip. Ten of 11 agents are neutral or mildly bearish, and the bullish total comes almost entirely from the single Brent move.",
+    "GIFT Nifty 25,745.50 (07:39 IST) and the HDFC Sky Dec 3 reading of 25,774 both sit above the 25,648.50 Nifty close, which points to a flat-to-positive open. It matters less because data-verifier flags GIFT Nifty as an unresolved critical mismatch, so neither level is confirmed. The primary forecast is also the close, not the open, and the RBI decision lands after the open.",
+    "India VIX fell 0.79 to 15.31, and the change-in-OI PCR of 1.7428 points to fresh put writing (derivatives-positioning, Dec 3 16:08-16:10 IST). Spot closed near max pain of 25,700. These suggest no stress and some support. They matter less because they are single-source aggregator data, unverified by data-verifier, and the OI PCR readings conflict (0.963 vs 0.7514).",
+    "The five-session FII cash sum is still about +8,736 cr (approximate, derived), and Nifty recovered about 168 points from the 25,480.75 low on Dec 3, which shows dip buying. This matters less because the derived sum includes an unusually large +6,305 cr day. The most recent signals (Dec 3 cash sale, wider futures short) point the other way.",
+    "Overnight tech was strong (SOX +3.90%, Nasdaq 100 +0.89%, Kospi +2.72%, Nikkei +0.63%), and RDY rose +2.34%. This matters less for Nifty because the INFY (-0.08%) and WIT (-0.91%) ADRs did not follow, Asia was mixed (Hang Seng -0.56%), and the Asia figures come from one source with possible Dec 3 carry-over.",
+    "A 25 bp hike may already be priced in, and banks could even gain on margins if the hike is paced (macro-calendar). This is the strongest counter: if the RBI delivers exactly the consensus, the main bear catalyst disappears."
+  ],
+  "double_counting_notes": [
+    "Financials weakness grouped as ONE fact: HDB -1.79% and IBN -1.82% ADRs, STOXX 600 banks -1.4%, insurers -1.6%, financial services -1.4%, Nifty Bank -0.80%, Nifty PSU Bank -1.76%, and sector-rotation's 'banks negative (medium)'. The overseas bank moves likely share a global financials driver, and the domestic moves partly reflect the same RBI-hike anticipation as fact 3.",
+    "RBI hike risk grouped as ONE fact even though it appears in india-news-policy, macro-calendar, sector-rotation, stocks-in-focus, fx-rates (repo 5.50%) and india-technicals. It is one scheduled event, not several reasons.",
+    "FII positioning grouped as ONE fact: index futures net short (NSE OI), the Dec 3 cash net sale of about Rs 1,096 cr, and the weak DII offset of about Rs 18 cr all describe the same foreign-investor stance on the same day.",
+    "Rupee weakness (USD/INR 93.1341, +0.21%, no time stamp) and US 10-year at 5.10% (fx-rates, scored -1) were NOT counted as a separate bear fact. They share a cause with FPI outflow pressure (the flows fact), and both values are single source, unverified and lack an as-of time, per data-verifier warnings.",
+    "The Upstox 'GIFT Nifty signals gap-down' framing (24,740, cited in asia-markets and stocks-in-focus) was excluded entirely. data-verifier flags it as a critical unresolved mismatch, and it is internally inconsistent (-0.11% vs about 908 points).",
+    "GIFT Nifty already reflects the US close (mixed), the Asian morning and the Brent move, so none of those overnight cues was counted again on top of the GIFT reading. The GIFT level itself is unresolved and not used as a bear fact.",
+    "The three-straight-down-session streak and the close just below the 25,649.75 pivot were not used as a separate fact. The decline was only -0.08% on Dec 3, and it likely reflects the same pre-RBI caution and bank weakness already counted."
+  ],
+  "case_strength": "weak"
+}

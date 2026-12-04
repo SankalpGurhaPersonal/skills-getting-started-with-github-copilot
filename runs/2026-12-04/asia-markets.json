@@ -1,0 +1,36 @@
+{
+  "agent": "asia-markets",
+  "generated_at_ist": "2026-12-04T07:55:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Tokyo and Seoul up on AI/tech buying while Hong Kong and Shanghai slip, so Asia is mixed with a chip-led tilt (single source, no index levels).",
+  "evidence": [
+    {"metric": "Nikkei 225 intraday change, single source (index level not found)", "value": null, "change_pct": 0.63, "as_of_ist": "2026-12-04T07:28:00+05:30", "data_type": "live", "source": "Upstox market news (article update stamp)", "url": "https://upstox.com/news/market-news/stocks/gift-nifty-futures-signal-gap-down-open-for-indian-stocks-ahead-of-rbi-mpc-outcome-key-things-to-track-today/article-204446/"},
+    {"metric": "Kospi intraday change, single source (index level not found)", "value": null, "change_pct": 2.72, "as_of_ist": "2026-12-04T07:28:00+05:30", "data_type": "live", "source": "Upstox market news (article update stamp)", "url": "https://upstox.com/news/market-news/stocks/gift-nifty-futures-signal-gap-down-open-for-indian-stocks-ahead-of-rbi-mpc-outcome-key-things-to-track-today/article-204446/"},
+    {"metric": "Hang Seng intraday change, single source (index level not found)", "value": null, "change_pct": -0.56, "as_of_ist": "2026-12-04T07:28:00+05:30", "data_type": "live", "source": "Upstox market news (article update stamp)", "url": "https://upstox.com/news/market-news/stocks/gift-nifty-futures-signal-gap-down-open-for-indian-stocks-ahead-of-rbi-mpc-outcome-key-things-to-track-today/article-204446/"},
+    {"metric": "Shanghai Composite intraday change, single source (index level not found)", "value": null, "change_pct": -0.10, "as_of_ist": "2026-12-04T07:28:00+05:30", "data_type": "live", "source": "Upstox market news (article update stamp)", "url": "https://upstox.com/news/market-news/stocks/gift-nifty-futures-signal-gap-down-open-for-indian-stocks-ahead-of-rbi-mpc-outcome-key-things-to-track-today/article-204446/"},
+    {"metric": "Singapore index (reported as 'FTSE') intraday change, single source (level not found)", "value": null, "change_pct": 0.30, "as_of_ist": "2026-12-04T07:28:00+05:30", "data_type": "live", "source": "Upstox market news (article update stamp)", "url": "https://upstox.com/news/market-news/stocks/gift-nifty-futures-signal-gap-down-open-for-indian-stocks-ahead-of-rbi-mpc-outcome-key-things-to-track-today/article-204446/"}
+  ],
+  "india_read_through": "Foreign flows into EMs: mixed. Strength in Japan and Korea is tech/AI-led while Hong Kong and China are soft, so there is no region-wide risk-on impulse for India, and the Korea move is less relevant to India than a broad one. IT and electronics: the Kospi rally on chips and AI is a modest positive for Indian IT and electronics sentiment, but Taiwan data is missing. Metals via China: Shanghai is roughly flat (-0.10%), so there is no clear support for Indian metals. The Upstox note points to a gap-down GIFT Nifty ahead of the RBI MPC outcome, which Asia does not offset.",
+  "sectors_positive": ["IT", "electronics"],
+  "sectors_negative": [],
+  "risks": [
+    "Only one dated source (Upstox) for the Dec 4 morning moves, and it gives percentages without index levels.",
+    "conflict: Hang Seng -0.56% (Upstox, 2026-12-04 07:28 IST) vs -1% to 22,433.48 (Business Standard/AP, Dec 3 session); the two may be different days, so the Dec 4 Hang Seng and Shanghai figures could be Dec 3 carry-overs.",
+    "conflict: Kospi +2.72% (Upstox, 07:28 IST Dec 4) vs +3.1% to 5,516.86 (Business Standard/AP, Dec 3 session).",
+    "Undated CNBC/TradingView snapshots excluded.",
+    "Tech/AI-driven moves can reverse quickly, and a Nvidia inquiry was reported on Dec 3."
+  ],
+  "missing_data": [
+    "TOPIX: no dated value found",
+    "Hang Seng Tech: no dated value found",
+    "CSI 300: no dated value found",
+    "Taiex: no dated Dec 4 value found (only a Dec 3 +1.8% from Business Standard/AP, outside the window)",
+    "ASX 200: no value found",
+    "Index levels for all indices: not found with a Dec 4 timestamp",
+    "cnbc.com/markets/asia-markets: quote table did not load, so no values or timestamps",
+    "reuters.com, moneycontrol.com, economictimes.indiatimes.com: not accessible to the search tool",
+    "Holiday status: no holiday found, not independently verified"
+  ]
+}

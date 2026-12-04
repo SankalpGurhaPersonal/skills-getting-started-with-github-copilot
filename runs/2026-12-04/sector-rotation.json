@@ -1,0 +1,74 @@
+{
+  "agent": "sector-rotation",
+  "generated_at_ist": "2026-12-04T08:10:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "OMCs, pharma and defence look set to lead; private banks, financials and realty look set to lag ahead of the 10:00 IST RBI decision (25bp hike expected).",
+  "evidence": [
+    {"metric": "Nifty 50 close (prior session)", "value": 25648.50, "change_pct": -0.08, "as_of_ist": "2026-12-03T15:30:00+05:30", "data_type": "close", "source": "Kotak Neo / Zeebiz closing reports (via search summary)", "url": "https://www.kotakneo.com/news/market-news/closing-bell-3-december-2026-sensex-falls-263-points-nifty-slips-below-25650-ahead-of-rbi-policy/"},
+    {"metric": "Nifty Bank close change", "value": null, "change_pct": -0.80, "as_of_ist": "2026-12-03T15:30:00+05:30", "data_type": "close", "source": "Kotak Neo / Zeebiz (reports vary -0.50% to -0.97%)", "url": "https://www.zeebiz.com/market-news/news-closing-bell-d-street-extends-losing-streak-to-3rd-session-sensex-falls-263-points-nifty-below-25650-406389"},
+    {"metric": "Nifty IT close", "value": 32296.95, "change_pct": -0.77, "as_of_ist": "2026-12-03T15:30:00+05:30", "data_type": "close", "source": "Kotak Neo / Zeebiz", "url": "https://www.kotakneo.com/news/market-news/closing-bell-3-december-2026-sensex-falls-263-points-nifty-slips-below-25650-ahead-of-rbi-policy/"},
+    {"metric": "Nifty Pharma close change", "value": null, "change_pct": 0.94, "as_of_ist": "2026-12-03T15:30:00+05:30", "data_type": "close", "source": "Kotak Neo / Zeebiz", "url": "https://www.zeebiz.com/market-news/news-closing-bell-d-street-extends-losing-streak-to-3rd-session-sensex-falls-263-points-nifty-below-25650-406389"},
+    {"metric": "Nifty Metal close change", "value": null, "change_pct": -0.61, "as_of_ist": "2026-12-03T15:30:00+05:30", "data_type": "close", "source": "Kotak Neo / Zeebiz", "url": "https://www.kotakneo.com/news/market-news/closing-bell-3-december-2026-sensex-falls-263-points-nifty-slips-below-25650-ahead-of-rbi-policy/"},
+    {"metric": "Nifty Realty close change", "value": null, "change_pct": -0.51, "as_of_ist": "2026-12-03T15:30:00+05:30", "data_type": "close", "source": "Kotak Neo / Zeebiz", "url": "https://www.kotakneo.com/news/market-news/closing-bell-3-december-2026-sensex-falls-263-points-nifty-slips-below-25650-ahead-of-rbi-policy/"},
+    {"metric": "Nifty PSU Bank close change", "value": null, "change_pct": -1.76, "as_of_ist": "2026-12-03T15:30:00+05:30", "data_type": "close", "source": "Kotak Neo / Zeebiz", "url": "https://www.zeebiz.com/market-news/news-closing-bell-d-street-extends-losing-streak-to-3rd-session-sensex-falls-263-points-nifty-below-25650-406389"},
+    {"metric": "Brent settle (single source)", "value": 92.94, "change_pct": -2.51, "as_of_ist": "2026-12-04T03:41:00+05:30", "data_type": "close", "source": "Reuters via Investing.com (cited in runs/2026-12-04/commodities.json)", "url": "https://za.investing.com/news/commodities-news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-4610133"},
+    {"metric": "Nasdaq 100 close (single source)", "value": 27610.99, "change_pct": 0.89, "as_of_ist": "2026-12-04T03:45:59+05:30", "data_type": "close", "source": "Yahoo Finance (cited in runs/2026-12-04/us-markets.json)", "url": "https://finance.yahoo.com/quote/%5ENDX/"},
+    {"metric": "SOX close (single source)", "value": 10002.29, "change_pct": 3.90, "as_of_ist": "2026-12-04T03:45:59+05:30", "data_type": "close", "source": "Yahoo Finance (cited in us-markets.json)", "url": "https://finance.yahoo.com/quote/%5ESOX/"},
+    {"metric": "Infosys INFY ADR close (single source)", "value": 12.84, "change_pct": -0.08, "as_of_ist": "2026-12-04T02:30:02+05:30", "data_type": "close", "source": "Yahoo Finance (cited in us-markets.json)", "url": "https://finance.yahoo.com/quote/INFY/"},
+    {"metric": "Wipro WIT ADR close (single source)", "value": 2.17, "change_pct": -0.91, "as_of_ist": "2026-12-04T02:30:02+05:30", "data_type": "close", "source": "Yahoo Finance (cited in us-markets.json)", "url": "https://finance.yahoo.com/quote/WIT/"},
+    {"metric": "HDFC Bank HDB ADR close (single source)", "value": 27.97, "change_pct": -1.79, "as_of_ist": "2026-12-04T02:30:03+05:30", "data_type": "close", "source": "Yahoo Finance (cited in us-markets.json)", "url": "https://finance.yahoo.com/quote/HDB/"},
+    {"metric": "ICICI Bank IBN ADR close (single source)", "value": 36.66, "change_pct": -1.82, "as_of_ist": "2026-12-04T02:30:02+05:30", "data_type": "close", "source": "Yahoo Finance (cited in us-markets.json)", "url": "https://finance.yahoo.com/quote/IBN/"},
+    {"metric": "Dr Reddy's RDY ADR close (single source)", "value": 15.29, "change_pct": 2.34, "as_of_ist": "2026-12-04T02:30:02+05:30", "data_type": "close", "source": "Yahoo Finance (cited in us-markets.json)", "url": "https://finance.yahoo.com/quote/RDY/"},
+    {"metric": "STOXX 600 banks change (single source)", "value": null, "change_pct": -1.4, "as_of_ist": "2026-12-03T23:20:00+05:30", "data_type": "close", "source": "IUX24 (cited in europe-markets.json)", "url": "https://www.iux24.com/news/european-stoxx-600-rises-for-sixth-session-as-tech-and-defence-gains-offset-financials-slide-20261203/"},
+    {"metric": "STOXX 600 defence change (single source)", "value": null, "change_pct": 2.1, "as_of_ist": "2026-12-03T23:20:00+05:30", "data_type": "close", "source": "IUX24 (cited in europe-markets.json)", "url": "https://www.iux24.com/news/european-stoxx-600-rises-for-sixth-session-as-tech-and-defence-gains-offset-financials-slide-20261203/"},
+    {"metric": "USD/INR (single source, per caller)", "value": 93.13, "change_pct": 0.21, "as_of_ist": "2026-12-04T07:55:00+05:30", "data_type": "live", "source": "Relayed by launching agent from another child report; URL not verified by this agent", "url": ""}
+  ],
+  "sector_map": [
+    {"sector": "IT", "cue": "Nasdaq 100 +0.89% and SOX +3.90% supportive, but INFY -0.08% and WIT -0.91% ADRs lagged; Nifty IT fell 0.77% on Dec 3; weak rupee (93.13) is a cushion", "direction": "neutral", "confidence": "low", "evidence_ref": "Nasdaq 100, SOX, INFY, WIT, Nifty IT"},
+    {"sector": "Banks", "cue": "HDB -1.79% and IBN -1.82% ADRs, STOXX banks -1.4%, Nifty Bank -0.80% and PSU Bank -1.76% on Dec 3, RBI hike risk at 10:00 IST (volatility; US 10Y yield not sourced for the window)", "direction": "negative", "confidence": "medium", "evidence_ref": "HDB, IBN, STOXX 600 banks, Nifty Bank, Nifty PSU Bank"},
+    {"sector": "Financials (NBFCs, insurers)", "cue": "European insurers -1.6% and financial services -1.4%; a rate hike raises NBFC funding costs; no India NBFC index number found", "direction": "negative", "confidence": "low", "evidence_ref": "STOXX 600 banks, europe-markets.json"},
+    {"sector": "Auto", "cue": "Nifty Auto declined on Dec 3 (no percentage found); lower Brent helps costs, a rate hike hurts financing demand", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty 50 close report"},
+    {"sector": "Pharma", "cue": "RDY ADR +2.34%; Nifty Pharma +0.94% on Dec 3 (Healthcare +1.70%); no FDA action sourced", "direction": "positive", "confidence": "medium", "evidence_ref": "RDY, Nifty Pharma"},
+    {"sector": "Metals", "cue": "Nifty Metal -0.61% on Dec 3; LME copper and aluminium not found for the window; China news not checked", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty Metal"},
+    {"sector": "Energy (upstream and RIL)", "cue": "Brent -2.51% to 92.94 lowers upstream realisations (ONGC, Oil India)", "direction": "negative", "confidence": "medium", "evidence_ref": "Brent settle"},
+    {"sector": "Oil marketing companies", "cue": "Brent -2.51% to 92.94 supports marketing margins (BPCL, HPCL, IOC); Brent flat at 93.00 in early Asia", "direction": "positive", "confidence": "medium", "evidence_ref": "Brent settle"},
+    {"sector": "FMCG", "cue": "No clear cue found; defensive tilt if the market is weak, lower crude helps packaging costs", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "Realty", "cue": "Nifty Realty -0.51% on Dec 3; a 25bp RBI hike is negative for rate-sensitive sectors", "direction": "negative", "confidence": "medium", "evidence_ref": "Nifty Realty, RBI MPC expectation"},
+    {"sector": "Defence", "cue": "STOXX 600 defence +2.1%; no Indian defence index number found", "direction": "positive", "confidence": "low", "evidence_ref": "STOXX 600 defence"}
+  ],
+  "india_read_through": "Likely leaders: OMCs (Brent -2.51%), pharma (RDY +2.34%, Nifty Pharma +0.94%) and defence (European defence +2.1%, low confidence). Likely laggards: private banks and PSU banks (HDB and IBN about -1.8%, Europe banks -1.4%, Nifty Bank -0.80% on Dec 3), financials and realty, because the RBI MPC at 10:00 IST is expected to raise rates by 25bp. Upstream energy lags on lower Brent. IT, metals, auto and FMCG are neutral with low confidence. This is interpretation based on single-source overseas data. The RBI outcome can reverse the bank and realty read if the hike is already priced or the stance is dovish.",
+  "sectors_positive": [
+    "Oil marketing companies: Brent -2.51% to 92.94 (medium)",
+    "Pharma: RDY ADR +2.34%, Nifty Pharma +0.94% (medium)",
+    "Defence: STOXX 600 defence +2.1% (low)"
+  ],
+  "sectors_negative": [
+    "Banks: HDB -1.79%, IBN -1.82%, STOXX banks -1.4%, RBI hike risk (medium)",
+    "Financials (NBFCs, insurers): European insurers -1.6%, funding-cost risk (low)",
+    "Energy (upstream): Brent -2.51% (medium)",
+    "Realty: Nifty Realty -0.51%, 25bp hike expected (medium)"
+  ],
+  "risks": [
+    "neutral: IT (low) - Nasdaq 100 and SOX up, but INFY and WIT ADRs flat to lower and Nifty IT fell 0.77%",
+    "neutral: auto (low) - no percentage for Nifty Auto; lower crude offsets rate-hike drag",
+    "neutral: metals (low) - LME copper and aluminium not found; Nifty Metal -0.61%",
+    "neutral: FMCG (low) - no clear cue",
+    "conflict: Nifty Bank Dec 3 -0.80% (Kotak Neo/Zeebiz closing reports) vs -0.50% to -0.97% (other reports, as summarised by search)",
+    "conflict: Nifty IT Dec 3 -0.77% (closing reports) vs top gainer (DSIJ midday report, superseded by close)",
+    "Most overseas figures are single source (Yahoo Finance, IUX24).",
+    "RBI decision at 10:00 IST (25bp hike expected) could override global cues for banks, NBFCs, realty and auto.",
+    "US non-farm payrolls due Friday 2026-12-04 after the Indian open."
+  ],
+  "missing_data": [
+    "US 10-year yield for the overnight window: not found (a search summary mentioned 5.054% on Dec 2 from one outlet, left out as stale and unverified)",
+    "LME copper and aluminium: no dated value found",
+    "China market and policy news: not checked",
+    "Nifty Auto, FMCG, Realty and Defence index levels: only partial or no percentages; niftyindices.com not fetched",
+    "US FDA actions: not checked",
+    "Moneycontrol and Economic Times pages not fetched; Nifty sector closes come from search summaries of Kotak Neo and Zeebiz pages",
+    "USD/INR 93.13: relayed by the launching agent; no source URL verified by this agent",
+    "No shell access, so current IST time was not checked via the date command"
+  ]
+}

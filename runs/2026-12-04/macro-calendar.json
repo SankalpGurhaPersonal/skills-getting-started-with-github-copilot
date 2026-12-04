@@ -1,0 +1,77 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2026-12-04T07:55:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "RBI MPC decision at 10:00 IST (25 bp hike to 5.75% is consensus, 50 bp is the hawkish tail) is the one high-impact event in Indian hours; US NFP lands at 19:00 IST, after the close.",
+  "evidence": [
+    {
+      "metric": "RBI MPC repo rate before decision",
+      "value": 5.5,
+      "change_pct": null,
+      "as_of_ist": "2026-12-03T00:00:00+05:30",
+      "data_type": "close",
+      "source": "Angel One (pre-policy preview, single source for the level)",
+      "url": "https://www.angelone.in/news/economy/rbi-mpc-meeting-outcome-to-be-announced-tomorrow-december-4-2026"
+    },
+    {
+      "metric": "Nifty 50 close on 2026-12-01 (context only, latest found, not the previous close)",
+      "value": 25893.25,
+      "change_pct": -0.98,
+      "as_of_ist": "2026-12-01T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Search-result snippet (angelone.in, dsij.in), single source, not verified on the page",
+      "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-1-2026-tata-motors-pv-and-bel-gain-while-bajaj-auto-drops-3"
+    }
+  ],
+  "events": [
+    {
+      "time_ist": "2026-12-04T10:00:00+05:30",
+      "region": "India",
+      "event": "RBI MPC policy decision (meeting 2-4 Dec). Consensus is a 25 bp hike from 5.50% to 5.75% (Bloomberg survey: 31 of 40 economists). 9 of 40 expect 50 bp. Stance is calibrated tightening.",
+      "impact": "high",
+      "during_indian_hours": true,
+      "source": "Angel One (time, date, current rate; source time zone not stated, assumed IST); consensus figures from a search summary of Bloomberg and Business Standard polls, not verified on the page",
+      "url": "https://www.angelone.in/news/economy/rbi-mpc-meeting-outcome-to-be-announced-tomorrow-december-4-2026"
+    },
+    {
+      "time_ist": "2026-12-04T19:00:00+05:30",
+      "region": "US",
+      "event": "November Employment Situation (non-farm payrolls). BLS lists 08:30 ET (UTC-5), which is 19:00 IST. Released after the Indian close, so it affects the next session (Monday 7 Dec).",
+      "impact": "high",
+      "during_indian_hours": false,
+      "source": "US Bureau of Labor Statistics release schedule",
+      "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+    },
+    {
+      "time_ist": "2026-12-09T00:00:00+05:30",
+      "region": "US",
+      "event": "FOMC meeting ends 9 Dec (decision after the close, outside today's session). Date comes from a PL Capital note in a search snippet, not confirmed against federalreserve.gov. Time shown is a placeholder for the date only.",
+      "impact": "high",
+      "during_indian_hours": false,
+      "source": "PL Capital (single source, unverified)",
+      "url": "https://www.plindia.com/?p=46459"
+    }
+  ],
+  "high_impact_during_market_hours": true,
+  "india_read_through": "The RBI decision at 10:00 IST, 45 minutes after the open, can move the Nifty. A 25 bp hike to 5.75% is the consensus, so the move should be modest. Surprises: a 50 bp hike, a hawkish shift in guidance or a higher inflation projection would push the Nifty down. The hit would fall on rate-sensitive banks, NBFCs, real estate and autos. A hold, or a 25 bp hike with softer guidance, would push the Nifty up and help the same sectors. Banks may gain on NIM if the hike is paced. October CPI above 6% and WPI at 12.2% support the hawkish case. US NFP at 19:00 IST is after the close and is the main risk for Monday, so conviction should be capped on a Friday with a 10:00 binary event. I could not confirm any Asian or European data releases for today. I also found no confirmed index rebalancing or corporate events.",
+  "sectors_positive": ["Banks (if the hike is paced or guidance is softer)"],
+  "sectors_negative": ["Real estate", "Autos", "NBFCs (if the hike is larger or guidance is hawkish)"],
+  "risks": [
+    "RBI outcome risk: 50 bp hike or hawkish guidance (9 of 40 economists in the Bloomberg survey expect 50 bp)",
+    "Event-timing risk: the policy decision at 10:00 IST sits inside the first 45 minutes of trading, so expect higher volatility",
+    "Weekend gap risk: US NFP at 19:00 IST on Friday, and the FOMC decision on 9 Dec",
+    "conflict: Angel One preview says the October MPC vote was unanimous but also says two members preferred a neutral stance; the vote split is unresolved and does not change today's event",
+    "Search results mixed Dec 2025 articles with 2026 ones; only items with explicit 2026 dates were used"
+  ],
+  "missing_data": [
+    "rbi.org.in MPC schedule page returned an error page, so the date is confirmed from secondary sources only (Angel One, Kotak Neo, Business Standard headlines)",
+    "business-standard.com 403 on the RBI preview page",
+    "Search tool rate-limited on the first attempts (too_many_requests)",
+    "Asian and European data releases for 2026-12-04: not found, not confirmed",
+    "RBI post-decision press conference time: not found",
+    "Index rebalancing and corporate events for 2026-12-04: not found",
+    "GIFT Nifty and Nifty previous close for 2026-12-03: not found (outside this agent's core scope)"
+  ]
+}

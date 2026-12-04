@@ -1,0 +1,22 @@
+{
+  "agent": "india-earnings",
+  "generated_at_ist": "2026-12-04T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No dated results calendar for 3-4 Dec 2026 could be opened; early December is outside the Q2 season, so no material Nifty 50 results are expected.",
+  "evidence": [],
+  "india_read_through": "Nothing verified. The Q2 FY27 season ended in mid-November, so a Nifty 50 heavyweight reporting today is unlikely. That is a seasonal expectation, not a verified calendar check. No earnings-driven stock or sector moves are identified.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Unverified: a late filer or off-cycle Nifty constituent could report today; no calendar confirmed otherwise."
+  ],
+  "missing_data": [
+    "trendlyne.com results calendar: HTTP 405",
+    "moneycontrol.com results calendar: fetch blocked",
+    "bseindia.com results calendar: HTTP 403",
+    "nseindia.com board meetings: not retrieved",
+    "web search for 4 Dec 2026 results: first attempt rate-limited, second returned only Oct 2026 and 2025 roundups with no 3-4 Dec 2026 items"
+  ]
+}

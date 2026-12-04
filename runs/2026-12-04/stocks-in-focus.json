@@ -1,0 +1,37 @@
+{
+  "agent": "stocks-in-focus",
+  "generated_at_ist": "2026-12-04T08:10:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No stock-level catalysts could be sourced; only the scheduled RBI MPC (10:00 IST) supports a sector watch on rate-sensitives.",
+  "evidence": [
+    {"metric": "Nifty 50 close 2026-12-03 (single source)", "value": 25648.50, "change_pct": -0.08, "as_of_ist": "2026-12-03T15:30:00+05:30", "data_type": "close", "source": "Upstox pre-market note, updated 2026-12-04 07:28 IST", "url": "https://upstox.com/news/market-news/stocks/gift-nifty-futures-signal-gap-down-open-for-indian-stocks-ahead-of-rbi-mpc-outcome-key-things-to-track-today/article-204446/"},
+    {"metric": "RBI MPC outcome due 10:00 IST; Upstox says a 25-50bp hike is possible (single source)", "value": null, "change_pct": null, "as_of_ist": "2026-12-04T07:28:00+05:30", "data_type": "live", "source": "Upstox", "url": "https://upstox.com/news/market-news/stocks/gift-nifty-futures-signal-gap-down-open-for-indian-stocks-ahead-of-rbi-mpc-outcome-key-things-to-track-today/article-204446/"}
+  ],
+  "india_read_through": "Rate-sensitive sectors (banks, autos, realty) are likely to be the most reactive to the 10:00 IST RBI decision, with direction depending on the outcome versus expectations. No single stock news item could be verified, so no stock is named as the index-moving name. Oil-linked names (OMCs, IndiGo, Asian Paints, Apollo Tyres) were flagged by Upstox, but Brent was roughly flat in that source.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: Brent change -2.5% (parent context, no source/time given) vs $92.90 vs $92.85 prior close, about flat (Upstox, 2026-12-04 07:10 IST)",
+    "Upstox GIFT Nifty 24,740 at 06:50 IST is described as a gap-down of about 908 points (about 3.5%) while showing only -0.11%; internally inconsistent, treat as unreliable until checked against NSE/NSE IX",
+    "Unconfirmed: Upstox lists KSH International, Inox India, IEX, Paras Defence, VIP Industries and Dr Reddy's as in focus for unspecified 'corporate action developments'; no filing found",
+    "Unconfirmed: a sidebar headline says Max Healthcare +6% and Grasim/HDFC Life -2% on Dec 3; could not verify, and search results pointed to conflicting dates",
+    "RBI hike size (25bp vs 50bp) is uncertain; a surprise either way is a risk for banks, autos and realty"
+  ],
+  "missing_data": [
+    "moneycontrol.com fetch blocked",
+    "economictimes.indiatimes.com fetch blocked",
+    "No dated December 4 2026 stocks-to-watch list found via search (results were 2025)",
+    "Nifty 50 top gainers/losers with percent change for Dec 3 not found",
+    "Sector index performance for Dec 3 not found",
+    "F&O build-up, delivery, 52-week highs/lows, bulk/block deals not found",
+    "Company filings (NSE/BSE), post-close results and broker rating changes not found",
+    "Indian ADR move details (HDB/IBN -1.8%), SOX +3.9%, Europe banks -1.4% came from the parent and were not independently sourced",
+    "nseindia.com and bseindia.com filings not accessed"
+  ],
+  "stocks": [],
+  "india_headlines": [
+    {"headline": "GIFT Nifty signals gap-down open ahead of RBI MPC outcome; MPC decision at 10 am IST, 25-50bp hike possible", "affects": "Banks, Auto, Realty (rate-sensitive)", "bias": "negative", "source": "Upstox", "url": "https://upstox.com/news/market-news/stocks/gift-nifty-futures-signal-gap-down-open-for-indian-stocks-ahead-of-rbi-mpc-outcome-key-things-to-track-today/article-204446/", "published_ist": "2026-12-04T07:28:00+05:30"}
+  ]
+}

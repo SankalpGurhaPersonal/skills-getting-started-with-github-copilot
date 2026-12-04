@@ -1,0 +1,54 @@
+{
+  "agent": "europe-markets",
+  "generated_at_ist": "2026-12-04T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Europe closed flat (STOXX 600 +0.1%, six-session winning run) as defence and tech gains offset a 1.4% slide in banks.",
+  "evidence": [
+    {
+      "metric": "STOXX 600 close (single source for level; 656.76/+0.11% also reported by a secondary outlet)",
+      "value": 656.67,
+      "change_pct": 0.1,
+      "as_of_ist": "2026-12-03T23:20:00+05:30",
+      "data_type": "close",
+      "source": "IUX24 (STOXX 600 report)",
+      "url": "https://www.iux24.com/news/european-stoxx-600-rises-for-sixth-session-as-tech-and-defence-gains-offset-financials-slide-20261203/"
+    },
+    {
+      "metric": "STOXX 600 banks sector change (single source)",
+      "value": null,
+      "change_pct": -1.4,
+      "as_of_ist": "2026-12-03T23:20:00+05:30",
+      "data_type": "close",
+      "source": "IUX24 (STOXX 600 report)",
+      "url": "https://www.iux24.com/news/european-stoxx-600-rises-for-sixth-session-as-tech-and-defence-gains-offset-financials-slide-20261203/"
+    },
+    {
+      "metric": "CAC 40 change (approx, no level given; single source)",
+      "value": null,
+      "change_pct": 0.1,
+      "as_of_ist": "2026-12-04T01:55:42+05:30",
+      "data_type": "close",
+      "source": "Panthere Group",
+      "url": "https://www.pantheregroup.com/2026/12/03/european-stocks-finish-choppy-trading-day-slightly-higher-2/"
+    }
+  ],
+  "india_read_through": "Neutral. Europe's flat close carries little weight for Nifty and the US session should dominate. Weak European banks (-1.4%) are a mild negative sentiment cue for Indian private banks and financials, mainly those with foreign institutional ownership. No energy-sector read is available. Exporters with large European revenue (IT services, pharma, auto components) get no clear signal from a flat index; defence and tech strength in Europe is of limited relevance to them.",
+  "sectors_positive": ["Defence (+2.1%)", "Technology (+1.7%)"],
+  "sectors_negative": ["Banks (-1.4%)", "Financial services (-1.4%)", "Insurers (-1.6%)"],
+  "risks": [
+    "conflict: STOXX 600 close 656.67 +0.1% (IUX24, 2026-12-03 23:20 IST) vs 656.76 +0.11% (secondary outlet via search summary, time not stated)",
+    "conflict: DAX +0.34% at 25,900 (tradingeconomics page dated 2026-12-04, time and live/close status not stated) vs roughly +0.1% (Panthere Group, 2026-12-03); tradingeconomics figure not used",
+    "US non-farm payrolls due Friday 2026-12-04 may override the European close",
+    "Europe closes before the US session, so the signal may be superseded; confidence kept low"
+  ],
+  "missing_data": [
+    "DAX close and percent change: no reliable dated close found (tradingeconomics value had unclear as-of time and conflicts with other reports)",
+    "FTSE 100 close and percent change: only 'just above unchanged' reported, no figure",
+    "CAC 40 close level: not reported",
+    "European energy sector percent change: not reported in any source found",
+    "Euro Stoxx 50 futures: no quote found",
+    "Reuters/Bloomberg close reports: not found in search results"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "agent": "commodities",
+  "generated_at_ist": "2026-12-04T07:40:00+05:30",
+  "status": "partial",
+  "signal": 2,
+  "signal_confidence": "low",
+  "headline": "Brent fell 2.51% to $92.94 on Thursday's settle (rule +2), a tailwind for India, but only crude was found so confidence is low.",
+  "evidence": [
+    {
+      "metric": "Brent settle (Thursday 2026-12-03), single source",
+      "value": 92.94,
+      "change_pct": -2.51,
+      "as_of_ist": "2026-12-04T03:41:00+05:30",
+      "data_type": "close",
+      "source": "Reuters via Investing.com (settle figure also in WAM headline)",
+      "url": "https://za.investing.com/news/commodities-news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-4610133"
+    },
+    {
+      "metric": "WTI settle (Thursday 2026-12-03), single source",
+      "value": 84.36,
+      "change_pct": -3.02,
+      "as_of_ist": "2026-12-04T03:41:00+05:30",
+      "data_type": "close",
+      "source": "The Circuitry (Thursday settle; Reuters cites -3.02%)",
+      "url": "https://thecircuitry.to/article/oil-falls-as-wti-settles-at-8436-and-brent-at-9294-mx82mjz0"
+    },
+    {
+      "metric": "Brent early Asia quote, single source",
+      "value": 93.00,
+      "change_pct": 0.06,
+      "as_of_ist": "2026-12-04T07:01:00+05:30",
+      "data_type": "live",
+      "source": "Reuters via Investing.com. Change is +$0.06 on the settle, so about +0.06%, a derived figure.",
+      "url": "https://za.investing.com/news/commodities-news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-4610133"
+    }
+  ],
+  "india_read_through": "Lower crude eases pressure on India's import bill, trade deficit, the rupee and CPI inflation. Positive: OMCs (BPCL, HPCL, IOC) from better marketing margins; paints and tyres from lower crude-linked input costs; aviation from lower ATF. Negative: upstream oil (ONGC, Oil India) from lower realisations. Metals and gold financiers cannot be read because no data was found. Brent is still high near $93 after a roughly 19% fall in November, so the relief is partial.",
+  "sectors_positive": ["OMCs (BPCL, HPCL, IOC)", "paints", "aviation", "tyres"],
+  "sectors_negative": ["upstream oil (ONGC, Oil India)"],
+  "risks": [
+    "Brent is flat in early Asia ($93.00, +$0.06), so the Thursday drop may not extend into Friday.",
+    "Middle East supply disruption headlines could reverse the move quickly.",
+    "conflict: Brent 94.36 (Free Press Kashmir, intraday Thursday) vs 92.94 (settle via WAM/Circuitry). The intraday figure is superseded by the settle.",
+    "Natural gas, gold, silver, copper and aluminium were not found, so the metals and gold read-through is unsupported."
+  ],
+  "missing_data": [
+    "Natural gas: only an unattributed, undated sidebar quote was found, not usable. Web search was rate-limited (too_many_requests).",
+    "Gold: only an undated sidebar quote was found, not usable. No dated source found.",
+    "Silver: only an undated sidebar quote was found, not usable. No dated source found.",
+    "Copper: no dated value found for the overnight window.",
+    "Aluminium: no value found, because the search was rate-limited.",
+    "wam.ae article fetch returned no figures, so it could not be used to verify the settle timestamp."
+  ]
+}

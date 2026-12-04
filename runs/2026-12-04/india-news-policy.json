@@ -1,0 +1,43 @@
+{
+  "agent": "india-news-policy",
+  "generated_at_ist": "2026-12-04T07:55:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "RBI MPC decision due 10:00 IST today with a 25 bp hike to 5.75% widely expected and no confirmed new overnight policy surprise.",
+  "evidence": [
+    {
+      "metric": "RBI repo rate before Dec 4 decision (single source, secondary; conflicts with other search snippets)",
+      "value": 5.5,
+      "change_pct": null,
+      "as_of_ist": "2026-12-03T09:11:00+05:30",
+      "data_type": "close",
+      "source": "Goodreturns (preview; consensus 25 bp hike to 5.75%, SBI Research 50 bp)",
+      "url": "https://www.goodreturns.in/news/rbi-mpc-meeting-december-2026-date-time-will-gov-sanjay-malhotra-announce-another-repo-rate-hike-1551155.html"
+    },
+    {
+      "metric": "SEBI circular on technology governance framework for MII subsidiaries, effective 2027-04-01 (single source, secondary)",
+      "value": "issued 2026-12-01",
+      "change_pct": null,
+      "as_of_ist": "2026-12-01T00:00:00+05:30",
+      "data_type": "close",
+      "source": "taxguru.in via search summary; not verified on sebi.gov.in",
+      "url": "https://taxguru.in/?p=1107828"
+    }
+  ],
+  "india_read_through": "The scheduled RBI decision at 10:00 IST is the main event. A 25 bp hike is the consensus and is largely priced in. A 50 bp hike or a more hawkish stance would hurt banks, NBFCs, autos and real estate. A smaller hike or a dovish tone would help rate-sensitive sectors. The SEBI MII circular is minor and affects exchanges, depositories and clearing corporations only marginally. The Tata Sons listing offer (Dec 1-7) is a corporate item that I could not verify.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "RBI outcome at 10:00 IST is after the open, so the opening gap does not reflect it.",
+    "A 50 bp hike would be a hawkish surprise for banks, NBFCs, real estate and autos.",
+    "conflict: repo rate 5.25% (earlier search snippets on Aug 2026 hold) vs 5.50% (Goodreturns, 2026-12-03 09:11 IST); the Oct 2026 hike explains the difference but it was not verified on rbi.org.in"
+  ],
+  "missing_data": [
+    "rbi.org.in primary press release for the Dec 4 decision: not yet published at run time",
+    "Overnight Dec 3 15:30 to Dec 4 07:40 IST SEBI/PIB/exchange filings: no verified items found; primary sites not fetched",
+    "Nifty constituent block deals, rating changes and management changes: no dated 2026 sources found",
+    "Government tax, trade and tariff changes in the window: none found",
+    "Tata Sons listing offer details: not verified"
+  ]
+}

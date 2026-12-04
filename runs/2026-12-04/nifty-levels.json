@@ -1,0 +1,68 @@
+{
+  "agent": "nifty-levels",
+  "generated_at_ist": "2026-12-04T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Nifty map: supports 25,650/25,500, resistances 25,820/25,990-26,000; Bank Nifty pivots withheld because the day low was not found.",
+  "evidence": [
+    {"metric": "Nifty 50 prev session OHLC 2026-12-03: O 25779.85 H 25820.00 L 25480.75 C 25648.50 (prev close 25670.00); multiple media sources agree, not official NSE", "value": 25648.5, "change_pct": -0.08, "as_of_ist": "2026-12-03T15:30:00+05:30", "data_type": "close", "source": "Multibagg, Kotak Neo closing bell", "url": "https://www.multibagg.ai/market-pulse/articles/nifty-intraday-selloff-december-three-cmx7x6zfa000q2womrtzc6y8v"},
+    {"metric": "Nifty classic pivots (calculated). Inputs H 25820, L 25480.75, C 25648.50. P=(25820+25480.75+25648.50)/3=76949.25/3=25649.75; R1=2P-L=51299.50-25480.75=25818.75; S1=2P-H=51299.50-25820=25479.50; H-L=339.25; R2=P+339.25=25989.00; S2=P-339.25=25310.50; R3=H+2(P-L)=25820+2(169.00)=26158.00; S3=L-2(H-P)=25480.75-2(170.25)=25140.25", "value": 25649.75, "change_pct": null, "as_of_ist": "2026-12-04T07:50:00+05:30", "data_type": "close", "source": "calculated", "url": "https://www.kotakneo.com/news/market-news/closing-bell-3-december-2026-sensex-falls-263-points-nifty-slips-below-25650-ahead-of-rbi-policy/"},
+    {"metric": "GIFT Nifty last (Dec 3 reading, about 125.5 pts premium to Nifty close); implied open; single source; not a live pre-open quote", "value": 25774, "change_pct": 0.49, "as_of_ist": "2026-12-03T23:59:00+05:30", "data_type": "delayed", "source": "HDFC Sky", "url": "https://hdfcsky.com/news/gift-nifty-signals-higher-open-for-sensex-nifty-on-friday-2"},
+    {"metric": "Nifty option OI (Dec 8 weekly, as of Dec 2 evening, stale by one session): max call OI 26000, nearest put base 25600; PCR 0.82; max pain not found; single source", "value": 26000, "change_pct": null, "as_of_ist": "2026-12-02T18:04:00+05:30", "data_type": "close", "source": "SAMCO Securities via chanakyanipothi.com", "url": "https://chanakyanipothi.com/nifty-bank-nifty-outlook-2-december-2026/"},
+    {"metric": "Nifty analyst support 25500, resistance 25800 (Dec 3 close note); single source", "value": 25500, "change_pct": null, "as_of_ist": "2026-12-03T16:00:00+05:30", "data_type": "close", "source": "Liquide / The Open Press", "url": "https://blog.liquide.life/share-market-today-nifty-slips-22-points-to-25-648-sensex-drops-263-points-as-banking-it-and-metal-stocks-drag-markets/"},
+    {"metric": "Nifty 52-week high (intraday, Dec 1 2026); single source", "value": 26373.2, "change_pct": null, "as_of_ist": "2026-12-01T15:30:00+05:30", "data_type": "close", "source": "Angel One", "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-1-2026-tata-motors-pv-and-bel-gain-while-bajaj-auto-drops-3"},
+    {"metric": "Bank Nifty close Dec 3 2026; single source; CNBC-TV18 63278 close, one post 63371.25; open 64027 and high 64086 from Liquide only; day low not found, so pivots NOT calculated", "value": 63275.7, "change_pct": -0.8, "as_of_ist": "2026-12-03T15:30:00+05:30", "data_type": "close", "source": "Liquide", "url": "https://blog.liquide.life/share-market-today-nifty-slips-22-points-to-25-648-sensex-drops-263-points-as-banking-it-and-metal-stocks-drag-markets/"},
+    {"metric": "Bank Nifty option OI (Dec 29 monthly, as of Dec 2 evening, stale by one session): put base 63000, max call writing 64000; PCR 0.93; max pain not found; single source", "value": 64000, "change_pct": null, "as_of_ist": "2026-12-02T18:04:00+05:30", "data_type": "close", "source": "SAMCO Securities via chanakyanipothi.com", "url": "https://chanakyanipothi.com/nifty-bank-nifty-outlook-2-december-2026/"},
+    {"metric": "Bank Nifty analyst support 62800, resistance 63800 (Dec 3 close note); single source", "value": 62800, "change_pct": null, "as_of_ist": "2026-12-03T16:00:00+05:30", "data_type": "close", "source": "Liquide", "url": "https://blog.liquide.life/share-market-today-nifty-slips-22-points-to-25-648-sensex-drops-263-points-as-banking-it-and-metal-stocks-drag-markets/"}
+  ],
+  "india_read_through": "Nifty is set for a modest gap-up (GIFT about 25,774) into the RBI policy decision. A hold above 25,650 keeps the 25,820 and 25,990-26,000 resistance zone in play. Failure below 25,500 would open 25,310 and 25,300. Likely Nifty range is 25,480 to 25,990 and the policy outcome can widen it. Bank Nifty likely range is 62,800 to 64,000. The day's key level is Nifty 25,500, which is S1, the Dec 3 low and an analyst support. Bank Nifty is more rate-sensitive, and its key level is 63,000.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "RBI policy decision is due Dec 4 and some sources price a possible 50 bp hike, so levels may be overrun on the announcement",
+    "GIFT Nifty 25,774 is a Dec 3 reading and not a live pre-open quote, so the expected open is provisional",
+    "OI levels are from Dec 2 evening and are one session stale; max pain was not found for either index",
+    "conflict: Bank Nifty close 63275.70 (Liquide, Dec 3) vs 63278 (CNBC-TV18, Dec 3) vs 63371.25 (Markets Today on X, Dec 3)",
+    "OHLC is from media reports, not official NSE files"
+  ],
+  "missing_data": [
+    "Bank Nifty Dec 3 day low (pivots not calculated)",
+    "Bank Nifty prev OHLC from a second source",
+    "Max pain for Nifty and Bank Nifty",
+    "20, 50 and 200 day moving averages for both indices",
+    "5 and 20 session swing high and low (only Dec 1-3 partial values found)",
+    "Fresh OI as of Dec 3 close",
+    "thehawk.in 403",
+    "chanakyanipothi 4 Dec outlook 404"
+  ],
+  "levels": {
+    "nifty": {
+      "previous_close": 25648.5,
+      "expected_open": 25774,
+      "supports": [
+        {"level": 25650, "strength": "normal", "methods": ["pivot P 25649.75", "previous close 25648.5"], "if_broken": "gap fill complete, sellers retain control, 25,500 next"},
+        {"level": 25500, "strength": "strong", "methods": ["S1 25479.5", "Dec 3 low 25480.75", "analyst support 25500"], "if_broken": "bearish, opens 25,310 (S2) and 25,300"}
+      ],
+      "resistances": [
+        {"level": 25820, "strength": "strong", "methods": ["R1 25818.75", "Dec 3 high 25820", "analyst resistance 25800"], "if_broken": "short covering, targets 26,000"},
+        {"level": 26000, "strength": "strong", "methods": ["max call OI 26000 (Dec 2 data)", "R2 25989"], "if_broken": "call writers squeezed, 26,158 (R3) next"}
+      ],
+      "pivots": {"P": 25649.75, "R1": 25818.75, "R2": 25989.0, "R3": 26158.0, "S1": 25479.5, "S2": 25310.5, "S3": 25140.25},
+      "likely_range": [25480, 25990]
+    },
+    "banknifty": {
+      "previous_close": 63275.7,
+      "supports": [
+        {"level": 63000, "strength": "normal", "methods": ["put OI base 63000 (Dec 2 data)"], "if_broken": "weak banks, 62,800 next"},
+        {"level": 62800, "strength": "normal", "methods": ["analyst support 62800"], "if_broken": "bearish, 62,500 next"}
+      ],
+      "resistances": [
+        {"level": 63800, "strength": "normal", "methods": ["analyst resistance 63800"], "if_broken": "relief rally, 64,000 next"},
+        {"level": 64000, "strength": "strong", "methods": ["max call OI 64000 (Dec 2 data)", "Dec 3 high 64086 (single source)"], "if_broken": "call unwinding, 65,000 next"}
+      ],
+      "pivots": {"P": null, "R1": null, "R2": null, "R3": null, "S1": null, "S2": null, "S3": null},
+      "likely_range": [62800, 64000]
+    }
+  }
+}

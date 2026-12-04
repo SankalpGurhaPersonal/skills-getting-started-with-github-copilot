@@ -1,0 +1,45 @@
+{
+  "agent": "india-technicals",
+  "generated_at_ist": "2026-12-04T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Nifty ended a volatile third straight down session at 25,648.50 inside a 25,480.75-25,820.00 range with no sourced moving-average, RSI or breadth data, so the read is neutral with low confidence.",
+  "evidence": [
+    {"metric": "Nifty 50 previous session open (single source)", "value": 25779.85, "change_pct": null, "as_of_ist": "2026-12-03T15:30:00+05:30", "data_type": "close", "source": "Multibagg.ai market pulse (Kotak Neo confirms open 25,779.85)", "url": "https://www.multibagg.ai/market-pulse/articles/nifty-intraday-selloff-december-three-cmx7x6zfa000q2womrtzc6y8v"},
+    {"metric": "Nifty 50 previous session high (single source)", "value": 25820.00, "change_pct": null, "as_of_ist": "2026-12-03T15:30:00+05:30", "data_type": "close", "source": "Multibagg.ai market pulse", "url": "https://www.multibagg.ai/market-pulse/articles/nifty-intraday-selloff-december-three-cmx7x6zfa000q2womrtzc6y8v"},
+    {"metric": "Nifty 50 previous session low", "value": 25480.75, "change_pct": null, "as_of_ist": "2026-12-03T15:30:00+05:30", "data_type": "close", "source": "Multibagg.ai market pulse; Kotak Neo closing bell", "url": "https://www.kotakneo.com/news/market-news/closing-bell-3-december-2026-sensex-falls-263-points-nifty-slips-below-25650-ahead-of-rbi-policy/"},
+    {"metric": "Nifty 50 close (prev close 25,670.00)", "value": 25648.50, "change_pct": -0.08, "as_of_ist": "2026-12-03T15:30:00+05:30", "data_type": "close", "source": "Kotak Neo closing bell, 5:05 PM IST", "url": "https://www.kotakneo.com/news/market-news/closing-bell-3-december-2026-sensex-falls-263-points-nifty-slips-below-25650-ahead-of-rbi-policy/"},
+    {"metric": "Sensex close", "value": 83367.37, "change_pct": -0.31, "as_of_ist": "2026-12-03T15:30:00+05:30", "data_type": "close", "source": "Kotak Neo closing bell", "url": "https://www.kotakneo.com/news/market-news/closing-bell-3-december-2026-sensex-falls-263-points-nifty-slips-below-25650-ahead-of-rbi-policy/"},
+    {"metric": "Sensex intraday low (single source)", "value": 83001.21, "change_pct": null, "as_of_ist": "2026-12-03T15:30:00+05:30", "data_type": "close", "source": "Multibagg.ai market pulse", "url": "https://www.multibagg.ai/market-pulse/articles/nifty-intraday-selloff-december-three-cmx7x6zfa000q2womrtzc6y8v"},
+    {"metric": "Nifty Midcap 100 (single source)", "value": null, "change_pct": -0.04, "as_of_ist": "2026-12-03T15:30:00+05:30", "data_type": "close", "source": "The Open Press (level not given, change only)", "url": "https://theopenpress.in/article/stock-market-today-sensex-nifty-december-3-2026-closing"},
+    {"metric": "Nifty Smallcap 100 (single source)", "value": null, "change_pct": 0.13, "as_of_ist": "2026-12-03T15:30:00+05:30", "data_type": "close", "source": "The Open Press (level not given, change only)", "url": "https://theopenpress.in/article/stock-market-today-sensex-nifty-december-3-2026-closing"},
+    {"metric": "Nifty PSU Bank (weakest sector, single source)", "value": null, "change_pct": -1.76, "as_of_ist": "2026-12-03T15:30:00+05:30", "data_type": "close", "source": "Kotak Neo closing bell", "url": "https://www.kotakneo.com/news/market-news/closing-bell-3-december-2026-sensex-falls-263-points-nifty-slips-below-25650-ahead-of-rbi-policy/"},
+    {"metric": "Commentary support 25,500 / resistance 25,800 for Nifty (single source, commentary not calculated)", "value": "25500 / 25800", "change_pct": null, "as_of_ist": "2026-12-03T17:00:00+05:30", "data_type": "close", "source": "The Open Press", "url": "https://theopenpress.in/article/stock-market-today-sensex-nifty-december-3-2026-closing"},
+    {"metric": "Nifty classic pivot P (calculated: (25820.00+25480.75+25648.50)/3)", "value": 25649.75, "change_pct": null, "as_of_ist": "2026-12-04T07:50:00+05:30", "data_type": "close", "source": "Calculated from Dec 3 H/L/C above", "url": "https://www.multibagg.ai/market-pulse/articles/nifty-intraday-selloff-december-three-cmx7x6zfa000q2womrtzc6y8v"},
+    {"metric": "Nifty R1 (calculated: 2P-L = 51299.50-25480.75)", "value": 25818.75, "change_pct": null, "as_of_ist": "2026-12-04T07:50:00+05:30", "data_type": "close", "source": "Calculated from Dec 3 H/L/C above", "url": "https://www.multibagg.ai/market-pulse/articles/nifty-intraday-selloff-december-three-cmx7x6zfa000q2womrtzc6y8v"},
+    {"metric": "Nifty R2 (calculated: P+(H-L) = 25649.75+339.25)", "value": 25989.00, "change_pct": null, "as_of_ist": "2026-12-04T07:50:00+05:30", "data_type": "close", "source": "Calculated from Dec 3 H/L/C above", "url": "https://www.multibagg.ai/market-pulse/articles/nifty-intraday-selloff-december-three-cmx7x6zfa000q2womrtzc6y8v"},
+    {"metric": "Nifty S1 (calculated: 2P-H = 51299.50-25820.00)", "value": 25479.50, "change_pct": null, "as_of_ist": "2026-12-04T07:50:00+05:30", "data_type": "close", "source": "Calculated from Dec 3 H/L/C above", "url": "https://www.multibagg.ai/market-pulse/articles/nifty-intraday-selloff-december-three-cmx7x6zfa000q2womrtzc6y8v"},
+    {"metric": "Nifty S2 (calculated: P-(H-L) = 25649.75-339.25)", "value": 25310.50, "change_pct": null, "as_of_ist": "2026-12-04T07:50:00+05:30", "data_type": "close", "source": "Calculated from Dec 3 H/L/C above", "url": "https://www.multibagg.ai/market-pulse/articles/nifty-intraday-selloff-december-three-cmx7x6zfa000q2womrtzc6y8v"}
+  ],
+  "india_read_through": "Nifty key levels for the Dec 4 session: resistance 25,800-25,820 (prev high, R1 25,818.75, then R2 25,989.00); support 25,480-25,500 (prev low, S1 25,479.50, then S2 25,310.50); pivot 25,649.75 sits just above the close. A sustained move above 25,820 would end the three-day slide and open R2; a close below 25,480 would extend the pullback toward S2. Nifty recovered about 168 points off the low, which shows dip buying, but banks led the weakness (PSU Bank -1.76%) ahead of the RBI policy decision on Dec 4, so the policy outcome is the main trigger for a break either way. Bank Nifty levels cannot be stated because no Dec 3 OHLC was found.",
+  "sectors_positive": ["Pharma", "Media"],
+  "sectors_negative": ["PSU Banks", "IT", "Metal"],
+  "risks": [
+    "conflict: Sensex close 83,024.80 (Industrywired, Dec 3) vs 83,367.37 (Kotak Neo, 17:05 IST Dec 3); majority of sources support 83,367.37",
+    "conflict: Sensex open 84,133.80 (thelibraryestate) is above the prior close of 83,630.69 and is not corroborated; left out of evidence",
+    "Nifty high 25,820.00 and open come from one primary-grade-less media source; pivots depend on it (single source)",
+    "RBI policy decision on Dec 4 can override technical levels; pivot levels were calculated, not sourced",
+    "Signal 0 is a default for an unconfirmed range-bound read, since DMAs, RSI and breadth were not found to test the scoring guide"
+  ],
+  "missing_data": [
+    "Bank Nifty previous session OHLC: not reported by Kotak Neo, thelibraryestate, The Open Press or Multibagg; nseindia.com and niftyindices.com were not fetched in this run",
+    "Bank Nifty pivots, support and resistance: depend on Bank Nifty OHLC",
+    "Sensex full OHLC: only close and one low found; high not reported",
+    "Nifty 20, 50 and 200 DMA: no 2026-12-03 source found",
+    "RSI(14) and MACD: no source found",
+    "NSE advance-decline ratio for Dec 3 2026: not reported (only Nov 16 2026 top-500 reading seen, stale)",
+    "Nifty Midcap and Smallcap index levels and trend: only one-day change found, no trend or levels",
+    "thehawk.in 403"
+  ]
+}

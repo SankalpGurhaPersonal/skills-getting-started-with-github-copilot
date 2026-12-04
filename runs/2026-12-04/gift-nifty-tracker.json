@@ -1,0 +1,36 @@
+{
+  "agent": "gift-nifty-tracker",
+  "generated_at_ist": "2026-12-04T07:40:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "GIFT Nifty 25,745.50 is down 0.10% on its own prior settle, but the gap versus the Nifty 50 close could not be computed, so the signal is a low-confidence neutral.",
+  "evidence": [
+    {
+      "metric": "GIFT Nifty last price (single source; contract month not named on page)",
+      "value": 25745.5,
+      "change_pct": -0.1,
+      "as_of_ist": "2026-12-04T07:39:00+05:30",
+      "data_type": "delayed",
+      "source": "Niftytrader GIFT Nifty live page (latest public snapshot; page says data may be delayed). Change is -24.50 points vs prior GIFT close of 25,770.",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    }
+  ],
+  "india_read_through": "No implied opening gap for the Nifty 50 can be stated because the 2026-12-03 NSE close was not found. GIFT Nifty is only 0.10% below its own prior level, which suggests a roughly flat to slightly soft open, but this is not a computed gap. Whether the move holds into the cash session cannot be judged without overnight high/low or US-close data. An RBI policy decision may be due today (unconfirmed, from an earlier search snippet).",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Price source is a third-party aggregator that warns of possible delay, and it is not NSE IX. The contract month is unconfirmed.",
+    "The page's near-month Nifty futures figure (25,781.1, +44.5) is a futures price, not the spot close, so it was not used as the previous close.",
+    "Normal futures basis could not be adjusted without the spot close.",
+    "Possible RBI policy event on 2026-12-04, unconfirmed."
+  ],
+  "missing_data": [
+    "Previous Nifty 50 close (2026-12-03): search results returned only 2025 or earlier-2026 closes, nothing for that date",
+    "Implied gap in points and percent: needs the previous Nifty 50 close",
+    "Overnight high/low and US-close level of GIFT Nifty: not found, so held or faded cannot be assessed",
+    "Active GIFT Nifty contract month: not stated by source",
+    "Session status: not stated by source; GIFT Nifty session 1 is reported to run 06:30-15:40 IST, but the current session was not confirmed",
+    "nseindia.com and nseix.com were not queried directly; only aggregator pages were checked"
+  ]
+}
