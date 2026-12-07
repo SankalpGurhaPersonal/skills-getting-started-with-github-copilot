@@ -1,0 +1,62 @@
+{
+  "agent": "bear-advocate",
+  "generated_at_ist": "2026-12-07T08:00:00+05:30 (approximate: no shell available to run TZ=Asia/Kolkata date; set after data-verifier at 07:55 IST)",
+  "status": "complete",
+  "signal": null,
+  "thesis": "Friday's AI/chip rout on Wall Street (Nasdaq Composite -2.37%), a narrow bank-led Indian rally with negative breadth, renewed FII selling, and a hawkish rate backdrop (RBI +50 bp to 6%, US 10-year near 5%, Fed meeting Dec 8-9) could cause the GIFT-implied gap-up to fade and push Nifty below its 25,698.90 close. The case is weak because GIFT Nifty already prices the US selloff and still points about 181 pts higher.",
+  "best_facts": [
+    {
+      "fact": "US tech-led selloff on Friday: Nasdaq Composite fell 2.37%, led by semiconductors (SOX -6.4%, single source, level not found) and S&P 500 IT -3.8% (single source). Verifier marked the Nasdaq move verified. The S&P 500 level (7297.07, -1.47%) is only a warning (unverified), not a critical issue. Bearish for Nifty IT and for risk appetite.",
+      "source_file": "runs/2026-12-07/us-markets.json",
+      "metric": "Nasdaq Composite close",
+      "value": 24186.78,
+      "as_of_ist": "2026-12-05T02:30:00+05:30"
+    },
+    {
+      "fact": "The 4 Dec Indian rally was narrow: Nifty rose only 0.20% while Bank Nifty rose 1.33%. NSE breadth was negative (1,673 advances vs 1,945 declines, A/D 0.86), Midcap 100 -0.02% and Smallcap 100 -0.20%. The technicals report adds an analyst comment that daily oscillators are overbought, though no RSI value was sourced. A gap-up into thin breadth is more likely to fade.",
+      "source_file": "runs/2026-12-07/india-technicals.json",
+      "metric": "NSE advances (declines 1,945; A/D ratio 0.86)",
+      "value": 1673,
+      "as_of_ist": "2026-12-04T16:00:00+05:30"
+    },
+    {
+      "fact": "FIIs were net sellers in cash for two straight sessions (Dec 3: -1,096.08 crore; Dec 4: -456.31 crore, verified). Excluding the Nov 30 inflow of +6,305 crore, flows are mixed to slightly negative, and FII index futures positioning is unknown, so a short build-up cannot be ruled out. Private banks, which led Friday's rally, carry the heaviest FPI ownership.",
+      "source_file": "runs/2026-12-07/institutional-flows.json",
+      "metric": "FII/FPI net cash provisional, 04 Dec 2026 (INR crore, NSE+BSE, single source)",
+      "value": -456.31,
+      "as_of_ist": "2026-12-04T18:00:00+05:30"
+    }
+  ],
+  "supporting_context_not_counted_separately": [
+    "fx-rates.json: US 10-year yield 5.039% (as of 2026-12-07T07:45:00+05:30, page showed date only; verifier check 5.02%, about 2 bp apart, verified). Fed meets Dec 8-9 with a 25 bp hike expected, per fx-rates.json. A hawkish surprise would lift yields and the dollar.",
+    "fx-rates.json / india-news-policy.json: RBI hiked the repo rate 50 bp to 6.00% on 2026-12-04 (11:38 IST). One report says 31 of 40 economists expected 25 bp, so markets may still be digesting the hawkish follow-through. This predates the overnight window and is mostly priced, so it is context only.",
+    "gift-nifty-tracker.json: GIFT Nifty 25,880.0, -6.5 pts vs its own prior close and about 70 pts below its day high of 25,950 (2026-12-07T07:39:00+05:30, single source, unverified). That is a mild overnight fade, not fresh upward momentum.",
+    "derivatives-positioning.json: max pain 25,700 (2026-12-04T16:10:00+05:30) sits almost exactly at the 25,698.90 previous close. With the weekly expiry on Tue 2026-12-08, this may pull a gap-up back toward the prior close. It supports a fade but does not by itself point below the close."
+  ],
+  "invalidation": [
+    "Nifty 50 holds above the previous close of 25,698.90 into the 15:30 IST close on 2026-12-07. This is the primary forecast test and invalidates the bear case outright.",
+    "Nifty opens near the GIFT-implied 25,880 area (GIFT 25,880.0 at 07:39 IST) and holds the gap through the first hour instead of fading back toward max pain at 25,700.",
+    "Nifty breaks above 26,000 (call-OI and technical resistance per derivatives-positioning.json and india-technicals.json) during the 2026-12-07 session.",
+    "The North Asia rebound holds through the Indian session: Nikkei +1% and Kospi +1.5% at the open (asia-markets.json, 2026-12-07T07:24 IST), resolving the conflicting snapshots in the bullish direction.",
+    "US index futures turn clearly positive before or during the Indian session, which would signal a reversal of Friday's chip selloff. They were not found in this run.",
+    "Bank Nifty breaks above 64,800 resistance (india-technicals.json), extending Friday's bank-led leadership.",
+    "Brent stays at or below 91.63 (Friday settle, verified) rather than rebounding. An unverified oilprice.com snapshot showed 92.46 with no timestamp."
+  ],
+  "counter_arguments": [
+    "GIFT Nifty at 25,880.0 (07:39 IST) implies about +181 pts (+0.70%) over the 25,698.90 close. This is the strongest bullish fact, and it already reflects Friday's US selloff because GIFT traded through it. A bear close needs the index to give back the whole gap and then some. Why it may matter less: it is a single unverified source, the 29 Dec contract carries an unsourced futures premium (the child itself judges the adjusted gap at about +0.15% to +0.5%), and GIFT is slightly down on its own day and below its high. Even so, this counter-argument is the main reason the bear case is weak.",
+    "Asia is attempting a Monday rebound (Nikkei +1%, Kospi +1.5%, Topix +0.66%, Hang Seng +0.33%, ASX +0.34% early Monday). Why it may matter less: the snapshots conflict (Nikkei -0.47% and Kospi -0.1% in other readings from the same page), all have relative timestamps only, and none has a level.",
+    "The US selloff was concentrated in semiconductors, not IT services. The Russell 2000 fell only 0.2% and more S&P stocks rose than fell, so the Nasdaq headline overstates the damage to India. Why it may matter less: it still dents global risk appetite and AI-linked sentiment. But it does weaken fact 1 as a Nifty-wide driver.",
+    "Brent fell 1.4% to 91.63 (verified), which is positive for India's import bill, the rupee, OMCs and inflation. Why it may matter less: the commodities weight is small (5), and an unverified later snapshot hints crude may have rebounded.",
+    "DIIs bought 743.19 crore on Dec 4 and 2,909.89 crore month-to-date, and FIIs are still net buyers month-to-date (+340.07 crore). This cushions FII selling. Why it may matter less: the FII selling is recent, while the positive totals rest on one Nov 30 inflow.",
+    "Positioning is not crowded: PCR 0.91, India VIX 15.06 and easing. No fear premium or short-squeeze risk either way. That makes it neutral, not bullish.",
+    "The bearish score of -2.55 is almost entirely the us-markets -2 signal, and GIFT Nifty already prices that same overnight move. The scorer's estimated probability of an up close is 49.23% (heuristic, uncalibrated), which is essentially a coin flip."
+  ],
+  "double_counting_notes": [
+    "Grouped as ONE cause (Friday AI/chip selloff): the us-markets declines (S&P 500 -1.47%, Nasdaq Composite -2.37%, Nasdaq 100 -2.6%, SOX -6.4%, S&P IT -3.8%) and Friday's Asia closes (Nikkei -2.7%, Hang Seng -1.2%, Kospi about -5% from a low-reliability briefing). These are counted once, as best fact 1. Friday's Asian closes are not used as a separate reason.",
+    "GIFT Nifty (25,880.0 at 07:39 IST) traded through the US Friday session, so it already reflects the same selloff. The US selloff is not argued as a further independent drag beyond what GIFT shows. The bear case instead relies on a fade of the gap, supported by India-specific factors (breadth, FII flows).",
+    "Grouped as ONE rates theme: the RBI 50 bp hike, the US 10-year near 5%, DXY near 105 and the Fed Dec 8-9 meeting. These are listed as context and not counted as a separate best fact. The RBI hike predates the window and is largely priced.",
+    "The FII selling on Dec 3-4 and any rupee pressure share one cause (FPI outflows). Rupee weakness is not counted separately.",
+    "The scorer itself double counts: us-markets carries -2 at weight 15, while gift-nifty-tracker (+1, weight 20) already embeds that move. The aggregate Bearish direction (-2.55) therefore overstates the independent bearish evidence."
+  ],
+  "case_strength": "weak"
+}

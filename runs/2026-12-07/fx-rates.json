@@ -1,0 +1,39 @@
+{
+  "agent": "fx-rates",
+  "generated_at_ist": "2026-12-07T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Rupee near 93.04 and DXY near 105 are little changed after Friday's weak US jobs data and the RBI's 50 bp hike to 6%, with US 10-year near 5.04%, so FX and rates are neutral for Nifty.",
+  "evidence": [
+    {"metric": "USD/INR spot (single source)", "value": 93.042, "change_pct": 0.06, "as_of_ist": "2026-12-07T07:45:00+05:30 (page showed date only, no time)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/india/currency"},
+    {"metric": "USD/INR onshore on RBI policy day (Dec 4, 11:02 IST); rupee 92.76 vs 93.02 before the decision", "value": 92.76, "change_pct": -0.28, "as_of_ist": "2026-12-04T11:38:00+05:30", "data_type": "delayed", "source": "Angel One", "url": "https://www.angelone.in/news/economy/rupee-strengthens-to-92-76-against-dollar-after-rbi-announces-50-basis-points-policy-rate-increase"},
+    {"metric": "US Dollar Index (DXY)", "value": 105.0, "change_pct": 0.10, "as_of_ist": "2026-12-07T07:45:00+05:30 (page showed date only, no time)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/united-states/currency"},
+    {"metric": "USD/JPY (single source)", "value": 160.877, "change_pct": 0.10, "as_of_ist": "2026-12-07T07:45:00+05:30 (page showed date only, no time)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/japan/currency"},
+    {"metric": "USD/CNY onshore (proxy for CNH; no separate CNH quote; single source)", "value": 6.6672, "change_pct": 0.02, "as_of_ist": "2026-12-07T07:45:00+05:30 (page showed date only, no time)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/china/currency"},
+    {"metric": "US 10-year Treasury yield (%)", "value": 5.039, "change_pct": null, "as_of_ist": "2026-12-07T07:45:00+05:30 (page showed date only, no time)", "data_type": "delayed", "source": "Trading Economics (change about +0.02 pt; Dec 4 fell nearly 9 bp after jobs report)", "url": "https://tradingeconomics.com/united-states/government-bond-yield"},
+    {"metric": "US 2-year Treasury yield (%) (single source)", "value": 4.825, "change_pct": null, "as_of_ist": "2026-12-07T07:45:00+05:30 (page showed date only, no time)", "data_type": "delayed", "source": "Trading Economics (change about +0.01 to +0.02 pt)", "url": "https://tradingeconomics.com/united-states/2-year-note-yield"},
+    {"metric": "India 10-year G-sec yield (%) around Dec 4 close (single source)", "value": 7.35, "change_pct": null, "as_of_ist": "2026-12-04", "data_type": "close", "source": "Trading Economics", "url": "https://tradingeconomics.com/india/government-bond-yield/news/593713"},
+    {"metric": "RBI policy decision Dec 4: repo rate hiked 50 bp to 6.00%, stance calibrated tightening; Governor reiterated orderly rupee movement, unspecified steps to curb speculation (no intervention amounts reported)", "value": 6.0, "change_pct": null, "as_of_ist": "2026-12-04T11:38:00+05:30", "data_type": "close", "source": "Angel One; Trading Economics", "url": "https://www.angelone.in/news/economy/rupee-strengthens-to-92-76-against-dollar-after-rbi-announces-50-basis-points-policy-rate-increase"}
+  ],
+  "india_read_through": "FPI flows: the dollar and US yields are roughly flat on the day after Friday's drop, and the US 10-year near 5% and DXY near 105 are still restrictive. The RBI's hike and its rupee defence limit the pressure on FPIs. Rate-sensitive sectors (banks, NBFCs, realty, autos): the RBI at 6% with a tightening bias and the India 10-year near 7.35% weigh on realty, autos and NBFC funding costs. Banks may get margin support but face bond mark-to-market losses. Exporters: the rupee is slightly weaker at about 93.04, a mild plus for IT and pharma. Net effect is neutral. The Fed meets Dec 8-9, and a 25 bp hike is widely expected.",
+  "sectors_positive": ["IT", "Pharma"],
+  "sectors_negative": ["Realty", "Autos", "NBFCs"],
+  "risks": [
+    "Fed meeting Dec 8-9 with a 25 bp hike priced; a hawkish surprise would lift US yields and the dollar",
+    "USD/JPY near 160.9 with Japan/US coordinated intervention risk; a sharp yen reversal would move the dollar",
+    "Oil prices (Brent) feed rupee and India yield pressure",
+    "Further RBI hikes signalled; higher India yields",
+    "Most values come from Trading Economics pages with no time stamp, so confidence is low",
+    "conflict: USD/INR 93.042 (Trading Economics, Dec 7) vs 92.76 (Angel One, Dec 4 11:02 IST); different times, not a true conflict"
+  ],
+  "missing_data": [
+    "US Treasury par yield curve for Dec 2026: home.treasury.gov page did not load (CSV returned only Jan 2026 rows)",
+    "RBI/FBIL reference rate: not retrieved",
+    "USD/INR NDF: not found",
+    "True USD/CNH quote: not found, USD/CNY used as a proxy",
+    "CCIL India 10-year yield: not retrieved, Trading Economics used",
+    "Exact as-of times: sources gave dates only. I could not run `TZ=Asia/Kolkata date` (no shell tool), so the run time of about 07:45 IST comes from the task brief.",
+    "Reported RBI FX intervention amounts: none found, only a general statement"
+  ]
+}

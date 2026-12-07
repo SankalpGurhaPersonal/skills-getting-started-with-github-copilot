@@ -1,0 +1,51 @@
+{
+  "agent": "sector-rotation",
+  "generated_at_ist": "2026-12-07T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Only previous-session NSE sector moves found (Dec 4); no overnight global cues sourced, so most sectors are low confidence.",
+  "evidence": [
+    {"metric": "Nifty 50 close (single source)", "value": 25698.90, "change_pct": 0.20, "as_of_ist": "2026-12-04T16:06:00+05:30", "data_type": "close", "source": "Upstox market wrap", "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-4-sensex-rises-430-pts-nifty-50-near-25-700-as-bank-stocks-rally-hcl-tech-axis-bank-lead-gains/article-204507/"},
+    {"metric": "Nifty IT close (single source)", "value": null, "change_pct": 1.94, "as_of_ist": "2026-12-04T16:06:00+05:30", "data_type": "close", "source": "Upstox market wrap", "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-4-sensex-rises-430-pts-nifty-50-near-25-700-as-bank-stocks-rally-hcl-tech-axis-bank-lead-gains/article-204507/"},
+    {"metric": "Nifty Private Bank close (single source)", "value": null, "change_pct": 1.44, "as_of_ist": "2026-12-04T16:06:00+05:30", "data_type": "close", "source": "Upstox market wrap", "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-4-sensex-rises-430-pts-nifty-50-near-25-700-as-bank-stocks-rally-hcl-tech-axis-bank-lead-gains/article-204507/"},
+    {"metric": "Nifty Auto close (single source)", "value": null, "change_pct": -0.62, "as_of_ist": "2026-12-04T16:06:00+05:30", "data_type": "close", "source": "Upstox market wrap", "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-4-sensex-rises-430-pts-nifty-50-near-25-700-as-bank-stocks-rally-hcl-tech-axis-bank-lead-gains/article-204507/"},
+    {"metric": "Nifty FMCG close (single source)", "value": null, "change_pct": 0.84, "as_of_ist": "2026-12-04T16:06:00+05:30", "data_type": "close", "source": "Upstox market wrap", "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-4-sensex-rises-430-pts-nifty-50-near-25-700-as-bank-stocks-rally-hcl-tech-axis-bank-lead-gains/article-204507/"},
+    {"metric": "Nifty Metal close (single source)", "value": null, "change_pct": -0.19, "as_of_ist": "2026-12-04T16:06:00+05:30", "data_type": "close", "source": "Upstox market wrap", "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-4-sensex-rises-430-pts-nifty-50-near-25-700-as-bank-stocks-rally-hcl-tech-axis-bank-lead-gains/article-204507/"},
+    {"metric": "Nifty Pharma close (single source)", "value": null, "change_pct": -0.17, "as_of_ist": "2026-12-04T16:06:00+05:30", "data_type": "close", "source": "Upstox market wrap", "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-4-sensex-rises-430-pts-nifty-50-near-25-700-as-bank-stocks-rally-hcl-tech-axis-bank-lead-gains/article-204507/"},
+    {"metric": "Nifty Oil & Gas close (single source)", "value": null, "change_pct": 0.5, "as_of_ist": "2026-12-04T16:06:00+05:30", "data_type": "close", "source": "Upstox market wrap", "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-4-sensex-rises-430-pts-nifty-50-near-25-700-as-bank-stocks-rally-hcl-tech-axis-bank-lead-gains/article-204507/"},
+    {"metric": "RBI repo rate hike 50bp to 6%, calibrated tightening (single source)", "value": 6.0, "change_pct": null, "as_of_ist": "2026-12-04T16:06:00+05:30", "data_type": "close", "source": "Upstox market wrap", "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-4-sensex-rises-430-pts-nifty-50-near-25-700-as-bank-stocks-rally-hcl-tech-axis-bank-lead-gains/article-204507/"}
+  ],
+  "sector_map": [
+    {"sector": "IT", "cue": "Nifty IT +1.94% on Dec 4; no Nasdaq or ADR data found for the weekend gap", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty IT close"},
+    {"sector": "banks", "cue": "Private Bank +1.44%, PSU Bank +1.94% on Dec 4; RBI hiked 50bp, US 10y not found", "direction": "positive", "confidence": "low", "evidence_ref": "Nifty Private Bank close"},
+    {"sector": "financials", "cue": "No NBFC or insurer index figure found; rate hike is a funding-cost risk", "direction": "neutral", "confidence": "low", "evidence_ref": "RBI repo rate hike"},
+    {"sector": "auto", "cue": "Nifty Auto -0.62% on Dec 4; higher rates weigh on financing", "direction": "negative", "confidence": "low", "evidence_ref": "Nifty Auto close"},
+    {"sector": "pharma", "cue": "Nifty Pharma -0.17% on Dec 4; no Dr Reddy's ADR or FDA data found", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty Pharma close"},
+    {"sector": "metals", "cue": "Nifty Metal -0.19% on Dec 4; no LME or China data found", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty Metal close"},
+    {"sector": "energy", "cue": "Nifty Oil & Gas +0.5% (Nifty Energy -0.62% per another report); no Brent level found", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty Oil & Gas close"},
+    {"sector": "oil marketing companies", "cue": "Article cites lower global crude on Dec 4 but gives no Brent number", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty Oil & Gas close"},
+    {"sector": "FMCG", "cue": "Nifty FMCG +0.84% on Dec 4", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty FMCG close"},
+    {"sector": "realty", "cue": "Article reports selling after the RBI hike but no index figure", "direction": "negative", "confidence": "low", "evidence_ref": "RBI repo rate hike"},
+    {"sector": "defence", "cue": "No cue found", "direction": "neutral", "confidence": "low", "evidence_ref": null}
+  ],
+  "india_read_through": "Likely leaders: private and PSU banks and IT, which led on Dec 4, but this is momentum only because no overnight global data was sourced. Likely laggards: realty and auto, which are rate-sensitive after the RBI's 50bp hike to 6%. Neutral: financials, pharma, metals, energy, oil marketing, FMCG, defence.",
+  "sectors_positive": ["banks: Private Bank +1.44%, PSU Bank +1.94% on Dec 4 (low)"],
+  "sectors_negative": ["auto: Nifty Auto -0.62% on Dec 4 and RBI hike (low)", "realty: selling after the RBI rate hike (low)"],
+  "risks": [
+    "neutral: IT (low), financials (low), pharma (low), metals (low), energy (low), oil marketing (low), FMCG (low), defence (low)",
+    "conflict: energy sector Nifty Oil & Gas +0.5% vs Nifty Energy -0.62% (Upstox/other report, 2026-12-04 close); different indices, not a true conflict",
+    "all index figures are single-source media reports, not verified on niftyindices.com"
+  ],
+  "missing_data": [
+    "Nasdaq 100, SOX, Infosys and Wipro ADRs: no Dec 4 US close found in search",
+    "US 10-year yield for Dec 4: not found",
+    "Brent crude: no number found",
+    "LME copper and aluminium, China news: not searched",
+    "Dr Reddy's ADR and FDA actions: not searched",
+    "HDFC Bank and ICICI Bank ADRs: not searched",
+    "Defence and realty index moves: not found",
+    "Other child reports in runs/2026-12-07/: not checked",
+    "No shell access, so the IST clock was not checked with date; the run time is taken from the task message"
+  ]
+}

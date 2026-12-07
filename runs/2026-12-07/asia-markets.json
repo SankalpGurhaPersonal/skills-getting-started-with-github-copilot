@@ -1,0 +1,120 @@
+{
+  "agent": "asia-markets",
+  "generated_at_ist": "2026-12-07T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Asia is mixed in early Monday trade after Friday's sharp tech-led selloff, with conflicting opening snapshots for Nikkei and Kospi and no index levels found.",
+  "evidence": [
+    {
+      "metric": "Nikkei 225 previous close (Fri 2026-12-04), single source; change_pct -2.7 from a secondary briefing (peterlewismoneytalk.substack.com)",
+      "value": 59944.73,
+      "change_pct": -2.7,
+      "as_of_ist": "2026-12-04T15:30:00+05:30",
+      "data_type": "close",
+      "source": "CNBC live blog (prior close cited)",
+      "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "Hang Seng previous close (Fri 2026-12-04); change_pct -1.2 from a secondary briefing",
+      "value": 22272.52,
+      "change_pct": -1.2,
+      "as_of_ist": "2026-12-04T13:30:00+05:30",
+      "data_type": "close",
+      "source": "CNBC live blog (prior close cited)",
+      "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "Nikkei 225 early Monday, earlier snapshot (level not given), single source",
+      "value": null,
+      "change_pct": -0.47,
+      "as_of_ist": "2026-12-07T07:24:00+05:30",
+      "data_type": "delayed",
+      "source": "CNBC live blog (page last updated 07:24 IST; times shown only as relative)",
+      "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "Nikkei 225 at open, 'up over 1%' (level not given), single source",
+      "value": null,
+      "change_pct": 1.0,
+      "as_of_ist": "2026-12-07T07:24:00+05:30",
+      "data_type": "delayed",
+      "source": "CNBC live blog (relative time only)",
+      "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "Topix at open (level not given), single source",
+      "value": null,
+      "change_pct": 0.66,
+      "as_of_ist": "2026-12-07T07:24:00+05:30",
+      "data_type": "delayed",
+      "source": "CNBC live blog (relative time only)",
+      "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "Kospi at open (level not given), single source",
+      "value": null,
+      "change_pct": 1.5,
+      "as_of_ist": "2026-12-07T07:24:00+05:30",
+      "data_type": "delayed",
+      "source": "CNBC live blog (relative time only)",
+      "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "Kospi in earlier summary snapshot (level not given), single source",
+      "value": null,
+      "change_pct": -0.1,
+      "as_of_ist": "2026-12-07T07:24:00+05:30",
+      "data_type": "delayed",
+      "source": "CNBC live blog (relative time only)",
+      "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "Hang Seng early Monday (level not given), single source",
+      "value": null,
+      "change_pct": 0.33,
+      "as_of_ist": "2026-12-07T07:24:00+05:30",
+      "data_type": "delayed",
+      "source": "CNBC live blog (relative time only)",
+      "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "CSI 300 early Monday (level not given), single source",
+      "value": null,
+      "change_pct": -0.27,
+      "as_of_ist": "2026-12-07T07:24:00+05:30",
+      "data_type": "delayed",
+      "source": "CNBC live blog (relative time only)",
+      "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "ASX 200 early Monday (level not given), single source",
+      "value": null,
+      "change_pct": 0.34,
+      "as_of_ist": "2026-12-07T07:24:00+05:30",
+      "data_type": "delayed",
+      "source": "CNBC live blog (relative time only)",
+      "url": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
+    }
+  ],
+  "india_read_through": "Friday's tech/AI-led rout (Nikkei -2.7%, Kospi about -5%, Hang Seng -1.2%) was followed by an unclear Monday rebound attempt. The early readings conflict, so there is no clear region-wide signal. A Korea and Japan bounce, if it holds, would be mildly supportive for EM risk appetite and for Indian IT and electronics (via Korea and Taiwan chips). A weak China (CSI 300 slightly down) gives no lift to Indian metals. Foreign flows into EM stay sensitive to the AI/tech volatility in North Asia.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: Nikkei 225 change -0.47% (CNBC summary snapshot, early Monday) vs over +1% (CNBC at-open report, early Monday); the exact times are not shown",
+    "conflict: Kospi change -0.1% (CNBC summary snapshot) vs +1.5% (CNBC at-open report); the exact times are not shown",
+    "All Monday intraday figures come from one page with relative timestamps only. The page says its data is delayed at least 15 minutes. Some changes are stale or unverified.",
+    "Friday's Kospi close of about 5,242 (-5.0%) comes from a low-reliability briefing and is not in evidence.",
+    "A high-volatility AI/tech selloff regime raises the risk of sharp reversals before and during the Indian session."
+  ],
+  "missing_data": [
+    "Index levels for Monday intraday for Nikkei, Topix, Kospi, Hang Seng, CSI 300 and ASX 200: only percent changes found",
+    "Hang Seng Tech: not found",
+    "Shanghai Composite: not found",
+    "Taiex: not found",
+    "Straits Times Index: not found",
+    "Exchange sites (jpx, hkex, krx, sse, twse) not retrieved. Search found no timestamped exchange data.",
+    "cnbc.com/markets/asia-markets: index table empty when fetched",
+    "Holiday status: no market holiday found, not verified"
+  ]
+}

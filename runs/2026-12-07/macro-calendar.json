@@ -1,0 +1,35 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2026-12-07T07:45:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Quiet Monday with no high-impact event in Indian hours; RBI hike already out (Dec 4), FOMC Dec 9 and US CPI Dec 10 loom.",
+  "events": [
+    {"time_ist": null, "region": "Japan", "event": "Q3 GDP 2nd preliminary (time not given by source)", "impact": "low", "during_indian_hours": false, "source": "Newsquawk weekly release 7-11 Dec 2026", "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"},
+    {"time_ist": null, "region": "Eurozone", "event": "Q3 GDP 3rd estimate and Q3 employment (time not given by source)", "impact": "low", "during_indian_hours": null, "source": "Newsquawk weekly release 7-11 Dec 2026", "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"},
+    {"time_ist": null, "region": "UK", "event": "BoE Governor Bailey, Breeden and Ramsden speak (time not given)", "impact": "medium", "during_indian_hours": null, "source": "Newsquawk weekly release 7-11 Dec 2026", "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"},
+    {"time_ist": null, "region": "Asia-Pacific", "event": "RBA policy decision, Tue 8 Dec (time not given)", "impact": "medium", "during_indian_hours": null, "source": "Newsquawk", "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"},
+    {"time_ist": null, "region": "China", "event": "November trade data, Tue 8 Dec (time not given)", "impact": "medium", "during_indian_hours": null, "source": "Newsquawk", "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"},
+    {"time_ist": null, "region": "US", "event": "FOMC decision and projections, Wed 9 Dec (US evening, so early Thu 10 Dec IST; exact time unconfirmed). Meeting is Dec 8-9 per Fed calendar", "impact": "high", "during_indian_hours": false, "source": "Federal Reserve calendar", "url": "https://www.federalreserve.gov/newsevents/2026-december.htm"},
+    {"time_ist": null, "region": "US", "event": "November CPI, Thu 10 Dec (time not given)", "impact": "high", "during_indian_hours": null, "source": "Newsquawk", "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"},
+    {"time_ist": "2026-12-04T10:00:00+05:30", "region": "India", "event": "RBI MPC decision already announced Fri 4 Dec (not today). Reported repo hike to 6.0% (+50bp); one source conflicts (25bp to 5.75%). Verify with RBI release", "impact": "high", "during_indian_hours": false, "source": "Moneylife / GoodReturns / Business Today", "url": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"}
+  ],
+  "high_impact_during_market_hours": false,
+  "evidence": [],
+  "india_read_through": "No India-specific scheduled release found for Mon 7 Dec, and no high-impact global release falls in 09:15-15:30 IST. Monday risk is mainly the digestion of the RBI hike and positioning ahead of FOMC (Dec 9) and US CPI (Dec 10). Hawkish BoE-speaker or Eurozone surprises are minor. A hawkish Fed or hot US CPI later in the week would push Nifty lower (FPI outflow, higher yields, weaker rupee); a soft outcome would help. Conviction should not be capped by today's calendar, but event risk rises from Wed/Thu.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: RBI repo rate decision Dec 4 6.0% +50bp (Moneylife) vs 5.75% +25bp (GoodReturns body text); verify at rbi.org.in",
+    "Source times are unavailable for most events; time_ist is null and during_indian_hours unconfirmed for them",
+    "Rate-hike expectation for FOMC (25bp) comes from a single Trading Economics preview and is unconfirmed",
+    "Unscheduled geopolitical risk (Middle East, oil) not checked for today; earlier 2026 coverage cited Brent above $100"
+  ],
+  "missing_data": [
+    "System clock not checked (no shell tool); generated time is the stated ~07:45 IST",
+    "Event times in source time zones not published by Newsquawk or Trading Economics pages",
+    "India events for 7 Dec (F&O, auctions, index rebalancing, corporate events) not found",
+    "No dated 7 Dec 2026 Nifty or GIFT Nifty outlook found"
+  ]
+}

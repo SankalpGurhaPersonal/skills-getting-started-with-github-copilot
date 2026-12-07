@@ -1,0 +1,55 @@
+{
+  "agent": "bull-advocate",
+  "generated_at_ist": "2026-12-07T08:00:00+05:30 (approximate: no shell tool available to run TZ=Asia/Kolkata date; set after data-verifier 07:55 IST)",
+  "status": "complete",
+  "signal": null,
+  "thesis": "GIFT Nifty at 07:39 IST (25,880) sits 181 pts (+0.70%) above the 25,698.90 Nifty close after it has already absorbed Friday's US AI/chip rout, so the scorer's -2 us-markets signal double counts a shock the market has already priced. Lower Brent and DII buying add mild support for a close above 25,698.90, but this rests on one unverified GIFT quote with an unsourced futures basis.",
+  "best_facts": [
+    {
+      "fact": "GIFT Nifty was 25,880 at 07:39 IST, -0.03% against its own previous close. It is flat after the US close, so the US selloff appears already absorbed, and it still implies a gap of +181.1 pts (+0.70%) over the 25,698.90 Nifty close. Single source. data-verifier lists it as an unverified warning, not a critical issue.",
+      "source_file": "runs/2026-12-07/gift-nifty-tracker.json",
+      "metric": "Implied gap: GIFT last minus previous Nifty close (181.1 pts, computed); GIFT Nifty last 25880.0, change_pct -0.03 (single source)",
+      "value": 181.1,
+      "as_of_ist": "2026-12-07T07:39:00+05:30"
+    },
+    {
+      "fact": "Brent fell 1.4% to 91.63 in Friday's session, which helps India's import bill, the rupee and inflation, and supports OMCs, paints, tyres and aviation. data-verifier verified the 91.63 level against Newsquawk/Xinhua at 2026-12-05T00:00:00+05:30.",
+      "source_file": "runs/2026-12-07/commodities.json",
+      "metric": "Brent crude, Friday 2026-12-04 session (single source), change_pct -1.4",
+      "value": 91.63,
+      "as_of_ist": "2026-12-04 (Friday session; exact time not stated)"
+    },
+    {
+      "fact": "DIIs bought a net INR 743.19 crore in cash on 4 Dec, absorbing FII selling of INR 456.31 crore. DII December month-to-date is INR +2,909.89 crore, which gives large caps a domestic flow floor. data-verifier verified both values against indiaipo.in.",
+      "source_file": "runs/2026-12-07/institutional-flows.json",
+      "metric": "DII net cash provisional, 04 Dec 2026 (INR crore, NSE+BSE, single source)",
+      "value": 743.19,
+      "as_of_ist": "2026-12-04T18:00:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "GIFT Nifty slipping to or below 25,698.90 (the previous Nifty close) before the 09:15 IST cash open would remove the core bull fact. The 07:39 IST GIFT day low of 25,830.5 is the first warning level.",
+    "The Nifty cash session filling the gap and trading below 25,698.90 after 09:15 IST. Max pain is 25,700 (derivatives-positioning, 2026-12-04T16:10 IST), a pull toward the previous close ahead of Tuesday's 8 Dec weekly expiry.",
+    "A Nifty break below 25,450 support (india-technicals, Bajaj Broking, 2026-12-04T17:56 IST) during the session would turn the technical bias bearish, with targets of 25,300-25,100.",
+    "A confirmed Brent rebound above the 91.63 Friday level during Monday Asian or European hours. commodities.json flags an unverified, untimestamped oilprice.com quote of 92.46.",
+    "Asian Monday rebound attempts (Nikkei +1.0%, Kospi +1.5% at open, CNBC 07:24 IST) turning negative during the 09:15-15:30 IST window, especially the Kospi/semiconductor complex, which would signal that the AI/chip rout is extending.",
+    "US index futures falling sharply during the Indian session would mean Friday's selloff is extending rather than already priced. These futures were not found in this run.",
+    "Heavy FII cash selling at the open, especially in private banks. FII selling on 3 and 4 Dec is the trend to watch. Provisional data for 7 Dec arrives only after the close, around 18:00 IST."
+  ],
+  "counter_arguments": [
+    "US AI/chip rout: on Friday the S&P 500 fell 1.47%, the Nasdaq Composite 2.37%, the Nasdaq 100 2.6% and SOX 6.4% (us-markets, 2026-12-05T02:30 IST), with Nikkei -2.7% and Hang Seng -1.2% on Friday. Why it matters less: GIFT Nifty trades through and after the US close and is only -0.03% at 07:39 IST, so this shock is already in the 25,880 level. Scoring us-markets at -2 next to GIFT +1 counts the same overnight event twice. India's IT exposure is to services more than chips, as us-markets itself notes.",
+    "The GIFT gap may be mostly futures basis. The quote is the 29 Dec contract and the basis is unsourced, so the true fair-value gap could be much smaller than +0.70%. This is the strongest counter and it is not resolved by the run files. It is the main reason the case is rated weak.",
+    "GIFT Nifty is single source and unverified. data-verifier found no independent second source. It is a warning, not a critical issue, so it can be used with that caveat.",
+    "Narrow previous-session rally: Nifty rose only 0.20% with A/D 1673/1945 (0.86), led by banks; analysts call the oscillators overbought, and 26,000 is resistance and call-OI concentration. Why it matters less: the session forecast is close against 25,698.90, not a breakout. The 25,450 support is about 250 pts below the previous close.",
+    "RBI hiked 50 bp to 6.00% on 4 Dec against a 25 bp consensus, and US 10-year yields stay near 5%, with the Fed on 8-9 Dec. Why it matters less: the hike landed during the 4 Dec session, and Nifty still closed +0.20% with Bank Nifty +1.33%. The rupee firmed to 92.76 after the decision. US 10-year yields fell about 9 bp on the jobs data (fx-rates; verified near 5.02% by CME). The Fed decision falls after this session.",
+    "FIIs sold on 3 and 4 Dec (-1,096.08 and -456.31 crore). Why it matters less: DIIs more than absorbed the 4 Dec selling, FII December month-to-date is still +340.07 crore, and the five-session FII sum is +6,645.44 crore.",
+    "The deterministic score is -2.55 Bearish with estimated_probability_up 49.23 (heuristic_uncalibrated). Why it matters less: the score is essentially a coin flip, and the only negative input is us-markets (contribution -15.31). That input overlaps the GIFT input. Without the overlap the remaining signals net mildly positive."
+  ],
+  "double_counting_notes": [
+    "Grouped as ONE event, the Friday 4 Dec US AI/chip selloff: S&P 500 -1.47%, Nasdaq -2.37%, Nasdaq 100 -2.6%, SOX -6.4% (us-markets); Friday Nikkei -2.7% and Hang Seng -1.2% (asia-markets, partly the same AI theme); the Monday Asian open moves (Nikkei, Kospi, Hang Seng rebound attempts); and GIFT Nifty at 07:39 IST. GIFT Nifty is the latest price that already nets all of these, so the bull case cites only GIFT and does not count the Asian rebound as a separate positive.",
+    "Scorer note: score.json counts us-markets (-2, weight 15) and gift-nifty-tracker (+1, weight 20) as independent inputs. Because GIFT already reflects the US close, the bearish US contribution is at least partly double counted. This is an observation for market-chief, not a change to the fixed weights.",
+    "Brent -1.4% and US yields easing after the weak US jobs report may share the US growth-scare cause with the equity selloff. Brent is cited once, as a separate India-specific channel (import bill and rupee), and the yield move is not counted as an additional bull fact.",
+    "The RBI hike, the rupee at 92.76-93.04 and the India 10-year near 7.35% are one policy event (4 Dec). It is treated once, as context already priced in the 4 Dec close."
+  ],
+  "case_strength": "weak"
+}

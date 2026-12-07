@@ -1,0 +1,25 @@
+{
+  "agent": "india-earnings",
+  "generated_at_ist": "2026-12-07T00:00:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No results calendar or results news source for the 2026-12-07 window could be opened, so earnings impact is unassessed (December is outside the main results seasons).",
+  "evidence": [],
+  "india_read_through": "Unknown. Seasonality suggests few or no Nifty 50 results in early December, but that is not verified by any calendar.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Absence of data is not confirmation of a quiet day; a calendar check was not completed."
+  ],
+  "missing_data": [
+    "generated_at_ist is a placeholder: no shell tool was available to run TZ=Asia/Kolkata date",
+    "nseindia.com event-calendar 503",
+    "bseindia.com Forth_Results 403",
+    "economictimes.indiatimes.com fetch blocked by tool",
+    "livemint.com fetch blocked by tool",
+    "Moneycontrol blocked, Trendlyne 405, Business Standard 403 (first attempt)",
+    "Web searches for Dec 7 2026 results and stocks to watch returned only 2025 and earlier 2026 articles; nothing dated in the overnight window",
+    "Not tried: Upstox, Angel One, Groww, NDTV Profit, Tickertape"
+  ]
+}

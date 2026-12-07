@@ -1,0 +1,34 @@
+{
+  "agent": "institutional-flows",
+  "generated_at_ist": "2026-12-07T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "FIIs turned modest net sellers on Dec 3-4 after a strong late-Nov inflow, but DIIs absorbed it and Dec month-to-date is net positive for both, so flows read mixed.",
+  "evidence": [
+    {"metric": "FII/FPI net cash provisional, 04 Dec 2026 (INR crore, NSE+BSE, single source)", "value": -456.31, "change_pct": null, "as_of_ist": "2026-12-04T18:00:00+05:30", "data_type": "close", "source": "Indmoney FII DII data (republishes exchange provisional data)", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
+    {"metric": "DII net cash provisional, 04 Dec 2026 (INR crore, NSE+BSE, single source)", "value": 743.19, "change_pct": null, "as_of_ist": "2026-12-04T18:00:00+05:30", "data_type": "close", "source": "Indmoney FII DII data (republishes exchange provisional data)", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
+    {"metric": "FII/FPI net cash provisional, 5-session sum 30 Nov-04 Dec (INR crore; daily: +6305.37, +604.06, +1288.40, -1096.08, -456.31; single source)", "value": 6645.44, "change_pct": null, "as_of_ist": "2026-12-04T18:00:00+05:30", "data_type": "close", "source": "Indmoney FII DII data (sum computed from listed daily values)", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
+    {"metric": "DII net cash provisional, 5-session sum 30 Nov-04 Dec (INR crore; daily: -2305.55, -119.36, +2268.03, +18.03, +743.19; single source)", "value": 604.34, "change_pct": null, "as_of_ist": "2026-12-04T18:00:00+05:30", "data_type": "close", "source": "Indmoney FII DII data (sum computed from listed daily values)", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
+    {"metric": "FII/FPI net cash provisional, Dec 2026 month-to-date (INR crore; matches sum of Dec 1-4 dailies; single source)", "value": 340.07, "change_pct": null, "as_of_ist": "2026-12-04T18:00:00+05:30", "data_type": "close", "source": "Indmoney FII DII data", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
+    {"metric": "DII net cash provisional, Dec 2026 month-to-date (INR crore; matches sum of Dec 1-4 dailies; single source)", "value": 2909.89, "change_pct": null, "as_of_ist": "2026-12-04T18:00:00+05:30", "data_type": "close", "source": "Indmoney FII DII data", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"}
+  ],
+  "india_read_through": "Flows are mixed. FIIs sold on Dec 3 and 4 but remain net buyers month-to-date and over five sessions, helped by the large Nov 30 inflow. DIIs bought on Dec 4 and are net buyers month-to-date, so they absorbed the recent FII selling. Large caps should see no clear flow pressure, with DIIs providing a floor. Private banks, which carry the heaviest FPI ownership, are the most exposed if FII selling repeats, and the latest sales are small. For the rupee, the two-day FII selling is a mild negative, but the five-session net inflow does not point to sustained outflow pressure. Index futures positioning could not be verified, so the derivatives view is missing.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "NSE provisional data is subject to revision; the figures here are provisional.",
+    "single source: all cash-flow figures come from Indmoney, a secondary aggregator of exchange provisional data. NSE was not reachable.",
+    "Figures are combined NSE+BSE cash. Not verified against NSDL FPI data, which is a different basis (includes debt and primary market).",
+    "The Nov 30 FII inflow of +6305 crore drives the five-session and month-to-date positives. Excluding it, flows are mixed to slightly negative.",
+    "FII index futures and options positioning is unavailable, so a build-up of shorts cannot be ruled out.",
+    "Friday Dec 4 flows predate the weekend and any overnight global news."
+  ],
+  "missing_data": [
+    "nseindia.com/reports/fii-dii 503 (twice); NSE primary provisional FII/DII not retrieved",
+    "FII index futures net long/short and change: no verified figure for 04 Dec 2026. Search results only showed stale November snapshots (Nov 17-20) that I did not use.",
+    "FII index options positioning: not found",
+    "Participant-wise open interest (FII, DII, Pro, Client) for 04 Dec 2026: not found; NSE source unreachable",
+    "NSDL FPI figures: not retrieved"
+  ]
+}

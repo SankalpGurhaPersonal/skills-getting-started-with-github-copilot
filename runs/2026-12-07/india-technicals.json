@@ -1,0 +1,138 @@
+{
+  "agent": "india-technicals",
+  "generated_at_ist": "2026-12-07T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Nifty closed 25,698.90 inside a 25,450-26,000 range with negative breadth and flat mid/smallcaps, so technicals are range-bound; pivots, DMAs and RSI could not be sourced.",
+  "evidence": [
+    {
+      "metric": "Nifty 50 close (prev session 2026-12-04)",
+      "value": 25698.90,
+      "change_pct": 0.20,
+      "as_of_ist": "2026-12-04T16:06:00+05:30",
+      "data_type": "close",
+      "source": "Upstox market wrap (confirmed by DSIJ closing bell)",
+      "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-4-sensex-rises-430-pts-nifty-50-near-25-700-as-bank-stocks-rally-hcl-tech-axis-bank-lead-gains/article-204507/"
+    },
+    {
+      "metric": "Nifty 50 intraday high (2026-12-04)",
+      "value": 25802.65,
+      "change_pct": null,
+      "as_of_ist": "2026-12-04T16:06:00+05:30",
+      "data_type": "close",
+      "source": "Upstox market wrap, single source",
+      "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-4-sensex-rises-430-pts-nifty-50-near-25-700-as-bank-stocks-rally-hcl-tech-axis-bank-lead-gains/article-204507/"
+    },
+    {
+      "metric": "Sensex close (prev session 2026-12-04)",
+      "value": 83796.94,
+      "change_pct": 0.52,
+      "as_of_ist": "2026-12-04T16:00:00+05:30",
+      "data_type": "close",
+      "source": "DSIJ closing bell (confirmed by Upstox)",
+      "url": "https://insights.dsij.in/hi/dsijarticledetail/closing-bell-sensex-nifty-50-snap-3-day-losing-streak-psu-banks-and-it-lead-rally-60789"
+    },
+    {
+      "metric": "Sensex intraday high (2026-12-04)",
+      "value": 84178.36,
+      "change_pct": null,
+      "as_of_ist": "2026-12-04T16:06:00+05:30",
+      "data_type": "close",
+      "source": "Upstox market wrap, single source",
+      "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-4-sensex-rises-430-pts-nifty-50-near-25-700-as-bank-stocks-rally-hcl-tech-axis-bank-lead-gains/article-204507/"
+    },
+    {
+      "metric": "Bank Nifty close (prev session 2026-12-04), only 'above 64,000' stated, exact value not given; day change +1.33% per DSIJ, single source",
+      "value": "above 64000",
+      "change_pct": 1.33,
+      "as_of_ist": "2026-12-04T17:56:00+05:30",
+      "data_type": "close",
+      "source": "Bajaj Broking commentary via Investment Guru India; change from DSIJ",
+      "url": "https://investmentguruindia.com/newsdetail/quote-on-market-commentary-closing-for-04th-december-2026-by-pabitro-mukherjee-deputy-vice-president-research-bajaj-broking971472"
+    },
+    {
+      "metric": "Nifty support (last week's low; break targets 25,300-25,100; 20-day EMA confluence zone 25,000-25,300), single source",
+      "value": 25450,
+      "change_pct": null,
+      "as_of_ist": "2026-12-04T17:56:00+05:30",
+      "data_type": "close",
+      "source": "Bajaj Broking commentary via Investment Guru India",
+      "url": "https://investmentguruindia.com/newsdetail/quote-on-market-commentary-closing-for-04th-december-2026-by-pabitro-mukherjee-deputy-vice-president-research-bajaj-broking971472"
+    },
+    {
+      "metric": "Nifty resistance (top of 25,450-26,000 expected range), single source",
+      "value": 26000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-04T17:56:00+05:30",
+      "data_type": "close",
+      "source": "Bajaj Broking commentary via Investment Guru India",
+      "url": "https://investmentguruindia.com/newsdetail/quote-on-market-commentary-closing-for-04th-december-2026-by-pabitro-mukherjee-deputy-vice-president-research-bajaj-broking971472"
+    },
+    {
+      "metric": "Bank Nifty support (last week's low; breach targets 61,500), single source",
+      "value": 62500,
+      "change_pct": null,
+      "as_of_ist": "2026-12-04T17:56:00+05:30",
+      "data_type": "close",
+      "source": "Bajaj Broking commentary via Investment Guru India",
+      "url": "https://investmentguruindia.com/newsdetail/quote-on-market-commentary-closing-for-04th-december-2026-by-pabitro-mukherjee-deputy-vice-president-research-bajaj-broking971472"
+    },
+    {
+      "metric": "Bank Nifty resistance (above it targets 66,200), single source",
+      "value": 64800,
+      "change_pct": null,
+      "as_of_ist": "2026-12-04T17:56:00+05:30",
+      "data_type": "close",
+      "source": "Bajaj Broking commentary via Investment Guru India",
+      "url": "https://investmentguruindia.com/newsdetail/quote-on-market-commentary-closing-for-04th-december-2026-by-pabitro-mukherjee-deputy-vice-president-research-bajaj-broking971472"
+    },
+    {
+      "metric": "NSE advances (declines 1,945; unchanged 110; 3,728 traded); A/D ratio calculated 1673/1945 = 0.86",
+      "value": 1673,
+      "change_pct": null,
+      "as_of_ist": "2026-12-04T16:00:00+05:30",
+      "data_type": "close",
+      "source": "DSIJ closing bell; ratio calculated from these counts",
+      "url": "https://insights.dsij.in/hi/dsijarticledetail/closing-bell-sensex-nifty-50-snap-3-day-losing-streak-psu-banks-and-it-lead-rally-60789"
+    },
+    {
+      "metric": "Nifty Midcap 100 close (1-day trend only; no multi-day trend sourced)",
+      "value": 62037.35,
+      "change_pct": -0.02,
+      "as_of_ist": "2026-12-04T16:06:00+05:30",
+      "data_type": "close",
+      "source": "Upstox market wrap (DSIJ shows 62,029.50, -0.03%)",
+      "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-4-sensex-rises-430-pts-nifty-50-near-25-700-as-bank-stocks-rally-hcl-tech-axis-bank-lead-gains/article-204507/"
+    },
+    {
+      "metric": "Nifty Smallcap 100 close (1-day trend only; no multi-day trend sourced)",
+      "value": 19718.60,
+      "change_pct": -0.20,
+      "as_of_ist": "2026-12-04T16:06:00+05:30",
+      "data_type": "close",
+      "source": "Upstox market wrap (DSIJ shows 19,710.85, -0.24%)",
+      "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-4-sensex-rises-430-pts-nifty-50-near-25-700-as-bank-stocks-rally-hcl-tech-axis-bank-lead-gains/article-204507/"
+    }
+  ],
+  "india_read_through": "Nifty key levels for Monday: support 25,450 (last week's low), resistance 26,000. A close below 25,450 would open 25,300-25,100 and the 20-day EMA zone near 25,000-25,300, which is mildly bearish. A move above 26,000 would end the range and be bullish. Bank Nifty: support 62,500, resistance 64,800. A break above 64,800 targets 66,200, and a break below 62,500 targets 61,500. Bank Nifty outperformed on Friday (+1.33%) while Nifty gained only 0.20% and breadth was negative (A/D 0.86), so the rally is narrow and led by banks. Analyst commentary says daily oscillators are overbought, but no RSI value was sourced. No DMA stack was sourced, so the score rests on range-bound price action and weak breadth only.",
+  "sectors_positive": ["PSU Banks (Nifty PSU Bank +1.94%)", "Private Banks (+1.44%)", "IT"],
+  "sectors_negative": [],
+  "risks": [
+    "Previous-session open, low and Bank Nifty OHLC were not published in any source found, so pivots could not be calculated",
+    "Signal rests on one broker commentary for levels (single source) and 1-day breadth; DMAs and RSI unavailable",
+    "conflict: Nifty Midcap 100 62,037.35 (Upstox, 2026-12-04 16:06) vs 62,029.50 (DSIJ, 2026-12-04 16:00); small timing difference",
+    "conflict: Nifty Smallcap 100 19,718.60 (Upstox, 2026-12-04 16:06) vs 19,710.85 (DSIJ, 2026-12-04 16:00); small timing difference",
+    "generated_at_ist is the task-stated approximate time because no shell was available to run the date command"
+  ],
+  "missing_data": [
+    "Nifty 50 open and low for 2026-12-04: not published in any page fetched",
+    "Sensex open and low for 2026-12-04: not published in any page fetched",
+    "Bank Nifty open, high, low and exact close for 2026-12-04: not found",
+    "Classic pivots (P, R1, R2, S1, S2) for Nifty, Sensex and Bank Nifty: cannot be calculated without the previous high, low and close",
+    "20, 50 and 200 DMA: not found in sourced pages (only a 20-day EMA mentioned as a support zone, no value)",
+    "RSI(14) and MACD: not found (only qualitative 'overbought' comment)",
+    "Multi-day Midcap and Smallcap trend: only the 1-day change was found",
+    "nseindia.com not queried directly (no shell/browser access in this run); official exchange data not verified"
+  ]
+}

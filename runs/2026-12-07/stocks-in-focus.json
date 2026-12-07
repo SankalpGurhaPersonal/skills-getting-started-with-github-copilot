@@ -1,0 +1,102 @@
+{
+  "agent": "stocks-in-focus",
+  "generated_at_ist": "2026-12-07T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Only previous-session movers (IT, private banks up; cement, NBFCs down) could be sourced; no overnight company filings or global cues found.",
+  "evidence": [
+    {
+      "metric": "Nifty 50 close 2026-12-04",
+      "value": 25698.90,
+      "change_pct": 0.20,
+      "as_of_ist": "2026-12-04T16:15:00+05:30",
+      "data_type": "close",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-4-hcl-tech-soars-4-axis-bank-jumps-3-ultra-tech-cement-drops-3-check-list/article-204511/"
+    }
+  ],
+  "india_read_through": "IT and private/PSU banks led on Friday and may see follow-through, while cement and NBFC/financials (Bajaj Finance, Bajaj Finserv) lagged. HCLTech is the single largest index-relevant mover, but no fresh overnight catalyst was confirmed, so this is momentum context only.",
+  "sectors_positive": ["Nifty IT", "Nifty PSU Bank"],
+  "sectors_negative": ["Nifty Cement"],
+  "risks": [
+    "conflict: Nifty top sector 2026-12-04 Nifty IT +1.94% (Angel One/Upstox) vs Nifty Sugar & Ethanol +2.40% (Oquilia), time not compared",
+    "conflict: RBI December policy: DSIJ describes a higher-than-expected rate hike vs Upstox pre-policy note that a 25 bps hike was largely priced in; no RBI primary source checked, treat as unverified",
+    "unconfirmed: Fortis Healthcare board meeting on 2026-12-07 to consider fund raising, seen only in a search summary without a verified filing URL"
+  ],
+  "missing_data": [
+    "No Dec 7 stocks-to-watch article found",
+    "Overnight US/ADR/Brent/LME cues not retrieved",
+    "NSE/BSE filings, bulk/block deals, F&O build-up, 52-week highs/lows not retrieved",
+    "Results scheduled today not found",
+    "Sector index percentages for Dec 4 only from secondary sources"
+  ],
+  "stocks": [
+    {
+      "rank": 1,
+      "symbol": "HCLTECH",
+      "name": "HCL Technologies",
+      "index": "Nifty 50",
+      "catalyst": "Top Nifty 50 gainer on 2026-12-04, up 4.37%.",
+      "catalyst_type": "previous-day move",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-4-hcl-tech-soars-4-axis-bank-jumps-3-ultra-tech-cement-drops-3-check-list/article-204511/",
+      "as_of_ist": "2026-12-04T16:15:00+05:30",
+      "bias": "positive",
+      "confidence": "low"
+    },
+    {
+      "rank": 2,
+      "symbol": "AXISBANK",
+      "name": "Axis Bank",
+      "index": "Nifty 50",
+      "catalyst": "Second-best Nifty 50 gainer on 2026-12-04, up 2.52%.",
+      "catalyst_type": "previous-day move",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-4-hcl-tech-soars-4-axis-bank-jumps-3-ultra-tech-cement-drops-3-check-list/article-204511/",
+      "as_of_ist": "2026-12-04T16:15:00+05:30",
+      "bias": "positive",
+      "confidence": "low"
+    },
+    {
+      "rank": 3,
+      "symbol": "KOTAKBANK",
+      "name": "Kotak Mahindra Bank",
+      "index": "Nifty 50",
+      "catalyst": "Nifty 50 gainer on 2026-12-04, up 2.44%.",
+      "catalyst_type": "previous-day move",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-4-hcl-tech-soars-4-axis-bank-jumps-3-ultra-tech-cement-drops-3-check-list/article-204511/",
+      "as_of_ist": "2026-12-04T16:15:00+05:30",
+      "bias": "positive",
+      "confidence": "low"
+    },
+    {
+      "rank": 4,
+      "symbol": "ULTRACEMCO",
+      "name": "UltraTech Cement",
+      "index": "Nifty 50",
+      "catalyst": "Top Nifty 50 loser on 2026-12-04, down 2.90%; Nifty Cement was the weakest major sector per Angel One.",
+      "catalyst_type": "previous-day move",
+      "source": "Upstox; Angel One",
+      "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-4-hcl-tech-soars-4-axis-bank-jumps-3-ultra-tech-cement-drops-3-check-list/article-204511/",
+      "as_of_ist": "2026-12-04T16:15:00+05:30",
+      "bias": "negative",
+      "confidence": "low"
+    },
+    {
+      "rank": 5,
+      "symbol": "BAJFINANCE",
+      "name": "Bajaj Finance",
+      "index": "Nifty 50",
+      "catalyst": "Nifty 50 loser on 2026-12-04, down 2.80%; Bajaj Finserv also fell 2.28%.",
+      "catalyst_type": "previous-day move",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-4-hcl-tech-soars-4-axis-bank-jumps-3-ultra-tech-cement-drops-3-check-list/article-204511/",
+      "as_of_ist": "2026-12-04T16:15:00+05:30",
+      "bias": "negative",
+      "confidence": "low"
+    }
+  ],
+  "india_headlines": []
+}

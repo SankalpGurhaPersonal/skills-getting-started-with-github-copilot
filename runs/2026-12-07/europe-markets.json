@@ -1,0 +1,61 @@
+{
+  "agent": "europe-markets",
+  "generated_at_ist": "2026-12-07T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Europe closed mixed on Friday 4 Dec (DAX +0.37%, FTSE +0.49%, CAC -0.22%, Euro Stoxx 50 -0.21%), a neutral read for Nifty, with STOXX 600, sectors and futures unavailable.",
+  "evidence": [
+    {
+      "metric": "DAX 40 close (single source)",
+      "value": 25908,
+      "change_pct": 0.37,
+      "as_of_ist": "2026-12-04T22:20:00+05:30",
+      "data_type": "close",
+      "source": "Newsquawk European closes",
+      "url": "https://www.newsquawk.com/headlines/european-closes-euro-stoxx-50--021-at-6208-dax-40-037-at-25908-ftse-100-049-at-10981-cac-40--022-at-8347-ftse-mib--037-at-49909-ibex-35--063-at-19466-psi--023-at-9624-smi-029-at-15173-aex-011-at-1118"
+    },
+    {
+      "metric": "FTSE 100 close (single source)",
+      "value": 10981,
+      "change_pct": 0.49,
+      "as_of_ist": "2026-12-04T22:20:00+05:30",
+      "data_type": "close",
+      "source": "Newsquawk European closes",
+      "url": "https://www.newsquawk.com/headlines/european-closes-euro-stoxx-50--021-at-6208-dax-40-037-at-25908-ftse-100-049-at-10981-cac-40--022-at-8347-ftse-mib--037-at-49909-ibex-35--063-at-19466-psi--023-at-9624-smi-029-at-15173-aex-011-at-1118"
+    },
+    {
+      "metric": "CAC 40 close (single source)",
+      "value": 8347,
+      "change_pct": -0.22,
+      "as_of_ist": "2026-12-04T22:20:00+05:30",
+      "data_type": "close",
+      "source": "Newsquawk European closes",
+      "url": "https://www.newsquawk.com/headlines/european-closes-euro-stoxx-50--021-at-6208-dax-40-037-at-25908-ftse-100-049-at-10981-cac-40--022-at-8347-ftse-mib--037-at-49909-ibex-35--063-at-19466-psi--023-at-9624-smi-029-at-15173-aex-011-at-1118"
+    },
+    {
+      "metric": "Euro Stoxx 50 close (single source)",
+      "value": 6208,
+      "change_pct": -0.21,
+      "as_of_ist": "2026-12-04T22:20:00+05:30",
+      "data_type": "close",
+      "source": "Newsquawk European closes",
+      "url": "https://www.newsquawk.com/headlines/european-closes-euro-stoxx-50--021-at-6208-dax-40-037-at-25908-ftse-100-049-at-10981-cac-40--022-at-8347-ftse-mib--037-at-49909-ibex-35--063-at-19466-psi--023-at-9624-smi-029-at-15173-aex-011-at-1118"
+    }
+  ],
+  "india_read_through": "Neutral. Friday's mixed Europe close gives no clear lead for Indian banks, energy, or European-revenue exporters (IT services, pharma, autos). Sector data was not found, so no sector-specific read is possible. The US session and Asian cues should outweigh this.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: DAX 25,908 +0.37% (Newsquawk, close 2026-12-04) vs 25,769 -0.57% (tradingeconomics.com page labelled 2026-12-07, no timestamp). Likely a different or live-session snapshot. The Newsquawk close was used. The FTSE 100 and CAC 40 levels agree between the two sources.",
+    "Close date is Friday 2026-12-04. Any later US-session reversal was not checked here, hence low confidence.",
+    "Newsquawk's morning note said US futures were lower on AI growth concerns, ahead of US payrolls. The payrolls outcome is not covered in this report."
+  ],
+  "missing_data": [
+    "STOXX 600 close and percent change for 2026-12-04: not found. HL gave 656.67 for 2026-12-03 only, which is stale.",
+    "European banks sector percent change: not found",
+    "European energy sector percent change: not found",
+    "Euro Stoxx 50 futures: no timestamped quote found. Search results were undated snapshots.",
+    "Could not run TZ=Asia/Kolkata date, as no shell tool was available. The run time of about 07:45 IST was taken from the task brief."
+  ]
+}

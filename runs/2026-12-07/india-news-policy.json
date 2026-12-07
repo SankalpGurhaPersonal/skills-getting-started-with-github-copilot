@@ -1,0 +1,23 @@
+{
+  "agent": "india-news-policy",
+  "generated_at_ist": "2026-12-07T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No new market-moving India policy or corporate item found since the Dec 4 close; the RBI 50 bp hike to 6% (Dec 4) predates the window and is already priced.",
+  "evidence": [],
+  "india_read_through": "Nothing new in the overnight window. The RBI hike (repo 6.00%, 5-1 vote, calibrated tightening kept, FY27 GDP forecast 7.5%) was announced on Dec 4 during the session, so it is already in prices. Banks and NBFCs, rate-sensitive sectors (real estate, autos) and the rupee carry this as context only. SEBI's Nov 25 significant-indices review (no change) and Dec 3 market-infrastructure BCP/DR circular are not index-moving.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Search coverage was thin: three web searches only, and no check of primary sources (rbi.org.in, sebi.gov.in, pib.gov.in, NSE/BSE filings) for weekend items.",
+    "Context only, outside the window and not scored: RBI hiked the repo rate 50 bp to 6.00% on Dec 4 (secondary sources: goodreturns.in, moneylife.in, swarajyamag.com). One report says 31 of 40 economists expected only 25 bp, so the hawkish follow-through may still be digesting.",
+    "The system clock could not be checked because no shell tool was available, so the 07:45 IST run time was taken from the task text."
+  ],
+  "missing_data": [
+    "Nifty constituent corporate actions, block deals, rating changes and management changes since Dec 4 15:30 IST: not found in searches.",
+    "Government tax, trade and tariff announcements from the weekend of Dec 5-6: none found; search returned only Feb 2026 India-US trade deal items, which are stale.",
+    "Primary-source checks (rbi.org.in, sebi.gov.in, pib.gov.in, nseindia.com, bseindia.com) were not done, so there are no evidence items with exact IST publication times.",
+    "No SEBI circular or order dated Dec 4-7 found."
+  ]
+}

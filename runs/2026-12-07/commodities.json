@@ -1,0 +1,54 @@
+{
+  "agent": "commodities",
+  "generated_at_ist": "2026-12-07T07:45:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "Brent fell 1.4% to $91.63 in Friday's session, a mild positive for India's import bill, rupee and inflation; base metals, silver, aluminium and gas data not found.",
+  "evidence": [
+    {
+      "metric": "Brent crude, Friday 2026-12-04 session (single source)",
+      "value": 91.63,
+      "change_pct": -1.4,
+      "as_of_ist": "2026-12-04 (Friday session; exact time not stated)",
+      "data_type": "close",
+      "source": "Motley Fool Australia citing Bloomberg",
+      "url": "http://www.fool.com.au/2026/12/07/5-things-to-watch-on-the-asx-200-on-monday-07-december-2026/"
+    },
+    {
+      "metric": "WTI crude, Friday 2026-12-04 session (single source)",
+      "value": 83.15,
+      "change_pct": -1.45,
+      "as_of_ist": "2026-12-04 (Friday session; exact time not stated)",
+      "data_type": "close",
+      "source": "Motley Fool Australia citing Bloomberg",
+      "url": "http://www.fool.com.au/2026/12/07/5-things-to-watch-on-the-asx-200-on-monday-07-december-2026/"
+    },
+    {
+      "metric": "Gold futures, Friday 2026-12-04 session (single source)",
+      "value": 3783.3,
+      "change_pct": 0.3,
+      "as_of_ist": "2026-12-04 (Friday session; exact time not stated)",
+      "data_type": "close",
+      "source": "Motley Fool Australia citing CNBC",
+      "url": "http://www.fool.com.au/2026/12/07/5-things-to-watch-on-the-asx-200-on-monday-07-december-2026/"
+    }
+  ],
+  "india_read_through": "Brent down 1.4% scores +1 on the crude rule. Lower crude eases the trade deficit and imported inflation and supports the rupee. Positive: OMCs (BPCL, HPCL, IOC) on better marketing margins, paints (Asian Paints, Berger) and tyres (MRF, Apollo, CEAT) on lower crude-linked inputs, and aviation (IndiGo) on lower fuel cost. Negative: upstream oil (ONGC, Oil India) on lower realisations. Gold up 0.3% is a small positive for gold financiers (Muthoot, Manappuram) and a slight negative for the import bill and rupee. Metals read-through cannot be assessed because copper, aluminium and silver data are missing.",
+  "sectors_positive": ["OMCs (BPCL, HPCL, IOC)", "Paints", "Tyres", "Aviation", "Gold financiers"],
+  "sectors_negative": ["Upstream oil (ONGC, Oil India)"],
+  "risks": [
+    "Brent and WTI come from one secondary source (Bloomberg via Motley Fool); exact settlement time not stated.",
+    "Unverified: oilprice.com delayed page showed Brent 92.46 (+0.91%) and WTI 83.85 (+0.84%) with no timestamp. This may mean crude rebounded after Friday's close, which would weaken the +1 signal. Not used as evidence.",
+    "Crude is volatile on Middle East and Hormuz headlines, and a rebound at the open would reverse the benefit.",
+    "Sandbox had no shell, so the IST clock was not checked with `TZ=Asia/Kolkata date`. generated_at_ist uses the run time given in the task."
+  ],
+  "missing_data": [
+    "Natural gas: no 2026-12-04 or later quote found in searches",
+    "Silver: no 2026-12-04 quote found",
+    "Copper: no 2026-12-04 quote found (only a qualitative mention of weaker copper)",
+    "Aluminium: no 2026-12-04 quote found",
+    "tradingeconomics.com/commodities table did not load (Loading...)",
+    "globaloilshock.com gave only an intraday Brent price with no close"
+  ]
+}

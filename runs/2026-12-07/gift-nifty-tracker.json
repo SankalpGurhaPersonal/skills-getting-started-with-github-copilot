@@ -1,0 +1,73 @@
+{
+  "agent": "gift-nifty-tracker",
+  "generated_at_ist": "2026-12-07T07:45:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "GIFT Nifty near 25,880 implies a gap-up of about +181 pts (+0.70%) over the 25,698.90 close, but most of it is likely futures basis, leaving a mild +1 signal.",
+  "evidence": [
+    {
+      "metric": "GIFT Nifty last (near-month 29 Dec 2026 per page; single source)",
+      "value": 25880.0,
+      "change_pct": -0.03,
+      "as_of_ist": "2026-12-07T07:39:00+05:30",
+      "data_type": "delayed",
+      "source": "Niftytrader (public snapshot)",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    },
+    {
+      "metric": "GIFT Nifty change vs previous GIFT close (-6.50 pts; single source)",
+      "value": -6.5,
+      "change_pct": -0.03,
+      "as_of_ist": "2026-12-07T07:39:00+05:30",
+      "data_type": "delayed",
+      "source": "Niftytrader (public snapshot)",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    },
+    {
+      "metric": "GIFT Nifty day high / low (25,950 / 25,830.5; single source)",
+      "value": 25880.0,
+      "change_pct": -0.03,
+      "as_of_ist": "2026-12-07T07:39:00+05:30",
+      "data_type": "delayed",
+      "source": "Niftytrader (public snapshot)",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    },
+    {
+      "metric": "Nifty 50 previous close (4 Dec 2026)",
+      "value": 25698.9,
+      "change_pct": 0.2,
+      "as_of_ist": "2026-12-04T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Oquilia (NSE end-of-day data; DSIJ also reports the close)",
+      "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-4-december-2026"
+    },
+    {
+      "metric": "Implied gap: GIFT last minus previous Nifty close (181.1 pts, computed)",
+      "value": 181.1,
+      "change_pct": 0.7,
+      "as_of_ist": "2026-12-07T07:39:00+05:30",
+      "data_type": "delayed",
+      "source": "Computed from Niftytrader and Oquilia",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    }
+  ],
+  "india_read_through": "Implied Nifty 50 opening gap is about +181 pts (+0.70%) versus the 25,698.90 close. GIFT is flat versus its own prior close (-0.03%), so it adds no fresh overnight push. A 29 Dec contract carries a futures premium, so the raw gap overstates the real signal. I judge the adjusted gap at roughly +0.15% to +0.5%, which scores +1. This basis is an assumption, not a sourced number. The gap looks likely to open higher, but the part above fair value is less likely to hold into the cash session. GIFT sits about 70 pts below its day high, a mild fade, but the contract is flat on the day.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Single source: only one reputable page was found. Its price is a public snapshot at 07:39 IST, not a streaming quote.",
+    "Futures basis not sourced. The adjusted signal depends on my assumed premium for the 29 Dec contract.",
+    "Session status not confirmed. GIFT Nifty trades nearly 21 hours a day and 07:39 IST should fall in its early session, but I could not verify this from the exchange.",
+    "Previous close comes from a secondary aggregator. NSE was not checked directly.",
+    "Overnight hold or fade is unclear. The US-close level was not found, and the day high and low are the only range data."
+  ],
+  "missing_data": [
+    "NSE IX official GIFT Nifty quote: not fetched, only the aggregator snapshot was used",
+    "Exact basis or fair value for the 29 Dec 2026 contract: not found",
+    "GIFT Nifty level at US close: not found",
+    "Session status from NSE IX: not found",
+    "nseindia.com official 4 Dec close: not checked",
+    "Run time from TZ=Asia/Kolkata date: no shell tool available, so 07:45 IST was taken from the task brief"
+  ]
+}

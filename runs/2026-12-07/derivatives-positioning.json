@@ -1,0 +1,74 @@
+{
+  "agent": "derivatives-positioning",
+  "generated_at_ist": "2026-12-07T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Positioning balanced into Tuesday's weekly expiry: Nifty PCR 0.91, VIX easing to 15.06, OI band 25,000-26,000/27,000.",
+  "evidence": [
+    {
+      "metric": "India VIX close",
+      "value": 15.06,
+      "change_pct": -1.6,
+      "as_of_ist": "2026-12-04T16:10:00+05:30",
+      "data_type": "close",
+      "source": "Niftytrader (change -0.25 pts; -1.6% derived from 15.31 prior close per aggregator page)",
+      "url": "https://www.niftytrader.in/nse-option-chain/nifty"
+    },
+    {
+      "metric": "Nifty PCR (OI), 8 Dec weekly expiry",
+      "value": 0.91,
+      "change_pct": null,
+      "as_of_ist": "2026-12-04T16:10:00+05:30",
+      "data_type": "close",
+      "source": "Niftytrader option chain (QuantsApp showed 0.90 at 16:45 IST)",
+      "url": "https://www.niftytrader.in/nse-option-chain/nifty"
+    },
+    {
+      "metric": "Highest call OI strike (Nifty) - single source, conflicting",
+      "value": 26000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-04T16:10:00+05:30",
+      "data_type": "close",
+      "source": "Niftytrader option chain",
+      "url": "https://www.niftytrader.in/nse-option-chain/nifty"
+    },
+    {
+      "metric": "Highest put OI strike (Nifty)",
+      "value": 25000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-04T16:10:00+05:30",
+      "data_type": "close",
+      "source": "Niftytrader option chain (QuantsApp agrees)",
+      "url": "https://www.niftytrader.in/nse-option-chain/nifty"
+    },
+    {
+      "metric": "Nifty max pain, current weekly expiry",
+      "value": 25700,
+      "change_pct": null,
+      "as_of_ist": "2026-12-04T16:10:00+05:30",
+      "data_type": "close",
+      "source": "Niftytrader option chain (QuantsApp also 25,700)",
+      "url": "https://www.niftytrader.in/nse-option-chain/nifty"
+    }
+  ],
+  "india_read_through": "OI points to a broad Nifty range of roughly 25,000 (put OI support) to 26,000 (call OI resistance; QuantsApp puts the largest call OI at 27,000, so the upper band is wide), with max pain at 25,700 acting as a pull into expiry. VIX near 15 and easing implies a moderate expected move of about 0.95% a day (15/sqrt(252)), with no fear premium. PCR near 0.9 is neither crowded long nor crowded short. Read it as neutral. Tuesday's weekly expiry adds noise.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: Nifty highest call OI strike 26,000 (Niftytrader, 2026-12-04 16:10 IST) vs 27,000 (QuantsApp, 2026-12-04 16:45 IST)",
+    "conflict: India VIX 15.06 (Niftytrader/Yahoo, 4 Dec close) vs 15.33 (repleteequities blog, outlier)",
+    "Weekly expiry on Tuesday 2026-12-08 (Nifty weekly and monthly expiries fall on Tuesday per Niftytrader); today Monday is not an expiry day. Next monthly expiry is 2026-12-29 per a secondary aggregator, not verified against NSE. Expect expiry-related OI shifts and noise.",
+    "Data is from the 4 Dec close and does not reflect any weekend news or GIFT Nifty moves",
+    "Aggregator sources only, since NSE returned 503"
+  ],
+  "missing_data": [
+    "nseindia.com option-chain API 503 (tried once; no retry succeeded in time)",
+    "Bank Nifty PCR: not found in any fetched source",
+    "Open interest change at key strikes: not found",
+    "Nifty futures premium or discount to spot: Niftytrader page showed no futures price",
+    "Futures build-up classification (long build-up, short build-up, short covering, long unwinding): not found",
+    "Nifty spot close for 4 Dec: only one unverified blog source, so left out",
+    "Bank Nifty highest call and put OI strikes: not found"
+  ]
+}
