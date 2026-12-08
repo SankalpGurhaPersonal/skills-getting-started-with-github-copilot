@@ -1,0 +1,59 @@
+{
+  "agent": "bull-advocate",
+  "generated_at_ist": "2026-12-08T08:15:00+05:30",
+  "status": "complete",
+  "signal": null,
+  "thesis": "By 07:39 IST GIFT Nifty was still above its own previous close after the US chip selloff. Combined with strong DII buying, net FII cash buying and Nifty's +0.87% close near the top of its range, this suggests India may absorb the overnight risk-off and close slightly above 25,921.20. The evidence is mostly single-source and unverified, so the case is weak.",
+  "best_facts": [
+    {
+      "fact": "GIFT Nifty traded at 26,021 at 07:39 IST, up 16.5 pts (+0.06%) on its own previous close of 26,004.5 and about 99.8 pts above the 7 Dec Nifty close of 25,921.20. The US close (S&P -1.02%, SOX -3.96%) came about four hours earlier, so this quote should already include it and it has not broken lower. The child judged most of the premium to be basis, so the adjusted gap is about flat, not down. Data-verifier flagged this as a warning (single undated-contract snapshot, unverified), not a critical issue.",
+      "source_file": "runs/2026-12-08/gift-nifty-tracker.json",
+      "metric": "GIFT Nifty last price (single source; contract month not labelled)",
+      "value": 26021.0,
+      "as_of_ist": "2026-12-08T07:39:00+05:30"
+    },
+    {
+      "fact": "DIIs bought a net +3,344.60 cr in cash on 7 Dec, and FIIs were also net buyers (+683.64 cr). December month-to-date totals are DII +6,254.49 cr and FII +1,023.71 cr. This is a domestic and foreign cash bid that can absorb dips. These figures are counted once as a single flow fact. Data-verifier flagged FII cash as a warning (missing second source, unverified) and could not verify DII cash. Neither is a critical issue.",
+      "source_file": "runs/2026-12-08/institutional-flows.json",
+      "metric": "DII net cash provisional, 2026-12-07 (single source)",
+      "value": 3344.60,
+      "as_of_ist": "2026-12-07T18:00:00+05:30"
+    },
+    {
+      "fact": "Nifty 50 closed 7 Dec at 25,921.20, up 0.87%, near the top of its 20 Nov to 4 Dec range (closing high 26,150.55 on 30 Nov). It is well above the 25,700 highest-put-OI strike, which the derivatives agent recorded at 17:14 IST on 7 Dec. Data-verifier verified this close against a second source (Oquilia), so it is the one verified fact in the bull case.",
+      "source_file": "runs/2026-12-08/india-technicals.json",
+      "metric": "Nifty 50 close 2026-12-07",
+      "value": 25921.20,
+      "as_of_ist": "2026-12-07T15:30:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "GIFT Nifty falls below the 25,921.20 Nifty close (7 Dec, 15:30 IST) before the 09:15 IST open, meaning the US selloff was not absorbed after all.",
+    "Nifty trades below 25,800 (max pain, NiftyTrader, 7 Dec 17:14 IST) and stays there through the 15:30 IST close on expiry day. An expiry pin at max pain would leave the close below the previous close.",
+    "Nifty breaks the 25,700 put-OI wall (7 Dec 17:14 IST). Below the 25,457.15 Dec 4 low (india-technicals), the range is failing.",
+    "Nifty fails at the 26,000 call-OI wall (7 Dec 17:14 IST) after a gap-up and fades back below 25,921.20 by the 15:30 IST close.",
+    "Nasdaq 100 futures turn clearly negative before 09:15 IST, from +0.15% at 07:30:36 IST, or Nikkei and Kospi extend their opening losses (-0.95% and -0.7% at about 05:47 IST). Either would mean the tech selloff is spreading, not fading.",
+    "IT leadership, the driver of the 7 Dec rally per gift-nifty-tracker, reverses in the first hour despite INFY ADR +1.78% (8 Dec, 02:30:02 IST)."
+  ],
+  "counter_arguments": [
+    "US risk-off was broad: S&P 500 -1.02%, Nasdaq 100 -1.64%, SOX -3.96% and VIX +7.34% to 23.26, all US closes recorded early on 8 Dec IST. This is the main bear driver, and us-markets carries the largest negative contribution (-15). Rebuttal: Indian IT ADRs rose (INFY +1.78%, WIT +0.91%, 02:30 IST 8 Dec), so Indian IT was not sold in sympathy. US futures were flat to firmer by 07:30 IST (ES -0.02%, NQ +0.15%), and GIFT Nifty at 07:39 IST was still above its previous close. The bull reading is that this cue is already priced in, not that it is wrong.",
+    "Asia opened lower (Nikkei -0.95%, Kospi -0.7%, about 05:47 IST, timezone inferred). Rebuttal: the source attributes the move to the same Wall Street tech slide, so it is the same cause (see double_counting_notes). It is also only an opening print, and the Kospi pared its early low.",
+    "Expiry-day pinning: max pain is 25,800, below the 25,921.20 close, and the 26,000 call wall caps upside. This is the strongest bear point for the specific question of close versus previous close. Rebuttal: only partial. Max pain is single-source, and the PCR readings conflict (1.28 vs 0.97, flagged by data-verifier as a warning). The bull case cannot dismiss this.",
+    "FII index futures remain deeply net short (-88,818 contracts, long share 24.2%, 7 Dec 18:00 IST), which could cap rallies. Rebuttal: the net short barely moved (+388 contracts) and coexists with net FII cash buying, so it looks more like a standing hedge than fresh selling.",
+    "Macro headwinds: RBI hiked 50 bps to 6.00% on 4 Dec, and the US 10-year is near 4.98% with the Fed decision due 9 Dec. Rebuttal: the RBI move falls before the window and the Nifty still rose 0.87% on 7 Dec afterwards. The US 10-year figure is an undated snapshot. The Fed decision comes after today's session, though pre-positioning is a risk.",
+    "Data quality: almost every bull input is single-source and unverified. GIFT Nifty, FII cash and PCR all carry data-verifier warnings, and only the Nifty close is verified. This weakness matters and is why the case is rated weak."
+  ],
+  "double_counting_notes": [
+    "One overnight cause on the bear side: the US tech and AI selloff (us-markets -2) is the stated cause of the Nikkei and Kospi opening falls (asia-markets -1) and the European tech losses (europe-markets 0). GIFT Nifty at 07:39 IST trades after all of these and should already include them. The scorer counts the US and Asia moves separately (-15 and -5), so on the bull reading the overnight shock is counted about twice and is also already priced into GIFT. This is a bull argument, not a fact I add.",
+    "On the bull side I count the GIFT level, the flat-to-firmer US futures (07:30 IST) and the INFY and WIT ADR gains as one fact: 'the overnight shock was absorbed'. All three describe the same overnight session. Only the GIFT quote is listed in best_facts.",
+    "FII cash (+683.64 cr) and DII cash (+3,344.60 cr) come from one source (Tapetide) on one day and are counted as a single 'institutional cash bid' fact.",
+    "The Nifty prior close of 25,921.20 appears in gift-nifty-tracker, derivatives-positioning and india-technicals. It is one fact, cited once from india-technicals.",
+    "The derivatives-positioning (+1) and institutional-flows (+1) signals partly overlap because both draw on positioning from the 7 Dec close. I did not treat them as two independent bullish confirmations."
+  ],
+  "case_strength": "weak",
+  "notes": [
+    "generated_at_ist is approximate. This agent had no shell, so the time was not read from `TZ=Asia/Kolkata date`.",
+    "data-verifier lists no critical issues. Warnings apply to GIFT Nifty, FII cash, Nifty PCR and USD/INR. Two of the three best facts carry warnings and are disclosed in each fact.",
+    "score.json: score -7.5, Bearish, coverage 100%, estimated_probability_up 47.75 (heuristic, uncalibrated). The bull case argues that the near-zero score overstates bearishness because of the double counting noted above. It does not argue for a strong bullish lean."
+  ]
+}

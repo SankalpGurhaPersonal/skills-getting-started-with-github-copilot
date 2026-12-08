@@ -1,0 +1,27 @@
+{
+  "agent": "data-verifier",
+  "generated_at_ist": "2026-12-08T08:10:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "critical_issues": [],
+  "warnings": [
+    {"item": "Nifty PCR", "owner_agent": "derivatives-positioning", "issue": "mismatch", "reported_value": 1.28, "check_value": 0.97, "check_source": "NiftyTrader OI page sidebar (same agent report, 17:14 IST)", "check_url": "https://www.niftytrader.in/live-nifty-open-interest", "detail": "Two NiftyTrader pages give 1.28 and 0.97 (about 24% apart), well over the 5% limit. No independent source found. The agent logged the conflict but did not resolve it."},
+    {"item": "USD/INR", "owner_agent": "fx-rates", "issue": "stale", "reported_value": 92.942, "check_value": null, "check_source": "Trading Economics and 5paisa search results (undated or Aug-Oct 2026)", "check_url": "https://tradingeconomics.com/india/currency/news/587105", "detail": "The Investing.com snapshot has no date or timezone. Other 2026 reports put USD/INR at about 95-96, so 92.94 may be stale. No dated Dec 7-8 quote was found, so it is unverified. The fx-rates agent flagged the same doubt."},
+    {"item": "FII cash", "owner_agent": "institutional-flows", "issue": "missing", "reported_value": 683.64, "check_value": null, "check_source": "Search of Dec 4 provisional data only", "check_url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12.md", "detail": "Dec 4 FII -456.31 cr matches the child's daily series, which gives some trust in the source. No second source for the Dec 7 figure was found. NSE API returned 503 for the child. FII is a core item, so the sign (+) and size are unverified."},
+    {"item": "GIFT Nifty", "owner_agent": "gift-nifty-tracker", "issue": "missing", "reported_value": 26021.0, "check_value": null, "check_source": "none found", "check_url": "", "detail": "Single undated-contract NiftyTrader snapshot. Searches returned no Dec 8 GIFT Nifty quote. The child also noted an earlier stale 24,641.5 reading on the same page."}
+  ],
+  "checked_items": [
+    {"item": "GIFT Nifty", "owner_agent": "gift-nifty-tracker", "reported_value": 26021.0, "check_value": null, "check_source": "none found", "check_url": "", "as_of_ist": "", "status": "unverified"},
+    {"item": "Previous Nifty 50 close (7 Dec)", "owner_agent": "gift-nifty-tracker / india-technicals / derivatives-positioning", "reported_value": 25921.2, "check_value": 25921.2, "check_source": "Oquilia closing report, 7 Dec 2026 19:08 IST (matches Yahoo-sourced value in india-technicals)", "check_url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-07-december-2026", "as_of_ist": "2026-12-07T15:30:00+05:30", "status": "verified"},
+    {"item": "S&P 500", "owner_agent": "us-markets", "reported_value": 7222.54, "check_value": null, "check_source": "none found for Dec 7 close", "check_url": "", "as_of_ist": "", "status": "unverified"},
+    {"item": "Nasdaq (Nasdaq 100 reported)", "owner_agent": "us-markets", "reported_value": 26454.18, "check_value": null, "check_source": "none found for Dec 7 close", "check_url": "", "as_of_ist": "", "status": "unverified"},
+    {"item": "Nikkei 225", "owner_agent": "asia-markets", "reported_value": 59060, "check_value": null, "check_source": "none found", "check_url": "", "as_of_ist": "", "status": "unverified"},
+    {"item": "USD/INR", "owner_agent": "fx-rates", "reported_value": 92.942, "check_value": null, "check_source": "none found", "check_url": "", "as_of_ist": "", "status": "unverified"},
+    {"item": "Brent crude", "owner_agent": "commodities", "reported_value": 89.57, "check_value": null, "check_source": "none found", "check_url": "", "as_of_ist": "", "status": "unverified"},
+    {"item": "India VIX", "owner_agent": "derivatives-positioning", "reported_value": 15.16, "check_value": 14.96, "check_source": "Oquilia closing report, 7 Dec 2026 (difference 1.3%, within 5%)", "check_url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-07-december-2026", "as_of_ist": "2026-12-07T15:30:00+05:30", "status": "verified"},
+    {"item": "FII cash", "owner_agent": "institutional-flows", "reported_value": 683.64, "check_value": null, "check_source": "none found for Dec 7", "check_url": "", "as_of_ist": "", "status": "unverified"},
+    {"item": "DII cash", "owner_agent": "institutional-flows", "reported_value": 3344.60, "check_value": null, "check_source": "none found for Dec 7", "check_url": "", "as_of_ist": "", "status": "unverified"},
+    {"item": "Nifty PCR", "owner_agent": "derivatives-positioning", "reported_value": 1.28, "check_value": null, "check_source": "none independent; own report shows 0.97 on another page", "check_url": "", "as_of_ist": "", "status": "unverified"},
+    {"item": "US 10-year yield", "owner_agent": "fx-rates", "reported_value": 4.984, "check_value": null, "check_source": "none found for Dec 5-8 (search showed 5.063 on Dec 4 only)", "check_url": "", "as_of_ist": "", "status": "unverified"}
+  ]
+}

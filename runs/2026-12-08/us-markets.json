@@ -1,0 +1,41 @@
+{
+  "agent": "us-markets",
+  "generated_at_ist": "2026-12-08T07:45:00+05:30",
+  "status": "complete",
+  "signal": -2,
+  "signal_confidence": "medium",
+  "headline": "Wall Street sold off on Monday as chips plunged (SOX -3.96%, Nasdaq 100 -1.64%, S&P -1.02%, VIX +7.3% to 23.26), with futures only flat to slightly firmer, so expect a weak open for Nifty IT while Indian ADRs held up.",
+  "evidence": [
+    {"metric": "S&P 500 close", "value": 7222.54, "change_pct": -1.02, "as_of_ist": "2026-12-08T03:07:39+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/%5EGSPC/"},
+    {"metric": "Nasdaq 100 close", "value": 26454.18, "change_pct": -1.64, "as_of_ist": "2026-12-08T03:45:59+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/%5ENDX/"},
+    {"metric": "Dow Jones Industrial Average close", "value": 50420.61, "change_pct": -0.67, "as_of_ist": "2026-12-08T03:18:23+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/%5EDJI/"},
+    {"metric": "Russell 2000 close", "value": 2725.26, "change_pct": -1.72, "as_of_ist": "2026-12-08T03:00:07+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/%5ERUT/"},
+    {"metric": "Philadelphia Semiconductor Index (SOX) close", "value": 8991.85, "change_pct": -3.96, "as_of_ist": "2026-12-08T03:45:59+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/%5ESOX/"},
+    {"metric": "CBOE VIX close (change +1.59 pts)", "value": 23.26, "change_pct": 7.34, "as_of_ist": "2026-12-08T02:45:01+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/%5EVIX/"},
+    {"metric": "S&P 500 E-mini futures Dec 26 (change -1.75 pts)", "value": 7229.50, "change_pct": -0.02, "as_of_ist": "2026-12-08T07:30:50+05:30", "data_type": "delayed", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/ES%3DF/"},
+    {"metric": "Nasdaq 100 futures Dec 26 (change +39.25 pts)", "value": 26530.00, "change_pct": 0.15, "as_of_ist": "2026-12-08T07:30:36+05:30", "data_type": "delayed", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/NQ%3DF/"},
+    {"metric": "Dow futures (Mini Dow) Dec 26 (change -40 pts)", "value": 50441.00, "change_pct": -0.08, "as_of_ist": "2026-12-08T07:30:23+05:30", "data_type": "delayed", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/YM%3DF/"},
+    {"metric": "Technology sector (XLK ETF) close", "value": 157.23, "change_pct": -2.23, "as_of_ist": "2026-12-08T02:30:00+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/XLK/"},
+    {"metric": "Financials sector (XLF ETF) close", "value": 56.25, "change_pct": -0.35, "as_of_ist": "2026-12-08T02:30:00+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/XLF/"},
+    {"metric": "Energy sector (XLE ETF) close", "value": 62.49, "change_pct": -0.67, "as_of_ist": "2026-12-08T02:30:00+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/XLE/"},
+    {"metric": "Infosys ADR (INFY) close", "value": 13.18, "change_pct": 1.78, "as_of_ist": "2026-12-08T02:30:02+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/INFY/"},
+    {"metric": "Wipro ADR (WIT) close", "value": 2.22, "change_pct": 0.91, "as_of_ist": "2026-12-08T02:30:02+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/WIT/"},
+    {"metric": "HDFC Bank ADR (HDB) close", "value": 28.49, "change_pct": -0.49, "as_of_ist": "2026-12-08T02:30:03+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/HDB/"},
+    {"metric": "ICICI Bank ADR (IBN) close", "value": 37.33, "change_pct": -0.24, "as_of_ist": "2026-12-08T02:30:03+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/IBN/"},
+    {"metric": "Dr Reddy's ADR (RDY) close", "value": 15.60, "change_pct": 2.23, "as_of_ist": "2026-12-08T02:30:02+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/RDY/"}
+  ],
+  "india_read_through": "Risk-off lean for the Nifty open. Nasdaq 100 fell 1.64% and SOX fell nearly 4%, a negative cue for Nifty IT and high-beta names, but INFY (+1.78%) and WIT (+0.91%) rose, which says Indian IT was not sold in sympathy and limits the downside; the weak tech tape may still cap gains. Private banks: HDB -0.49% and IBN -0.24% point to a small drag on HDFC Bank and ICICI Bank, in line with US financials (-0.35%). RDY +2.23% is a supportive read for pharma. A VIX jump to 23.26 and a 1.7% fall in small caps indicate weaker global risk appetite, which can pressure FII flows and mid/small caps. Futures are flat to slightly up (NQ +0.15%), so they do not reverse the close but show no further slide. GIFT Nifty may already price part of this move.",
+  "sectors_positive": ["Indian IT ADRs (INFY, WIT)", "Pharma (RDY)"],
+  "sectors_negative": ["US semiconductors/technology", "Private banks (HDB, IBN)", "Small/mid caps", "US energy"],
+  "risks": [
+    "Futures stabilised (NQ +0.15%, ES -0.02%, YM -0.08%) so a rebound could soften the open; the quotes were taken at about 07:30 IST and can move.",
+    "Yahoo futures pages showed internal inconsistencies: Last Price fields differ from headline quotes (ES 7,231.25, NQ 26,490.75, YM 50,481.00). Headline values used.",
+    "Yahoo page summaries described the drop as December 8 but quote timestamps are December 7 closes; timestamps used.",
+    "Single source (Yahoo Finance) for all numbers; no cross-check from a primary exchange or second outlet was found.",
+    "Search found no news wrap for the Dec 7, 2026 session, so the cause of the chip selloff is not confirmed.",
+    "Sector moves use SPDR sector ETFs (XLK, XLF, XLE) as proxies, not the S&P sector indices."
+  ],
+  "missing_data": [
+    "Cause of the Dec 7 selloff: no news wrap found for that session"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "agent": "nifty-levels",
+  "generated_at_ist": "2026-12-08T07:55:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Nifty closed 25,921.20 at its day high; pivot P 25,839.80, R1 26,002.60 coincides with the 26,000 OI strike (stale OI), S1 25,758.40.",
+  "evidence": [
+    {"metric": "Nifty 50 previous session high/low/close (7 Dec); open not published; single source", "value": {"high": 25921.20, "low": 25677.00, "close": 25921.20, "open": null}, "change_pct": 0.87, "as_of_ist": "2026-12-07T15:30:00+05:30", "data_type": "close", "source": "Oquilia (not official NSE)", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-07-december-2026"},
+    {"metric": "Bank Nifty previous session high/low/close (7 Dec); open not published; single source", "value": {"high": 64277.00, "low": 63698.35, "close": 64265.60, "open": null}, "change_pct": 0.23, "as_of_ist": "2026-12-07T15:30:00+05:30", "data_type": "close", "source": "Oquilia (not official NSE)", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-07-december-2026"},
+    {"metric": "Nifty classic pivots, calculated from H 25921.20, L 25677.00, C 25921.20", "value": {"P": 25839.80, "R1": 26002.60, "R2": 26084.00, "R3": 26246.80, "S1": 25758.40, "S2": 25595.60, "S3": 25514.20}, "change_pct": null, "as_of_ist": "2026-12-08T07:55:00+05:30", "data_type": "close", "source": "calculated", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-07-december-2026"},
+    {"metric": "Nifty pivot arithmetic: P=(25921.20+25677.00+25921.20)/3=77519.40/3=25839.80; range=244.20; R1=2*25839.80-25677.00=26002.60; S1=2*25839.80-25921.20=25758.40; R2=25839.80+244.20=26084.00; S2=25839.80-244.20=25595.60; R3=25921.20+2*(25839.80-25677.00)=26246.80; S3=25677.00-2*(25921.20-25839.80)=25514.20", "value": null, "change_pct": null, "as_of_ist": "2026-12-08T07:55:00+05:30", "data_type": "close", "source": "calculated", "url": ""},
+    {"metric": "Bank Nifty classic pivots, calculated from H 64277.00, L 63698.35, C 64265.60", "value": {"P": 64080.32, "R1": 64462.28, "R2": 64658.97, "R3": 65040.93, "S1": 63883.63, "S2": 63501.67, "S3": 63304.98}, "change_pct": null, "as_of_ist": "2026-12-08T07:55:00+05:30", "data_type": "close", "source": "calculated", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-07-december-2026"},
+    {"metric": "Bank Nifty pivot arithmetic: P=(64277.00+63698.35+64265.60)/3=192240.95/3=64080.32; range=578.65; R1=2*64080.32-63698.35=64462.28; S1=2*64080.32-64277.00=63883.63; R2=64080.32+578.65=64658.97; S2=64080.32-578.65=63501.67; R3=64277.00+2*(64080.32-63698.35)=65040.93; S3=63698.35-2*(64277.00-64080.32)=63304.98", "value": null, "change_pct": null, "as_of_ist": "2026-12-08T07:55:00+05:30", "data_type": "close", "source": "calculated", "url": ""},
+    {"metric": "Nifty 8 Dec weekly expiry OI: max call OI 26,000 (54.54 lakh), max put OI 26,000 (44.47 lakh), max pain 25,950; STALE snapshot of 1 Dec 15:40 IST; single source", "value": {"max_call_oi": 26000, "max_put_oi": 26000, "max_pain": 25950}, "change_pct": null, "as_of_ist": "2026-12-01T15:40:00+05:30", "data_type": "delayed", "source": "Multibagg Market Pulse", "url": "https://www.multibagg.ai/market-pulse/articles/nifty-oi-expiry-pivot-cmx4vvr7y002k2rp728qhr0bq"},
+    {"metric": "Nifty 4 Dec close (prior session context); 25,921.20 minus 222.30 matches it", "value": 25698.90, "change_pct": 0.20, "as_of_ist": "2026-12-04T15:30:00+05:30", "data_type": "close", "source": "Oquilia", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-4-december-2026"},
+    {"metric": "Nifty swing low 4 Dec (partial window, only 3 and 4 Dec daily ranges sourced; 3 Dec low 25,480.75, 4 Dec low 25,457.15)", "value": 25457.15, "change_pct": null, "as_of_ist": "2026-12-04T15:30:00+05:30", "data_type": "close", "source": "Oquilia / Multibagg daily reports", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-4-december-2026"}
+  ],
+  "india_read_through": "Nifty closed on its high with IT leading (Nifty IT +4.62%), so the reference for today is the 25,921 close. Likely Nifty range 25,760 to 26,000; the 26,000 round number, R1 26,002.60 and the 26,000 max call OI strike (1 Dec data, stale) form strong resistance. Bank Nifty likely range 63,880 to 64,460 with the 64,277 day high as first hurdle. The level whose break would most change the day is Nifty 25,758.40 (S1): a close below it would erase most of Monday's gain and put 25,677 (Monday low) in play. Today is also the weekly expiry (8 Dec), so pinning near max pain 25,950 is possible. Levels are context only and are not a forecast.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "single source: previous OHLC from Oquilia, not official NSE; Nifty close equals day high, so verify against NSE",
+    "open for 7 Dec not published for either index",
+    "OI levels are from 1 Dec and are stale; today's expiry-day OI will have shifted",
+    "swing 5/20 sessions only partly available"
+  ],
+  "missing_data": [
+    "GIFT Nifty last price and implied open: no 8 Dec 2026 report found, expected_open null",
+    "Previous session open for Nifty and Bank Nifty",
+    "Bank Nifty option OI levels and max pain for nearest expiry",
+    "Nifty 5 and 20 session swing high/low (complete window)",
+    "Bank Nifty swing high/low",
+    "20, 50, 200 day moving averages for both indices",
+    "nseindia.com official bhavcopy not accessed"
+  ],
+  "levels": {
+    "nifty": {
+      "previous_close": 25921.20,
+      "expected_open": null,
+      "supports": [
+        {"level": 25839.80, "strength": "normal", "methods": ["classic pivot P"], "if_broken": "gap fill underway, S1 25,758 next"},
+        {"level": 25758.40, "strength": "normal", "methods": ["classic pivot S1"], "if_broken": "Monday's rally fades, 25,677 low in play"}
+      ],
+      "resistances": [
+        {"level": 26002.60, "strength": "strong", "methods": ["classic pivot R1", "max call OI strike 26,000 (1 Dec, stale)", "round number"], "if_broken": "short covering, R2 26,084 opens"},
+        {"level": 26084.00, "strength": "normal", "methods": ["classic pivot R2"], "if_broken": "momentum extension toward R3 26,247"}
+      ],
+      "pivots": {"P": 25839.80, "R1": 26002.60, "R2": 26084.00, "R3": 26246.80, "S1": 25758.40, "S2": 25595.60, "S3": 25514.20},
+      "likely_range": [25760, 26000]
+    },
+    "banknifty": {
+      "previous_close": 64265.60,
+      "supports": [
+        {"level": 64080.32, "strength": "normal", "methods": ["classic pivot P"], "if_broken": "gains from Monday start to unwind, S1 next"},
+        {"level": 63883.63, "strength": "normal", "methods": ["classic pivot S1"], "if_broken": "bearish, 63,698 Monday low in play"}
+      ],
+      "resistances": [
+        {"level": 64277.00, "strength": "normal", "methods": ["previous day high"], "if_broken": "fresh highs, R1 next"},
+        {"level": 64462.28, "strength": "normal", "methods": ["classic pivot R1"], "if_broken": "strong breakout toward R2 64,659"}
+      ],
+      "pivots": {"P": 64080.32, "R1": 64462.28, "R2": 64658.97, "R3": 65040.93, "S1": 63883.63, "S2": 63501.67, "S3": 63304.98},
+      "likely_range": [63880, 64460]
+    }
+  }
+}

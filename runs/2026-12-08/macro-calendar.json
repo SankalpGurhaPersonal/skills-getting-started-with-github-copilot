@@ -1,0 +1,73 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2026-12-08T07:55:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No confirmed high-impact event inside Indian hours on 8 Dec; FOMC (expected 25bp hike) lands after the close at 00:30 IST on 10 Dec and US CPI follows at 19:00 IST on 10 Dec.",
+  "events": [
+    {
+      "time_ist": "2026-12-04 (already happened; Governor statement)",
+      "region": "India",
+      "event": "RBI MPC decision (2-4 Dec): repo rate raised 50 bps to 6.00% per RBI release (one outlet reports a 5-1 vote; one outlet body text says 25 bps, which conflicts with RBI). Next meeting 3-5 Feb 2027.",
+      "impact": "high",
+      "during_indian_hours": false,
+      "source": "RBI press release / goodreturns.in (via web search)",
+      "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+    },
+    {
+      "time_ist": "2026-12-10T00:30:00+05:30 (source: 14:00 US Eastern, 9 Dec; converted from ET, UTC-5)",
+      "region": "US",
+      "event": "FOMC decision, SEP and dot plot; markets expect a 25 bp hike; press conference about 30 min later (01:00 IST)",
+      "impact": "high",
+      "during_indian_hours": false,
+      "source": "Trading Economics week ahead; GoMarkets (time per GoMarkets)",
+      "url": "https://tradingeconomics.com/articles/12042026175734.htm"
+    },
+    {
+      "time_ist": "2026-12-10T19:00:00+05:30 (source: 08:30 US Eastern, 10 Dec, standard BLS release time, not confirmed on the source page; converted from ET, UTC-5)",
+      "region": "US",
+      "event": "US November CPI; consensus headline 3.7% y/y, core 2.9% (per Trading Economics preview)",
+      "impact": "high",
+      "during_indian_hours": false,
+      "source": "Trading Economics week ahead",
+      "url": "https://tradingeconomics.com/articles/12042026175734.htm"
+    },
+    {
+      "time_ist": "unscheduled/undated (week of 7 Dec)",
+      "region": "China",
+      "event": "November trade data, CPI/PPI, new yuan loans; Politburo economic meeting expected early Dec. Exact dates not given by source.",
+      "impact": "medium",
+      "during_indian_hours": false,
+      "source": "Trading Economics week ahead",
+      "url": "https://tradingeconomics.com/articles/12042026175734.htm"
+    },
+    {
+      "time_ist": "undated (week of 7 Dec)",
+      "region": "Global central banks",
+      "event": "BoC (exp. 25bp hike), SNB (exp. hold 0%), RBA (exp. hold 4.85%), RBNZ (exp. 25bp hike to 3%); exact dates not given by source",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "Trading Economics week ahead",
+      "url": "https://tradingeconomics.com/articles/12042026175734.htm"
+    }
+  ],
+  "high_impact_during_market_hours": false,
+  "evidence": [],
+  "india_read_through": "Nothing confirmed high-impact inside 09:15-15:30 IST today. The main risk is positioning ahead of the FOMC (9 Dec, after Indian close) and US CPI (10 Dec); a hawkish dot plot or hot CPI would pressure the Nifty, rupee and FII flows, while a softer path would support rate-sensitive financials. Pre-event caution tends to cap conviction. Today's own Indian and US data releases and any Nifty weekly expiry could not be confirmed, so no directional skew is given for them. Domestic backdrop: RBI hiked 4 Dec (rate-sensitive banks, NBFCs, autos, realty exposed).",
+  "sectors_positive": [],
+  "sectors_negative": ["Rate-sensitive (banks/NBFC, realty, autos) after RBI hike and ahead of hawkish Fed risk"],
+  "risks": [
+    "Fed hike expectation and CPI 10 Dec could raise volatility; conviction should be capped ahead of them",
+    "conflict: RBI hike size 50 bps to 6.00% (RBI release, 4 Dec) vs 25 bps to 5.75% (goodreturns.in article body, 4 Dec); RBI treated as authoritative",
+    "Tentative: all US dates are marked tentative by the sources"
+  ],
+  "missing_data": [
+    "India data releases for 8 Dec (none found; no source confirmed)",
+    "US/Europe/Asia releases specifically on 8 Dec (Trading Economics page lists none for the date)",
+    "NSE weekly expiry / index rebalancing / corporate events for 8 Dec not confirmed from a current source",
+    "Election or geopolitical events not searched in depth",
+    "Exact dates for China and Japan releases and BoC/SNB/RBA/RBNZ decisions not given by source",
+    "Business Standard/Upstox 8 Dec pre-market pages: no 8 Dec coverage found"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "agent": "gift-nifty-tracker",
+  "generated_at_ist": "2026-12-08T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "GIFT Nifty 26,021 implies a +99.8 pt (+0.39%) raw gap, but the premium looks mostly futures basis, so the adjusted signal is neutral.",
+  "evidence": [
+    {
+      "metric": "GIFT Nifty last price (single source; contract month not labelled, near-month Nifty futures expiry listed as 29 Dec 2026)",
+      "value": 26021.0,
+      "change_pct": 0.06,
+      "as_of_ist": "2026-12-08T07:39:00+05:30",
+      "data_type": "delayed",
+      "source": "NiftyTrader (public snapshot, may be delayed)",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    },
+    {
+      "metric": "GIFT Nifty previous close (change +16.50 pts)",
+      "value": 26004.5,
+      "change_pct": null,
+      "as_of_ist": "2026-12-08T07:39:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader (public snapshot)",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    },
+    {
+      "metric": "Nifty 50 close 7 Dec 2026 (single source)",
+      "value": 25921.2,
+      "change_pct": 0.87,
+      "as_of_ist": "2026-12-07T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Oquilia (secondary; NSE official not retrieved)",
+      "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-07-december-2026"
+    }
+  ],
+  "india_read_through": "Raw implied gap is about +99.8 points (+0.385%) over the 25,921.20 close, a mild gap-up. GIFT's previous close (26,004.5) was already about 83 points (0.32%) above that Nifty close. That suggests most of the premium is basis and carry, so the adjusted gap is about +0.06%, which is flat. The opening is likely flat to marginally higher. The 7 Dec rally was narrow and led by IT, so follow-through depends on whether IT holds.",
+  "sectors_positive": ["IT"],
+  "sectors_negative": ["Realty"],
+  "risks": [
+    "Basis was proxied from GIFT previous close minus Nifty close; the two closes are at different times, so the basis is approximate.",
+    "Overnight high/low and US-close level not found, so hold-or-fade could not be assessed and no fade adjustment was applied.",
+    "Snapshot is from a third-party page that says data may be delayed, and the contract month is unlabelled.",
+    "Nifty close is from a secondary source; NSE official close not verified.",
+    "NiftyTrader's undated snapshot in an earlier search showed a different level (24,641.5); it is treated as stale."
+  ],
+  "missing_data": [
+    "GIFT Nifty overnight high/low and level at US close: not available on public pages",
+    "Session status (which NSE IX session is live): not stated on source; 07:39 IST is within the usual first session (06:30 to 15:40 IST) but this is not confirmed by the source",
+    "NSE official Nifty 50 close: nseindia.com not queried",
+    "Explicit futures basis figure: not found, only proxied"
+  ]
+}

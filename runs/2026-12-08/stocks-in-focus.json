@@ -1,0 +1,46 @@
+{
+  "agent": "stocks-in-focus",
+  "generated_at_ist": "2026-12-08T08:00:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "IT heavyweights led the 2026-12-07 rally to a Nifty IT 10-month high; Kotak Bank, ICICI Bank and Reliance were the main drags; no overnight company filings or global cues could be sourced.",
+  "evidence": [
+    {"metric": "Nifty 50 close 2026-12-07 (single source for sector/stock moves)", "value": 25921, "change_pct": null, "as_of_ist": "2026-12-07T16:33:00+05:30", "data_type": "close", "source": "Business Today", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07"},
+    {"metric": "Nifty IT index close 2026-12-07 (up 1,520 pts, 10-month high)", "value": 34444, "change_pct": null, "as_of_ist": "2026-12-07T16:33:00+05:30", "data_type": "close", "source": "Business Today", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07"}
+  ],
+  "india_read_through": "IT is likely to stay the leading sector after Monday's broad rally and the 10-month high in Nifty IT, with risk of profit-taking at open. Private banks (Kotak Bank, ICICI Bank) and Reliance were the laggards and may cap the index. The single stock group that matters most for the Nifty is the large-cap IT basket (TCS, Infosys, HCL Tech, Tech Mahindra), because of its index weight and the size of Monday's move. This is based on previous-session moves only, since no overnight filings or global cues could be sourced.",
+  "sectors_positive": ["Nifty IT"],
+  "sectors_negative": ["Realty (per Zee Business headline, single source)"],
+  "stocks": [
+    {"rank": 1, "symbol": "TCS", "name": "Tata Consultancy Services", "index": "Nifty 50", "catalyst": "Gained 4.48% on 2026-12-07 as Nifty IT hit a 10-month high.", "catalyst_type": "previous-day move", "source": "Business Today", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07", "as_of_ist": "2026-12-07T16:33:00+05:30", "bias": "mixed", "confidence": "low"},
+    {"rank": 2, "symbol": "INFY", "name": "Infosys", "index": "Nifty 50", "catalyst": "Gained 4.33% on 2026-12-07 in the IT-led rally.", "catalyst_type": "previous-day move", "source": "Business Today", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07", "as_of_ist": "2026-12-07T16:33:00+05:30", "bias": "mixed", "confidence": "low"},
+    {"rank": 3, "symbol": "HCLTECH", "name": "HCL Technologies", "index": "Nifty 50", "catalyst": "Gained 4.97% on 2026-12-07 in the IT-led rally.", "catalyst_type": "previous-day move", "source": "Business Today", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07", "as_of_ist": "2026-12-07T16:33:00+05:30", "bias": "mixed", "confidence": "low"},
+    {"rank": 4, "symbol": "TECHM", "name": "Tech Mahindra", "index": "Nifty 50", "catalyst": "Top gainer on 2026-12-07 at +5.48%.", "catalyst_type": "previous-day move", "source": "Business Today", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07", "as_of_ist": "2026-12-07T16:33:00+05:30", "bias": "mixed", "confidence": "low"},
+    {"rank": 5, "symbol": "KOTAKBANK", "name": "Kotak Mahindra Bank", "index": "Nifty 50", "catalyst": "Among the top losers on 2026-12-07 (losers fell up to 1.32%); exact percent not given.", "catalyst_type": "previous-day move", "source": "Business Today", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07", "as_of_ist": "2026-12-07T16:33:00+05:30", "bias": "negative", "confidence": "low"},
+    {"rank": 6, "symbol": "ICICIBANK", "name": "ICICI Bank", "index": "Nifty 50", "catalyst": "Among the top losers on 2026-12-07; exact percent not given.", "catalyst_type": "previous-day move", "source": "Business Today", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07", "as_of_ist": "2026-12-07T16:33:00+05:30", "bias": "negative", "confidence": "low"},
+    {"rank": 7, "symbol": "RELIANCE", "name": "Reliance Industries", "index": "Nifty 50", "catalyst": "Among the top losers on 2026-12-07; exact percent not given.", "catalyst_type": "previous-day move", "source": "Business Today", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07", "as_of_ist": "2026-12-07T16:33:00+05:30", "bias": "negative", "confidence": "low"}
+  ],
+  "india_headlines": [
+    {"headline": "Sensex rises 681 pts, Nifty closes above 25,900; IT shares lead gainers", "affects": "Nifty IT, TCS, INFY, HCLTECH, TECHM", "bias": "positive", "source": "Business Today", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-rises-681-pts-nifty-closes-above-25900-it-shares-lead-gainers-571664-2026-12-07", "published_ist": "2026-12-07T16:33:00+05:30"},
+    {"headline": "Sensex jumps 468 points, Nifty ends above 25,850; IT stocks lead rally, Realty shares tumble", "affects": "Nifty IT, Realty", "bias": "mixed", "source": "Zee Business", "url": "https://www.zeebiz.com/market-news/news-closing-bell-sensex-jumps-468-points-nifty-ends-above-25850-it-stocks-lead-rally-realty-shares-tumble-406584", "published_ist": null}
+  ],
+  "risks": [
+    "conflict: Nifty 50 close 25,921.20 (Business Today / DSIJ, 2026-12-07 16:33 IST) vs 25,848.10 (Zee Business, publish time not captured); Zee figure may be a pre-close snapshot, not resolved",
+    "single source: sector and stock percent moves come from one Business Today article; it listed Sensex constituents, not a full Nifty 50 list",
+    "IT stocks rose 4-5% in one session, so profit-taking at the open is possible (interpretation, not a sourced fact)",
+    "Business Today noted Asian markets closed lower on 2026-12-07 (Nikkei -317 pts, Taiwan -2,077 pts)"
+  ],
+  "missing_data": [
+    "Overnight Indian company filings, results, orders, fund raises (searches returned no dated 2026-12-08 stocks-to-watch list)",
+    "Results scheduled for 2026-12-08",
+    "US ADR moves, US tech, Brent, LME metals, US FDA overnight cues",
+    "Broker rating and target changes in the overnight window",
+    "Bulk and block deals, promoter pledge changes, F&O build-up, delivery data",
+    "52-week highs and lows for large and mid caps",
+    "Full sector index table (Bank, Auto, Pharma, Metal, Energy, FMCG, PSU Bank); only IT and Realty were found",
+    "Apollo Micro Systems Rs 440 crore order seen as a related headline on the Business Today page but publish time not verified, so not listed",
+    "Percent changes for the losers (only 'up to 1.32%' given)",
+    "RBI, SEBI and government decisions in the overnight window"
+  ]
+}

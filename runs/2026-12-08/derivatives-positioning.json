@@ -1,0 +1,138 @@
+{
+  "agent": "derivatives-positioning",
+  "generated_at_ist": "2026-12-08T07:55:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "Expiry-day (8 Dec) positioning leans mildly bullish with a 25,700 put wall below spot 25,921 and a 26,000 call wall above, VIX about 15 and flat, but PCR readings conflict and expiry noise caps confidence.",
+  "evidence": [
+    {
+      "metric": "India VIX close (single source: HDFC Sky)",
+      "value": 15.16,
+      "change_pct": 0.66,
+      "as_of_ist": "2026-12-07T15:47:00+05:30",
+      "data_type": "close",
+      "source": "HDFC Sky",
+      "url": "https://hdfcsky.com/news/india-vix-rises-0-66percent-to-15-16-amid-banking-weakness-and-rising-crude-prices-december-7-2026"
+    },
+    {
+      "metric": "India VIX (NiftyTrader page, change -0.1 points)",
+      "value": 14.96,
+      "change_pct": null,
+      "as_of_ist": "2026-12-07T16:10:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    },
+    {
+      "metric": "Nifty PCR (OI), 8 Dec expiry, NiftyTrader PCR page (single source)",
+      "value": 1.28,
+      "change_pct": null,
+      "as_of_ist": "2026-12-07T16:10:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    },
+    {
+      "metric": "Nifty PCR sidebar on OI page (single source)",
+      "value": 0.97,
+      "change_pct": null,
+      "as_of_ist": "2026-12-07T17:14:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Nifty highest call OI strike (resistance)",
+      "value": 26000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-07T17:14:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Nifty highest put OI strike (support)",
+      "value": 25700,
+      "change_pct": null,
+      "as_of_ist": "2026-12-07T17:14:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Nifty max pain (single source)",
+      "value": 25800,
+      "change_pct": null,
+      "as_of_ist": "2026-12-07T17:14:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Nifty spot close",
+      "value": 25921.2,
+      "change_pct": 0.87,
+      "as_of_ist": "2026-12-07T17:14:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Bank Nifty PCR (OI) (single source)",
+      "value": 0.83,
+      "change_pct": null,
+      "as_of_ist": "2026-12-07T17:14:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/banknifty-live-oi-tracker"
+    },
+    {
+      "metric": "Bank Nifty highest call OI strike (resistance)",
+      "value": 66000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-07T17:14:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/banknifty-live-oi-tracker"
+    },
+    {
+      "metric": "Bank Nifty highest put OI strike (support)",
+      "value": 65000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-07T17:14:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/banknifty-live-oi-tracker"
+    },
+    {
+      "metric": "Bank Nifty max pain (single source)",
+      "value": 64000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-07T17:14:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/banknifty-live-oi-tracker"
+    }
+  ],
+  "india_read_through": "Today (8 Dec) is the Nifty weekly expiry day, so pinning around max pain 25,800 is likely. OI implies a range of about 25,700 (put wall, support) to 26,000 (call wall, resistance), with spot 25,921 inside it. VIX near 15 implies an expected daily move of roughly 0.9 percent (15/sqrt(252)), about 230 points. Bank Nifty OI range is 64,000 (max pain) to 66,000 with put support at 65,000. The Bank Nifty chain looks less supportive, with PCR 0.83 and the spot below the 65,000 put wall. That is stale-strike noise, so treat it with care. The 9 Dec Fed decision is a headline risk.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: India VIX 15.16 (HDFC Sky, 2026-12-07 15:47 IST) vs 14.96 (NiftyTrader, 2026-12-07 16:10 IST)",
+    "conflict: Nifty PCR 1.28 (NiftyTrader PCR page, 16:10 IST) vs 0.97 (NiftyTrader OI page sidebar, 17:14 IST); a search summary also cited 1.21 (15:40 IST) and 1.29 (16:45 IST), which I did not verify directly",
+    "Expiry day: OI walls shift and positions roll off, so positioning is noisy",
+    "Bank Nifty spot of 64,265.60 comes from the NiftyTrader page without its own timestamp, and the HDFC Sky article quotes 63,957.25 intraday, so levels are unreconciled",
+    "All option data comes from one aggregator (NiftyTrader) and was not cross-checked against NSE",
+    "Fed decision on 9 Dec and rising crude are event risks"
+  ],
+  "missing_data": [
+    "nseindia.com option-chain API 503 (tried once; a second try was skipped because the fallbacks gave data)",
+    "OI change at key strikes: not shown on the pages fetched",
+    "Nifty futures premium or discount to spot: not found",
+    "Futures build-up classification (long build-up, short build-up, short covering, long unwinding): not found",
+    "Weekly and monthly expiry dates: 8 Dec 2026 (today) is cited as the weekly expiry by search results, but I did not confirm it on an exchange source, and the monthly expiry date was not found",
+    "Bank Nifty expiry: not stated on the page",
+    "Strike-level OI contract counts: not shown"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "agent": "india-news-policy",
+  "generated_at_ist": "2026-12-08T07:55:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No verifiable new RBI, SEBI, government or Nifty-constituent news found in the overnight window; default neutral.",
+  "evidence": [],
+  "india_read_through": "No new in-window policy or corporate item was verified, so no score. The RBI repo hike of 50 bps to 6.00% (MPC vote 5-1, 4 Dec 2026, calibrated tightening stance kept) is before the window and should already be priced in. Rate-sensitive sectors (banks/NBFCs, real estate, autos) stay under rate pressure from it, but that is not new information.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "stale context, not scored: RBI MPC raised repo 50 bps to 6.00% on 4 Dec 2026 (secondary sources only; rbi.org.in returned HTTP 418). One outlet, GoodReturns, has a body text saying 25 bps to 5.75%, which conflicts with its own headline and other outlets",
+    "stale context, not scored: SEBI MII circulars dated 1 Dec and 3 Dec 2026 (tech/cyber rules for MII subsidiaries; business continuity and DR). Both are before the window and come from secondary sources",
+    "Upcoming: SEBI FPI/FVCI regulation amendments effective 30 Dec 2026 and the net-settlement framework by 31 Dec 2026 (secondary sources)",
+    "Upcoming: US FOMC meeting begins 8 Dec 2026, decision on 9 Dec",
+    "Lenskart one-month lock-in expiry on 8 Dec (Samco, year not shown) may add supply pressure. It is not a Nifty constituent",
+    "Search coverage of Indian news dated 7-8 Dec 2026 was poor, so a missed item is possible"
+  ],
+  "missing_data": [
+    "RBI circulars/announcements 7-8 Dec 2026: none found in the window via search; rbi.org.in WebFetch returned HTTP 418",
+    "SEBI orders/circulars 7-8 Dec 2026: none found in the window",
+    "PIB/government policy, tax, tariff or trade changes 7-8 Dec 2026: none found",
+    "Nifty-constituent corporate news (large deals, filings, rating changes, block deals, management changes) for 7-8 Dec 2026: no dated results found",
+    "Nifty/Sensex close for 7 Dec 2026: not found; not needed for this agent"
+  ]
+}

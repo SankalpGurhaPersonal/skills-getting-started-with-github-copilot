@@ -1,0 +1,50 @@
+{
+  "agent": "asia-markets",
+  "generated_at_ist": "2026-12-08T07:50:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "Only Japan and Korea opening prints found, both down 0.7-1.0% on a tech and AI slide; Hong Kong, China, Taiwan, Australia and Singapore not captured, so the lean is mildly bearish with low confidence.",
+  "evidence": [
+    {
+      "metric": "Nikkei 225 early trade (single source)",
+      "value": 59060,
+      "change_pct": -0.95,
+      "as_of_ist": "2026-12-08T05:47:00+05:30 (approximate; page shows 12:17 AM with no timezone, assumed GMT from the Tokyo open)",
+      "data_type": "live",
+      "source": "investinglive.com",
+      "url": "https://investinglive.com/stock-market-update/nikkei-and-kospi-open-lower-as-wall-street-s-tech-slide-follows-through-into-asia/"
+    },
+    {
+      "metric": "Kospi early trade (single source)",
+      "value": 5186,
+      "change_pct": -0.7,
+      "as_of_ist": "2026-12-08T05:47:00+05:30 (approximate; page shows 12:17 AM with no timezone, assumed GMT from the Seoul open)",
+      "data_type": "live",
+      "source": "investinglive.com",
+      "url": "https://investinglive.com/stock-market-update/nikkei-and-kospi-open-lower-as-wall-street-s-tech-slide-follows-through-into-asia/"
+    }
+  ],
+  "india_read_through": "A soft open in Japan and Korea, led by a Wall Street tech and AI slide, points to a cautious start for Asian risk and a mild drag on EM flows. With the Fed meeting on Dec 8-9 and US 10-year yields near 4.98%, foreign flows into India may stay hesitant. Korea and Taiwan weakness would weigh on Indian IT and electronics sentiment, but no Taiex print was captured, so this is unconfirmed. There is no usable China or Hong Kong reading for metals. Brent below $90 is a mild positive for India's import bill, but it comes from a single source.",
+  "sectors_positive": [],
+  "sectors_negative": ["IT", "Electronics"],
+  "risks": [
+    "Opening prints only; Kospi pared its early low (about 5,106) and the full-session direction is unknown.",
+    "Timestamp timezone is inferred, not stated by the source.",
+    "Hang Seng, Shanghai and other markets may differ from Japan and Korea, which could make the region mixed rather than broadly down.",
+    "Fed decision on Dec 8-9 and the RBA decision are event risks.",
+    "conflict: Nikkei Dec 7 level ~59,760 intraday vs ~60,047 early trade (secondary search summaries, undated); not used in evidence"
+  ],
+  "missing_data": [
+    "Hang Seng: no timestamped Dec 8 value found (Dec 7 close +0.4% had no level, so it is stale)",
+    "Hang Seng Tech: not found",
+    "Shanghai Composite and CSI 300: not found for Dec 8 (Dec 7 close -0.5% had no level, so it is stale)",
+    "TOPIX: not found",
+    "Taiex: only an undated Investing.com snapshot, excluded because the date is unverified",
+    "ASX 200: only an undated Investing.com snapshot, excluded",
+    "Straits Times Index: not found",
+    "cnbc.com/world-markets: no quote data rendered",
+    "hl.co.uk Asia report: 404",
+    "Holiday status: no holiday found for any market, but not explicitly checked"
+  ]
+}

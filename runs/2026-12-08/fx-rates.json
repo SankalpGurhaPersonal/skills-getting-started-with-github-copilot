@@ -1,0 +1,73 @@
+{
+  "agent": "fx-rates",
+  "generated_at_ist": "2026-12-08T07:55:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Dollar and US 10-year yield roughly flat on single-source, undated Investing.com snapshots while RBI hiked 50 bps to 6.00% on Dec 4; no clear FX-flow signal.",
+  "evidence": [
+    {
+      "metric": "US Dollar Index (DXY) latest, single source, page shows time 20:43:35 with no date or timezone",
+      "value": 104.63,
+      "change_pct": -0.02,
+      "as_of_ist": "unverified (page time 20:43:35, no date/timezone)",
+      "data_type": "delayed",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/indices/usdollar"
+    },
+    {
+      "metric": "US 10-year Treasury yield % latest, single source, page shows time 21:07:52 with no date or timezone; change is -0.017 pt (about -1.7 bp), prev close 5.001",
+      "value": 4.984,
+      "change_pct": -0.34,
+      "as_of_ist": "unverified (page time 21:07:52, no date/timezone)",
+      "data_type": "delayed",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/rates-bonds/u.s.-10-year-bond-yield"
+    },
+    {
+      "metric": "USD/INR latest, single source, page shows time 17:00:11 with no date or timezone; page change field says 0.00% but prev close 92.720 implies +0.24%",
+      "value": 92.942,
+      "change_pct": 0.24,
+      "as_of_ist": "unverified (page time 17:00:11, no date/timezone)",
+      "data_type": "delayed",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/currencies/usd-inr"
+    },
+    {
+      "metric": "India 10-year G-sec yield % single source, page shows 07:31:20 with no date or timezone, change -0.027 pt; prev close field inconsistent",
+      "value": 7.288,
+      "change_pct": -0.37,
+      "as_of_ist": "unverified (page time 07:31:20, no date/timezone)",
+      "data_type": "close",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/rates-bonds/india-10-year-bond-yield"
+    },
+    {
+      "metric": "RBI policy repo rate % (MPC Dec 2-4, 2026): raised 50 bps from 5.50%, stance calibrated tightening retained, vote 5-1 (one member for 25 bps), SDF 5.75%, MSF/Bank Rate 6.25%",
+      "value": 6.0,
+      "change_pct": null,
+      "as_of_ist": "2026-12-04",
+      "data_type": "close",
+      "source": "RBI press release",
+      "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=64116"
+    }
+  ],
+  "india_read_through": "Inputs are undated snapshots, so the call is neutral with low confidence. DXY and the US 10-year look little changed. USD/INR drifted about 0.24% weaker on the page's own previous close, which is a mild FPI-flow negative and a small help to IT and pharma exporters. The 50 bps RBI hike to 6.00% with a tightening stance is a headwind for rate-sensitive sectors (banks via funding costs and bond valuations, NBFCs, realty, autos), though higher carry can support debt flows. A US 10-year near 5% (52-week high 5.365%) keeps pressure on FPI equity flows.",
+  "sectors_positive": ["IT", "Pharma"],
+  "sectors_negative": ["NBFCs", "Realty", "Autos", "Banks"],
+  "risks": [
+    "conflict: USD/INR change 0.00% (Investing.com page change field) vs +0.24% implied by previous close 92.720 (Investing.com, same snapshot)",
+    "All Investing.com snapshots lack a date and timezone, so they may not belong to the overnight window",
+    "Search results mention US 10-year at 5.063% on Dec 4 (Dow Jones/Tradeweb via Morningstar) and a weak US payrolls print (-6,000); Treasury and FBIL values not obtained to cross-check",
+    "Rupee level of 92.9 from Investing.com sits far below mid-90s levels reported in other 2026 articles, so the snapshot may be stale"
+  ],
+  "missing_data": [
+    "USD/JPY: no dated reliable value found (only a Dec 2 article saying the dollar passed JPY160; not used as a market number)",
+    "USD/CNH: not found",
+    "US 2-year yield: Treasury page did not load data, CSV URL returned 404; no other source retrieved",
+    "NDF USD/INR: not found",
+    "RBI/FBIL reference rate: not retrieved",
+    "RBI FX intervention: no reputable report found for the window",
+    "home.treasury.gov par yield curve page empty (Loading, 0 rows)"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "agent": "india-earnings",
+  "generated_at_ist": "2026-12-08T07:50:00+05:30",
+  "status": "complete",
+  "signal": 0,
+  "signal_confidence": "medium",
+  "headline": "Outside results season; no material results since the 7 Dec close or scheduled for 8 Dec, only small-cap Q2 filers.",
+  "evidence": [
+    {
+      "metric": "Board meetings calendar 8 Dec 2026: Crystal Crop Protection, Sabar Flex, Watrana Rentals (Q2/H1 results); UPL board on fund raising (not results); IXIGO ESOP; Ultra Wiring auditor appointment. No Nifty 50 results. Index membership of UPL not confirmed by the source.",
+      "value": 6,
+      "change_pct": null,
+      "as_of_ist": "2026-12-08T07:50:00+05:30",
+      "data_type": "live",
+      "source": "Tapetide board meetings calendar (secondary)",
+      "url": "https://tapetide.com/board-meetings"
+    },
+    {
+      "metric": "Board meetings calendar 7 Dec 2026: no meetings listed (Acetech E-Commerce moved to 11 Dec)",
+      "value": 0,
+      "change_pct": null,
+      "as_of_ist": "2026-12-08T07:50:00+05:30",
+      "data_type": "live",
+      "source": "Tapetide board meetings calendar (secondary)",
+      "url": "https://tapetide.com/board-meetings"
+    }
+  ],
+  "india_read_through": "Nothing here moves the Nifty. Late-stage Q2 filers are micro/small caps. UPL's fund-raising board meeting could matter for UPL only, and it is not a results event.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "single source: calendar from Tapetide only; NSE/BSE and Moneycontrol not verified",
+    "UPL preferential allotment outcome could cause a stock-specific move (dilution risk)"
+  ],
+  "missing_data": [
+    "moneycontrol.com results calendar: fetch blocked",
+    "nseindia.com/bseindia.com board meetings: not fetched directly; only a search snippet returned",
+    "Nifty 50 membership of UPL not confirmed"
+  ]
+}

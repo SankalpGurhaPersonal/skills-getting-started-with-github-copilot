@@ -1,0 +1,56 @@
+{
+  "agent": "sector-rotation",
+  "generated_at_ist": "2026-12-08T07:55:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Only Fri 4 Dec NSE sector closes were found (no Mon 7 Dec or overnight global data), so all sector calls are low confidence.",
+  "evidence": [
+    {"metric": "Nifty IT close change (Fri 4 Dec 2026, single source)", "value": 32923.90, "change_pct": 1.94, "as_of_ist": "2026-12-04T15:30:00+05:30", "data_type": "close", "source": "DSIJ closing bell", "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-nifty-50-snap-3-day-losing-streak-psu-banks-and-it-lead-rally-60789"},
+    {"metric": "Nifty PSU Bank close (Fri 4 Dec 2026, single source)", "value": 9596.70, "change_pct": 1.94, "as_of_ist": "2026-12-04T15:30:00+05:30", "data_type": "close", "source": "DSIJ closing bell", "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-nifty-50-snap-3-day-losing-streak-psu-banks-and-it-lead-rally-60789"},
+    {"metric": "Nifty Private Bank close (Fri 4 Dec 2026, single source)", "value": 31846.10, "change_pct": 1.44, "as_of_ist": "2026-12-04T15:30:00+05:30", "data_type": "close", "source": "DSIJ closing bell", "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-nifty-50-snap-3-day-losing-streak-psu-banks-and-it-lead-rally-60789"},
+    {"metric": "Nifty Auto change (Fri 4 Dec 2026, single source)", "value": null, "change_pct": -0.62, "as_of_ist": "2026-12-04T15:30:00+05:30", "data_type": "close", "source": "DSIJ closing bell", "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-nifty-50-snap-3-day-losing-streak-psu-banks-and-it-lead-rally-60789"},
+    {"metric": "Nifty Healthcare change (Fri 4 Dec 2026, single source)", "value": null, "change_pct": -0.42, "as_of_ist": "2026-12-04T15:30:00+05:30", "data_type": "close", "source": "DSIJ closing bell", "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-nifty-50-snap-3-day-losing-streak-psu-banks-and-it-lead-rally-60789"},
+    {"metric": "Nifty 50 close (Fri 4 Dec 2026, single source)", "value": 25698.90, "change_pct": 0.20, "as_of_ist": "2026-12-04T15:30:00+05:30", "data_type": "close", "source": "Oquilia market summary", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-4-december-2026/llms.txt"}
+  ],
+  "india_read_through": "Sector map is built from the Fri 4 Dec close only, so it is stale for the overnight window. Banks and IT led the last session I could source after the RBI policy decision. Auto and healthcare lagged. Likely leaders are private and PSU banks and IT if Nasdaq and ADRs hold. Likely laggards are consumer durables and auto. Treat all of this as low confidence until the other agents' overnight data is checked.",
+  "sectors_positive": [
+    "IT: Nifty IT +1.94% on 4 Dec close; Nasdaq/ADR cue not found (low)",
+    "Banks: Nifty Private Bank +1.44%, PSU Bank +1.94% on 4 Dec close; US 10Y not found (low)"
+  ],
+  "sectors_negative": [
+    "Auto: Nifty Auto -0.62% on 4 Dec close (low)",
+    "Pharma: Nifty Healthcare -0.42% on 4 Dec close; no ADR or FDA cue found (low)"
+  ],
+  "risks": [
+    "neutral/low: financials (NBFCs, insurers) - no sourced cue; bond-yield and deposit-cost worries noted in DSIJ coverage",
+    "neutral/low: metals - no LME copper or China data found",
+    "neutral/low: energy - no Brent data found (search returned only undated or other-period figures)",
+    "neutral/low: oil marketing companies - no Brent cue found",
+    "neutral/low: FMCG - no cue found",
+    "neutral/low: realty - no cue found; no US 10Y yield found",
+    "neutral/low: defence - no cue found",
+    "conflict: S&P 500 Fri 4 Dec 2026 - the HDFC SKY report's level (7,344.73) does not match its stated -1.5% Friday move, so it was not used",
+    "Mon 7 Dec 2026 Indian sector closes were not found, so the sector data is one session old"
+  ],
+  "missing_data": [
+    "Nasdaq 100, SOX, Infosys/Wipro/HDFC Bank/ICICI Bank/Dr Reddy's ADRs: no verified 4-7 Dec 2026 figures",
+    "Brent, LME copper and aluminium, US 10Y yield: no verified Dec 2026 figures",
+    "NSE sector index closes for Mon 7 Dec 2026",
+    "No runs/2026-12-08 sibling reports were read; the directory read failed (EISDIR) and no files were listed",
+    "No Bash tool, so the IST time was not checked with `date`; time taken from the task prompt"
+  ],
+  "sector_map": [
+    {"sector": "IT", "cue": "Nifty IT +1.94% on 4 Dec close; Nasdaq and ADRs not found", "direction": "positive", "confidence": "low", "evidence_ref": "Nifty IT close change (Fri 4 Dec 2026)"},
+    {"sector": "Banks", "cue": "Private Bank +1.44%, PSU Bank +1.94% on 4 Dec close", "direction": "positive", "confidence": "low", "evidence_ref": "Nifty PSU Bank close; Nifty Private Bank close"},
+    {"sector": "Financials (NBFCs, insurers)", "cue": "No sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "Auto", "cue": "Nifty Auto -0.62% on 4 Dec close", "direction": "negative", "confidence": "low", "evidence_ref": "Nifty Auto change"},
+    {"sector": "Pharma", "cue": "Nifty Healthcare -0.42% on 4 Dec close", "direction": "negative", "confidence": "low", "evidence_ref": "Nifty Healthcare change"},
+    {"sector": "Metals", "cue": "No LME or China data found", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "Energy", "cue": "No Brent data found", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "Oil marketing companies", "cue": "No Brent data found", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "FMCG", "cue": "No sector cue found", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "Realty", "cue": "No US 10Y or sector cue found", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "Defence", "cue": "No sector cue found", "direction": "neutral", "confidence": "low", "evidence_ref": "none"}
+  ]
+}

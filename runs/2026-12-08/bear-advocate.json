@@ -1,0 +1,57 @@
+{
+  "agent": "bear-advocate",
+  "generated_at_ist": "2026-12-08 (exact time not read: no shell available to run TZ=Asia/Kolkata date; written after data-verifier 08:10 IST)",
+  "status": "complete",
+  "signal": null,
+  "thesis": "A broad, chip-led Wall Street selloff (S&P 500 -1.02%, SOX -3.96%) has carried into Japan and Korea, and FIIs remain heavily net short index futures on a weekly-expiry day with max pain (25,800) below the 25,921.20 close. That leaves room for Nifty to give back part of its +0.87% Dec 7 gain and close below the previous close. But GIFT Nifty shows no gap-down, so this is a weak bear case.",
+  "best_facts": [
+    {
+      "fact": "Wall Street sold off broadly overnight, led by chips (SOX -3.96%, Nasdaq 100 -1.64%, Russell 2000 -1.72%, VIX +7.34% to 23.26). This is one shared risk-off cause and is counted once; Nikkei -0.95% and Kospi -0.7% at the open were the same move carrying into Asia.",
+      "source_file": "runs/2026-12-08/us-markets.json",
+      "metric": "S&P 500 close",
+      "value": 7222.54,
+      "as_of_ist": "2026-12-08T03:07:39+05:30"
+    },
+    {
+      "fact": "FII index futures are deeply net short (long 41,633 vs short 130,451; long share 24.2%), and that barely changed on the day (+388 contracts). This positioning overhang can cap any rally. Single source (Tapetide); the data-verifier did not check it.",
+      "source_file": "runs/2026-12-08/institutional-flows.json",
+      "metric": "FII index futures net position, contracts (single source)",
+      "value": -88818,
+      "as_of_ist": "2026-12-07T18:00:00+05:30"
+    },
+    {
+      "fact": "8 Dec is the weekly expiry. Nifty max pain is 25,800, below the 25,921.20 spot close, and the largest call OI sits at 26,000, just above spot. Expiry pinning therefore pulls toward a close below the previous close. Single source (NiftyTrader).",
+      "source_file": "runs/2026-12-08/derivatives-positioning.json",
+      "metric": "Nifty max pain (single source)",
+      "value": 25800,
+      "as_of_ist": "2026-12-07T17:14:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "Nifty holds above the previous close of 25,921.20 (verified, 2026-12-07T15:30 IST) into the 15:30 IST close on 8 Dec. That is the primary forecast test.",
+    "Nifty opens at or above the 26,000 call wall at 09:15 IST and holds it through the first hour. GIFT Nifty was at 26,021 at 07:39 IST, which already points to that.",
+    "A sustained move above 26,150.55 (Nov 30 closing high, india-technicals) during the session would mean a range breakout, not the start of a pullback.",
+    "US index futures extend their 07:30 IST rebound (NQ +0.15%, ES -0.02%) through the Indian morning, which would show the overnight selloff is not following through.",
+    "Hang Seng, Shanghai and Taiex (not captured in the run) trade green after 09:15 IST. That would make Asia mixed rather than following the US lower.",
+    "Indian IT trades higher in line with the INFY ADR (+1.78%) and WIT ADR (+0.91%) closes at 2026-12-08T02:30 IST, rather than following SOX lower.",
+    "Bear confirmation, the opposite case: a break below 25,800 (max pain), then 25,700 (put wall) and 25,457.15 (Dec 4 low)."
+  ],
+  "counter_arguments": [
+    "GIFT Nifty at 26,021 (07:39 IST, delayed, single source) implies a +99.8 pt (+0.39%) raw gap over the 25,921.20 close, and +0.06% against its own previous close. GIFT trades through the US session, so it should already reflect the selloff, yet it shows no gap-down. This is the strongest bullish point and the main reason this bear case is weak. It matters somewhat less only because the data-verifier could not confirm the quote (single undated-contract snapshot; an earlier stale 24,641.5 reading on the same page).",
+    "Indian ADRs did not follow US tech: INFY +1.78%, WIT +0.91%, RDY +2.23% (closes at 2026-12-08T02:30 IST). Indian IT may not take the SOX hit. HDB -0.49% and IBN -0.24% are only small drags.",
+    "Domestic money is supportive: DII net cash was +3,344.60 cr on Dec 7 and +6,254.49 cr month-to-date, and FII cash was +683.64 cr (2026-12-07T18:00 IST). This matters less because the data-verifier flagged FII cash as unverified (single source, NSE 503), and cash flows do not offset the -88,818 futures short.",
+    "Options positioning shows a put wall at 25,700 and a PCR of 1.28. This matters less because the PCR conflicts with 0.97 on another NiftyTrader page (data-verifier warning, about 24% apart), and expiry-day OI shifts quickly.",
+    "US futures had stabilised by 07:30 IST (NQ +0.15%), so the selloff showed no further slide in Asia hours.",
+    "Brent fell slightly (-0.36%, $89.57, time not stated), and Europe was close to flat (STOXX 600 -0.25%). Neither adds bearish pressure.",
+    "The aggregate score is only mildly bearish: -7.5, with probability up 47.75% (heuristic, uncalibrated). Nearly all of it comes from the single us-markets -2 signal, offset by +1 from derivatives and +1 from flows."
+  ],
+  "double_counting_notes": [
+    "The S&P 500 -1.02%, Nasdaq 100 -1.64%, SOX -3.96%, Russell 2000 -1.72%, CBOE VIX +7.34%, XLK -2.23% and the AI/tech weakness in Europe (STOXX 600 -0.25%) are one overnight risk-off event. They are counted as one fact.",
+    "Nikkei 225 -0.95% and Kospi -0.7% at the open: the asia-markets source itself says this is Wall Street's tech slide carrying into Asia. It is grouped with the US selloff, not counted as a separate reason, even though the scorer counts it separately (asia-markets -1).",
+    "GIFT Nifty already trades through the US session, so the US selloff should already be in its 26,021 level. The selloff is not argued as a further downside gap on top of GIFT.",
+    "The RBI 50 bp hike to 6.00% on 4 Dec is before the overnight window and already priced in, so it is not used as a fact. It sits behind both the fx-rates and india-news-policy negatives for rate-sensitive sectors.",
+    "The 26,000 call wall and the 25,800 max pain come from the same NiftyTrader option-chain snapshot and are treated as one expiry-pinning fact.",
+    "Not used because of data-verifier warnings: Nifty PCR (1.28 vs 0.97 mismatch), USD/INR 92.942 (possibly stale) and the US 10-year 4.984% (undated)."
+  ],
+  "case_strength": "weak"
+}

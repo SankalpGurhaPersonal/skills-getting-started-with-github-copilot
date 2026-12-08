@@ -1,0 +1,45 @@
+{
+  "agent": "europe-markets",
+  "generated_at_ist": "2026-12-08T07:55:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Europe ended Monday 7 Dec roughly flat to slightly lower (STOXX 600 about -0.1% to -0.25%) as AI and tech losses offset gains in banks and insurers.",
+  "evidence": [
+    {
+      "metric": "STOXX 600 (single source; narrative says about 655, -0.1%; quote table shows -0.25%)",
+      "value": 654.98,
+      "change_pct": -0.25,
+      "as_of_ist": "2026-12-07T22:00:00+05:30",
+      "data_type": "close",
+      "source": "Trading Economics (euro-area stock market page)",
+      "url": "https://tradingeconomics.com/euro-area/stock-market"
+    },
+    {
+      "metric": "Euro Stoxx 50 (single source; narrative says about 6,190, -0.2%; quote table dated Dec 8 shows 6,221.60, -0.15%, as-of unclear)",
+      "value": 6221.6,
+      "change_pct": -0.15,
+      "as_of_ist": "2026-12-08T07:45:00+05:30",
+      "data_type": "delayed",
+      "source": "Trading Economics (euro-area stock market page)",
+      "url": "https://tradingeconomics.com/euro-area/stock-market"
+    }
+  ],
+  "india_read_through": "Neutral to slightly mixed. Gains in European banks on a bond rebound are mildly supportive for Indian banks, but the effect is small. The AI and tech selloff and Nvidia worries could weigh on Indian IT services names with European revenue (Infosys, TCS, Wipro, HCL Tech), though those moves are small and the US close should take priority. Crude-linked energy was mixed, with oil majors up early and EU gas down, so there is no clear signal for Indian energy or OMCs. Exporters with large European revenue get no clear currency or demand signal.",
+  "sectors_positive": ["European banks", "European insurers"],
+  "sectors_negative": ["AI and tech infrastructure", "European industrials (Siemens, Schneider)"],
+  "risks": [
+    "conflict: STOXX 600 change -0.25% (Trading Economics quote table, Dec 7) vs -0.1% (Trading Economics close narrative, Dec 7)",
+    "conflict: Euro Stoxx 50 6,221.60 -0.15% (Trading Economics quote table, dated Dec 8) vs about 6,190 -0.2% (Trading Economics close narrative, Dec 7)",
+    "Trading Economics news page showed DAX 25,922 +0.48%, CAC 8,347 -0.01%, FTSE 10,977 +0.01%, but the as-of time was not stated, so these are not used as evidence.",
+    "All values come from one source, Trading Economics, and the figures are not tied to timestamps.",
+    "The US session on Monday night may reverse the European tone, especially the Nvidia and AI concerns."
+  ],
+  "missing_data": [
+    "DAX, CAC 40 and FTSE 100 close with a verified as-of time: the figures on the Trading Economics news page were not clearly a close",
+    "European banks sector percent change: only constituent moves reported (BNP about +1%, Munich Re and AXA about +2%)",
+    "European energy sector percent change: the close summary gave no sector figure",
+    "Euro Stoxx 50 futures: not found",
+    "Web search found no December 7 close reports from Reuters or other primary sources"
+  ]
+}
