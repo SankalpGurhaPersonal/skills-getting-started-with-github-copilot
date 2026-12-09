@@ -1,0 +1,50 @@
+{
+  "agent": "india-news-policy",
+  "generated_at_ist": "2026-12-09T07:55:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No new index-moving India policy or corporate news found since the 8 Dec close; RBI's 50 bp hike (4 Dec) is already priced.",
+  "evidence": [
+    {
+      "metric": "Nifty 50 close 8 Dec (single source)",
+      "value": 25935.35,
+      "change_pct": 0.05,
+      "as_of_ist": "2026-12-08T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Kotak Neo / HDFC Sky / BusinessToday closing reports (search summary)",
+      "url": "https://www.kotakneo.com/news/market-news/closing-bell-8-december-2026-benchmark-indices-finish-mixed-pare-days-gains-significantly-upon-close/"
+    },
+    {
+      "metric": "Report that RBI may raise microfinance borrower income eligibility to Rs 5 lakh from Rs 3 lakh (media report, not an RBI notice; single source)",
+      "value": 500000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-08T16:47:00+05:30",
+      "data_type": "delayed",
+      "source": "Kotak Neo closing bell (other headlines)",
+      "url": "https://www.kotakneo.com/news/market-news/closing-bell-8-december-2026-benchmark-indices-finish-mixed-pare-days-gains-significantly-upon-close/"
+    },
+    {
+      "metric": "RBI repo rate after MPC 4 Dec, hike of 50 bp (before overnight window, context only)",
+      "value": 6.0,
+      "change_pct": null,
+      "as_of_ist": "2026-12-04T10:00:00+05:30",
+      "data_type": "close",
+      "source": "RBI press release via search summary; time approximate to the policy announcement",
+      "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"
+    }
+  ],
+  "india_read_through": "Nothing new and market-moving was found in the overnight window. The microfinance eligibility idea would mildly help MFI lenders and small finance banks, but it is only a report. The RBI hike on 4 Dec is stale and already priced; banks were the drag on 8 Dec (Nifty Bank -110 pts to 64,156). Adani Enterprises' AdaniConneX IFSC treasury subsidiary is minor.",
+  "sectors_positive": ["Microfinance / small finance banks (minor, unconfirmed)"],
+  "sectors_negative": [],
+  "risks": [
+    "Search index was thin for 9 Dec; RBI, SEBI, PIB, NSE and BSE primary pages were not checked directly, so missed items are possible.",
+    "US Fed decision pending, which could override domestic news."
+  ],
+  "missing_data": [
+    "SEBI circulars or orders dated 8-9 Dec 2026: none found via search",
+    "PIB government, tax, trade or tariff announcements in the window: none found",
+    "NSE/BSE block deals, rating changes and filings for Nifty constituents: not found",
+    "RBI circulars dated 8-9 Dec 2026: none found, primary site not directly checked"
+  ]
+}

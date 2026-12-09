@@ -1,0 +1,91 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2026-12-09T07:55:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "FOMC decision (with projections) lands after the Indian close at about 00:30 IST on 10 Dec, with no confirmed high-impact India release during market hours.",
+  "events": [
+    {
+      "time_ist": "2026-12-09 ~07:00 (China CPI, typical 09:30 CST release; time not confirmed by source)",
+      "region": "Asia",
+      "event": "China CPI (Nov)",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "Newsquawk weekly calendar (date only, no times given)",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
+    },
+    {
+      "time_ist": "2026-12-09 ~06:30 (RBNZ, typical 14:00 NZDT; time not confirmed)",
+      "region": "Asia-Pacific",
+      "event": "RBNZ policy announcement (Dec)",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "Newsquawk weekly calendar (date only)",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
+    },
+    {
+      "time_ist": "2026-12-09 time unconfirmed (German Trade Balance Oct, typically 08:00 CET = 12:30 IST)",
+      "region": "Europe",
+      "event": "German trade balance (Oct); ECB speakers Lagarde, Lane, Elderson; French Senate vote on 2027 budget",
+      "impact": "low",
+      "during_indian_hours": true,
+      "source": "Newsquawk weekly calendar (date only, no times)",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
+    },
+    {
+      "time_ist": "2026-12-09 ~20:15 (BoC, typical 09:45 ET = UTC-5; time not confirmed)",
+      "region": "North America",
+      "event": "Bank of Canada policy announcement (Dec)",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "Newsquawk weekly calendar (date only)",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
+    },
+    {
+      "time_ist": "2026-12-10 ~00:30 (FOMC statement typical 14:00 ET = UTC-5; time not confirmed by source)",
+      "region": "US",
+      "event": "FOMC decision, 8-9 Dec meeting, with Summary of Economic Projections; Fed Chair Warsh speaking per Newsquawk",
+      "impact": "high",
+      "during_indian_hours": false,
+      "source": "Federal Reserve FOMC calendar (dates, SEP); Newsquawk (Fed policy announcement on 9 Dec)",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+      "time_ist": "2026-12-10 (US CPI Nov, typical 08:30 ET = 19:00 IST on 10 Dec; time not confirmed)",
+      "region": "US",
+      "event": "US CPI (Nov), listed under Thursday 10 Dec, not today",
+      "impact": "high",
+      "during_indian_hours": false,
+      "source": "Newsquawk weekly calendar",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
+    }
+  ],
+  "high_impact_during_market_hours": false,
+  "evidence": [
+    {
+      "metric": "RBI MPC decision 4 Dec 2026: repo rate +50bp to 6.00% (past event, minutes due 18 Dec; next MPC 3-5 Feb 2027); single source family, Goodreturns reports 25bp to 5.75%",
+      "value": 6.0,
+      "change_pct": null,
+      "as_of_ist": "2026-12-04T00:00:00+05:30",
+      "data_type": "close",
+      "source": "RBI press release (via search result)",
+      "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"
+    }
+  ],
+  "india_read_through": "No confirmed Indian data release or scheduled domestic event falls in 09:15-15:30 IST today. The main risk is the FOMC decision and projections, which arrive after the Indian close (about 00:30 IST on 10 Dec), so it should keep Nifty positioning cautious into the close. A hawkish surprise (hike or higher dot plot) would pressure the Nifty, IT and FIIs flows, while a dovish surprise would help the next session. Tomorrow's US CPI adds follow-on risk. European speakers and German trade data are low impact. The RBI's 4 Dec hike is already priced in. Cap conviction modestly because of the pending FOMC.",
+  "sectors_positive": [],
+  "sectors_negative": ["IT (US rate sensitivity into FOMC)", "Rate-sensitive banks/NBFCs after RBI hike"],
+  "risks": [
+    "conflict: RBI repo rate move on 4 Dec 50bp to 6.00% (RBI press release and most outlets, 2026-12-04) vs 25bp to 5.75% (goodreturns.in, 2026-12-04)",
+    "Trading Economics preview text implies markets expect a 25bp Fed hike on 9 Dec; unverified, single source",
+    "Event times for non-Indian releases are typical-schedule conversions, not confirmed by source",
+    "No Indian-session event calendar confirmed; weekly NSE derivatives expiry and index rebalancing not verified"
+  ],
+  "missing_data": [
+    "Exact release times for FOMC, BoC, RBNZ, China CPI, German trade balance (Newsquawk gives dates only)",
+    "India-specific data releases for 9 Dec 2026 (tradingeconomics/zerodha calendars returned no entries)",
+    "NSE F&O expiry and index rebalancing events for 9 Dec not confirmed",
+    "Fed press conference not listed on the Fed calendar page (last updated 18 Nov)"
+  ]
+}

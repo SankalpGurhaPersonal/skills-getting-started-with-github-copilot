@@ -1,0 +1,65 @@
+{
+  "agent": "derivatives-positioning",
+  "generated_at_ist": "2026-12-09T07:55:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "VIX eased to 14.43 and Nifty PCR is a balanced 0.89 with spot parked at the 25,950 max pain, so positioning is neutral; strike-level OI for the current expiry could not be verified.",
+  "evidence": [
+    {
+      "metric": "India VIX (change -0.53 points; single source)",
+      "value": 14.43,
+      "change_pct": null,
+      "as_of_ist": "2026-12-08T16:10:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader Nifty PCR page",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    },
+    {
+      "metric": "Nifty PCR by OI (single source; change-in-OI PCR 0.1998)",
+      "value": 0.89,
+      "change_pct": null,
+      "as_of_ist": "2026-12-08T16:10:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader Nifty PCR page",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    },
+    {
+      "metric": "Nifty max pain (single source; expiry month/week not stated on page)",
+      "value": 25950,
+      "change_pct": null,
+      "as_of_ist": "2026-12-08T16:10:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader Nifty PCR page",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    },
+    {
+      "metric": "Nifty 50 spot (as shown on NiftyTrader page, single source)",
+      "value": 25935.35,
+      "change_pct": null,
+      "as_of_ist": "2026-12-08T16:10:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader Nifty PCR page",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    }
+  ],
+  "india_read_through": "VIX at 14.43 implies an expected daily move of roughly 0.9 percent (VIX divided by sqrt(252)), which is modest. Spot closed within about 15 points of the 25,950 max pain, and a PCR of 0.89 with VIX falling is balanced, so there is no clear directional edge from derivatives. The only recent strike data found (1 Dec, stale, not used as evidence) put the call wall at 26,000 and put support at 25,700 to 25,900, so 25,700 to 26,000 is a plausible working range, but this is not confirmed for the current expiry. Treat 26,000 as resistance and 25,800 to 25,700 as support only tentatively.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Highest call and put OI strikes for the current weekly expiry were not verified, so the range is indicative only.",
+    "Max pain 25,950 is reported without an expiry label. The 8 Dec weekly has expired, so the figure may belong to the 15 Dec weekly or to the 8 Dec series it replaced.",
+    "Expiry context: Nifty weekly expiry is Tuesday. 8 Dec 2026 was the last expiry and 15 Dec is the nearest weekly. The 29 Dec 2026 monthly date is taken from a 1 Dec SAMCO note. Today (Wed 9 Dec) is not an expiry day.",
+    "Stale context (1 Dec, not scored): SAMCO had a Nifty range of 25,700 to 26,000 and Bank Nifty 64,000 to 65,000 with PCR 0.96. Bank Nifty has no current data.",
+    "A 1 Dec article classed near-month Nifty futures as short build-up, which is stale and not a current read."
+  ],
+  "missing_data": [
+    "nseindia.com option chain 503 (one attempt); no retry succeeded in the time available",
+    "Bank Nifty PCR, OI strikes and max pain for the current expiry: no dated source found for 8 Dec close",
+    "Highest call OI and highest put OI strikes for the current expiry: only stale 1 Dec data found",
+    "OI change at key strikes: not found",
+    "Nifty futures premium or discount to spot: no 8 Dec 2026 article found",
+    "Futures build-up classification (long build-up, short build-up, short covering, long unwinding) for 8 Dec: not found",
+    "India VIX percent change: source gave points only"
+  ]
+}

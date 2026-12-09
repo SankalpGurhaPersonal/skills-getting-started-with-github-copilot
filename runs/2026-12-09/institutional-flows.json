@@ -1,0 +1,34 @@
+{
+  "agent": "institutional-flows",
+  "generated_at_ist": "2026-12-09T08:30:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "FIIs dumped Rs 10,230 cr on 8 Dec (month-to-date now -Rs 9,207 cr) but DIIs bought Rs 14,879 cr and more than absorbed it, so flows are offsetting; derivatives positioning is missing.",
+  "evidence": [
+    {"metric": "FII/FPI net cash provisional, 08 Dec 2026 (INR cr, NSE/BSE/MSEI; buy 18,907.62, sell 29,138.01)", "value": -10230.39, "change_pct": null, "as_of_ist": "2026-12-09T07:18:00+05:30", "data_type": "close", "source": "Tapetide FII/DII data (NSE provisional); confirmed by CompoundingAI (-10,230 cr)", "url": "https://tapetide.com/fii-dii-data"},
+    {"metric": "DII net cash provisional, 08 Dec 2026 (INR cr; buy 30,565.22, sell 15,685.82)", "value": 14879.40, "change_pct": null, "as_of_ist": "2026-12-09T07:18:00+05:30", "data_type": "close", "source": "Tapetide FII/DII data (NSE provisional); confirmed by CompoundingAI (+14,879 cr)", "url": "https://tapetide.com/fii-dii-data"},
+    {"metric": "FII/FPI net cash provisional, 5-session sum 02-08 Dec (daily: +1288.40, -1096.08, -456.31, +683.64, -10230.39; INR cr)", "value": -9810.74, "change_pct": null, "as_of_ist": "2026-12-09T07:18:00+05:30", "data_type": "close", "source": "Tapetide FII/DII data (NSE provisional)", "url": "https://tapetide.com/fii-dii-data"},
+    {"metric": "DII net cash provisional, 5-session sum 02-08 Dec (daily: +2268.03, +18.03, +743.19, +3344.60, +14879.40; INR cr)", "value": 21253.25, "change_pct": null, "as_of_ist": "2026-12-09T07:18:00+05:30", "data_type": "close", "source": "Tapetide FII/DII data (NSE provisional)", "url": "https://tapetide.com/fii-dii-data"},
+    {"metric": "FII/FPI net cash provisional, December month-to-date through 08 Dec (INR cr)", "value": -9206.68, "change_pct": null, "as_of_ist": "2026-12-09T07:18:00+05:30", "data_type": "close", "source": "Tapetide FII/DII data (NSE provisional)", "url": "https://tapetide.com/fii-dii-data"},
+    {"metric": "DII net cash provisional, December month-to-date through 08 Dec (INR cr)", "value": 21133.89, "change_pct": null, "as_of_ist": "2026-12-09T07:18:00+05:30", "data_type": "close", "source": "Tapetide FII/DII data (NSE provisional)", "url": "https://tapetide.com/fii-dii-data"}
+  ],
+  "india_read_through": "Large caps: the 8 Dec FII sale was very large and turns the month-to-date FII tally from slightly positive to about -Rs 9,200 cr, but DIIs bought about Rs 21,100 cr month to date and absorbed the day fully, so heavyweights have a domestic bid and the read is offsetting, not bearish. One outsized day against a mixed prior trend deserves limited weight, though a repeat would change this. Private banks: they carry large FII weights, so they are the most exposed to continued FII selling, and a second heavy selling day would pressure them. Rupee: a Rs 10,000 cr foreign equity outflow is a mild negative for the rupee, partly offset if the sale reflects block or one-off activity.",
+  "sectors_positive": [],
+  "sectors_negative": ["Private banks (FII-heavy, mild)"],
+  "risks": [
+    "NSE data is provisional and may be revised. Both sources are aggregators of the NSE provisional release, not NSE or NSDL directly.",
+    "The 8 Dec FII outflow is unusually large, possibly a block, index rebalancing or one-off trade. It is not yet clear whether it marks a trend.",
+    "FII index futures and options positioning and participant-wise OI were not obtained for December. FII futures shorts could add to the bearish side and are unverified.",
+    "Cash flows are NSE, BSE and MSEI combined and may differ from NSE-only or NSDL figures.",
+    "conflict: December FII month-to-date -9,206.68 cr (Tapetide, NSE provisional, through 8 Dec, 07:18 IST) vs +5,634 cr (NSDL per CompoundingAI, through 7 Dec). NSDL covers a different basis and period, and the as-of dates differ.",
+    "Correction: the earlier version of this report used 7 Dec data as the latest. The 8 Dec figures are now included."
+  ],
+  "missing_data": [
+    "nseindia.com/api/fiidiiTradeReact 503 (tried twice in the earlier run, not retried)",
+    "FII index futures net long/short and change for Dec 2026 not found",
+    "FII index options positioning not found",
+    "NSE participant-wise open interest (FII, DII, Pro, Client) for Dec 2026 not found",
+    "NSDL FPI figure for 8 Dec not yet published"
+  ]
+}

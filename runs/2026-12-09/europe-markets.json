@@ -1,0 +1,45 @@
+{
+  "agent": "europe-markets",
+  "generated_at_ist": "2026-12-09T08:10:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Europe closed slightly lower on 8 Dec (STOXX 600 -0.3%, FTSE 100 -0.2%) as investors waited for the Fed decision, a neutral read for India.",
+  "evidence": [
+    {
+      "metric": "STOXX 600 close (single source for level; Reuters via Investing.com)",
+      "value": 653.23,
+      "change_pct": -0.3,
+      "as_of_ist": "2026-12-08T22:00:00+05:30",
+      "data_type": "close",
+      "source": "Reuters via Investing.com",
+      "url": "https://www.investing.com/news/economy-news/european-shares-rise-as-lower-oil-supports-sentiment-thysenkrupp-falls-5072789"
+    },
+    {
+      "metric": "FTSE 100 close (single source)",
+      "value": 10951.74,
+      "change_pct": -0.2,
+      "as_of_ist": "2026-12-08T22:00:00+05:30",
+      "data_type": "close",
+      "source": "Irish Times (published 8 Dec 18:44 local)",
+      "url": "https://irishtimes.com/business/2026/12/08/european-shares-fall-in-late-trading-as-investors-eye-fed-decision"
+    }
+  ],
+  "india_read_through": "Neutral. Europe was a small, pre-Fed pullback and the US session will matter more. European banks closed lower after earlier gains, with a mild negative tone for Indian private banks with global funding links, though the read-through is weak. No European energy figure was found, so there is no read-through for Indian energy. Indian IT and pharma exporters with large European revenue see no clear signal from a -0.3% index move. Risk-off ahead of the Fed is the main theme.",
+  "sectors_positive": ["tech (+0.5%, Reuters)"],
+  "sectors_negative": ["autos", "utilities", "food and beverage", "banks (closed lower, no percent found)"],
+  "risks": [
+    "conflict: STOXX 600 close 653.23 (Reuters via Investing.com, 8 Dec) vs 656.23 (Irish Times, 8 Dec 18:44 local); both show -0.3%, and the Irish figure may be a typo",
+    "Fed decision pending, so US session moves could override Europe",
+    "Third straight losing session for STOXX 600"
+  ],
+  "missing_data": [
+    "DAX close and percent change: not found in any fetched source for 8 Dec 2026",
+    "CAC 40 close and percent change: not found for 8 Dec 2026",
+    "European banks sector percent change: only a qualitative 'closed lower' (Irish Times)",
+    "European energy sector percent change: not covered in the Reuters or Irish Times articles",
+    "Euro Stoxx 50 futures: no verifiable quote found",
+    "marketscreener.com article returned empty content",
+    "hl.co.uk report had no index numbers"
+  ]
+}

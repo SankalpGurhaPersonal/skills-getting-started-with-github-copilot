@@ -1,0 +1,61 @@
+{
+  "agent": "gift-nifty-tracker",
+  "generated_at_ist": "2026-12-09T07:50:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "GIFT Nifty 26,066 (+0.24%) implies a gap-up of about +131 pts (+0.50% raw) over the 25,935.35 close, but the price sits near the day low, basis is unquantified, and sources are secondary.",
+  "evidence": [
+    {
+      "metric": "GIFT Nifty last (contract not named on page; near-month Nifty futures expire 29 Dec 2026) - single source",
+      "value": 26066.0,
+      "change_pct": 0.24,
+      "as_of_ist": "2026-12-09T07:40:00+05:30",
+      "data_type": "delayed",
+      "source": "NiftyTrader (latest public snapshot)",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    },
+    {
+      "metric": "GIFT Nifty day high / low / open / GIFT previous close - single source",
+      "value": "high 26127, low 26058.5, open 26082.5, prev close 26004.5",
+      "change_pct": null,
+      "as_of_ist": "2026-12-09T07:40:00+05:30",
+      "data_type": "delayed",
+      "source": "NiftyTrader (latest public snapshot)",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    },
+    {
+      "metric": "Nifty 50 close 8 Dec 2026 (secondary source, not NSE official) - single source",
+      "value": 25935.35,
+      "change_pct": 0.05,
+      "as_of_ist": "2026-12-08T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Oquilia market wrap",
+      "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-8-december-2026"
+    },
+    {
+      "metric": "Implied gap raw (GIFT last minus prev Nifty close): +130.65 pts",
+      "value": 130.65,
+      "change_pct": 0.50,
+      "as_of_ist": "2026-12-09T07:40:00+05:30",
+      "data_type": "delayed",
+      "source": "Computed from NiftyTrader and Oquilia values above",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    }
+  ],
+  "india_read_through": "Raw implied opening gap is about +131 points (+0.50%), a gap-up open for the Nifty 50. Part of this is normal futures basis (unquantified here), so the adjusted gap is likely smaller, about +0.15% to +0.5%. The price is near the session low, 61 points under the high, so the early strength has partly faded. The gap looks only moderately likely to hold into the cash session. 26,000 to 26,140 is the zone to watch, since the 8 Dec intraday high was 26,142.05 and the close was 25,935.35.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Price is a public snapshot at 07:40 IST. Page labels Session 1 as Closed although its schedule shows 06:30-15:40 IST, so session status is unclear.",
+    "Prior Nifty close comes from a secondary source, not the NSE official close.",
+    "Futures basis not found, so the premium could not be adjusted. If basis is 0.1-0.3%, the adjusted gap is +1 and the fade lowers it to 0.",
+    "conflict: previous close 25,935.35 (Oquilia, 8 Dec close) vs GIFT previous settle 26,004.5 (NiftyTrader, 07:40 IST). They are different instruments, so the difference is largely basis, about 69 pts or 0.27%."
+  ],
+  "missing_data": [
+    "NSE official Nifty 50 close for 8 Dec 2026 (nseindia.com not queried; no tool for curl)",
+    "NSE IX direct GIFT Nifty quote and explicit contract month (not retrieved)",
+    "Overnight session high/low split and level at US close (only day high/low available)",
+    "Nifty spot/futures basis measure for adjustment"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "agent": "asia-markets",
+  "generated_at_ist": "2026-12-09T08:05:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "Asia is mostly lower on 9 Dec (Nikkei, Kospi, Hang Seng, Shanghai and ASX all down 0.4% to 0.9%) ahead of the Fed decision, a mild risk-off read.",
+  "evidence": [
+    {
+      "metric": "Nikkei 225 (single source; snapshot time label 21:09:36, timezone not stated)",
+      "value": 59512.0,
+      "change_pct": -0.83,
+      "as_of_ist": "2026-12-09 intraday, exact time unverified (page fetched about 07:55 IST)",
+      "data_type": "delayed",
+      "source": "Investing.com major indices",
+      "url": "https://www.investing.com/indices/major-indices"
+    },
+    {
+      "metric": "Kospi (single source; snapshot time label 21:09:30, timezone not stated)",
+      "value": 5286.65,
+      "change_pct": -0.78,
+      "as_of_ist": "2026-12-09 intraday, exact time unverified (page fetched about 07:55 IST)",
+      "data_type": "delayed",
+      "source": "Investing.com major indices",
+      "url": "https://www.investing.com/indices/major-indices"
+    },
+    {
+      "metric": "Hang Seng (single source; snapshot time label 21:09:37, timezone not stated)",
+      "value": 22400.5,
+      "change_pct": -0.68,
+      "as_of_ist": "2026-12-09 intraday, exact time unverified (page fetched about 07:55 IST)",
+      "data_type": "delayed",
+      "source": "Investing.com major indices",
+      "url": "https://www.investing.com/indices/major-indices"
+    },
+    {
+      "metric": "Shanghai Composite (single source; snapshot time label 21:09:36, timezone not stated)",
+      "value": 3625.63,
+      "change_pct": -0.38,
+      "as_of_ist": "2026-12-09 intraday, exact time unverified (page fetched about 07:55 IST)",
+      "data_type": "delayed",
+      "source": "Investing.com major indices",
+      "url": "https://www.investing.com/indices/major-indices"
+    },
+    {
+      "metric": "S&P/ASX 200 (single source; snapshot time label 21:09:14, timezone not stated)",
+      "value": 9101.3,
+      "change_pct": -0.38,
+      "as_of_ist": "2026-12-09 intraday, exact time unverified (page fetched about 07:55 IST)",
+      "data_type": "delayed",
+      "source": "Investing.com major indices",
+      "url": "https://www.investing.com/indices/major-indices"
+    }
+  ],
+  "india_read_through": "A broad but modest Asian pullback (about -0.4% to -0.9%) with the Fed decision due today is a mild negative for foreign flows into emerging markets, so it points to a cautious open for Nifty. Mainland China is down only 0.4%, so the drag on Indian metals via China is limited. Korea (Kospi) is down about 0.8% and Taiwan's direction could not be verified, so the read for Indian IT and electronics via chips is cautiously negative. Japan's drop is partly a Japan-specific move, so it matters less for India.",
+  "sectors_positive": [],
+  "sectors_negative": ["IT", "Electronics", "Metals"],
+  "risks": [
+    "conflict: Nikkei 225 59478 -0.89% (Trading Economics CFD, 2026-12-09, time not shown) vs 59512 -0.83% (Investing.com, 21:09 timezone not stated); both within about 0.1%, so likely different snapshot times",
+    "conflict: Kospi about 5257 -1.34% (Trading Economics news item, 2026-12-09, time not shown) vs 5286.65 -0.78% (Investing.com, 21:09 timezone not stated)",
+    "conflict: Hang Seng 22391 -0.72% (Trading Economics CFD, time not shown) vs 22400.5 -0.68% (Investing.com)",
+    "conflict: Shanghai Composite 3625.16 -0.40% (Trading Economics CFD, time not shown) vs 3625.63 -0.38% (Investing.com)",
+    "conflict: ASX 200 9101.7 -0.37% (Trading Economics, time not shown) vs 9101.3 -0.38% (Investing.com); an early-trade report had 9118 -0.2%",
+    "Exact as-of times could not be confirmed, so these values may be earlier snapshots of a moving session. The Hang Seng and Shanghai opened after the 07:00 IST window start, so their values are intraday and may move.",
+    "Fed decision is due on 9 Dec (US time). A rate move or hawkish tone could swing Asia and EM flows.",
+    "Nikkei weakness may be partly Japan-specific, such as yen moves, and is less relevant to India."
+  ],
+  "missing_data": [
+    "TOPIX: no dated in-window value found",
+    "Hang Seng Tech: no dated in-window value found",
+    "CSI 300: no dated in-window value found",
+    "Taiex: Trading Economics page was internally inconsistent (38,592.69 and 0.23% vs 38,767 and -0.54%), so it is left out as unreliable",
+    "Straits Times Index: no dated in-window value found",
+    "cnbc.com/markets/asia-markets: tables empty on fetch",
+    "mysanantonio.com article: HTTP 402 and undated, not used",
+    "Exact timestamps: Investing.com and Trading Economics did not show timezone or date-time for quotes",
+    "Holidays: none found, and all markets appear to be trading"
+  ]
+}

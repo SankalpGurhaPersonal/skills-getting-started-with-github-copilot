@@ -1,0 +1,43 @@
+{
+  "agent": "us-markets",
+  "generated_at_ist": "2026-12-09T07:45:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "Wall Street closed higher on Dec 8 (S&P +0.5%, Nasdaq 100 +0.9%, VIX down 6%) with IT ADRs and IBN strong, but US index futures are fading 0.2-0.3% and semis lagged, so a mild positive lean.",
+  "evidence": [
+    {"metric": "S&P 500 close (single source: Yahoo Finance quote; WTOP also shows 7,257.08, +0.5%)", "value": 7257.08, "change_pct": 0.48, "as_of_ist": "2026-12-09T02:30:00+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/%5EGSPC/"},
+    {"metric": "Nasdaq 100 close (single source)", "value": 26691.38, "change_pct": 0.90, "as_of_ist": "2026-12-09T02:30:00+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/%5ENDX/"},
+    {"metric": "Dow Jones Industrial Average close (single source; change as rounded by source)", "value": 50738.80, "change_pct": 0.6, "as_of_ist": "2026-12-09T02:30:00+05:30", "data_type": "close", "source": "WTOP (AP market table)", "url": "https://wtop.com/news/2026/12/how-major-us-stock-indexes-fared-tuesday-12-8-2026"},
+    {"metric": "Russell 2000 close (single source; change as rounded by source)", "value": 2716.49, "change_pct": -0.3, "as_of_ist": "2026-12-09T02:30:00+05:30", "data_type": "close", "source": "WTOP (AP market table)", "url": "https://wtop.com/news/2026/12/how-major-us-stock-indexes-fared-tuesday-12-8-2026"},
+    {"metric": "Philadelphia Semiconductor Index (SOX) close, change -58.02 pts (single source)", "value": 8933.82, "change_pct": -0.65, "as_of_ist": "2026-12-09T03:45:00+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/%5ESOX/"},
+    {"metric": "CBOE VIX close, change -1.43 pts (single source)", "value": 21.83, "change_pct": -6.15, "as_of_ist": "2026-12-09T02:45:00+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/%5EVIX/"},
+    {"metric": "S&P 500 E-mini futures (Dec 26), change -17.75 pts (single source; quote header, page shows no date)", "value": 7243.75, "change_pct": -0.24, "as_of_ist": "2026-12-09T07:30:00+05:30", "data_type": "delayed", "source": "Yahoo Finance (CME)", "url": "https://finance.yahoo.com/quote/ES%3DF/"},
+    {"metric": "Nasdaq 100 futures (Dec 26), change -70.50 pts (single source; quote header, page shows no date)", "value": 26642.50, "change_pct": -0.26, "as_of_ist": "2026-12-09T07:30:00+05:30", "data_type": "delayed", "source": "Yahoo Finance (CME)", "url": "https://finance.yahoo.com/quote/NQ%3DF/"},
+    {"metric": "Dow futures (Dec 26), change -109 pts (single source; quote header, page shows no date)", "value": 50670.00, "change_pct": -0.21, "as_of_ist": "2026-12-09T07:30:00+05:30", "data_type": "delayed", "source": "Yahoo Finance (CBOT)", "url": "https://finance.yahoo.com/quote/YM%3DF/"},
+    {"metric": "Technology sector (XLK ETF) close (single source)", "value": 159.55, "change_pct": 1.48, "as_of_ist": "2026-12-09T02:30:00+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/XLK/"},
+    {"metric": "Financials sector (XLF ETF) close (single source)", "value": 56.37, "change_pct": 0.21, "as_of_ist": "2026-12-09T02:30:00+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/XLF/"},
+    {"metric": "Energy sector (XLE ETF) close (single source)", "value": 62.66, "change_pct": 0.27, "as_of_ist": "2026-12-09T02:30:00+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/XLE/"},
+    {"metric": "Infosys ADR (INFY) close (single source)", "value": 13.54, "change_pct": 2.73, "as_of_ist": "2026-12-09T02:30:00+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/INFY/"},
+    {"metric": "Wipro ADR (WIT) close (single source)", "value": 2.28, "change_pct": 2.70, "as_of_ist": "2026-12-09T02:30:00+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/WIT/"},
+    {"metric": "HDFC Bank ADR (HDB) close (single source)", "value": 28.60, "change_pct": 0.39, "as_of_ist": "2026-12-09T02:30:00+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/HDB/"},
+    {"metric": "ICICI Bank ADR (IBN) close (single source)", "value": 37.89, "change_pct": 1.50, "as_of_ist": "2026-12-09T02:30:00+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/IBN/"},
+    {"metric": "Dr Reddy's ADR (RDY) close (single source)", "value": 15.68, "change_pct": 0.51, "as_of_ist": "2026-12-09T02:30:00+05:30", "data_type": "close", "source": "Yahoo Finance", "url": "https://finance.yahoo.com/quote/RDY/"}
+  ],
+  "india_read_through": "Nasdaq 100 +0.9%, XLK +1.5% and INFY/WIT up about 2.7% each are supportive for Nifty IT, though the SOX decline and softer overnight futures cap the follow-through. HDB (+0.4%) and IBN (+1.5%) lean positive for HDFC Bank and ICICI Bank and for private banks generally. RDY (+0.5%) is mildly positive for pharma. VIX fell to 21.8, so global risk appetite is steady, although the level is still elevated. GIFT Nifty may already price part of this move, so the incremental edge is modest. The Fed meeting on Dec 8-9 (per a secondary search snippet, not verified) is a possible overnight volatility event.",
+  "sectors_positive": ["Nifty IT", "Private banks (ICICI Bank, HDFC Bank)", "Pharma (mild)"],
+  "sectors_negative": ["Semiconductor-linked names (SOX -0.65%)"],
+  "risks": [
+    "Futures reversed the cash gains: ES -0.24%, NQ -0.26%, YM -0.21% as of about 07:30 IST, which is within the +/-0.3% neutral band but weakens the +1 case.",
+    "Wipro ADR was -1.32% after hours (about $2.25) after a +2.70% regular session; INFY overnight +0.22%. IT ADR gains are partly fading.",
+    "Futures quotes carry no explicit date and the pages show internal inconsistencies (for example, a 'Last Price' field that differs from the headline price), so treat the futures values as approximate.",
+    "All values except the Dow and Russell 2000 come from Yahoo Finance alone (single source). The Dow and Russell 2000 come from WTOP.",
+    "A search snippet suggested a Fed decision on Dec 9 (US time). The date was not verified from a primary source.",
+    "The Yahoo S&P 500 page printed an AI summary that dates the move 'December 9'. The quote timestamp says December 8 close, which is used here."
+  ],
+  "missing_data": [
+    "Dow and Russell 2000 percent changes are only available rounded to one decimal (WTOP).",
+    "No primary-source (exchange) confirmation was fetched for any index value.",
+    "Dow and Nasdaq 100 futures from a second source were not checked."
+  ]
+}

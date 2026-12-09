@@ -1,0 +1,23 @@
+{
+  "agent": "india-earnings",
+  "generated_at_ist": "2026-12-09T07:55:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No results calendar could be opened, so no results check was possible; 9 Dec is outside the Q2 season (mid-Oct to mid-Nov) and few Nifty 50 results are expected.",
+  "evidence": [],
+  "india_read_through": "Unverified. Seasonal timing suggests few or no Nifty 50 results today, but this is not a calendar check and carries no signal.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "A calendar check was not completed. Do not read this as a confirmed quiet day."
+  ],
+  "missing_data": [
+    "nseindia.com event calendar: 503 (retried once)",
+    "bseindia.com results page: 403",
+    "moneycontrol.com results calendar: fetch blocked",
+    "business-standard.com quarterly results: 403",
+    "trendlyne.com results calendar: 405",
+    "web search returned no dated 8-9 Dec 2026 India results list"
+  ]
+}

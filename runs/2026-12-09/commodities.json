@@ -1,0 +1,70 @@
+{
+  "agent": "commodities",
+  "generated_at_ist": "2026-12-09T07:50:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "Brent rebounded about 1% to $90.75 after a three-day slide, a mildly bearish crude signal for India; natural gas and aluminium could not be sourced.",
+  "evidence": [
+    {
+      "metric": "Brent crude settle (single source)",
+      "value": 90.75,
+      "change_pct": 0.96,
+      "as_of_ist": "2026-12-09T03:04:00+05:30",
+      "data_type": "close",
+      "source": "The Circuitry (article published 5:34 PM AST on 2026-12-08, so the IST conversion assumes AST is UTC-4; the settle is the 2026-12-08 NYMEX/ICE close; change +$0.86)",
+      "url": "https://thecircuitry.to/article/oil-rises-as-wti-settles-at-8229-and-brent-at-9075-mxf7uxcc"
+    },
+    {
+      "metric": "WTI crude settle (single source)",
+      "value": 82.29,
+      "change_pct": 0.86,
+      "as_of_ist": "2026-12-09T03:04:00+05:30",
+      "data_type": "close",
+      "source": "The Circuitry (same article and timing assumption as Brent; change +$0.70)",
+      "url": "https://thecircuitry.to/article/oil-rises-as-wti-settles-at-8229-and-brent-at-9075-mxf7uxcc"
+    },
+    {
+      "metric": "Gold spot close, USD/oz",
+      "value": 3758.90,
+      "change_pct": -0.59,
+      "as_of_ist": "2026-12-09T04:00:00+05:30",
+      "data_type": "close",
+      "source": "MetalCharts daily market report 2026-12-08 (report published 22:30 UTC, 5 PM New York close; single source)",
+      "url": "https://metalcharts.org/market-report/2026-12-08"
+    },
+    {
+      "metric": "Silver spot close, USD/oz",
+      "value": 45.11,
+      "change_pct": -0.44,
+      "as_of_ist": "2026-12-09T04:00:00+05:30",
+      "data_type": "close",
+      "source": "MetalCharts daily market report 2026-12-08 (single source)",
+      "url": "https://metalcharts.org/market-report/2026-12-08"
+    },
+    {
+      "metric": "Copper COMEX futures close, USD/lb",
+      "value": 5.5810,
+      "change_pct": 0.08,
+      "as_of_ist": "2026-12-09T04:00:00+05:30",
+      "data_type": "close",
+      "source": "MetalCharts daily market report 2026-12-08 (single source)",
+      "url": "https://metalcharts.org/market-report/2026-12-08"
+    }
+  ],
+  "india_read_through": "Brent rose 0.96%, which falls in the 0.5% to 2% up band and scores -1 under the signal rule. The rise is small and only partly reverses the prior three-day fall, so the pressure on India's trade deficit, the rupee and inflation is mild. Inflation and the rupee: a small crude rise adds slight pressure on both, and there is no clear trend. OMCs (BPCL, HPCL, IOC): a modest margin headwind if crude keeps rising, but the three-day fall earlier in the week still helps. Upstream (ONGC, Oil India): a mild positive from higher realisations. Paints, tyres and aviation: these use crude-linked inputs or fuel, so a small rise is a mild negative for them. Metals: copper was almost flat (+0.08%), so there is no strong cue for Indian metal stocks, and aluminium data is missing. Gold financiers (Muthoot, Manappuram): gold fell 0.59% in USD terms, a slight negative for loan-book collateral value, though domestic gold prices also depend on the rupee.",
+  "sectors_positive": ["Upstream oil (ONGC, Oil India)"],
+  "sectors_negative": ["OMCs (BPCL, HPCL, IOC)", "Paints", "Aviation", "Tyres"],
+  "risks": [
+    "Crude settles are from a single source (The Circuitry) and no exchange settlement was found. Intraday quotes on Dec 8 were Brent about $90.86 and WTI about $82.43 (Reuters via PSU Watch), which is consistent with the settle.",
+    "The Circuitry publish time is given in AST. The IST as-of for crude assumes AST is UTC-4, so it could be off by about an hour.",
+    "Brent is within 1% of the 0.5% band edge. A move in Asian trading could change the score to 0 or -2.",
+    "OPEC+ is holding output steady and the IEA sees a surplus, which favours lower crude, while Hormuz and Middle East shipping risks could drive spikes.",
+    "Gold and silver are spot prices and copper is COMEX futures, so they differ in type and are not directly comparable."
+  ],
+  "missing_data": [
+    "Natural gas: no Dec 8 2026 Henry Hub settle found. Only a pre-session Dec 4 snapshot (3.660) turned up, which is stale and not a close.",
+    "Aluminium: not covered by MetalCharts, and no other source was found for the overnight window.",
+    "Shell tools (curl, date) were not available to this agent. The run time of 07:45-07:50 IST is taken from the task message, not from running the date command."
+  ]
+}

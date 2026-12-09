@@ -1,0 +1,62 @@
+{
+  "agent": "nifty-levels",
+  "generated_at_ist": "2026-12-09T07:55:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Nifty pivot P 25983.78 with prior-day low 25873.95/S1 25825.52 as support and R1 26093.62/prior high 26142.05 as resistance; OI, GIFT and moving averages not found.",
+  "evidence": [
+    {"metric": "Nifty 50 previous session high/low/close (8 Dec 2026); open not published on page; single source", "value": {"open": null, "high": 26142.05, "low": 25873.95, "close": 25935.35}, "change_pct": 0.05, "as_of_ist": "2026-12-08T19:08:00+05:30", "data_type": "close", "source": "Oquilia newsroom closing report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-8-december-2026"},
+    {"metric": "Bank Nifty previous session high/low/close (8 Dec 2026); open not published; single source", "value": {"open": null, "high": 64708.75, "low": 64097.90, "close": 64155.65}, "change_pct": -0.17, "as_of_ist": "2026-12-08T19:08:00+05:30", "data_type": "close", "source": "Oquilia newsroom closing report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-8-december-2026"},
+    {"metric": "Nifty pivots (calculated; inputs H 26142.05, L 25873.95, C 25935.35): P=(26142.05+25873.95+25935.35)/3=77951.35/3", "value": {"P": 25983.78, "R1": 26093.62, "R2": 26251.88, "R3": 26361.72, "S1": 25825.52, "S2": 25715.68, "S3": 25557.42}, "change_pct": null, "as_of_ist": "2026-12-09T07:55:00+05:30", "data_type": "close", "source": "calculated", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-8-december-2026"},
+    {"metric": "Nifty pivot arithmetic: 2P=51967.57; R1=51967.57-25873.95; S1=51967.57-26142.05; H-L=268.10; R2=P+268.10; S2=P-268.10; R3=26142.05+2*(25983.78-25873.95=109.83); S3=25873.95-2*(26142.05-25983.78=158.27)", "value": "R1 26093.62, S1 25825.52, R2 26251.88, S2 25715.68, R3 26361.72, S3 25557.42", "change_pct": null, "as_of_ist": "2026-12-09T07:55:00+05:30", "data_type": "close", "source": "calculated", "url": ""},
+    {"metric": "Bank Nifty pivots (calculated; inputs H 64708.75, L 64097.90, C 64155.65): P=192962.30/3", "value": {"P": 64320.77, "R1": 64543.63, "R2": 64931.62, "R3": 65154.48, "S1": 63932.78, "S2": 63709.92, "S3": 63321.93}, "change_pct": null, "as_of_ist": "2026-12-09T07:55:00+05:30", "data_type": "close", "source": "calculated", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-8-december-2026"},
+    {"metric": "Bank Nifty pivot arithmetic: 2P=128641.53; R1=128641.53-64097.90; S1=128641.53-64708.75; H-L=610.85; R3=64708.75+2*(64320.77-64097.90=222.87); S3=64097.90-2*(64708.75-64320.77=387.98)", "value": "R1 64543.63, S1 63932.78, R2 64931.62, S2 63709.92, R3 65154.48, S3 63321.93", "change_pct": null, "as_of_ist": "2026-12-09T07:55:00+05:30", "data_type": "close", "source": "calculated", "url": ""},
+    {"metric": "Nifty recent swing lows (3 Dec low 25480.75, 4 Dec low 25457.15); partial, 5-day swing only, single source", "value": 25457.15, "change_pct": null, "as_of_ist": "2026-12-04T19:00:00+05:30", "data_type": "close", "source": "Oquilia / multibagg.ai closing reports via web search", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-4-december-2026/llms.txt"}
+  ],
+  "india_read_through": "Nifty closed 25935.35 near the lower half of a 268-point range after a failed push above 26100. Likely range 25826-26094 (S1 to R1). Bank Nifty likely range 63933-64544. A hold above the Nifty pivot 25983.78 favours a retest of 26094-26142; a break of 25825.52 opens 25716. The most direction-changing level is Nifty 25825.52 (S1 and prior-day low zone), and for Bank Nifty 63932.78.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Option OI (highest put/call strike, max pain) for the 9 Dec expiry not found; latest found was 25 Nov snapshot for 1 Dec expiry, treated as stale and not used.",
+    "GIFT Nifty and implied open not found, so expected_open is null; ranking uses previous close.",
+    "20/50/200 DMA not found; 20-session swings not found."
+  ],
+  "missing_data": [
+    "Previous session open for Nifty and Bank Nifty (not in source)",
+    "NSE official OHLC (single reputable-media source used)",
+    "Option OI levels and max pain for nearest expiry (sahi.com snapshot stale)",
+    "GIFT Nifty last price and implied open",
+    "20/50/200 day moving averages",
+    "20-session swing high/low; Bank Nifty swings"
+  ],
+  "levels": {
+    "nifty": {
+      "previous_close": 25935.35,
+      "expected_open": null,
+      "supports": [
+        {"level": 25873.95, "strength": "strong", "methods": ["previous day low", "S1 25825.52 within 0.2%"], "if_broken": "Weak close risk, opens 25825 then 25716"},
+        {"level": 25715.68, "strength": "normal", "methods": ["S2"], "if_broken": "Sell pressure towards 25557 and the 25457 swing low"}
+      ],
+      "resistances": [
+        {"level": 25983.78, "strength": "normal", "methods": ["pivot P"], "if_broken": "Bias turns up towards 26094"},
+        {"level": 26093.62, "strength": "strong", "methods": ["R1", "previous day high 26142.05 within 0.2%"], "if_broken": "Breakout towards R2 26251.88"}
+      ],
+      "pivots": {"P": 25983.78, "R1": 26093.62, "R2": 26251.88, "R3": 26361.72, "S1": 25825.52, "S2": 25715.68, "S3": 25557.42},
+      "likely_range": [25826, 26094]
+    },
+    "banknifty": {
+      "previous_close": 64155.65,
+      "supports": [
+        {"level": 64097.90, "strength": "strong", "methods": ["previous day low", "S1 63932.78 within 0.3%"], "if_broken": "Opens 63933, weak tone"},
+        {"level": 63709.92, "strength": "normal", "methods": ["S2"], "if_broken": "Deeper fall towards 63322"}
+      ],
+      "resistances": [
+        {"level": 64320.77, "strength": "normal", "methods": ["pivot P"], "if_broken": "Bias turns up towards 64544"},
+        {"level": 64543.63, "strength": "strong", "methods": ["R1", "previous day high 64708.75 within 0.3%"], "if_broken": "Breakout towards R2 64931.62"}
+      ],
+      "pivots": {"P": 64320.77, "R1": 64543.63, "R2": 64931.62, "R3": 65154.48, "S1": 63932.78, "S2": 63709.92, "S3": 63321.93},
+      "likely_range": [63933, 64544]
+    }
+  }
+}

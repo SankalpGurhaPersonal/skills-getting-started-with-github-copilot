@@ -1,0 +1,57 @@
+{
+  "agent": "bull-advocate",
+  "generated_at_ist": "2026-12-09T08:35:00+05:30",
+  "status": "complete",
+  "signal": null,
+  "thesis": "One overnight US risk-on move shows up in GIFT Nifty at 26,066 (+0.24%), about 131 points above the 25,935.35 close. Domestic institutions bought heavily on 8 Dec and India VIX is low and falling, so a modestly positive close is possible. But the edge is thin and rests on one unverified source.",
+  "best_facts": [
+    {
+      "fact": "GIFT Nifty trades above the previous Nifty close, giving a raw implied gap-up of about +130.65 points (+0.50%). This is the single overnight cue, and it already includes the US cash-session gains (S&P 500 +0.48%, Nasdaq 100 +0.90%, INFY ADR +2.73%, IBN ADR +1.50%).",
+      "source_file": "runs/2026-12-09/gift-nifty-tracker.json",
+      "metric": "GIFT Nifty last (contract not named on page; near-month Nifty futures expire 29 Dec 2026) - single source",
+      "value": 26066.0,
+      "as_of_ist": "2026-12-09T07:40:00+05:30"
+    },
+    {
+      "fact": "DIIs bought Rs 14,879.40 cr on 8 Dec, more than absorbing the FII sale of Rs 10,230.39 cr. The month-to-date DII total is +Rs 21,133.89 cr, so heavyweights have a domestic bid. data-verifier confirmed this 8 Dec value against its own check, and the corrected institutional-flows report uses it.",
+      "source_file": "runs/2026-12-09/institutional-flows.json",
+      "metric": "DII net cash provisional, 08 Dec 2026 (INR cr; buy 30,565.22, sell 15,685.82)",
+      "value": 14879.40,
+      "as_of_ist": "2026-12-09T07:18:00+05:30"
+    },
+    {
+      "fact": "India VIX eased by 0.53 points to 14.43, which implies an expected daily move of roughly 0.9%. Domestic hedging demand is falling, so a modest gap-up is less likely to be met by panic selling. data-verifier verified this value against the Oquilia NSE EOD wrap.",
+      "source_file": "runs/2026-12-09/derivatives-positioning.json",
+      "metric": "India VIX (change -0.53 points; single source)",
+      "value": 14.43,
+      "as_of_ist": "2026-12-08T16:10:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "GIFT Nifty falls below its own previous settle of 26,004.5 (NiftyTrader, 07:40 IST snapshot) before the 09:15 IST cash open. That would erase the implied gap-up net of basis.",
+    "After the 09:15 IST open, Nifty fails to hold above the classic pivot of 25,983.78 and trades below the 8 Dec close of 25,935.35. A close below 25,935.35 at 15:30 IST invalidates the bullish primary forecast by definition.",
+    "Nifty breaks below S1 at 25,825.52 (then S2 at 25,715.68) during the 9 Dec session. That turns the technical bias bearish per india-technicals.",
+    "US index futures extend their fade beyond the -0.3% neutral band during Indian hours. At 07:30 IST they were ES -0.24%, NQ -0.26% and YM -0.21%.",
+    "Asian losses deepen during the Indian session beyond the 07:55 IST snapshot of -0.4% to -0.9%.",
+    "The 9 Dec provisional FII cash figure (released after the close, evening IST) shows a second heavy sale that DIIs do not absorb. This would not change today's close but would undercut the domestic-bid argument for follow-through.",
+    "A hawkish US Fed decision (due 9 Dec US time, which falls after the Indian close in IST; date unverified from a primary source) would hit the next session more than this one. Any hawkish pre-decision positioning during Indian hours would weigh on the gap."
+  ],
+  "counter_arguments": [
+    "GIFT Nifty is single source (NiftyTrader) and unverified by data-verifier. At 26,066 it sits near the day low of 26,058.5, 61 points below the high of 26,127, so overnight strength was already fading. Futures basis is unquantified: the gap between the GIFT previous settle of 26,004.5 and the Nifty close of 25,935.35 is about 69 points (0.27%). Net of basis, the true implied gap may be only about +0.15% to +0.5%. This is the most serious weakness because the whole bull case leans on this one cue.",
+    "FIIs sold Rs 10,230.39 cr on 8 Dec, and the month-to-date FII total flipped to -Rs 9,206.68 cr. Why it matters less: DIIs absorbed the sale fully (+Rs 14,879.40 cr), Nifty still closed +0.05% that day, and the institutional-flows agent notes the sale may be a block or one-off trade. A repeat would change this.",
+    "Asia was broadly lower (Nikkei -0.83%, Kospi -0.78%, Hang Seng -0.68%, Shanghai -0.38%, ASX -0.38%; exact times unverified). Why it matters less: the moves are modest, Japan's drop is partly Japan-specific per asia-markets, and Shanghai is down only 0.4%. Still, it was a real fresh negative after GIFT's open.",
+    "US futures faded 0.2-0.3% by 07:30 IST and SOX fell 0.65%, which partly reverses the cash-session tailwind. Why it matters less: the moves are within the +/-0.3% neutral band per us-markets, and the quotes carry no explicit date.",
+    "Brent rose 0.96% to $90.75, a mild negative for India's trade deficit, the rupee and OMCs. Why it matters less: the rise only partly reverses a three-day slide and is in the mild band.",
+    "The Fed decision is pending, and the RBI's 50 bp hike to 6.00% on 4 Dec, the US 10-year at 5.01% and USD/INR near 93 keep macro headwinds in place. Why they matter less today: the RBI hike is stale and priced per india-news-policy, and the 10-year was unchanged on the day.",
+    "Technically, Nifty closed below the pivot (25,983.78) in a narrow range, with no DMA or RSI data. The prior-day high of 26,142.05 and a stale call wall near 26,000 may cap a gap-up. Max pain at 25,950 sits right at the close, which argues for pinning near flat rather than a trend day.",
+    "The aggregate score is only +10.2 with an uncalibrated probability of 53.06%. Most agents are neutral, and every child report is partial with low confidence."
+  ],
+  "double_counting_notes": [
+    "US cash closes (S&P 500 +0.48%, Nasdaq 100 +0.90%, Dow +0.6%, XLK +1.48%), Indian ADRs (INFY +2.73%, WIT +2.70%, IBN +1.50%, HDB +0.39%) and the CBOE VIX drop (-6.15%) are one overnight US risk-on event. GIFT Nifty trades through the US session and already reflects it, so all of these are counted once, inside the GIFT Nifty fact. The scorer gives separate positive weight to gift-nifty-tracker (+10.2) and us-markets (+7.65), so the +10.2 aggregate likely overstates independent bullish evidence.",
+    "The US futures fade and the Asian pullback share one pre-Fed risk-off cause and partly overlap with GIFT Nifty's drift to near its day low. They are treated as one counter-argument theme, not several.",
+    "FII selling and DII buying on 8 Dec are two sides of the same day's flow. The DII figure is used as a fact only alongside the FII figure, not as a standalone positive.",
+    "The Nifty close 25,935.35 appears in gift-nifty-tracker, derivatives-positioning, india-technicals and india-news-policy. It comes from the same underlying data and is used only as a reference level, not as evidence.",
+    "Midcap +0.83% and breadth 1.11 (8 Dec) were left out of the best facts because they describe the prior session, which the GIFT gap and close already capture."
+  ],
+  "case_strength": "weak"
+}

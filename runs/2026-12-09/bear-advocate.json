@@ -1,0 +1,55 @@
+{
+  "agent": "bear-advocate",
+  "generated_at_ist": "not measured: this agent had no shell to run TZ=Asia/Kolkata date; written after the institutional-flows report timestamped 2026-12-09T08:30:00+05:30",
+  "status": "complete",
+  "signal": null,
+  "thesis": "A record-size FII cash sale on 8 Dec (-Rs 10,230 cr) and a broad pre-Fed risk-off tone in Asia and US futures could erode the roughly +0.5% GIFT-implied gap-up, which is already fading near its day low, and push Nifty to close below 25,935.35. This is a weak case: it needs the whole gap and more to unwind, against DII buying that more than absorbed the FII sale.",
+  "best_facts": [
+    {
+      "fact": "FIIs sold heavily in cash on 8 Dec, flipping December month to date to about -Rs 9,207 cr (5-session sum -9,810.74 cr). This was the data-verifier's critical issue: the earlier report used stale 7 Dec data. The re-run institutional-flows report (08:30 IST) now carries the 8 Dec value, which matches the verifier's check value, so it is used here as corrected.",
+      "source_file": "runs/2026-12-09/institutional-flows.json",
+      "metric": "FII/FPI net cash provisional, 08 Dec 2026 (INR cr, NSE/BSE/MSEI; buy 18,907.62, sell 29,138.01)",
+      "value": -10230.39,
+      "as_of_ist": "2026-12-09T07:18:00+05:30"
+    },
+    {
+      "fact": "Asia is broadly lower before the Fed decision. Nikkei -0.83% (verified within about 0.1% by data-verifier against Trading Economics 59478), with Kospi -0.78%, Hang Seng -0.68%, Shanghai -0.38% and ASX -0.38% in the same report. Counted once, together with the US futures fade and the GIFT fade (see double_counting_notes).",
+      "source_file": "runs/2026-12-09/asia-markets.json",
+      "metric": "Nikkei 225 (single source; snapshot time label 21:09:36, timezone not stated)",
+      "value": 59512.0,
+      "as_of_ist": "2026-12-09 intraday, exact time unverified (page fetched about 07:55 IST)"
+    },
+    {
+      "fact": "Brent rebounded about 1% after a three-day slide, a mild negative for India's trade deficit, the rupee and OMC, paint and aviation margins. Data-verifier warned of a 0.24% mismatch with a live 9 Dec quote (90.97), which it attributes to timing. The sign is unchanged, and the later quote is higher, not lower.",
+      "source_file": "runs/2026-12-09/commodities.json",
+      "metric": "Brent crude settle (single source)",
+      "value": 90.75,
+      "as_of_ist": "2026-12-09T03:04:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "Nifty opens near the GIFT-implied level (GIFT Nifty 26,066 at 07:40 IST, +130.65 pts raw over the 25,935.35 close of 8 Dec 15:30 IST) and holds above the classic pivot 25,983.78 through the session to 15:30 IST 9 Dec. The bear case then fails, because a close below 25,935.35 is needed.",
+    "Nifty breaks above R1 26,093.62 or the 8 Dec high 26,142.05 during the 9 Dec session (09:15-15:30 IST). That would show the gap-up is being bought, not faded.",
+    "GIFT Nifty recovers toward or above its day high of 26,127 (NiftyTrader, 07:40 IST snapshot) before the 09:15 IST open.",
+    "US index futures (ES -0.24%, NQ -0.26% at 07:30 IST) turn positive, or Asian indices (snapshot fetched about 07:55 IST) recover to flat or higher before or during the Indian session.",
+    "A second large DII cash buy for 9 Dec (provisional release after 15:30 IST; time not in the run files) would confirm that domestic buying keeps absorbing FII supply. That would weaken the bear thesis for the following sessions too.",
+    "Bear confirmation levels, not invalidation: a break below S1 25,825.52 and then S2 25,715.68 (pivots from the 8 Dec H/L/C) during the 9 Dec session would strengthen the case."
+  ],
+  "counter_arguments": [
+    "GIFT Nifty implies a gap-up of about +131 pts (+0.50% raw) at 07:40 IST, and it carries the largest weight (20). The bear case must erase the whole gap and then close below 25,935.35. This is the main reason the case is weak. Its partial offsets are that the futures basis is unquantified (the GIFT previous settle of 26,004.5 vs the spot close shows about 69 pts, or 0.27%, of basis) and that the price sits near its day low of 26,058.5, so the true adjusted gap may be about +0.15% to +0.3%.",
+    "DIIs bought +14,879.40 cr on 8 Dec (+21,133.89 cr month to date), more than absorbing the FII sale. The institutional-flows agent itself rates flows as offsetting (signal 0), and the 8 Dec FII sale may be a one-off block or rebalancing trade. This matters a lot. I rank FII selling as my best fact only because it is the clearest bearish data point, not because it is decisive.",
+    "Wall Street closed higher on 8 Dec (S&P 500 +0.48%, Nasdaq 100 +0.90%, VIX -6.15%), with INFY +2.73%, WIT +2.70% and IBN +1.50% ADRs supporting IT and private banks. This matters less than it looks: GIFT Nifty already reflects it, US futures were giving back 0.2-0.3% by 07:30 IST, and the WIT ADR was -1.32% after hours.",
+    "India VIX eased to 14.43 (8 Dec), PCR is 0.89 and spot sits at the 25,950 max pain, so derivatives show no stress or bearish build-up. This is neutral, not bullish, and is the reason the bear case cannot claim positioning support.",
+    "No new negative India policy or corporate news was found in the overnight window (india-news-policy). The RBI 50 bp hike on 4 Dec is described as already priced.",
+    "Breadth on 8 Dec was positive (advance/decline 1.11, Midcap 100 +0.83%), so domestic risk appetite was not deteriorating into the close.",
+    "The composite score is +10.2 (Bullish, 53.06% heuristic up-probability). The bear side gets only asia-markets (-1) and commodities (-1) as negative scored signals."
+  ],
+  "double_counting_notes": [
+    "Pre-Fed risk-off is counted once. The Asia declines (Nikkei, Kospi, Hang Seng, Shanghai, ASX), the US futures fade (ES -0.24%, NQ -0.26%, YM -0.21% at 07:30 IST), Europe's -0.3% STOXX 600 close and the GIFT Nifty drift toward its day low all share one cause, caution before the Fed decision. They are grouped as fact 2 and not argued as separate reasons.",
+    "The US cash-session gains (S&P +0.48%, NDX +0.90%) and the GIFT Nifty gap-up are the same overnight event on the bullish side. I treat them as one counter-argument, not two.",
+    "FII selling, the elevated US 10-year (5.01%), the firm dollar and the rupee near 93 could be one EM outflow theme. Only the FII cash figure is used as a fact. The FX and rates data are not counted separately, because the fx-rates agent rated them mixed (signal 0) and the USD/INR value has a data-verifier mismatch warning.",
+    "Brent's rise is treated as independent of the Fed theme, since its stated drivers are the end of a three-day slide, OPEC+ and Middle East supply risk.",
+    "Process note: score.json (scored_at 07:44 IST) shows institutional-flows at signal 0, consistent with the 08:30 IST re-run report and not with the +1 that data-verifier flagged at 08:20 IST. The scored_at timestamp predates both files, so the parent should confirm that score.json reflects the corrected flows report."
+  ],
+  "case_strength": "weak"
+}

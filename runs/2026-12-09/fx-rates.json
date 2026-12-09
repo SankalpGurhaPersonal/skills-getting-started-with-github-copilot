@@ -1,0 +1,36 @@
+{
+  "agent": "fx-rates",
+  "generated_at_ist": "2026-12-09T07:55:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Dollar firm near 104-105 and US 10-year flat at 5.01% with rupee near 93 and RBI hiking 50 bps: mixed, no clear flow signal.",
+  "evidence": [
+    {"metric": "USD/INR last (Investing.com, single source, page date not shown; displayed change 0.00% conflicts with prev close 92.530)", "value": 92.886, "change_pct": 0.38, "as_of_ist": "2026-12-08 evening (page time 17:00:09, date and timezone not stated; fetched 2026-12-09 07:50 IST)", "data_type": "delayed", "source": "Investing.com", "url": "https://www.investing.com/currencies/usd-inr"},
+    {"metric": "USD/INR onshore close 4 Dec (single source)", "value": 93.00, "change_pct": 0.03, "as_of_ist": "2026-12-04 close", "data_type": "close", "source": "HDFC Sky", "url": "https://hdfcsky.com/news/rupee-slips-3-paise-to-93-00-as-rbis-50-bps-hike-fails-to-offset-dollars-21-month-high"},
+    {"metric": "US Dollar Index (DXY) 4 Dec close (single source)", "value": 105.23, "change_pct": 0.19, "as_of_ist": "2026-12-04 close", "data_type": "close", "source": "HDFC Sky", "url": "https://hdfcsky.com/news/rupee-slips-3-paise-to-93-00-as-rbis-50-bps-hike-fails-to-offset-dollars-21-month-high"},
+    {"metric": "US Dollar Index (DXY) last (single source, date/timezone not stated)", "value": 104.40, "change_pct": -0.01, "as_of_ist": "page time 21:10:08, date and timezone not stated; fetched 2026-12-09 07:50 IST", "data_type": "delayed", "source": "Investing.com", "url": "https://www.investing.com/currencies/us-dollar-index"},
+    {"metric": "USD/JPY (single source)", "value": 160.95, "change_pct": 0.12, "as_of_ist": "page time 21:10:44, date and timezone not stated; fetched 2026-12-09 07:50 IST", "data_type": "delayed", "source": "Investing.com", "url": "https://www.investing.com/currencies/usd-jpy"},
+    {"metric": "USD/CNH (single source)", "value": 6.6769, "change_pct": 0.03, "as_of_ist": "page time 21:10:36, date and timezone not stated; fetched 2026-12-09 07:50 IST", "data_type": "delayed", "source": "Investing.com", "url": "https://www.investing.com/currencies/usd-cnh"},
+    {"metric": "US 10-year Treasury par yield (%), change in bp vs 12/07 is 0", "value": 5.01, "change_pct": 0.0, "as_of_ist": "2026-12-08 close (US)", "data_type": "close", "source": "US Treasury daily par yield curve", "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"},
+    {"metric": "US 2-year Treasury par yield (%), +4 bp vs 12/07 (4.79)", "value": 4.83, "change_pct": 0.84, "as_of_ist": "2026-12-08 close (US)", "data_type": "close", "source": "US Treasury daily par yield curve", "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202612"},
+    {"metric": "India 10-year G-sec yield % (single source, date not stated, marked Closed)", "value": 7.285, "change_pct": -0.04, "as_of_ist": "page time 07:26:13, date and timezone not stated; fetched 2026-12-09 07:50 IST", "data_type": "close", "source": "Investing.com", "url": "https://www.investing.com/rates-bonds/india-10-year-bond-yield"},
+    {"metric": "RBI policy 4 Dec: repo rate hiked 50 bps to 6.00% (single source; stance not named; Governor Malhotra said RBI will intervene against excess volatility, partially withdrew special dollar window for oil firms; no confirmed intervention figure)", "value": 6.0, "change_pct": null, "as_of_ist": "2026-12-04", "data_type": "close", "source": "HDFC Sky", "url": "https://hdfcsky.com/news/rupee-slips-3-paise-to-93-00-as-rbis-50-bps-hike-fails-to-offset-dollars-21-month-high"}
+  ],
+  "india_read_through": "FPI flows: dollar near multi-month highs and a US 10-year near 5% keep a headwind, but the rupee near 93 looks steady after November's 3% gain and the RBI has signalled it will smooth volatility, so no fresh outflow impulse is visible. Rate-sensitive sectors (banks, NBFCs, realty, autos): the 50 bps RBI hike to 6.00% and a 7.29% India 10-year are negative for borrowing costs and valuations, though banks may gain on margins. Exporters (IT, pharma) get mild support from a weak rupee. Net effect on Nifty is mixed.",
+  "sectors_positive": ["IT", "Pharma"],
+  "sectors_negative": ["Realty", "NBFCs", "Autos"],
+  "risks": [
+    "conflict: USD/INR change 0.00% displayed (Investing.com, 2026-12-08) vs +0.38% implied by last 92.886 and prev close 92.530 (same page); also 93.00 close on 4 Dec (HDFC Sky)",
+    "conflict: DXY 104.40 (Investing.com, undated) vs 105.23 (HDFC Sky, 2026-12-04 close); timestamps differ, so possibly no true conflict",
+    "Investing.com pages gave times without dates or timezones, so as-of is approximate",
+    "Further RBI intervention or oil moves (Brent about 91) could shift the rupee quickly"
+  ],
+  "missing_data": [
+    "RBI reference rate / FBIL rate for 2026-12-08: fbil.org.in page returned no rate; no RBI rate fetched",
+    "USD/INR NDF: not found",
+    "Dated confirmation of 8 Dec onshore USD/INR close: no 8 Dec report found",
+    "CCIL India 10-year yield: not fetched; Investing.com used instead",
+    "RBI stance wording: not stated in the source found"
+  ]
+}

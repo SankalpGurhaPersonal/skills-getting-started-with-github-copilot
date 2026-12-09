@@ -1,0 +1,37 @@
+{
+  "agent": "india-technicals",
+  "generated_at_ist": "2026-12-09T08:15:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Nifty closed 25935.35 (+0.05%) just below pivot 25983.78 in a narrow range with mild breadth; DMAs and RSI unavailable, so neutral.",
+  "evidence": [
+    {"metric": "Nifty 50 high (single source)", "value": 26142.05, "change_pct": 0.05, "as_of_ist": "2026-12-08T19:08:00+05:30", "data_type": "close", "source": "Oquilia closing report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-8-december-2026"},
+    {"metric": "Nifty 50 low (single source)", "value": 25873.95, "change_pct": 0.05, "as_of_ist": "2026-12-08T19:08:00+05:30", "data_type": "close", "source": "Oquilia closing report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-8-december-2026"},
+    {"metric": "Nifty 50 close (single source)", "value": 25935.35, "change_pct": 0.05, "as_of_ist": "2026-12-08T19:08:00+05:30", "data_type": "close", "source": "Oquilia closing report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-8-december-2026"},
+    {"metric": "Bank Nifty high (single source)", "value": 64708.75, "change_pct": -0.17, "as_of_ist": "2026-12-08T19:08:00+05:30", "data_type": "close", "source": "Oquilia closing report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-8-december-2026"},
+    {"metric": "Bank Nifty low (single source)", "value": 64097.90, "change_pct": -0.17, "as_of_ist": "2026-12-08T19:08:00+05:30", "data_type": "close", "source": "Oquilia closing report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-8-december-2026"},
+    {"metric": "Bank Nifty close (single source)", "value": 64155.65, "change_pct": -0.17, "as_of_ist": "2026-12-08T19:08:00+05:30", "data_type": "close", "source": "Oquilia closing report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-8-december-2026"},
+    {"metric": "Nifty classic pivot P (calculated from H 26142.05, L 25873.95, C 25935.35)", "value": 25983.78, "change_pct": null, "as_of_ist": "2026-12-09T08:15:00+05:30", "data_type": "close", "source": "Calculated: P=(H+L+C)/3; R1=26093.62, R2=26251.88, S1=25825.52, S2=25715.68", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-8-december-2026"},
+    {"metric": "Bank Nifty classic pivot P (calculated from H 64708.75, L 64097.90, C 64155.65)", "value": 64320.77, "change_pct": null, "as_of_ist": "2026-12-09T08:15:00+05:30", "data_type": "close", "source": "Calculated: P=(H+L+C)/3; R1=64543.63, R2=64931.62, S1=63932.78, S2=63709.92", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-8-december-2026"},
+    {"metric": "NSE advancers/decliners (1447 up, 1305 down, 48 unchanged; ratio 1.11) single source", "value": 1.11, "change_pct": null, "as_of_ist": "2026-12-08T19:08:00+05:30", "data_type": "close", "source": "Oquilia closing report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-8-december-2026"},
+    {"metric": "Nifty Midcap 100 close (single source)", "value": 62913.05, "change_pct": 0.83, "as_of_ist": "2026-12-08T19:08:00+05:30", "data_type": "close", "source": "Oquilia closing report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-8-december-2026"},
+    {"metric": "Nifty Smallcap 100 close (single source)", "value": 19950.20, "change_pct": 0.16, "as_of_ist": "2026-12-08T19:08:00+05:30", "data_type": "close", "source": "Oquilia closing report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-8-december-2026"}
+  ],
+  "india_read_through": "Nifty: pivot 25984 is the first test; above it (then R1 26094, R2 26252) would favour a mild upside extension, while a break below S1 25826 (then S2 25716) would turn bias bearish. Prior-day range 25874-26142. Bank Nifty: pivot 64321; above it targets R1 64544 and R2 64932, below S1 63933 exposes S2 63710. Bank Nifty lagged (-0.17%) while Nifty edged up, and midcaps outperformed smallcaps. Without DMA or RSI data, treat as range-bound.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "single source for all OHLC and breadth values; no cross-check found",
+    "Dec 2-3 2026 breadth was negative (DSIJ, Kotak Neo) with Nifty at 25670 on 2 Dec; short-term trend recently weak though 8 Dec recovered",
+    "Open values not reported by the source"
+  ],
+  "missing_data": [
+    "Nifty and Bank Nifty open for 2026-12-08: not reported in source",
+    "Sensex OHLC for 2026-12-08: no dated source found",
+    "20/50/200 DMA: no sourced value found",
+    "RSI(14) and MACD: no sourced value found",
+    "Sourced support/resistance beyond calculated pivots: not found",
+    "nseindia.com 503 on first attempt"
+  ]
+}

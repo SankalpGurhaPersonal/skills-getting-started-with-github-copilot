@@ -1,0 +1,49 @@
+{
+  "agent": "stocks-in-focus",
+  "generated_at_ist": "2026-12-09T07:55:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Defence order names, Titan/gold and IT lead the watchlist; banks and BEL are the soft spots ahead of the Fed decision.",
+  "evidence": [
+    {"metric": "Nifty 50 close (8 Dec)", "value": 25935.35, "change_pct": 0.05, "as_of_ist": "2026-12-08T15:30:00+05:30", "data_type": "close", "source": "HDFC Sky market close report", "url": "https://hdfcsky.com/news/market-close-report-today-december-8-2026-benchmarks-end-flat-ahead-of-fed"},
+    {"metric": "Brent crude (Feb 2027) at 15:37 IST, 8 Dec", "value": 90.10, "change_pct": null, "as_of_ist": "2026-12-08T15:37:00+05:30", "data_type": "delayed", "source": "Kotak Neo closing bell", "url": "https://www.kotakneo.com/news/market-news/closing-bell-8-december-2026-benchmark-indices-finish-mixed-pare-days-gains-significantly-upon-close/"}
+  ],
+  "india_read_through": "Consumer durables, realty, IT, defence and gold-linked names are likely to lead, while banks (Nifty Bank -110 pts at 64,156 on 8 Dec) and media are likely to lag, with caution ahead of the US Fed decision. The single stock item that matters most for the index is Titan (+3.13%, top Nifty gainer); Axis Bank and NTPC were among the index drags.",
+  "sectors_positive": ["Consumer Durables", "Realty", "IT", "Defence"],
+  "sectors_negative": ["Bank", "Media"],
+  "risks": [
+    "conflict: BEL move 8 Dec - Business Today lists BEL among defence gainers 'up to 10% after an order win' (Business Today, 16:44 IST) vs BEL -3.18% to Rs 407.50 as a top Nifty loser (HDFC Sky, 16:40 IST; Kotak Neo also lists BEL as a loser). Treat BEL as mixed.",
+    "conflict: Titan 8 Dec +3.13% in article body vs +3.54% on ticker (HDFC Sky, 16:40 IST).",
+    "Fed policy meeting under way; a 25 bp rate hike was described as widely expected by HDFC Sky. Outcome falls after Indian open.",
+    "unconfirmed: the Rs 15,000 crore fighter aircraft project win for a Bharat Forge/BEML/Data Patterns consortium was reported ('reportedly') by HDFC Sky; no exchange filing was found.",
+    "Hormuz tanker-attack security concerns persist while Brent has fallen four sessions (Kotak Neo, 8 Dec)."
+  ],
+  "missing_data": [
+    "No 9 Dec pre-open stocks-to-watch list found; overnight (post 15:30 IST) company filings not retrieved",
+    "US ADR (Infosys, Wipro, HDFC Bank, ICICI Bank, Dr Reddy's) closes for 8 Dec US session not found",
+    "GIFT Nifty and US index closes for 8 Dec not found",
+    "Bulk/block deals, F&O build-up, 52-week highs/lows, promoter pledge data not retrieved (nseindia.com not queried)",
+    "Results scheduled for 9 Dec not found",
+    "scanx.trade 403"
+  ],
+  "stocks": [
+    {"rank": 1, "symbol": "TITAN", "name": "Titan Company", "index": "Nifty 50", "catalyst": "Top Nifty 50 gainer on 8 Dec at +3.13% as gold prices rose (MCX Feb gold +0.39% at 15:37 IST).", "catalyst_type": "previous-day move", "source": "HDFC Sky / Business Today", "url": "https://hdfcsky.com/news/market-close-report-today-december-8-2026-benchmarks-end-flat-ahead-of-fed", "as_of_ist": "2026-12-08T16:40:00+05:30", "bias": "positive", "confidence": "medium"},
+    {"rank": 2, "symbol": "HCLTECH", "name": "HCL Technologies", "index": "Nifty 50", "catalyst": "HCLTech rose 2.78% and Infosys 1.11% on 8 Dec; Nifty IT +0.6%.", "catalyst_type": "previous-day move", "source": "HDFC Sky", "url": "https://hdfcsky.com/news/market-close-report-today-december-8-2026-benchmarks-end-flat-ahead-of-fed", "as_of_ist": "2026-12-08T16:40:00+05:30", "bias": "positive", "confidence": "low"},
+    {"rank": 3, "symbol": "BEL", "name": "Bharat Electronics", "index": "Nifty 50", "catalyst": "Fell 3.18% to Rs 407.50 on 8 Dec as a top Nifty loser, while other defence names rallied on a reported fighter-jet project; sources conflict.", "catalyst_type": "previous-day move", "source": "HDFC Sky", "url": "https://hdfcsky.com/news/market-close-report-today-december-8-2026-benchmarks-end-flat-ahead-of-fed", "as_of_ist": "2026-12-08T16:40:00+05:30", "bias": "mixed", "confidence": "low"},
+    {"rank": 4, "symbol": "AXISBANK", "name": "Axis Bank", "index": "Nifty 50", "catalyst": "Named among the top Nifty 50 losers on 8 Dec as Nifty Bank fell 110 points to 64,156.", "catalyst_type": "previous-day move", "source": "Business Today", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-flat-on-weekly-expiry-heres-what-analysts-says-571953-2026-12-08", "as_of_ist": "2026-12-08T16:44:00+05:30", "bias": "negative", "confidence": "low"},
+    {"rank": 5, "symbol": "NTPC", "name": "NTPC", "index": "Nifty 50", "catalyst": "Fell 2.05% on 8 Dec, among the biggest Nifty 50 losers.", "catalyst_type": "previous-day move", "source": "HDFC Sky", "url": "https://hdfcsky.com/news/market-close-report-today-december-8-2026-benchmarks-end-flat-ahead-of-fed", "as_of_ist": "2026-12-08T16:40:00+05:30", "bias": "negative", "confidence": "low"},
+    {"rank": 6, "symbol": "TATASTEEL", "name": "Tata Steel", "index": "Nifty 50", "catalyst": "Rose 1.72% on 8 Dec among top Nifty gainers; KEI Industries rose over 4% on a copper recovery per Business Today.", "catalyst_type": "previous-day move", "source": "HDFC Sky", "url": "https://hdfcsky.com/news/market-close-report-today-december-8-2026-benchmarks-end-flat-ahead-of-fed", "as_of_ist": "2026-12-08T16:40:00+05:30", "bias": "positive", "confidence": "low"},
+    {"rank": 7, "symbol": "FORTIS", "name": "Fortis Healthcare", "index": "Midcap", "catalyst": "Gained 1.7% on 8 Dec after agreeing to acquire 99.2% of Gleneagles Healthcare India for $235.33 million (ScanX also reports a Rs 2,000 crore fundraise approval).", "catalyst_type": "deal", "source": "HDFC Sky", "url": "https://hdfcsky.com/news/market-close-report-today-december-8-2026-benchmarks-end-flat-ahead-of-fed", "as_of_ist": "2026-12-08T16:40:00+05:30", "bias": "positive", "confidence": "medium"},
+    {"rank": 8, "symbol": "BHARATFORG", "name": "Bharat Forge", "index": "Midcap", "catalyst": "Rose 6.8% on 8 Dec after a consortium with BEML and Data Patterns reportedly won a Rs 15,000 crore fifth-gen fighter project; Data Patterns +9.6%, BEML +1.3%.", "catalyst_type": "order", "source": "HDFC Sky", "url": "https://hdfcsky.com/news/market-close-report-today-december-8-2026-benchmarks-end-flat-ahead-of-fed", "as_of_ist": "2026-12-08T16:40:00+05:30", "bias": "positive", "confidence": "medium"},
+    {"rank": 9, "symbol": "PIIND", "name": "PI Industries", "index": "Midcap", "catalyst": "Rose about 2% on 8 Dec after client Kumiai raised its guidance.", "catalyst_type": "global cue", "source": "Business Today", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-flat-on-weekly-expiry-heres-what-analysts-says-571953-2026-12-08", "as_of_ist": "2026-12-08T16:44:00+05:30", "bias": "positive", "confidence": "low"},
+    {"rank": 10, "symbol": "MUTHOOTFIN", "name": "Muthoot Finance", "index": "Other", "catalyst": "Gold-loan names Muthoot and Manappuram rose about 3% each on 8 Dec on firmer gold; RBI may raise microfinance income limit to Rs 5 lakh (Kotak Neo).", "catalyst_type": "previous-day move", "source": "Business Today", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-flat-on-weekly-expiry-heres-what-analysts-says-571953-2026-12-08", "as_of_ist": "2026-12-08T16:44:00+05:30", "bias": "positive", "confidence": "low"}
+  ],
+  "india_headlines": [
+    {"headline": "Sensex, Nifty close flat; Nifty Bank down 110 points, midcaps outperform ahead of Fed", "affects": "Banks, midcaps", "bias": "mixed", "source": "Business Today", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-flat-on-weekly-expiry-heres-what-analysts-says-571953-2026-12-08", "published_ist": "2026-12-08T16:44:00+05:30"},
+    {"headline": "Brent falls for fourth straight session; Saudi offers deeper discounts to Indian refiners", "affects": "OMCs, upstream, aviation, paints", "bias": "positive", "source": "Kotak Neo", "url": "https://www.kotakneo.com/news/market-news/closing-bell-8-december-2026-benchmark-indices-finish-mixed-pare-days-gains-significantly-upon-close/", "published_ist": "2026-12-08T15:37:00+05:30"},
+    {"headline": "Fortis Healthcare to acquire 99.2% of Gleneagles Healthcare India for $235.33 million", "affects": "FORTIS", "bias": "positive", "source": "HDFC Sky", "url": "https://hdfcsky.com/news/market-close-report-today-december-8-2026-benchmarks-end-flat-ahead-of-fed", "published_ist": "2026-12-08T16:40:00+05:30"},
+    {"headline": "Consortium with Bharat Forge, BEML, Data Patterns reportedly wins Rs 15,000 crore fighter project (unconfirmed)", "affects": "BHARATFORG, DATAPATTNS, BEML", "bias": "positive", "source": "HDFC Sky", "url": "https://hdfcsky.com/news/market-close-report-today-december-8-2026-benchmarks-end-flat-ahead-of-fed", "published_ist": "2026-12-08T16:40:00+05:30"},
+    {"headline": "RBI may raise microfinance income eligibility limit to Rs 5 lakh from Rs 3 lakh", "affects": "Microfinance lenders", "bias": "positive", "source": "Kotak Neo", "url": "https://www.kotakneo.com/news/market-news/closing-bell-8-december-2026-benchmark-indices-finish-mixed-pare-days-gains-significantly-upon-close/", "published_ist": "2026-12-08T15:37:00+05:30"}
+  ]
+}
