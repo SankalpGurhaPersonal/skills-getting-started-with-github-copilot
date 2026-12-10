@@ -1,0 +1,51 @@
+{
+  "agent": "nifty-levels",
+  "generated_at_ist": "2026-12-10T08:05:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Nifty map built from Dec 9 OHLC (single source); Bank Nifty OHLC, option OI, swings and DMAs not found.",
+  "evidence": [
+    {"metric": "Nifty 50 Dec 9 OHLC: O 25937.90 H 26041.85 L 25840.20 C 25963.35 (prev close 25935.35); single source, relayed from india-technicals report", "value": 25963.35, "change_pct": 0.11, "as_of_ist": "2026-12-09T15:30:00+05:30", "data_type": "close", "source": "DSIJ closing bell via india-technicals report", "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-nears-84500-nifty-50-crosses-25900-it-stocks-shine-60818"},
+    {"metric": "Nifty classic pivots, inputs H 26041.85, L 25840.20, C 25963.35. P=(26041.85+25840.20+25963.35)/3=77845.40/3=25948.47; R1=2P-L=26056.73; S1=2P-H=25855.08; H-L=201.65; R2=P+201.65=26150.12; S2=P-201.65=25746.82; R3=H+2(P-L)=26041.85+216.53=26258.38; S3=L-2(H-P)=25840.20-186.77=25653.43", "value": 25948.47, "change_pct": null, "as_of_ist": "2026-12-10T08:05:00+05:30", "data_type": "close", "source": "calculated (same formula as scripts/pivots.py; arithmetic by hand because no shell was available)", "url": ""},
+    {"metric": "GIFT Nifty last, implied open; single source, low confidence", "value": 25910, "change_pct": -0.36, "as_of_ist": "2026-12-10T08:00:00+05:30", "data_type": "live", "source": "india-technicals report", "url": ""}
+  ],
+  "india_read_through": "GIFT Nifty near 25,910 implies a gap-down of about 50 points, opening just above S1 25,855 and the Dec 9 low 25,840. Likely range 25,840 to 26,000. A break below 25,840 would turn the day bearish. Bank Nifty levels are not available because its Dec 9 OHLC was not found.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Nifty OHLC and GIFT Nifty are each from a single source",
+    "Option OI (max put OI, max call OI, max pain), 5 and 20 session swings and 20/50/200 DMA not found, so strength ranking uses pivots and previous-day high/low only",
+    "Bank Nifty Dec 9 H/L/C not found; pivots not calculated"
+  ],
+  "missing_data": [
+    "Bank Nifty Dec 9 OHLC: searches returned only Dec 7 intraday data (Angel One: O 64198.75, H 64277.00, L 63776.55 midday, not a close)",
+    "NSE option chain OI for Nifty and Bank Nifty (not fetched)",
+    "Nifty and Bank Nifty swing high/low 5 and 20 sessions",
+    "Nifty and Bank Nifty 20/50/200 DMA",
+    "Bank Nifty pivots, supports and resistances"
+  ],
+  "levels": {
+    "nifty": {
+      "previous_close": 25963.35,
+      "expected_open": 25910,
+      "supports": [
+        {"level": 25855.08, "strength": "strong", "methods": ["classic S1 (calculated)", "Dec 9 low 25840.20 within 0.06%"], "if_broken": "Dec 9 low lost, selling extends toward S2"},
+        {"level": 25746.82, "strength": "normal", "methods": ["classic S2 (calculated)"], "if_broken": "Bearish momentum, S3 25653 in view"}
+      ],
+      "resistances": [
+        {"level": 25948.47, "strength": "normal", "methods": ["classic pivot P (calculated)"], "if_broken": "Gap-down filled, tests the previous high"},
+        {"level": 26056.73, "strength": "strong", "methods": ["classic R1 (calculated)", "Dec 9 high 26041.85 within 0.06%"], "if_broken": "Fresh high, upside opens toward R2"}
+      ],
+      "pivots": {"P": 25948.47, "R1": 26056.73, "R2": 26150.12, "R3": 26258.38, "S1": 25855.08, "S2": 25746.82, "S3": 25653.43},
+      "likely_range": [25840, 26000]
+    },
+    "banknifty": {
+      "previous_close": null,
+      "supports": [],
+      "resistances": [],
+      "pivots": {"P": null, "R1": null, "R2": null, "R3": null, "S1": null, "S2": null, "S3": null},
+      "likely_range": [null, null]
+    }
+  }
+}

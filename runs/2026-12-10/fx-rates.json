@@ -1,0 +1,37 @@
+{
+  "agent": "fx-rates",
+  "generated_at_ist": "2026-12-10T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Rupee flat near 92.50, DXY slightly firmer at 104.65 and US yields marginally lower, so FX and rates are neutral for Nifty, with a hawkish RBI (repo 6.00%) and a very strong dollar as background risk.",
+  "evidence": [
+    {"metric": "USD/INR (onshore spot proxy, single source)", "value": 92.4979, "change_pct": 0.001, "as_of_ist": "2026-12-10 (time of day not stated)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/india/currency"},
+    {"metric": "US Dollar Index (DXY, single source)", "value": 104.65, "change_pct": 0.08, "as_of_ist": "2026-12-09 21:07 (page time zone not stated, treated as prior session)", "data_type": "delayed", "source": "Investing.com", "url": "https://www.investing.com/indices/usdollar"},
+    {"metric": "USD/JPY (single source)", "value": 160.985, "change_pct": -0.07, "as_of_ist": "2026-12-10 (time of day not stated)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/japan/currency"},
+    {"metric": "USD/CNY onshore (CNH not found; single source)", "value": 6.6718, "change_pct": -0.04, "as_of_ist": "2026-12-10 (time of day not stated)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/china/currency"},
+    {"metric": "US 10-year Treasury yield % (single source; page figures vary 4.93 to 4.95, change about -0.01 to -0.03 pt)", "value": 4.95, "change_pct": null, "as_of_ist": "2026-12-10 (time of day not stated)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/united-states/government-bond-yield"},
+    {"metric": "US 2-year Treasury yield % (single source; change about -0.03 pt)", "value": 4.79, "change_pct": null, "as_of_ist": "2026-12-10 (time of day not stated)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/united-states/2-year-note-yield"},
+    {"metric": "India 10-year G-sec yield % (single source; change about -0.016 pt)", "value": 7.257, "change_pct": null, "as_of_ist": "2026-12-09 (close, time not stated)", "data_type": "close", "source": "Trading Economics", "url": "https://tradingeconomics.com/india/government-bond-yield"},
+    {"metric": "RBI repo rate % after 2026-12-04 MPC (hike of 50 bps from 5.50; vote 5-1; stance calibrated tightening; SDF 5.75, MSF/Bank Rate 6.25)", "value": 6.0, "change_pct": null, "as_of_ist": "2026-12-04", "data_type": "close", "source": "RBI press release", "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"}
+  ],
+  "india_read_through": "Rupee is steady near 92.50 and US yields eased slightly while DXY ticked up, so there is no fresh FX or rates push on FPI flows today. Background is a very strong dollar (DXY 104.65, USD/JPY near 161) and US 10-year near 4.95%, which keeps foreign flows cautious. The RBI hiked 50 bps to 6.00% and kept a calibrated tightening stance, with India 10-year at about 7.26%. That is a headwind for rate-sensitive sectors (banks via NIM versus funding cost and bond marks, NBFCs, realty, autos). Exporters (IT, pharma) gain from a weak rupee level, but the rupee did not move today.",
+  "sectors_positive": ["IT", "Pharma"],
+  "sectors_negative": ["Realty", "NBFCs", "Autos"],
+  "risks": [
+    "Almost all values are single source (Trading Economics, Investing.com) with no time of day, so as-of times are approximate.",
+    "conflict: US 10-year yield 4.95% (Trading Economics headline) vs 4.93% / 4.948 (same page, other sections)",
+    "conflict: USD/JPY 160.985 vs 160.968 vs 160.894 (Trading Economics, same page, different sections)",
+    "Investing.com DXY timestamp 21:07 has no time zone, so the reading may not be the latest.",
+    "Hawkish RBI cycle and a strong dollar could renew rupee pressure and FPI outflows if US yields rise again."
+  ],
+  "missing_data": [
+    "USD/INR NDF: not found",
+    "RBI reference rate / FBIL: not retrieved, Trading Economics used instead",
+    "USD/CNH: not found, USD/CNY shown instead",
+    "Reported RBI FX intervention: no reputable source found; RBI Dec 4 release has no FX comment",
+    "US Treasury par yield curve: page did not load values (home.treasury.gov)",
+    "CCIL India 10-year: not retrieved, Trading Economics used instead",
+    "Web search gave no usable results for Dec 10 FX levels (only undated or stale pages)"
+  ]
+}

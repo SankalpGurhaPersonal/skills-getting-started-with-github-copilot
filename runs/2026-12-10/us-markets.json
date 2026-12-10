@@ -1,0 +1,49 @@
+{
+  "agent": "us-markets",
+  "generated_at_ist": "2026-12-10T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "US cash close roughly flat for S&P 500 (+0.01%) and Nasdaq 100 up 0.6%, but futures and most required data could not be verified, so the read is neutral with low confidence.",
+  "evidence": [
+    {
+      "metric": "S&P 500 close (single source)",
+      "value": 7258.07,
+      "change_pct": 0.01,
+      "as_of_ist": "2026-12-10T03:22:42+05:30",
+      "data_type": "close",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5EGSPC/"
+    },
+    {
+      "metric": "Nasdaq 100 close (single source)",
+      "value": 26852.44,
+      "change_pct": 0.60,
+      "as_of_ist": "2026-12-10T03:45:59+05:30",
+      "data_type": "close",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/%5ENDX/"
+    }
+  ],
+  "india_read_through": "Only a flat S&P 500 and a modestly higher Nasdaq 100 could be verified, which is a neutral to slightly positive read for Nifty IT. IT ADRs (INFY, WIT) and bank ADRs (HDB, IBN, RDY) were not retrieved, so no direct read on private banks or pharma is possible. Futures could not be verified, so any reversal of the close is unknown. GIFT Nifty may already reflect this move. The prior two sessions (Dec 7 and Dec 8 reports) were weak for US tech and the VIX was elevated, so risk appetite is fragile. This is context only and not part of the overnight window.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: S&P 500 futures (ES=F) 7193.50 -0.97% (Yahoo Finance, 2026-12-10 07:30 IST, page flagged internally inconsistent) vs 7264.25 last price (Yahoo Finance, same page). Unusable, so left out of evidence. If the -0.97% is real, futures reverse the flat close and the signal would lean negative.",
+    "conflict: Yahoo S&P 500 page shows +0.01% for Dec 9 while its AI summary refers to Dec 10, so the date labelling on these pages is unreliable.",
+    "Context from the prior session (Anadolu Agency, Dec 8 article on the Dec 7 session): VIX 23.64 (+9.09%), S&P 500 -1.20%, Nasdaq Composite -1.69%, after Nvidia delayed its 10-Q and Tesla and SpaceX ended merger talks. Not in the overnight window, so not used as evidence.",
+    "Fed decision was due Wednesday Dec 9 (a 25 bp hike was widely expected per Anadolu) and US November CPI is due Thursday Dec 10. The Fed outcome was not verified.",
+    "Single-source values with no cross-check."
+  ],
+  "missing_data": [
+    "Dow Jones close: no reliable Dec 9 value found",
+    "Russell 2000 close: not retrieved",
+    "SOX close: not retrieved",
+    "VIX Dec 9 close: not found (only the Dec 7 value, which is stale)",
+    "Nasdaq 100 and Dow futures: not retrieved",
+    "S&P 500 futures: Yahoo quote internally inconsistent, excluded",
+    "US sector moves (technology, financials, energy): not found",
+    "INFY, WIT, HDB, IBN, RDY ADR closes: not retrieved",
+    "Dec 9 2026 close news recap: searches returned no coverage"
+  ]
+}

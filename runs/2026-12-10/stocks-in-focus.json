@@ -1,0 +1,44 @@
+{
+  "agent": "stocks-in-focus",
+  "generated_at_ist": "2026-12-10T07:55:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "IT and PSU banks led the 9 Dec close; Bharat Forge fighter-jet bid and Paytm block deal are the named stock catalysts, but overnight global, results and filing data could not be found.",
+  "evidence": [
+    {"metric": "Nifty 50 close 9 Dec", "value": 25963.35, "change_pct": 0.11, "as_of_ist": "2026-12-09T16:35:00+05:30", "data_type": "close", "source": "BusinessToday closing bell (Kotak Neo agrees)", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-rise-it-psu-bank-stocks-lead-market-gains-572176-2026-12-09"},
+    {"metric": "Nifty IT", "value": null, "change_pct": 1.41, "as_of_ist": "2026-12-09T16:22:00+05:30", "data_type": "close", "source": "Kotak Neo closing bell (single source)", "url": "https://www.kotakneo.com/news/market-news/closing-bell-9-december-2026-markets-witness-choppy-session-bse-sensex-and-nifty-50-end-in-green/"},
+    {"metric": "Nifty PSU Bank", "value": null, "change_pct": 1.36, "as_of_ist": "2026-12-09T16:22:00+05:30", "data_type": "close", "source": "Kotak Neo closing bell (single source)", "url": "https://www.kotakneo.com/news/market-news/closing-bell-9-december-2026-markets-witness-choppy-session-bse-sensex-and-nifty-50-end-in-green/"},
+    {"metric": "Nifty FMCG", "value": null, "change_pct": -0.83, "as_of_ist": "2026-12-09T16:22:00+05:30", "data_type": "close", "source": "Kotak Neo closing bell (single source)", "url": "https://www.kotakneo.com/news/market-news/closing-bell-9-december-2026-markets-witness-choppy-session-bse-sensex-and-nifty-50-end-in-green/"}
+  ],
+  "india_read_through": "IT and PSU banks led on 9 Dec and are likely to stay in focus, while FMCG lagged (-0.83%) and is the likely laggard. Infosys and HCL Tech carry the most index weight among the focus names. Overnight US/ADR cues and today's results were not found, so this view is low confidence.",
+  "sectors_positive": ["Nifty IT (+1.41% on 9 Dec)", "Nifty PSU Bank (+1.36% on 9 Dec)", "Defence/aerospace (Bharat Forge lowest bidder for fighter jet programme)"],
+  "sectors_negative": ["Nifty FMCG (-0.83% on 9 Dec)"],
+  "risks": [
+    "Adani Enterprises, ONGC, NTPC, Titan and Tata Steel were the top Nifty 50 losers on 9 Dec (Kotak Neo); no percent changes given.",
+    "Elevation Capital Paytm stake sale is from a Bloomberg report relayed by BusinessToday; floor price Rs 1,707.40 was reported, final execution unconfirmed.",
+    "conflict: Sensex close 84,512.45 (BusinessToday, 16:35) vs 84,507.89 (Kotak Neo, 16:22); Nifty agrees"
+  ],
+  "missing_data": [
+    "Nifty 50 gainer/loser percent changes (sources named stocks only)",
+    "Overnight Indian ADR moves, US tech, Brent, LME metals, FDA actions",
+    "F&O build-up, delivery data, 52-week lows, bulk deals (NSE not queried)",
+    "Results scheduled for 10 Dec and post-close NSE/BSE filings",
+    "Rating and target changes from named brokers for Nifty names",
+    "moneycontrol.com and economictimes.indiatimes.com not accessible to search tool"
+  ],
+  "stocks": [
+    {"rank": 1, "symbol": "INFY", "name": "Infosys", "index": "Nifty 50", "catalyst": "Infosys was among the top Nifty 50 gainers on 9 Dec as Nifty IT rose 1.41% on renewed IT buying.", "catalyst_type": "previous-day move", "source": "Kotak Neo closing bell", "url": "https://www.kotakneo.com/news/market-news/closing-bell-9-december-2026-markets-witness-choppy-session-bse-sensex-and-nifty-50-end-in-green/", "as_of_ist": "2026-12-09T16:22:00+05:30", "bias": "positive", "confidence": "low"},
+    {"rank": 2, "symbol": "HCLTECH", "name": "HCL Technologies", "index": "Nifty 50", "catalyst": "HCL Tech was among the top Nifty 50 gainers on 9 Dec.", "catalyst_type": "previous-day move", "source": "Kotak Neo closing bell", "url": "https://www.kotakneo.com/news/market-news/closing-bell-9-december-2026-markets-witness-choppy-session-bse-sensex-and-nifty-50-end-in-green/", "as_of_ist": "2026-12-09T16:22:00+05:30", "bias": "positive", "confidence": "low"},
+    {"rank": 3, "symbol": "ETERNAL", "name": "Eternal", "index": "Nifty 50", "catalyst": "Eternal was a top Nifty 50 gainer on 9 Dec and hit a 52-week high.", "catalyst_type": "previous-day move", "source": "BusinessToday closing bell", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-rise-it-psu-bank-stocks-lead-market-gains-572176-2026-12-09", "as_of_ist": "2026-12-09T16:35:00+05:30", "bias": "positive", "confidence": "low"},
+    {"rank": 4, "symbol": "ADANIENT", "name": "Adani Enterprises", "index": "Nifty 50", "catalyst": "Adani Enterprises was the top Nifty 50 loser on 9 Dec.", "catalyst_type": "previous-day move", "source": "Kotak Neo closing bell", "url": "https://www.kotakneo.com/news/market-news/closing-bell-9-december-2026-markets-witness-choppy-session-bse-sensex-and-nifty-50-end-in-green/", "as_of_ist": "2026-12-09T16:22:00+05:30", "bias": "negative", "confidence": "low"},
+    {"rank": 5, "symbol": "BHARATFORG", "name": "Bharat Forge", "index": "Midcap", "catalyst": "Bharat Forge emerged as the lowest bidder for India's homegrown fighter jet programme, estimated at Rs 1.25 lakh crore.", "catalyst_type": "order", "source": "Kotak Neo closing bell", "url": "https://www.kotakneo.com/news/market-news/closing-bell-9-december-2026-markets-witness-choppy-session-bse-sensex-and-nifty-50-end-in-green/", "as_of_ist": "2026-12-09T16:22:00+05:30", "bias": "positive", "confidence": "medium"},
+    {"rank": 6, "symbol": "PAYTM", "name": "One 97 Communications", "index": "Other", "catalyst": "Elevation Capital funds plan to sell up to 1.17 crore shares (about 1.8%, up to Rs 2,000 crore) in a block at a Rs 1,707.40 floor, a 3.1% discount.", "catalyst_type": "deal", "source": "BusinessToday (Bloomberg report)", "url": "https://www.businesstoday.in/markets/stocks/story/paytm-block-deal-today-up-to-1-17-crore-shares-on-offer-says-report-572045-2026-12-09", "as_of_ist": "2026-12-09T09:06:00+05:30", "bias": "negative", "confidence": "low"}
+  ],
+  "india_headlines": [
+    {"headline": "Bharat Forge emerges lowest bidder for India's fighter jet programme", "affects": "BHARATFORG, defence", "bias": "positive", "source": "Kotak Neo", "url": "https://www.kotakneo.com/news/market-news/closing-bell-9-december-2026-markets-witness-choppy-session-bse-sensex-and-nifty-50-end-in-green/", "published_ist": "2026-12-09T16:22:00+05:30"},
+    {"headline": "Sensex, Nifty rise; IT, PSU bank stocks lead gains", "affects": "Nifty IT, PSU Bank", "bias": "positive", "source": "BusinessToday", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-rise-it-psu-bank-stocks-lead-market-gains-572176-2026-12-09", "published_ist": "2026-12-09T16:35:00+05:30"},
+    {"headline": "Elevation Capital to sell up to 1.8% in Paytm via block deal", "affects": "PAYTM", "bias": "negative", "source": "BusinessToday", "url": "https://www.businesstoday.in/markets/stocks/story/paytm-block-deal-today-up-to-1-17-crore-shares-on-offer-says-report-572045-2026-12-09", "published_ist": "2026-12-09T08:59:00+05:30"},
+    {"headline": "Air India takes first Airbus A350-1000 delivery", "affects": "Aviation", "bias": "mixed", "source": "Kotak Neo", "url": "https://www.kotakneo.com/news/market-news/closing-bell-9-december-2026-markets-witness-choppy-session-bse-sensex-and-nifty-50-end-in-green/", "published_ist": "2026-12-09T16:22:00+05:30"}
+  ]
+}

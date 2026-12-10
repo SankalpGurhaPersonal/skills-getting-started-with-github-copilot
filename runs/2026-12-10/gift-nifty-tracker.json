@@ -1,0 +1,34 @@
+{
+  "agent": "gift-nifty-tracker",
+  "generated_at_ist": "2026-12-10T07:45:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "GIFT Nifty 25,910 is down 0.36% from its own prior close, a mildly negative lean; gap vs Nifty close and overnight hold/fade could not be verified.",
+  "evidence": [
+    {
+      "metric": "GIFT Nifty last price (contract month not labelled, single source)",
+      "value": 25910.0,
+      "change_pct": -0.36,
+      "as_of_ist": "2026-12-10T07:40:00+05:30",
+      "data_type": "live",
+      "source": "niftytrader.in GIFT Nifty live (change -94.50 vs GIFT previous close 26,004.5)",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    }
+  ],
+  "india_read_through": "GIFT Nifty is about 0.36% below its own previous close, which points to a mildly negative open for the Nifty 50. The implied gap in points against the NSE official close cannot be computed, because that close was not found. Whether the gap holds into the cash session is unknown, because overnight high/low and the level at the US close were not found.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Change is measured against the GIFT Nifty previous close, not the Nifty 50 close, so the basis-adjusted gap is unverified.",
+    "Active contract month is not labelled on the source. Single source only, not cross-checked against NSE IX.",
+    "Hold or fade of the overnight move is not assessed, so no fade adjustment was applied."
+  ],
+  "missing_data": [
+    "Previous Nifty 50 NSE official close for 2026-12-09: web search returned no December 9 close",
+    "Implied gap in points and percent vs Nifty close: depends on the missing close",
+    "GIFT Nifty overnight high/low and level at US close: not found",
+    "Active contract month: not labelled on the source",
+    "Session status: not stated on the source; the 07:40 IST timestamp is within the first session window (06:30 to 15:40 IST)"
+  ]
+}

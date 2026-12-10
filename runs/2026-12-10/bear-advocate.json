@@ -1,0 +1,58 @@
+{
+  "agent": "bear-advocate",
+  "generated_at_ist": "2026-12-10T08:25:00+05:30",
+  "generated_at_note": "Approximate. This agent had no shell, so it could not run TZ=Asia/Kolkata date. The time is set just after the latest input file (data-verifier.json, 08:20 IST).",
+  "status": "complete",
+  "signal": null,
+  "thesis": "The only direct overnight pointer, GIFT Nifty, is 0.36% below its prior close, and it comes after a hawkish-Fed futures selloff. Meanwhile Nifty was rejected at 26,000 on narrow breadth and FIIs hold a large index-futures short. Together these favour a close below the previous close. Still, the case rests on unverified single-source data and is weak.",
+  "best_facts": [
+    {
+      "fact": "GIFT Nifty last price 25,910, down 0.36% (-94.50) against its own previous close of 26,004.5. Caveat: data-verifier lists this as a CRITICAL issue (single source, contract month unlabelled, change measured against the GIFT prior close and not the Nifty close, unverified). It is used here only because it is the only overnight gap indicator in the run.",
+      "source_file": "runs/2026-12-10/gift-nifty-tracker.json",
+      "metric": "GIFT Nifty last price (contract month not labelled, single source)",
+      "value": 25910.0,
+      "as_of_ist": "2026-12-10T07:40:00+05:30"
+    },
+    {
+      "fact": "FII index futures net -87,516 contracts (long 43,517, short 1,31,033), 1,028 contracts more net short than on 8 Dec. FIIs also hold a put-heavy options book: net long puts of 258,666 contracts and net short calls of -87,729. This is a single source, but data-verifier did not flag it.",
+      "source_file": "runs/2026-12-10/institutional-flows.json",
+      "metric": "FII index futures net contracts, 9 Dec (long 43,517, short 1,31,033; single source)",
+      "value": -87516,
+      "as_of_ist": "2026-12-09T23:59:00+05:30"
+    },
+    {
+      "fact": "On 9 Dec Nifty rose only +0.11%, and breadth was negative: 1,666 advances against 1,946 declines, a ratio of 0.86. The Midcap 100 fell 0.13%. The index rejected 26,000 after a day high of 26,041.85. Caveat: these figures come from the same DSIJ article as the previous close 25,963.35, which data-verifier flagged CRITICAL as unverified.",
+      "source_file": "runs/2026-12-10/india-technicals.json",
+      "metric": "NSE advance-decline: 1,666 advanced / 1,946 declined / 136 unchanged; ratio 0.86 (calculated 1666/1946)",
+      "value": 0.86,
+      "as_of_ist": "2026-12-09T15:30:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "Before the 09:15 IST open, GIFT Nifty recovers to or above its own previous close of 26,004.5 (gift-nifty-tracker.json), which removes the negative gap signal.",
+    "During the 09:15-15:30 IST cash session, Nifty holds above the 25,948 pivot and closes above the 9 Dec close of 25,963.35. That close is unverified, so the official NSE figure should be confirmed (india-technicals.json).",
+    "Nifty breaks above the 26,000-26,042 resistance and closes above R1 of 26,057 at the 15:30 IST close. Given the -87,516 FII futures short, this would point to short covering and not distribution.",
+    "S&P and Nasdaq futures turn positive before or during the Indian session. The negative futures readings (S&P futures -0.97% at 07:30 IST, flagged internally inconsistent in us-markets.json; Nasdaq futures -1.7% per the CNBC headline in asia-markets.json) were never verified.",
+    "US November CPI is due on 10 Dec (us-markets.json). Its IST release time is not in the run files. A benign print would weaken the hawkish-Fed reason behind this case.",
+    "FIIs stay net buyers in cash after +3,412.23 cr on 9 Dec (institutional-flows.json, unverified), and the provisional figure for 10 Dec, around 19:00 IST, shows continued buying."
+  ],
+  "counter_arguments": [
+    "The US cash close was not negative: S&P 500 +0.01% and Nasdaq 100 +0.60% (us-markets.json, 03:22 and 03:45 IST). This matters less because futures after the Fed reportedly reversed lower. However, data-verifier flagged an S&P date error: against the 8 Dec close the implied move is about +0.67%, which would be more bullish than reported.",
+    "Asian markets rose in early trade on chip strength: Kospi +3.27%, Nikkei +1.51%, ASX +0.45% at 05:36 IST (asia-markets.json). This matters less because the gains were narrow (chips and SoftBank), came from a single source, predate the 07:40 IST GIFT reading, and China and Hong Kong had no data. It is a real counterweight for IT, though.",
+    "FIIs were net buyers of +3,412.23 cr on 9 Dec, and DIIs have absorbed +20,479.45 cr month to date (institutional-flows.json, 19:00 IST 9 Dec). This is a genuine bullish point, but the 9 Dec FII figure is flagged CRITICAL as unverified by data-verifier.",
+    "The large FII futures short (-87,516) can also be read as fuel for a short-covering rally, and the institutional-flows report itself says so. It cuts both ways.",
+    "Europe closed higher on 9 Dec (STOXX 600 +0.4%, DAX +0.8%, CAC +0.8% at 22:11 IST, europe-markets.json). This matters less because it came before the Fed decision and the US session supersedes it.",
+    "Nifty had a four-session winning streak, VIX was flat at 14.45, and PCR was 0.90, with max pain at 26,000, which is above the reported close (derivatives-positioning.json). Calm volatility and max pain above spot do not fit a strong downside case.",
+    "Crude was flat (Brent 89.67, -0.03%), and the rupee was flat near 92.50 (commodities.json, fx-rates.json). There is no fresh macro shock pushing the market down.",
+    "The aggregate score is only -3.5 at 100% coverage, with an estimated probability up of 48.95% (score.json). That is close to a coin flip, and almost all of the bearish weight comes from the one unverified GIFT reading."
+  ],
+  "double_counting_notes": [
+    "Grouped as one overnight cause (the hawkish US Fed outcome on 9 Dec): GIFT Nifty -0.36%, Nasdaq futures -1.7% (asia-markets.json risks), and S&P futures -0.97% (us-markets.json risks, flagged inconsistent). GIFT Nifty already reflects the US futures move, so these count once, as the GIFT fact.",
+    "GIFT Nifty at 07:40 IST also already reflects the early Asian chip rally (05:36 IST) and the flat US cash close. So the Asian gains are not an independent bullish offset either; the net of these is in the GIFT price.",
+    "Grouped as one positioning fact: the FII index futures net short (-87,516), the 1,028-contract increase in that short, and the put-heavy FII options book (net long puts, net short calls).",
+    "Grouped as one structural fact from the 9 Dec session: weak breadth (A/D 0.86), the midcap decline, and the rejection at 26,000. All come from the same DSIJ article.",
+    "Not counted as a fresh bearish reason: the RBI 50 bp hike to 6.00% on 4 Dec (fx-rates.json, india-news-policy.json). It is outside the overnight window and already priced.",
+    "Not counted as a fresh bearish reason: the high Brent level near $90 and the strong dollar (DXY 104.65). These are background levels with no adverse move overnight."
+  ],
+  "case_strength": "weak"
+}

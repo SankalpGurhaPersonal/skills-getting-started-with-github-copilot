@@ -1,0 +1,28 @@
+{
+  "agent": "europe-markets",
+  "generated_at_ist": "2026-12-10T08:05:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "European shares closed modestly higher on Dec 9 (STOXX 600 +0.4%, DAX +0.8%, CAC +0.8%) ahead of the Fed decision; single source, sector data missing.",
+  "evidence": [
+    {"metric": "STOXX 600 close (single source)", "value": 656.02, "change_pct": 0.4, "as_of_ist": "2026-12-09T22:11:00+05:30", "data_type": "close", "source": "Hargreaves Lansdown Europe close report", "url": "https://www.hl.co.uk/shares/stock-market-news/market-reports/europe-close-stocks-rise-as-investors-eye-fed-announcement"},
+    {"metric": "DAX close (single source)", "value": 25975.26, "change_pct": 0.8, "as_of_ist": "2026-12-09T22:11:00+05:30", "data_type": "close", "source": "Hargreaves Lansdown Europe close report", "url": "https://www.hl.co.uk/shares/stock-market-news/market-reports/europe-close-stocks-rise-as-investors-eye-fed-announcement"},
+    {"metric": "CAC 40 close (single source)", "value": 8375.78, "change_pct": 0.8, "as_of_ist": "2026-12-09T22:11:00+05:30", "data_type": "close", "source": "Hargreaves Lansdown Europe close report", "url": "https://www.hl.co.uk/shares/stock-market-news/market-reports/europe-close-stocks-rise-as-investors-eye-fed-announcement"},
+    {"metric": "FTSE 100 (page ticker, delayed 15+ min, not a stated close; single source)", "value": 10978.17, "change_pct": 0.24, "as_of_ist": "2026-12-09T22:11:00+05:30", "data_type": "delayed", "source": "Hargreaves Lansdown Europe close report", "url": "https://www.hl.co.uk/shares/stock-market-news/market-reports/europe-close-stocks-rise-as-investors-eye-fed-announcement"}
+  ],
+  "india_read_through": "Mild positive tone for sentiment; gains were small and pre-Fed, so the US session likely supersedes it. No banks or energy sector data, so no sector read-through for Indian banks or oil and gas. European-revenue exporters (IT services, pharma, autos) get only a marginal supportive backdrop.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Moves were pre-Fed decision and Nvidia results; the US session may have reversed them",
+    "FTSE 100 figure is a delayed page ticker, not a confirmed close; tradingeconomics shows the same 10,978 level and +0.24% but is dated Dec 10 and may be live",
+    "Source text was inconsistent about the expected Fed move (cut vs hike)"
+  ],
+  "missing_data": [
+    "European banks sector % change: not in any source found",
+    "European energy sector % change: not in any source found",
+    "Euro Stoxx 50 futures: not found",
+    "Second source for STOXX 600, DAX and CAC 40 closes: not found"
+  ]
+}

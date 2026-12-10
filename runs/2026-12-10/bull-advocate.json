@@ -1,0 +1,57 @@
+{
+  "agent": "bull-advocate",
+  "generated_at_ist": "2026-12-10T08:25:00+05:30",
+  "status": "complete",
+  "signal": null,
+  "thesis": "A single overnight chip-led risk-on move (Nasdaq 100 +0.60%, then early Asian tech gains) plus firm European closes and a crowded FII index-futures short give the Nifty a path to extend its four-session winning streak above 25,963.35. The case is weak because GIFT Nifty at 07:40 IST already trades 0.36% below its own prior close.",
+  "best_facts": [
+    {
+      "fact": "US tech closed higher on the overnight chip rally. Early Asian chip-led gains (Kospi +3.27%, Nikkei +1.51%, ASX +0.45% at 05:36 IST, asia-markets.json) come from the same Broadcom/chip cause and are counted here once, not as a separate fact.",
+      "source_file": "runs/2026-12-10/us-markets.json",
+      "metric": "Nasdaq 100 close (single source)",
+      "value": 26852.44,
+      "as_of_ist": "2026-12-10T03:45:59+05:30"
+    },
+    {
+      "fact": "European equities closed higher on Dec 9 before the Fed (STOXX 600 656.02 +0.4%, CAC 40 +0.8%). This is a separate, earlier session from the US/Asia chip move, so it adds a small independent risk-on input.",
+      "source_file": "runs/2026-12-10/europe-markets.json",
+      "metric": "DAX close (single source), change +0.8%",
+      "value": 25975.26,
+      "as_of_ist": "2026-12-09T22:11:00+05:30"
+    },
+    {
+      "fact": "FIIs hold a large net short in index futures (long 43,517 vs short 1,31,033 contracts; 1,028 more net short than 8 Dec). Crowded shorts raise the chance of a short-covering rally if the open holds. Positioning only, not a directional signal by itself.",
+      "source_file": "runs/2026-12-10/institutional-flows.json",
+      "metric": "FII index futures net contracts, 9 Dec (single source)",
+      "value": -87516,
+      "as_of_ist": "2026-12-09T23:59:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "GIFT Nifty stays at or below 25,910 (gift-nifty-tracker, 07:40 IST, -0.36% vs its own prior close) into the 09:15 IST cash open, which shows the overnight chip rally is not reaching Indian futures.",
+    "Nifty 50 trades below the 9 Dec low of 25,840.20 / S1 25,855.08 (india-technicals, as of 2026-12-09 15:30 IST) during the 10 Dec session, which breaks the range toward S2 25,746.82. Note: these levels depend on the 25,963.35 close that data-verifier could not confirm (critical issue).",
+    "Nifty fails again at 26,000-26,041.85 (9 Dec high) and cannot close above R1 26,056.73 by 15:30 IST, which repeats the 9 Dec rejection.",
+    "S&P 500 futures confirm the -0.97% reading (7,193.50, us-markets, 07:30 IST, flagged as internally inconsistent) or Nasdaq futures confirm -1.7% after a hawkish Fed (asia-markets, CNBC headline Dec 9). That would reverse fact 1.",
+    "Kospi and Nikkei give back their 05:36 IST early gains before the Indian open, or Hang Seng/China open lower (no live data in the run files).",
+    "A hawkish US Fed outcome (decision due Dec 9 US time, a 25 bp hike was reportedly expected, outcome unverified) or a hot US November CPI due Dec 10 US time (IST release time not in the run files) lifts the US 10-year above 4.95% (fx-rates, 2026-12-10, no time stated) and the DXY above 104.65.",
+    "India VIX rises sharply above 14.45 (derivatives-positioning, 2026-12-09 15:30 IST) during the session, or Brent rises clearly above $89.67 (commodities, 2026-12-10, no time stated) on the Persian Gulf tanker risk."
+  ],
+  "counter_arguments": [
+    "GIFT Nifty 25,910, -0.36% vs its own prior close at 07:40 IST, is the most recent and highest-weight input (weight 20). It already includes the US close and Asian open, so it argues that the chip rally is priced in or fading. This is the strongest bear point and it matters a lot. The bull rebuttal is limited: it is single source, the contract month is not labelled, and the gap against the Nifty cash close is unverified (data-verifier critical issue).",
+    "US futures lean lower: S&P futures -0.97% (inconsistent Yahoo page, excluded) and Nasdaq futures -1.7% per a CNBC headline after a hawkish Fed outlook. If real, this cancels fact 1. Both readings are unverified, so this matters less than GIFT, but it cannot be dismissed.",
+    "The Asian rally is narrow (chips, SoftBank) and has no China, Hong Kong, Taiwan or Singapore live data. India has little semiconductor weight, so the read-through is mostly to IT sentiment.",
+    "Macro backdrop is restrictive: RBI hiked 50 bp to 6.00% on Dec 4 with a calibrated-tightening stance, USD/INR is near 92.50, DXY is 104.65 and the US 10-year is near 4.95%. These are background conditions without a fresh move today, so they matter less for a single-session call.",
+    "Breadth was weak on 9 Dec (A/D 0.86, Midcap 100 -0.13%) and Nifty was rejected at 26,000. That points to a range, not a breakout. The 4-session streak is a bull point, but it rests on a close that data-verifier could not confirm.",
+    "FII month-to-date cash flow is -5,794.45 cr, and the 9 Dec net buy of +3,412.23 cr is a data-verifier critical issue (unverified), so I did not use it as a best fact. FIIs also added to index-futures shorts on 9 Dec, which can be read as bearish conviction, not just short-covering fuel.",
+    "The PCR of 0.90 is slightly call-heavy, and max pain at 26,000 sits only about 37 points above the unverified close. Neither gives the bulls an edge."
+  ],
+  "double_counting_notes": [
+    "Grouped the Nasdaq 100 +0.60% close (us-markets), Kospi +3.27%, Nikkei +1.51% and ASX +0.45% early trade (asia-markets), and the IT/electronics sector positives as one cause: the Broadcom/chip rally. Counted once, as fact 1.",
+    "GIFT Nifty already reflects the US close and Asian open, so the chip rally cannot be argued on top of GIFT. GIFT is negative, which suggests the rally was absorbed or faded by 07:40 IST.",
+    "Europe (closed 22:11 IST Dec 9, before the Fed decision and US close) is treated as a separate, earlier input. It is likely also embedded in GIFT's prior-close basis, so it is given only small weight.",
+    "The bearish US futures readings (S&P -0.97%, Nasdaq futures -1.7%) and a hawkish Fed are one event (the Fed outcome) and should be counted once on the bear side.",
+    "Gold +1.98%, silver +4.21% and copper +1.96% (commodities, as of 2026-12-10 04:00 IST) may share the overnight USD/Fed driver, so they were not used as an independent bullish fact. They are sector-level (metals, gold financiers) anyway.",
+    "Data-verifier critical issues not used as best facts: GIFT Nifty 25,910, Nifty close 25,963.35 and FII cash +3,412.23 cr. Where the invalidation levels rely on the 25,963.35 close and its pivots, this is stated."
+  ],
+  "case_strength": "weak"
+}

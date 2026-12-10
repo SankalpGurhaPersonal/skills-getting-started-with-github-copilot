@@ -1,0 +1,40 @@
+{
+  "agent": "india-technicals",
+  "generated_at_ist": "2026-12-10T08:10:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Nifty closed 25,963.35 inside a 25,840-26,042 range, rejected at 26,000 with weak breadth (A/D 0.86), so the structure is range-bound.",
+  "evidence": [
+    {"metric": "Nifty 50 open (single source)", "value": 25937.90, "change_pct": null, "as_of_ist": "2026-12-09T15:30:00+05:30", "data_type": "close", "source": "DSIJ closing bell", "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881"},
+    {"metric": "Nifty 50 high (single source)", "value": 26041.85, "change_pct": null, "as_of_ist": "2026-12-09T15:30:00+05:30", "data_type": "close", "source": "DSIJ closing bell", "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881"},
+    {"metric": "Nifty 50 low (single source)", "value": 25840.20, "change_pct": null, "as_of_ist": "2026-12-09T15:30:00+05:30", "data_type": "close", "source": "DSIJ closing bell", "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881"},
+    {"metric": "Nifty 50 close (prev close 25,935.35)", "value": 25963.35, "change_pct": 0.11, "as_of_ist": "2026-12-09T15:30:00+05:30", "data_type": "close", "source": "DSIJ closing bell; ANI also reports +28 pts to 25,963.35", "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881"},
+    {"metric": "Sensex close (single source for level; ANI headline agrees on direction)", "value": 84512.45, "change_pct": 0.13, "as_of_ist": "2026-12-09T15:30:00+05:30", "data_type": "close", "source": "DSIJ closing bell", "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881"},
+    {"metric": "Bank Nifty change (level not given; single source)", "value": null, "change_pct": 0.22, "as_of_ist": "2026-12-09T15:30:00+05:30", "data_type": "close", "source": "DSIJ closing bell", "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881"},
+    {"metric": "NSE advance-decline: 1,666 advanced / 1,946 declined / 136 unchanged; ratio 0.86 (calculated 1666/1946)", "value": 0.86, "change_pct": null, "as_of_ist": "2026-12-09T15:30:00+05:30", "data_type": "close", "source": "DSIJ closing bell; ratio calculated", "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881"},
+    {"metric": "Nifty Midcap 100 close (single source)", "value": 62833.10, "change_pct": -0.13, "as_of_ist": "2026-12-09T15:30:00+05:30", "data_type": "close", "source": "DSIJ closing bell", "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881"},
+    {"metric": "Nifty Smallcap 100 close (single source)", "value": 20105.65, "change_pct": 0.78, "as_of_ist": "2026-12-09T15:30:00+05:30", "data_type": "close", "source": "DSIJ closing bell", "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881"},
+    {"metric": "Nifty classic pivot P (calculated: (26041.85+25840.20+25963.35)/3)", "value": 25948.47, "change_pct": null, "as_of_ist": "2026-12-09T15:30:00+05:30", "data_type": "close", "source": "Calculated from DSIJ OHLC, H=26041.85 L=25840.20 C=25963.35", "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881"},
+    {"metric": "Nifty R1 (calculated 2P-L)", "value": 26056.73, "change_pct": null, "as_of_ist": "2026-12-09T15:30:00+05:30", "data_type": "close", "source": "Calculated from DSIJ OHLC", "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881"},
+    {"metric": "Nifty R2 (calculated P+(H-L))", "value": 26150.12, "change_pct": null, "as_of_ist": "2026-12-09T15:30:00+05:30", "data_type": "close", "source": "Calculated from DSIJ OHLC", "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881"},
+    {"metric": "Nifty S1 (calculated 2P-H)", "value": 25855.08, "change_pct": null, "as_of_ist": "2026-12-09T15:30:00+05:30", "data_type": "close", "source": "Calculated from DSIJ OHLC", "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881"},
+    {"metric": "Nifty S2 (calculated P-(H-L))", "value": 25746.82, "change_pct": null, "as_of_ist": "2026-12-09T15:30:00+05:30", "data_type": "close", "source": "Calculated from DSIJ OHLC", "url": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-50-extends-winning-streak-to-4-sessions-sensex-gains-105-points-60881"}
+  ],
+  "india_read_through": "Nifty key levels: resistance 26,000-26,042 (day high; R1 26,057, R2 26,150), support 25,840-25,855 (day low and S1; S2 25,747), pivot 25,948. A close above 26,057 would be mildly bullish and extend the four-day winning streak. A break below 25,840 would end the range and point to S2. Breadth is weak despite the index gain, and midcaps were down while smallcaps rose. Bank Nifty levels cannot be set because no OHLC was found. It rose 0.22% on the day.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: Nifty 9 Dec move +28 pts to 25,963.35 (ANI/DSIJ, 2026-12-09 close) vs about -24 pts (one unnamed wrap in search summary, time unknown); majority and the DSIJ article support the gain",
+    "US Fed decision on Dec 9-10 may move global risk sentiment and the dollar",
+    "Signal is 0 by range-bound rule; DMA, RSI and MACD could not be sourced, so the moving-average rules were not applied"
+  ],
+  "missing_data": [
+    "Sensex open/high/low (not stated in DSIJ)",
+    "Bank Nifty open/high/low/close level and its pivots (only +0.22% found)",
+    "20, 50, 200 DMA for Nifty, Sensex and Bank Nifty: no sourced values found",
+    "RSI(14) and MACD: no sourced values found",
+    "Sourced support/resistance beyond the calculated pivots: none named by DSIJ; ANI-derived summary cited 25,900 support and 26,000-26,050 resistance, not verified",
+    "aninews.in 403 on fetch"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "agent": "derivatives-positioning",
+  "generated_at_ist": "2026-12-10T07:55:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Only India VIX 14.45 (flat) and Nifty PCR about 0.90 with max pain 26,000 were found; positioning looks balanced, and strike-level OI is missing.",
+  "evidence": [
+    {
+      "metric": "India VIX last value (change +0.02 points; single source)",
+      "value": 14.45,
+      "change_pct": null,
+      "as_of_ist": "2026-12-09T15:30:00+05:30 (session of 09 Dec; page gives no exact refresh time)",
+      "data_type": "close",
+      "source": "NiftyTrader Nifty PCR page",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    },
+    {
+      "metric": "Nifty PCR by OI (stats panel 0.8955; change-in-OI PCR 0.8906; nearest expiry 15 Dec 2026; single source)",
+      "value": 0.90,
+      "change_pct": null,
+      "as_of_ist": "2026-12-09T16:10:00+05:30 (last table row; page says market closed)",
+      "data_type": "close",
+      "source": "NiftyTrader Nifty PCR page",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    },
+    {
+      "metric": "Nifty max pain (as shown on page; expiry not stated explicitly; single source)",
+      "value": 26000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-09T16:10:00+05:30 (approx; page gives no exact time)",
+      "data_type": "close",
+      "source": "NiftyTrader Nifty PCR page",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    }
+  ],
+  "india_read_through": "PCR near 0.90 is slightly call-heavy but not extreme, and VIX at 14.45 is flat, so options positioning gives no clear directional lean. A VIX of about 14.45 implies an annualised expected move of about 14.45%. I did not calculate daily or weekly ranges from it. Max pain at 26,000 is a reference level only. A Nifty OI-based range, with support and resistance strikes, cannot be given because strike-level OI was not found.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Strike-level OI, futures basis and build-up data are missing, so the neutral signal rests on PCR and VIX alone.",
+    "The 26,000 max pain figure has no stated expiry or exact timestamp on the source page.",
+    "context: other sources show India VIX at 15.16 on 07 Dec (hdfcsky.com, reliability unverified), which is consistent with VIX easing to 14.45 by 09 Dec, but it is not a like-for-like timestamp.",
+    "Nifty weekly expiry appears to be 15 Dec 2026 (from the NiftyTrader page), so 10 Dec is not an expiry day. The monthly expiry date was not confirmed."
+  ],
+  "missing_data": [
+    "nseindia.com option-chain API 503 (tried once; no retry after pause because other fallbacks were available)",
+    "Bank Nifty PCR: not found",
+    "Highest call OI strike and highest put OI strike for Nifty: not found (niftytrader.in option chain and OI URLs returned 404; page text did not list them)",
+    "Open interest change at key strikes: not found",
+    "Nifty futures premium or discount to spot: not found",
+    "Nifty futures build-up classification (long build-up, short build-up, short covering, long unwinding): not found",
+    "Monthly expiry date: not confirmed from a source",
+    "Previous-day F&O summary articles for 09 Dec 2026: web search found none",
+    "Nifty spot close for 09 Dec 2026: not found, so the position of max pain relative to spot is unknown"
+  ]
+}

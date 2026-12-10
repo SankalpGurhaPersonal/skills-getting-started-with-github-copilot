@@ -1,0 +1,21 @@
+{
+  "agent": "india-earnings",
+  "generated_at_ist": "2026-12-10T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No dated results calendar could be opened; 10 Dec is outside the Q2 (to mid-Nov) and Q3 (from mid-Jan) seasons, so no Nifty 50 results are expected.",
+  "evidence": [],
+  "india_read_through": "No known material results for the window, so earnings add no directional signal for the Nifty. This is an inference from the season calendar, not a confirmed calendar check.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Absence of results is inferred from the season window only; a small off-cycle or board-meeting announcement could not be ruled out."
+  ],
+  "missing_data": [
+    "moneycontrol.com results calendar: fetch blocked",
+    "business-standard.com quarterly-results: 403",
+    "web search returned only 2025 and early-2026 results pages, nothing dated 9-10 Dec 2026",
+    "nseindia.com and bseindia.com board-meeting calendars: not retrieved"
+  ]
+}

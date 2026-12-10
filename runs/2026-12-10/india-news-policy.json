@@ -1,0 +1,23 @@
+{
+  "agent": "india-news-policy",
+  "generated_at_ist": "2026-12-10T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No new market-moving RBI, SEBI, government or Nifty-constituent item found in the overnight window; the RBI 50 bp hike on Dec 4 is already priced.",
+  "evidence": [],
+  "india_read_through": "Nothing new was verified for the window since 15:30 IST on Dec 9. The RBI MPC hike to 6.00% on Dec 4 (press reports, not checked against rbi.org.in) is outside the window and already in prices. It remains a headwind for banks, NBFCs, autos and real estate, but it adds no new signal today.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Search coverage was thin: no dated Dec 9-10 2026 items found, and primary sites (rbi.org.in, sebi.gov.in, pib.gov.in, nseindia.com, bseindia.com) were not read directly, so late-evening circulars or exchange filings could be missed.",
+    "conflict: RBI October 2026 hike size 25 bp (Deccan Herald live blog) vs 50 bp (other outlets). Not material to today's signal.",
+    "Dec 4 RBI hike was reported by press only: repo 5.50% to 6.00%, calibrated tightening stance, reportedly a 5-1 vote."
+  ],
+  "missing_data": [
+    "RBI circulars and press releases for Dec 9-10 2026: not found via search, primary site not fetched",
+    "SEBI orders and circulars for Dec 9-10 2026: not found",
+    "PIB, government tax, trade and tariff changes for the overnight window: not found",
+    "Nifty constituent block deals, filings, rating changes and management changes for the overnight window: search returned only 2025 pages"
+  ]
+}

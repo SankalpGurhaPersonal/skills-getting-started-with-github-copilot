@@ -1,0 +1,98 @@
+{
+  "agent": "commodities",
+  "generated_at_ist": "2026-12-10T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Brent is flat to slightly lower near $89.7 (within +/-0.5%), so crude is neutral for India; metals are firm, with copper, gold and silver up on Dec 9.",
+  "evidence": [
+    {
+      "metric": "Brent crude, single source, CFD/OTC price, change vs prior day",
+      "value": 89.67,
+      "change_pct": -0.03,
+      "as_of_ist": "2026-12-10 (page gives no time of day; retrieved ~07:45 IST)",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    },
+    {
+      "metric": "WTI crude, single source, CFD/OTC price, change vs prior day",
+      "value": 81.83,
+      "change_pct": -0.22,
+      "as_of_ist": "2026-12-10 (page gives no time of day; retrieved ~07:45 IST)",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/crude-oil"
+    },
+    {
+      "metric": "US natural gas USD/MMBtu, single source, CFD/OTC price",
+      "value": 3.69,
+      "change_pct": 1.26,
+      "as_of_ist": "2026-12-10 (page gives no time of day; retrieved ~07:45 IST)",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/natural-gas"
+    },
+    {
+      "metric": "Gold spot USD/oz, single source, Dec 9 close vs prior 5pm NY close",
+      "value": 3833.47,
+      "change_pct": 1.98,
+      "as_of_ist": "2026-12-10T04:00:00+05:30 (report published 22:30 UTC Dec 9)",
+      "data_type": "close",
+      "source": "MetalCharts",
+      "url": "https://metalcharts.org/market-report/2026-12-09"
+    },
+    {
+      "metric": "Silver spot USD/oz, single source, Dec 9 close vs prior 5pm NY close",
+      "value": 47.00,
+      "change_pct": 4.21,
+      "as_of_ist": "2026-12-10T04:00:00+05:30 (report published 22:30 UTC Dec 9)",
+      "data_type": "close",
+      "source": "MetalCharts",
+      "url": "https://metalcharts.org/market-report/2026-12-09"
+    },
+    {
+      "metric": "COMEX copper USD/lb, single source, Dec 9 close vs prior 5pm NY close",
+      "value": 5.6905,
+      "change_pct": 1.96,
+      "as_of_ist": "2026-12-10T04:00:00+05:30 (report published 22:30 UTC Dec 9)",
+      "data_type": "close",
+      "source": "MetalCharts",
+      "url": "https://metalcharts.org/market-report/2026-12-09"
+    },
+    {
+      "metric": "Aluminium USD/tonne, single source, CFD/OTC price, change unclear",
+      "value": 2807.15,
+      "change_pct": 0.0,
+      "as_of_ist": "2026-12-09 (page last updated Dec 10, no time of day)",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/commodity/aluminum"
+    },
+    {
+      "metric": "Brent Feb futures settle, Dec 7 (older reference)",
+      "value": 89.89,
+      "change_pct": -1.9,
+      "as_of_ist": "2026-12-08T04:19:00+05:30 (publication time in MYT converted to IST approx 01:49 IST)",
+      "data_type": "close",
+      "source": "The Star (Malaysia) crude wrap",
+      "url": "https://www.thestar.com.my/news/world/2026/12/08/crude-futures-settle-lower"
+    }
+  ],
+  "india_read_through": "Brent near $89.7 is flat on the day (rule: within +/-0.5% scores 0), but the level is high for a large net oil importer, so the trade deficit and rupee remain under pressure. Inflation: no fresh push from crude today, though elevated levels keep fuel and input cost risk alive. OMCs (BPCL, HPCL, IOC): neutral on the day, margins stay sensitive to any rise. Upstream (ONGC, Oil India): supported by Brent near $90, with no change today. Paints, tyres and aviation: no new relief, and a drop below $90 is only marginally helpful. Metals: copper up about 2% helps Hindalco, Vedanta and Hindustan Copper; aluminium is flat. Gold financiers (Muthoot, Manappuram): positive from gold up about 2% and silver up about 4%, which supports loan-book collateral value. This is a rupee-negative side effect if India's gold import bill rises.",
+  "sectors_positive": ["Metals", "Gold financiers", "Upstream oil"],
+  "sectors_negative": ["OMCs (high crude level)", "Aviation", "Paints", "Tyres"],
+  "risks": [
+    "conflict: Brent change -0.03% (Trading Economics header, Dec 10) vs -0.20% (Trading Economics stats section, Dec 10)",
+    "conflict: aluminium change 0% (Trading Economics table, Dec 9) vs -0.42% (Trading Economics stats, Dec 9)",
+    "Trading Economics prices are CFD/OTC based, not official futures settles; no ICE or NYMEX Dec 9 settle was found",
+    "Headline reports cite attacks on Persian Gulf tankers, which is an upside crude risk against ample-supply signals",
+    "A search result mentioned a possible Fed rate hike on Dec 9; the outcome was not verified, so the USD and metals reaction is unconfirmed",
+    "Single-source data for most items; times of day are not stated"
+  ],
+  "missing_data": [
+    "Brent and WTI official Dec 9 settlement (ICE/NYMEX): not found, only a Dec 7 settle and a CFD quote",
+    "Exact as-of times of day for Trading Economics quotes: not shown on the page",
+    "Aluminium LME official price and a reliable daily change: not found"
+  ]
+}

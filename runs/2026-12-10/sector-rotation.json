@@ -1,0 +1,59 @@
+{
+  "agent": "sector-rotation",
+  "generated_at_ist": "2026-12-10T07:55:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Sector cues are stale (Dec 2 to Dec 8); no Dec 9 US or India close found, so all calls are low confidence.",
+  "evidence": [
+    {"metric": "Brent crude (single source, stale, Dec 2 session)", "value": 94.79, "change_pct": 4.8, "as_of_ist": "2026-12-02T09:00:00+05:30", "data_type": "close", "source": "CommBank/AAP newsroom", "url": "https://www.commbank.com.au/articles/newsroom/2026/12/ai-stocks-extend-rebound-wall-street-third-straight-gain.html"},
+    {"metric": "US 10-year yield % (single source, stale, Dec 2 session)", "value": 5.06, "change_pct": null, "as_of_ist": "2026-12-02T09:00:00+05:30", "data_type": "close", "source": "CommBank/AAP newsroom", "url": "https://www.commbank.com.au/articles/newsroom/2026/12/ai-stocks-extend-rebound-wall-street-third-straight-gain.html"},
+    {"metric": "Nasdaq Composite close (stale, Dec 1 US session)", "value": 24800.05, "change_pct": 1.3, "as_of_ist": "2026-12-02T09:00:00+05:30", "data_type": "close", "source": "CommBank/AAP newsroom", "url": "https://www.commbank.com.au/articles/newsroom/2026/12/ai-stocks-extend-rebound-wall-street-third-straight-gain.html"},
+    {"metric": "Nifty IT index, Dec 7 session (single source)", "value": null, "change_pct": 4.6, "as_of_ist": "2026-12-07T16:30:00+05:30", "data_type": "close", "source": "HDFC Sky market close report", "url": "https://hdfcsky.com/news/market-close-report-today-december-7-2026-nifty-sensex-extend-gains-as-asia-slide-inspires-it"},
+    {"metric": "Nifty Realty index, Dec 7 session (single source)", "value": null, "change_pct": -2.6, "as_of_ist": "2026-12-07T16:30:00+05:30", "data_type": "close", "source": "HDFC Sky market close report", "url": "https://hdfcsky.com/news/market-close-report-today-december-7-2026-nifty-sensex-extend-gains-as-asia-slide-inspires-it"},
+    {"metric": "Nifty Metal and Nifty Pharma, Dec 7 session, each above +1% (single source)", "value": null, "change_pct": 1.0, "as_of_ist": "2026-12-07T16:30:00+05:30", "data_type": "close", "source": "HDFC Sky market close report", "url": "https://hdfcsky.com/news/market-close-report-today-december-7-2026-nifty-sensex-extend-gains-as-asia-slide-inspires-it"},
+    {"metric": "US stocks Dec 8: VIX 23.64 (+9.09%); Tesla-SpaceX talks collapse, Nvidia filing delay, Fed hike expected Dec 9 (single source)", "value": 23.64, "change_pct": 9.09, "as_of_ist": "2026-12-09T09:00:00+05:30", "data_type": "close", "source": "Anadolu Agency", "url": "https://aa.com.tr/en/economy/us-stocks-close-lower-on-tesla-spacex-fallout-nvidia-delay/4151203"}
+  ],
+  "india_read_through": "Likely leaders: upstream energy (Brent near 95, stale) and metals if China/copper steady; IT is two-sided after a +4.6% Dec 7 jump against a Nasdaq and Nvidia wobble on Dec 8. Likely laggards: realty, rate-sensitive banks and NBFCs (US 10-year about 5%, hawkish Fed risk), and oil marketing companies (margin squeeze from high crude). Neutral, low confidence: FMCG, auto, defence, pharma. The Dec 9 Fed outcome, the Dec 9 US close and the Dec 9 NSE sector closes were not found, so none of this is firm.",
+  "sectors_positive": [
+    "energy (upstream): Brent 94.79, +4.8% on Dec 2 session, stale (low)",
+    "metals: Nifty Metal above +1% on Dec 7, no LME or China data found (low)"
+  ],
+  "sectors_negative": [
+    "oil marketing companies: Brent 94.79 raises under-recoveries (low)",
+    "banks: US 10-year 5.06%, stale, plus Fed hike risk (low)",
+    "financials (NBFCs, insurers): high US yields, funding-cost and bond-mark risk (low)",
+    "realty: Nifty Realty -2.6% on Dec 7 and yields near 5% (low)"
+  ],
+  "risks": [
+    "neutral: IT (low): Nifty IT +4.6% on Dec 7 vs Nvidia filing delay and VIX 23.64 on Dec 8; mean-reversion risk",
+    "neutral: pharma (low): Nifty Pharma above +1% on Dec 7, no ADR or FDA data found",
+    "neutral: auto (low): no sourced cue",
+    "neutral: FMCG (low): no sourced cue; Dec 10 2025 wrap mentioned consumer drag but that is a different year",
+    "neutral: defence (low): no sourced cue",
+    "stale: Brent and 10-year yield are from the Dec 2 session, outside the overnight window",
+    "unverified: Fed Dec 9 2026 decision outcome not found (aa.com.tr says a 25bp hike was widely expected)"
+  ],
+  "sector_map": [
+    {"sector": "IT", "cue": "Nasdaq and Nvidia; Nifty IT +4.6% Dec 7", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty IT index, Dec 7 session; US stocks Dec 8"},
+    {"sector": "banks", "cue": "US 10-year yield 5.06% (stale)", "direction": "negative", "confidence": "low", "evidence_ref": "US 10-year yield %"},
+    {"sector": "financials", "cue": "US 10-year yield and Fed hike risk", "direction": "negative", "confidence": "low", "evidence_ref": "US 10-year yield %"},
+    {"sector": "auto", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "pharma", "cue": "Nifty Pharma above +1% on Dec 7; no ADR or FDA data", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty Metal and Nifty Pharma, Dec 7 session"},
+    {"sector": "metals", "cue": "Nifty Metal above +1% on Dec 7; no LME or China data", "direction": "positive", "confidence": "low", "evidence_ref": "Nifty Metal and Nifty Pharma, Dec 7 session"},
+    {"sector": "energy", "cue": "Brent 94.79 (stale)", "direction": "positive", "confidence": "low", "evidence_ref": "Brent crude"},
+    {"sector": "oil marketing companies", "cue": "Brent 94.79 (stale)", "direction": "negative", "confidence": "low", "evidence_ref": "Brent crude"},
+    {"sector": "FMCG", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "realty", "cue": "Nifty Realty -2.6% Dec 7; yields near 5%", "direction": "negative", "confidence": "low", "evidence_ref": "Nifty Realty index, Dec 7 session"},
+    {"sector": "defence", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": "none"}
+  ],
+  "missing_data": [
+    "Dec 9 2026 US close (Nasdaq, SOX, bank indices): not found",
+    "Infosys, Wipro, HDFC Bank, ICICI Bank and Dr Reddy's ADR moves: not found",
+    "LME copper and aluminium, China news: not found",
+    "Brent and US 10-year yield for the overnight window: not found, Dec 2 values only",
+    "NSE sector index closes for Dec 9 2026: not found",
+    "Fed decision of Dec 9 2026: outcome not found",
+    "other agents' reports in runs/2026-12-10/: not read"
+  ]
+}

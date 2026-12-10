@@ -1,0 +1,66 @@
+{
+  "agent": "asia-markets",
+  "generated_at_ist": "2026-12-10T07:45:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "Chip-led early gains in Kospi (+3.3%), Nikkei (+1.5%) and ASX (+0.5%) after Broadcom results, but China, HK, Taiwan and Singapore have no live data and Nasdaq futures fell 1.7%.",
+  "evidence": [
+    {
+      "metric": "Kospi early trade (single source)",
+      "value": 5432.99,
+      "change_pct": 3.27,
+      "as_of_ist": "2026-12-10T05:36:00+05:30",
+      "data_type": "live",
+      "source": "JBizNews (article published 2026-12-09 19:30 EST)",
+      "url": "https://jbiznews.com/asia-rises-as-broadcom-earnings-extend-wall-streets-chip-rally/"
+    },
+    {
+      "metric": "Nikkei 225 early trade (single source)",
+      "value": 60252.71,
+      "change_pct": 1.51,
+      "as_of_ist": "2026-12-10T05:36:00+05:30",
+      "data_type": "live",
+      "source": "JBizNews (article published 2026-12-09 19:30 EST)",
+      "url": "https://jbiznews.com/asia-rises-as-broadcom-earnings-extend-wall-streets-chip-rally/"
+    },
+    {
+      "metric": "S&P/ASX 200 early trade (single source)",
+      "value": 9125.6,
+      "change_pct": 0.45,
+      "as_of_ist": "2026-12-10T05:36:00+05:30",
+      "data_type": "live",
+      "source": "JBizNews (article published 2026-12-09 19:30 EST)",
+      "url": "https://jbiznews.com/asia-rises-as-broadcom-earnings-extend-wall-streets-chip-rally/"
+    },
+    {
+      "metric": "Hang Seng previous close (not yet open at time of source; single source, exact time not stated)",
+      "value": 22443.29,
+      "change_pct": null,
+      "as_of_ist": "2026-12-09T13:30:00+05:30",
+      "data_type": "close",
+      "source": "Saxo Asia Market Quick Take 10 Dec 2026 (level quoted as 22,443; 22,443.29 from search summary)",
+      "url": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-10-december-2026-10122026"
+    }
+  ],
+  "india_read_through": "Region-wide risk appetite is positive but narrow and semiconductor-led (Broadcom/Nvidia), which supports Indian IT and electronics sentiment via Korea and Taiwan. Foreign flow signal into EMs is mildly supportive, but Kospi and Nikkei strength is partly tech/SoftBank specific. China and Hong Kong, which drive Indian metals, had no live data, so there is no read for metals. The late US hawkish-Fed move (Nasdaq futures -1.7% per CNBC headline) could cap flows and fade the Asian gains.",
+  "sectors_positive": ["IT", "electronics"],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: Kospi open +3.1% to 5,424 (Saxo, at open) vs +3.27% to 5,432.99 (JBizNews, ~05:36 IST); different times, not a true conflict",
+    "conflict: Investing.com major indices page showed Nikkei 59,548 +0.33%, Kospi 5,328.04 +1.28%, Shanghai 3,638.69 +0.10%, Taiex 38,842.55 +0.54%, ASX 9,099.50 +0.17% but with no date or timezone, so not used",
+    "Nasdaq futures reportedly fell 1.7% after a hawkish Fed outlook (CNBC live blog headline, Dec 9); Asian gains may fade",
+    "Gains are concentrated in chip stocks and SoftBank, so the move is sector-specific rather than broad",
+    "Signal rests on 3 markets from a single source; no mainland China data"
+  ],
+  "missing_data": [
+    "Nikkei 225 and Kospi values after 05:36 IST: not found",
+    "TOPIX: not found",
+    "Hang Seng live value and Hang Seng Tech: HK not open in any source found; previous close only for Hang Seng, none for Hang Seng Tech",
+    "Shanghai Composite and CSI 300: no dated Dec 10 value found (Investing.com page undated, not used)",
+    "Taiex: no dated value found",
+    "Straits Times Index: Saxo gave 4,906 with no change or time; not opened at time of writing, left out",
+    "cnbc.com/markets/asia-markets: tables empty on fetch",
+    "No market holiday noted in sources"
+  ]
+}

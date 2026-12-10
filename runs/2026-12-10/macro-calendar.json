@@ -1,0 +1,91 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2026-12-10T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No high-impact event falls inside Indian hours; FOMC outcome (00:30 IST) is the overnight driver and US CPI (19:00 IST) lands after the close.",
+  "events": [
+    {
+      "time_ist": "2026-12-10T00:30:00+05:30",
+      "region": "US",
+      "event": "FOMC rate decision (14:00 ET Dec 9, converted from ET=UTC-5). Outcome not retrieved; check overnight market reports.",
+      "impact": "high",
+      "during_indian_hours": false,
+      "source": "stockhub.kr weekly macro calendar (single source)",
+      "url": "https://stockhub.kr/en/insights/macro-weekly-20261207"
+    },
+    {
+      "time_ist": "2026-12-10T01:00:00+05:30",
+      "region": "US",
+      "event": "Fed Chair press conference (14:30 ET Dec 9 -> 01:00 IST)",
+      "impact": "high",
+      "during_indian_hours": false,
+      "source": "stockhub.kr weekly macro calendar (single source)",
+      "url": "https://stockhub.kr/en/insights/macro-weekly-20261207"
+    },
+    {
+      "time_ist": "2026-12-10T19:00:00+05:30",
+      "region": "US",
+      "event": "US November CPI (08:30 ET Dec 10 -> 19:00 IST); consensus 0.0% m/m, 3.7% y/y per one source, unverified",
+      "impact": "high",
+      "during_indian_hours": false,
+      "source": "stockhub.kr; TD Economics calendar",
+      "url": "https://stockhub.kr/en/insights/macro-weekly-20261207"
+    },
+    {
+      "time_ist": "2026-12-10T19:00:00+05:30",
+      "region": "US",
+      "event": "US weekly initial jobless claims (prior 181K), 08:30 ET -> 19:00 IST",
+      "impact": "medium",
+      "during_indian_hours": false,
+      "source": "TD Economics; stockhub.kr",
+      "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-04/upcoming.htm"
+    },
+    {
+      "time_ist": null,
+      "region": "Europe",
+      "event": "SNB policy announcement (time not given by source; not converted)",
+      "impact": "medium",
+      "during_indian_hours": null,
+      "source": "Newsquawk weekly calendar (no times listed)",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
+    },
+    {
+      "time_ist": null,
+      "region": "Europe/Turkey",
+      "event": "CBRT policy announcement; German final CPI (Nov); Norway CPI (Nov); ECB's Elderson and SNB's Schlegel speak (times not given)",
+      "impact": "low",
+      "during_indian_hours": null,
+      "source": "Newsquawk weekly calendar (no times listed)",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
+    },
+    {
+      "time_ist": null,
+      "region": "US",
+      "event": "After-hours US earnings Dec 9: Broadcom, Adobe (IT/AI sentiment read for Indian IT)",
+      "impact": "medium",
+      "during_indian_hours": false,
+      "source": "stockhub.kr weekly macro calendar",
+      "url": "https://stockhub.kr/en/insights/macro-weekly-20261207"
+    }
+  ],
+  "high_impact_during_market_hours": false,
+  "evidence": [],
+  "india_read_through": "No scheduled high-impact India release was found for 10 Dec. The Fed outcome and press conference (00:30-01:00 IST) will set the opening tone: a hawkish surprise would pressure Nifty, rate-sensitives and FPI flows, and a dovish one would support them. US CPI at 19:00 IST comes after the close, so Nifty may trade cautiously into it. Whichever way CPI surprises will show up in the 11 Dec session. A hot print would be bearish, and a soft one bullish. Broadcom and Adobe results may move Indian IT.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Fed decision outcome not retrieved by this agent; defer to the global-markets and rates agents.",
+    "Event times come from single secondary sources (stockhub.kr, TD, Newsquawk). Newsquawk gives no times, so SNB and CBRT are not converted.",
+    "Search snippets on the RBI December policy were inconsistent: the MPC decision was reported as 4 Dec, but one hit appeared to be a 2022 article (6% repo, 50 bps hike), so it is unverified and not used. No RBI event found for 10 Dec.",
+    "Unverified: RBI MPC minutes reportedly due 18 Dec (single secondary source).",
+    "NSE F&O expiry for 10 Dec not confirmed from a primary source; assumed none."
+  ],
+  "missing_data": [
+    "India data releases for 10 Dec: none found, NSE/RBI calendars not checked directly",
+    "Index rebalancing and corporate events for India: not found",
+    "Asian data and events: not found",
+    "Election and geopolitical developments: not searched"
+  ]
+}
