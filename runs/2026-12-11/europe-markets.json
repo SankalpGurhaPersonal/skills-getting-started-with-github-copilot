@@ -1,0 +1,24 @@
+{
+  "agent": "europe-markets",
+  "generated_at_ist": "2026-12-11T07:50:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No verifiable 2026-12-10 European close found, so no signal.",
+  "evidence": [],
+  "india_read_through": "No read-through supported because no verified European close data was found.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "An undated Longbridge item mentioned STOXX 600 -1.3% and FTSE -0.9%, but it could not be tied to 2026-12-10, so it was excluded."
+  ],
+  "missing_data": [
+    "STOXX 600 close and change: no source found for 2026-12-10 in two searches",
+    "DAX close and change: same reason",
+    "FTSE 100 close and change: same reason",
+    "CAC 40 close and change: same reason",
+    "European banks sector change: same reason",
+    "European energy sector change: same reason",
+    "Euro Stoxx 50 futures: not found"
+  ]
+}

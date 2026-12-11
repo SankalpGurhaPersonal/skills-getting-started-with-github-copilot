@@ -1,0 +1,38 @@
+{
+  "agent": "commodities",
+  "generated_at_ist": "2026-12-11T07:50:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "Only a single intraday WTI quote (+0.8%) was verifiable overnight, so crude is mildly negative for India at low confidence and the other commodities could not be sourced.",
+  "evidence": [
+    {
+      "metric": "WTI (NYMEX Jan) intraday, single source",
+      "value": 82.75,
+      "change_pct": 0.8,
+      "as_of_ist": "2026-12-10T19:44:00+05:30",
+      "data_type": "delayed",
+      "source": "Wisevoter (aggregator, not a settle; stated % change inconsistent with the $0.74 move, which implies about 0.9%)",
+      "url": "https://wisevoter.com/world/2026/12/10/crude-oil-futures-rise-december-10"
+    }
+  ],
+  "india_read_through": "Crude is the main driver. A modest rise in WTI is mildly negative for India through the trade deficit, the rupee and inflation, but the move is under 1% and the evidence is thin. Oil marketing companies (BPCL, HPCL, IOC), paints, aviation and tyres would face margin pressure if crude keeps rising. Upstream oil (ONGC, Oil India) benefits. Brent has been in the high 80s to low 90s after falling from the Dec 3 level, which is a supportive backdrop, but this is not verified for the overnight window. Metals and gold financiers cannot be assessed because there is no verified overnight data for gold, silver, copper or aluminium.",
+  "sectors_positive": ["Upstream oil (ONGC, Oil India)"],
+  "sectors_negative": ["OMCs (BPCL, HPCL, IOC)", "Paints", "Aviation", "Tyres"],
+  "risks": [
+    "conflict: Brent 90.44 (Wisevoter, no timestamp, intraday, +0.82%) vs 89.55 (Reuters via aggregator, 0227 GMT Dec 10, -0.17%) vs 89.88 (FinScans, time of writing). Brent is not in evidence because no value had a reliable as-of time.",
+    "Stale: Brent 89.89 and WTI 81.59 settles are from Dec 7 (Euronext/Reuters), outside the overnight window.",
+    "Signal rests on a single WTI proxy. Brent could be flat or down on the settle, which would make the score 0 or positive.",
+    "Crude has been falling from early December on supply-glut expectations, while Gulf shipping attacks add an upside tail risk."
+  ],
+  "missing_data": [
+    "Brent: no reliable timestamped overnight value or settle (sources conflict)",
+    "WTI settle for Dec 10: not found",
+    "Natural gas: searches returned conflicting undated quotes",
+    "Gold: no verified dated quote",
+    "Silver: no verified dated quote",
+    "Copper: no verified dated quote",
+    "Aluminium: no verified dated quote",
+    "tradingeconomics.com/commodities: table did not load (no prices)"
+  ]
+}

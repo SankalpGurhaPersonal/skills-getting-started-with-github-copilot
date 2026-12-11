@@ -1,0 +1,78 @@
+{
+  "agent": "derivatives-positioning",
+  "generated_at_ist": "2026-12-11T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Nifty positioning balanced: PCR 0.92, India VIX flat near 14.5, call wall at 26,000 and put wall at 25,000, max pain 25,850.",
+  "evidence": [
+    {
+      "metric": "India VIX (single source)",
+      "value": 14.52,
+      "change_pct": null,
+      "change_points": 0.07,
+      "as_of_ist": "2026-12-10T16:08:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader live open interest page",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Nifty PCR (OI) (single source)",
+      "value": 0.92,
+      "change_pct": null,
+      "as_of_ist": "2026-12-10T16:08:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader live open interest page (page also shows PCR ALL 0.6277)",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Nifty highest call OI strike (resistance) (single source)",
+      "value": 26000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-10T16:08:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader live open interest page",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Nifty highest put OI strike (support) (single source)",
+      "value": 25000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-10T16:08:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader live open interest page",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Nifty max pain (single source; expiry not stated on page)",
+      "value": 25850,
+      "change_pct": null,
+      "as_of_ist": "2026-12-10T16:08:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader live open interest page",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    }
+  ],
+  "india_read_through": "Option OI points to a broad range of roughly 25,850 to 26,000, with max pain at 25,850 and the largest call OI at 26,000, which acts as the first resistance. The largest put OI at 25,000 is far below the market and is a distant floor, not near-term support. PCR near 0.92 is neutral to slightly call-heavy. India VIX near 14.5 and flat implies an expected move of about 0.9% a day (14.5/sqrt(252)), or about 230 Nifty points at 26,000. That is interpretation only. Net, positioning is balanced with no clear directional lean, so the signal is 0.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Today (Fri 2026-12-11) is not a weekly expiry day. Weekly expiries in the sources fall on Tuesdays (8 Dec and 15 Dec per QuantsApp and AOC pages), so today is probably not an expiry day. This is inferred, not confirmed from NSE.",
+    "conflict: Nifty PCR 0.92 (NiftyTrader, 2026-12-10 16:08 IST) vs 0.78 (QuantsApp, 2026-12-10 11:35 IST, 15 Dec expiry) and 0.97 (QuantsApp, 2026-12-10 09:35 IST). These are intraday readings that predate the close.",
+    "conflict: max pain 25,850 (NiftyTrader, 2026-12-10 16:08 IST) vs 25,900 (QuantsApp, 2026-12-10 11:35 IST, 15 Dec expiry).",
+    "conflict: highest call OI 26,000 (NiftyTrader, 2026-12-10 16:08 IST) vs 27,500 call resistance (QuantsApp, 2026-12-10 09:35 IST).",
+    "The NiftyTrader page does not state which expiry its figures cover, and all values come from one third-party aggregator, not NSE.",
+    "Change in OI at key strikes is not available, so build-up of put writing or call writing cannot be judged.",
+    "Previous VIX closes seen in search snippets (14.43 on 8 Dec per Anand Rathi) are not used as evidence, because they are not from the overnight window."
+  ],
+  "missing_data": [
+    "nseindia.com option-chain API 503 on two attempts, so no primary-source data",
+    "Bank Nifty PCR, highest OI strikes and max pain: not found in any source",
+    "OI change at key strikes: NiftyTrader page only links to a separate Change in OI page, and no value was retrieved",
+    "Nifty futures premium or discount to spot: not found",
+    "Nifty futures build-up classification (long build-up, short build-up, short covering, long unwinding): not found",
+    "India VIX percentage change: only the point change (+0.07) was given",
+    "Monthly expiry date: not confirmed from a source (the 15 Dec weekly expiry is named in QuantsApp page titles)",
+    "Previous-day F&O summary articles dated after 2026-12-10 close: none found"
+  ]
+}

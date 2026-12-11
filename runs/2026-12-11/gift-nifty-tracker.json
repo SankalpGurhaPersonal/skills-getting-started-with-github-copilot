@@ -1,0 +1,53 @@
+{
+  "agent": "gift-nifty-tracker",
+  "generated_at_ist": "2026-12-11T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "GIFT Nifty at 25,646.50 (-0.12% vs its own prior close) is within the neutral band, but the Nifty 50 close needed for the implied gap is missing, so the signal is low confidence.",
+  "evidence": [
+    {
+      "metric": "GIFT Nifty last price (single source; contract month not stated on page)",
+      "value": 25646.5,
+      "change_pct": -0.12,
+      "as_of_ist": "2026-12-11T07:39:00+05:30",
+      "data_type": "live",
+      "source": "NiftyTrader GIFT Nifty page (latest public snapshot, may be delayed)",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    },
+    {
+      "metric": "GIFT Nifty previous close (single source)",
+      "value": 25678.5,
+      "change_pct": null,
+      "as_of_ist": "2026-12-11T07:39:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader GIFT Nifty page",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    },
+    {
+      "metric": "Nifty futures (29 Dec 2026 expiry) price, as shown on page (single source)",
+      "value": 25823.5,
+      "change_pct": null,
+      "as_of_ist": "2026-12-11T07:39:00+05:30",
+      "data_type": "live",
+      "source": "NiftyTrader GIFT Nifty page",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    }
+  ],
+  "india_read_through": "The source page shows an implied Nifty open of about -177 points (gap-down), but that is its own calculation against Nifty futures. It is not measured against the NSE official 10 Dec 2026 close, which I could not find. GIFT Nifty is only 0.12% below its own prior close, so a mild soft open is the most that is supported. I cannot say whether the move holds into the cash session, because there is no overnight high/low or US-close level.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Price is a public snapshot that may be delayed. The as-of time of 07:39 IST is current, but the page does not label the feed as live.",
+    "Contract month is not stated on the page. This lowers confidence.",
+    "The page's -177 point implied gap uses Nifty futures, not spot, so it likely overstates the discount. Futures basis is not adjusted for.",
+    "Held/faded check not possible: no overnight high/low or US-close level found."
+  ],
+  "missing_data": [
+    "Previous Nifty 50 NSE official close (10 Dec 2026): web searches returned only 7 and 8 Dec 2026 closes and 10 Dec 2025 data. Implied gap in points and percent not computed.",
+    "GIFT Nifty overnight high/low and level at US close: not found",
+    "GIFT Nifty active contract month: not stated on source",
+    "Session status: not explicitly labelled. The page schedule shows Session 1 at 06:30 to 15:40 IST, which covers the as-of time.",
+    "Primary source (NSE IX) quote not retrieved"
+  ]
+}

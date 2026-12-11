@@ -1,0 +1,40 @@
+{
+  "agent": "institutional-flows",
+  "generated_at_ist": "2026-12-11T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "FII cash selling over the last 5 sessions is more than absorbed by DIIs and the FII index futures net short is narrowing slightly, so flows are offsetting; the 10 Dec cash print is missing.",
+  "evidence": [
+    {"metric": "FII/FPI net cash provisional, 09 Dec (latest available, single source)", "value": 3412.23, "change_pct": null, "as_of_ist": "2026-12-09T23:59:00+05:30", "data_type": "close", "source": "INDmoney (NSE/BSE provisional)", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
+    {"metric": "DII net cash provisional, 09 Dec (latest available, single source)", "value": -654.44, "change_pct": null, "as_of_ist": "2026-12-09T23:59:00+05:30", "data_type": "close", "source": "INDmoney (NSE/BSE provisional)", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
+    {"metric": "FII/FPI net cash provisional, 5 sessions 03-09 Dec (sum of daily figures, single source)", "value": -7686.91, "change_pct": null, "as_of_ist": "2026-12-09T23:59:00+05:30", "data_type": "close", "source": "INDmoney (NSE/BSE provisional)", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
+    {"metric": "DII net cash provisional, 5 sessions 03-09 Dec (sum of daily figures, single source)", "value": 18330.78, "change_pct": null, "as_of_ist": "2026-12-09T23:59:00+05:30", "data_type": "close", "source": "INDmoney (NSE/BSE provisional)", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
+    {"metric": "FII/FPI net cash provisional, 08 Dec (single source)", "value": -10230.39, "change_pct": null, "as_of_ist": "2026-12-08T23:59:00+05:30", "data_type": "close", "source": "INDmoney (NSE/BSE provisional)", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
+    {"metric": "DII net cash provisional, 08 Dec (single source)", "value": 14879.40, "change_pct": null, "as_of_ist": "2026-12-08T23:59:00+05:30", "data_type": "close", "source": "INDmoney (NSE/BSE provisional)", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
+    {"metric": "FII/FPI net cash provisional, December MTD to 09 Dec (single source)", "value": -5794.45, "change_pct": null, "as_of_ist": "2026-12-09T23:59:00+05:30", "data_type": "close", "source": "INDmoney (NSE/BSE provisional)", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
+    {"metric": "DII net cash provisional, December MTD to 09 Dec (single source)", "value": 20479.45, "change_pct": null, "as_of_ist": "2026-12-09T23:59:00+05:30", "data_type": "close", "source": "INDmoney (NSE/BSE provisional)", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
+    {"metric": "FII index futures net open interest contracts, 10 Dec EOD (single source, third-party tracker of NSE data; change is in contracts, positive = less short)", "value": -84703, "change_pct": 3.21, "as_of_ist": "2026-12-10T23:59:00+05:30", "data_type": "close", "source": "NiftyTrader participant-wise OI (NSE data)", "url": "https://niftytrader.in/participant-wise-oi"},
+    {"metric": "DII net OI contracts, 10 Dec EOD (single source; change -990 contracts)", "value": 18361, "change_pct": -5.12, "as_of_ist": "2026-12-10T23:59:00+05:30", "data_type": "close", "source": "NiftyTrader participant-wise OI (NSE data)", "url": "https://niftytrader.in/participant-wise-oi"},
+    {"metric": "Pro net OI contracts, 10 Dec EOD (single source; change -10,868 contracts)", "value": -12972, "change_pct": -516.54, "as_of_ist": "2026-12-10T23:59:00+05:30", "data_type": "close", "source": "NiftyTrader participant-wise OI (NSE data)", "url": "https://niftytrader.in/participant-wise-oi"},
+    {"metric": "Client net OI contracts, 10 Dec EOD (single source; change +9,045 contracts)", "value": 79314, "change_pct": 12.87, "as_of_ist": "2026-12-10T23:59:00+05:30", "data_type": "close", "source": "NiftyTrader participant-wise OI (NSE data)", "url": "https://niftytrader.in/participant-wise-oi"}
+  ],
+  "india_read_through": "FIIs are net sellers month to date (about -5.8k crore), driven by one very large 08 Dec sell day (-10.2k crore) that DIIs fully absorbed, and they returned as buyers on 09 Dec. DII support (+20.5k crore MTD) cushions large caps, so a heavy FII-led drop looks less likely. The FII index futures net short is large (-84.7k) but narrowed a little on 10 Dec, which is not a fresh bearish build. Private banks hold large FII weights, so they are the main pocket exposed if FII selling resumes and DII buying fades. The rupee gets modest support from the 09 Dec FII inflow, but the 5-session net outflow limits it.",
+  "sectors_positive": ["large-cap benchmarks (DII support)"],
+  "sectors_negative": ["private banks (FII-heavy, exposed if selling resumes)"],
+  "risks": [
+    "NSE/BSE cash flow figures are provisional and may be revised.",
+    "The 10 Dec cash flow print was not found, so the cash trend ends at 09 Dec.",
+    "The FII/DII cash and participant OI figures each come from a single third-party aggregator, not NSE or NSDL directly.",
+    "The FII index futures net short is large, and a single day's narrowing does not show a trend.",
+    "The 08 Dec FII outflow was an outlier, so the 5-session sum is skewed by it.",
+    "FII index options positioning was not obtained."
+  ],
+  "missing_data": [
+    "FII/DII provisional cash for 10 Dec 2026: not found in the sources reached (latest on INDmoney was 09 Dec)",
+    "FII index futures long and short contract counts: tracker shows net only",
+    "FII index options positioning (net long/short, change): not found",
+    "NSE participant-wise OI primary source (nseindia.com) and NSDL FPI data: not fetched, third-party aggregators used",
+    "FII futures net change for earlier sessions, so the futures trend is not established"
+  ]
+}

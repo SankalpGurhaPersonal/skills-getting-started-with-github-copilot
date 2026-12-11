@@ -1,0 +1,84 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2026-12-11T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No confirmed high-impact India or US event for the 11 Dec session; only medium-impact UK GDP and France CPI fall in Indian hours, and the US calendar could not be confirmed.",
+  "evidence": [],
+  "events": [
+    {
+      "time_ist": "2026-12-11T12:30:00+05:30",
+      "region": "UK",
+      "event": "GDP (M-o-M) Oct, plus Industrial Production, Trade Balance and Construction Output (source time 02:00 ET, converted +10:30h)",
+      "impact": "medium",
+      "during_indian_hours": true,
+      "source": "RTTNews economic calendar (times in ET; page does not rate impact, so the rating is mine)",
+      "url": "https://www.rttnews.com/corpinfo/economiccalendar.aspx?date=11-Dec-2026"
+    },
+    {
+      "time_ist": "2026-12-11T13:15:00+05:30",
+      "region": "Europe",
+      "event": "France CPI Nov final (source time 02:45 ET, converted +10:30h)",
+      "impact": "medium",
+      "during_indian_hours": true,
+      "source": "RTTNews economic calendar (ET)",
+      "url": "https://www.rttnews.com/corpinfo/economiccalendar.aspx?date=11-Dec-2026"
+    },
+    {
+      "time_ist": "2026-12-11T12:30:00+05:30",
+      "region": "Europe",
+      "event": "Sweden CPI Nov final and Germany WPI Nov (source time 02:00 ET, converted +10:30h)",
+      "impact": "low",
+      "during_indian_hours": true,
+      "source": "RTTNews economic calendar (ET)",
+      "url": "https://www.rttnews.com/corpinfo/economiccalendar.aspx?date=11-Dec-2026"
+    },
+    {
+      "time_ist": null,
+      "region": "China",
+      "event": "CPI and PPI Nov (release time not given by source; not assumed)",
+      "impact": "medium",
+      "during_indian_hours": null,
+      "source": "Zerodha economic calendar (no times listed)",
+      "url": "https://zerodha.com/markets/gift-nifty/"
+    },
+    {
+      "time_ist": null,
+      "region": "India",
+      "event": "Weekly FX reserves, bank credit and deposit growth (release time not given by source)",
+      "impact": "low",
+      "during_indian_hours": null,
+      "source": "Zerodha economic calendar (no times listed)",
+      "url": "https://zerodha.com/markets/gift-nifty/"
+    },
+    {
+      "time_ist": null,
+      "region": "India",
+      "event": "Next India releases are not today: CPI on 14 Dec, PLFS bulletin on 15 Dec, flash PMI on 16 Dec at 10:30 IST. RBI MPC decision was on 4 Dec and the MPC minutes are due 18 Dec.",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "FinanceCalendar India; RBI press release (via search result)",
+      "url": "https://www.financecalendar.com/india/"
+    }
+  ],
+  "high_impact_during_market_hours": false,
+  "india_read_through": "No confirmed high-impact event falls inside 09:15-15:30 IST. UK Oct GDP at 12:30 IST and France final CPI at 13:15 IST are the only confirmed medium-impact releases in market hours. A weak UK print would mildly weigh on global risk sentiment and a strong one would mildly support it, with limited direct effect on the Nifty. China CPI/PPI could move Asia and metals sentiment, but its time is unconfirmed. Indian CPI on Monday 14 Dec is a pre-weekend positioning risk. The US calendar for 11 Dec (for example PPI) was not confirmed, so conviction should not be raised on the basis of a clean calendar.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "US data releases for 11 Dec (PPI or other) could not be confirmed from a current source",
+    "Latest FOMC decision date and outcome for December 2026 not confirmed; search snippets mention the Fed raised rates at its October-era meeting, which is unverified here",
+    "RBI MPC met 2-4 Dec 2026; one source reports a 50 bp hike to 6.00% (5-1 vote) while another says the repo rate is 5.50%, so the repo level is unreconciled (RBI press release prid=64116 vs secondary sources)",
+    "No source confirmed an NSE F&O expiry or index rebalancing on 11 Dec; not assumed",
+    "Geopolitical and unscheduled event risk was not searched in depth",
+    "RTTNews page showed only the first 25 events; later ET-hour events (including US releases) were not visible"
+  ],
+  "missing_data": [
+    "US economic calendar for 2026-12-11 (BLS/other)",
+    "FOMC December 2026 decision date and outcome",
+    "China CPI/PPI release time",
+    "F&O expiry and index rebalancing schedule for 11 Dec",
+    "Geopolitical and election developments"
+  ]
+}

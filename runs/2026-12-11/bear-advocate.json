@@ -1,0 +1,56 @@
+{
+  "agent": "bear-advocate",
+  "generated_at_ist": "2026-12-11, after 08:00 IST (exact time not available: this agent has no shell, so TZ=Asia/Kolkata date could not be run)",
+  "status": "complete",
+  "signal": null,
+  "thesis": "One overnight risk-off shock (a near-uniform 3% Wall Street fall after the hawkish Fed hike, still spreading through Asia this morning) puts GIFT Nifty below the 10 Dec Nifty close. It hits an Indian market that already broke a four-day winning streak with weak breadth on 10 Dec, so a close below 25,719.45 is more likely than not. The evidence is mostly one event counted once, so the case is moderate, not strong.",
+  "best_facts": [
+    {
+      "fact": "GIFT Nifty trades below the 10 Dec Nifty 50 close. The data-verifier puts the implied gap at about -73 points (-0.28%) against the verified 25,719.45 close. Caveat: the GIFT Nifty price is single source and unverified (data-verifier warning), the page may be delayed, and the contract month is not stated. Against its own previous close (25,678.5), GIFT Nifty is down only -0.12%.",
+      "source_file": "gift-nifty-tracker.json (level); data-verifier.json (implied gap vs verified close)",
+      "metric": "GIFT Nifty last price (single source; contract month not stated on page)",
+      "value": 25646.5,
+      "as_of_ist": "2026-12-11T07:39:00+05:30"
+    },
+    {
+      "fact": "The overnight lead from the US was strongly negative. The S&P 500 closed down 2.9%, alongside Dow -3.1%, Nasdaq Composite -3.0%, Russell 2000 -3.0%, the VIX at 26.23, S&P IT -3.8% and every one of the 11 sectors lower. Asia continued the move this morning, with Kospi -4.25%, Nikkei -2.75% and Hang Seng -2.29% at the open. All of this is counted as ONE fact (see double_counting_notes). Caveat: the data-verifier lists the S&P 500 level as unverified, although AP confirms the -2.9% move.",
+      "source_file": "us-markets.json",
+      "metric": "S&P 500 close",
+      "value": 7046.57,
+      "as_of_ist": "2026-12-11T02:30:00+05:30"
+    },
+    {
+      "fact": "The domestic tape was already weak before the overnight shock. On 10 Dec Nifty 50 fell 0.94% to 25,719.45 and ended a four-day winning streak. 37 of the 50 constituents fell, Midcap 100 and Smallcap 100 each fell 0.88%, and the close was 289 points below the day's high of 26,008. The data-verifier confirms the close against a second source.",
+      "source_file": "india-technicals.json",
+      "metric": "Nifty 50 close (single source; verified by data-verifier)",
+      "value": 25719.45,
+      "as_of_ist": "2026-12-10T15:30:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "Nifty 50 trades and holds above the 10 Dec close of 25,719.45 (india-technicals, verified by data-verifier) after the 09:15 IST open. A close above it at 15:30 IST directly disproves the bearish primary forecast.",
+    "Nifty closes above the source-stated resistance of 25,800 (india-technicals) at 15:30 IST. The technicals report says this would reverse the Fed-driven selloff and put 26,000 back in play.",
+    "A live GIFT Nifty check before 09:15 IST shows it at or above 25,719.45, removing the implied gap-down. The 25,646.50 reading at 07:39 IST is unverified and may be delayed.",
+    "US index futures turn positive before the Indian open. At about 04:30 IST they were S&P 500 -0.2%, Nasdaq 100 -0.4% and Dow -0.1% (us-markets). A rebound would mean the overnight shock is fading.",
+    "Asian indices (Kospi, Nikkei, Hang Seng) cut most of their losses before 09:15 IST, or reverse into an intraday rebound during the Indian session.",
+    "The 10 Dec FII/DII provisional cash print, missing from this run, shows FII net buying or strong DII absorption when it is published.",
+    "Nifty holds above the source-stated support of 25,500 (india-technicals) all session while Bank Nifty holds 63,500. That would show the gap is being bought rather than extended."
+  ],
+  "counter_arguments": [
+    "GIFT Nifty, the heaviest-weighted input (20), scores 0. A 3% US fall is reflected as only -0.12% against GIFT Nifty's own prior close and about -0.28% against spot. India is decoupling from the global rout, which is a real bullish divergence. It matters somewhat less because the GIFT Nifty quote is single source, possibly delayed and has no stated contract month (data-verifier warning). Still, this is the strongest counter-argument.",
+    "India pre-priced part of the Fed shock. The 10 Dec Indian session already fell 0.94% on the hawkish Fed hike, so some of the overnight US fall may already be in the price. It matters less because the US -2.9% move, VIX 26.23 and the Asian rout all came after the 15:30 IST close on 10 Dec, and India had not priced them.",
+    "Domestic institutions are a cushion. DIIs bought +18,330.78 crore over 03-09 Dec and +20,479.45 crore MTD, FIIs bought +3,412.23 crore on 09 Dec, and the FII index futures net short narrowed by 3.21% on 10 Dec. It matters less because the FII cash figure is stale (a data-verifier critical issue: 09 Dec, not 10 Dec), and the 07 Dec sign conflict casts doubt on the INDmoney series and its sums. DII support can slow a fall but cannot rule out a down close.",
+    "India's derivatives are calm. India VIX is 14.52 (+0.07 pts) and PCR is 0.92 (derivatives-positioning, signal 0), with max pain at 25,850, above the close. That shows no panic hedging before the shock. It matters less because the readings are from 16:08 IST on 10 Dec, before the US selloff, and PCR is in conflict (0.92 vs 0.78).",
+    "A sharp rebound is possible. us-markets itself warns that a violent rebound is possible after a near-record uniform selloff, and US futures were only modestly lower, with no fresh leg down. This is a real two-way risk for a full-session close call.",
+    "The rupee gives some help to IT. The softer rupee (92.75) helps IT and pharma exporters (fx-rates), which partly offsets the US tech hit to Nifty IT."
+  ],
+  "double_counting_notes": [
+    "The US cash-index selloff (S&P -2.9%, Dow -3.1%, Nasdaq -3.0%, Russell -3.0%), the VIX at 26.23, US sector moves (IT -3.8%, banks -3.0%), US futures and the Asian rout (Kospi -4.25%, Nikkei -2.75%, Topix -2.2%, Hang Seng -2.29%, CSI 300 -1.28%, ASX -1.65%) all come from one overnight event: the hawkish Fed hike plus AI/inflation worries. Counted as ONE fact (best_fact 2).",
+    "GIFT Nifty at 07:39 IST already reflects the US close and most of the Asian morning. Its implied gap is the market's own pricing of that same event, not a separate reason. It is listed separately only because it is the direct India-specific transmission of the shock, and its small size argues that the shock is muted.",
+    "In score.json, us-markets (-2, contribution -16.3) and asia-markets (-2, contribution -10.87) together give -27.17 of the -39.13 score for what is essentially one cause. The headline score therefore overstates how independent the bearish evidence is.",
+    "fx-rates (-1; rupee 92.75, DXY firmer, US 10-year 4.92/4.93%) and the Fed hike cited in us-markets come from the same hawkish-Fed driver. They are not used as a separate bear fact.",
+    "Brent (90.18 settle in us-markets, 90.32 in fx-rates) and WTI (+0.8% in commodities) are one crude datapoint, and Brent appears in two child reports. Crude was not used as a bear fact because the move is under 1% and commodities has no Brent value (data-verifier warning).",
+    "The 10 Dec Indian decline (best_fact 3) was itself attributed to the same hawkish Fed hike, so it partly overlaps with the overnight shock. It is kept separate because it records domestic price action and breadth before the US selloff, but it should not be weighted as fully independent."
+  ],
+  "case_strength": "moderate"
+}

@@ -1,0 +1,43 @@
+{
+  "agent": "india-technicals",
+  "generated_at_ist": "2026-12-11T07:55:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "Nifty fell 0.94% to 25,719 on 10 Dec with 37 of 50 stocks down and midcaps and smallcaps off 0.88%, but DMAs and RSI are unavailable, so the call is a low-confidence mild bearish.",
+  "evidence": [
+    {"metric": "Nifty 50 close (single source)", "value": 25719.45, "change_pct": -0.94, "as_of_ist": "2026-12-10T15:30:00+05:30", "data_type": "close", "source": "Liquide market blog (secondary media)", "url": "https://blog.liquide.life/share-market-today-nifty-falls-244-points-to-25-719-sensex-declines-673-points-amid-broad-based-selling/"},
+    {"metric": "Nifty 50 previous close, 9 Dec (single source)", "value": 25963.35, "change_pct": null, "as_of_ist": "2026-12-09T15:30:00+05:30", "data_type": "close", "source": "The Library Estate closing report", "url": "https://thelibraryestate.com/india-markets-closing-report-sensex-and-nifty-snap-four-day-gain-as-it-and-reliance-drag-after-hawkish-fed-hike-dec-10-2026/"},
+    {"metric": "Nifty 50 open (single source)", "value": 25891, "change_pct": null, "as_of_ist": "2026-12-10T15:30:00+05:30", "data_type": "close", "source": "Liquide market blog", "url": "https://blog.liquide.life/share-market-today-nifty-falls-244-points-to-25-719-sensex-declines-673-points-amid-broad-based-selling/"},
+    {"metric": "Nifty 50 high (single source)", "value": 26008, "change_pct": null, "as_of_ist": "2026-12-10T15:30:00+05:30", "data_type": "close", "source": "Liquide market blog", "url": "https://blog.liquide.life/share-market-today-nifty-falls-244-points-to-25-719-sensex-declines-673-points-amid-broad-based-selling/"},
+    {"metric": "Sensex close", "value": 83839.77, "change_pct": -0.80, "as_of_ist": "2026-12-10T15:30:00+05:30", "data_type": "close", "source": "Liquide market blog; The Library Estate (agree)", "url": "https://blog.liquide.life/share-market-today-nifty-falls-244-points-to-25-719-sensex-declines-673-points-amid-broad-based-selling/"},
+    {"metric": "Bank Nifty close (single source)", "value": 63869.55, "change_pct": -0.66, "as_of_ist": "2026-12-10T15:30:00+05:30", "data_type": "close", "source": "Liquide market blog", "url": "https://blog.liquide.life/share-market-today-nifty-falls-244-points-to-25-719-sensex-declines-673-points-amid-broad-based-selling/"},
+    {"metric": "Bank Nifty open (single source)", "value": 64102, "change_pct": null, "as_of_ist": "2026-12-10T15:30:00+05:30", "data_type": "close", "source": "Liquide market blog", "url": "https://blog.liquide.life/share-market-today-nifty-falls-244-points-to-25-719-sensex-declines-673-points-amid-broad-based-selling/"},
+    {"metric": "Bank Nifty high (single source)", "value": 64492, "change_pct": null, "as_of_ist": "2026-12-10T15:30:00+05:30", "data_type": "close", "source": "Liquide market blog", "url": "https://blog.liquide.life/share-market-today-nifty-falls-244-points-to-25-719-sensex-declines-673-points-amid-broad-based-selling/"},
+    {"metric": "Nifty support 25,500 / resistance 25,800 (source-stated levels, single source)", "value": "25500 / 25800", "change_pct": null, "as_of_ist": "2026-12-10T15:30:00+05:30", "data_type": "close", "source": "Liquide market blog", "url": "https://blog.liquide.life/share-market-today-nifty-falls-244-points-to-25-719-sensex-declines-673-points-amid-broad-based-selling/"},
+    {"metric": "Bank Nifty support 63,500 / resistance 64,200 (source-stated levels, single source)", "value": "63500 / 64200", "change_pct": null, "as_of_ist": "2026-12-10T15:30:00+05:30", "data_type": "close", "source": "Liquide market blog", "url": "https://blog.liquide.life/share-market-today-nifty-falls-244-points-to-25-719-sensex-declines-673-points-amid-broad-based-selling/"},
+    {"metric": "Nifty 50 constituents advancing / declining (not full NSE ratio; single source)", "value": "13 / 37", "change_pct": null, "as_of_ist": "2026-12-10T15:30:00+05:30", "data_type": "close", "source": "The Library Estate closing report", "url": "https://thelibraryestate.com/india-markets-closing-report-sensex-and-nifty-snap-four-day-gain-as-it-and-reliance-drag-after-hawkish-fed-hike-dec-10-2026/"},
+    {"metric": "Nifty Midcap 100 close (single source)", "value": 62282.25, "change_pct": -0.88, "as_of_ist": "2026-12-10T15:30:00+05:30", "data_type": "close", "source": "The Library Estate closing report", "url": "https://thelibraryestate.com/india-markets-closing-report-sensex-and-nifty-snap-four-day-gain-as-it-and-reliance-drag-after-hawkish-fed-hike-dec-10-2026/"},
+    {"metric": "Nifty Smallcap 100 close (single source)", "value": 19923.70, "change_pct": -0.88, "as_of_ist": "2026-12-10T15:30:00+05:30", "data_type": "close", "source": "The Library Estate closing report", "url": "https://thelibraryestate.com/india-markets-closing-report-sensex-and-nifty-snap-four-day-gain-as-it-and-reliance-drag-after-hawkish-fed-hike-dec-10-2026/"}
+  ],
+  "india_read_through": "Key Nifty levels for 11 Dec: support 25,500 and resistance 25,800 (source-stated), with the 10 Dec high at 26,008. A close back above 25,800 would reverse the Fed-driven selloff and put 26,000 back in play. A break below 25,500 would extend the decline. Key Bank Nifty levels: support 63,500 and resistance 64,200, with the 10 Dec high at 64,492. Holding 63,500 keeps banks relatively resilient (Nifty Private Bank fell 0.76%, less than IT at 1.85%). A break below it would add pressure. Pivots could not be calculated because the 10 Dec lows were not found. Moving averages, RSI and MACD are missing, so the signal does not follow the DMA-based guide. It rests on one broad, hawkish-Fed-led down day that ended a four-day winning streak, with weak large-cap breadth and midcaps and smallcaps falling in line.",
+  "sectors_positive": [],
+  "sectors_negative": ["IT", "Media", "Metal", "Oil & Gas"],
+  "risks": [
+    "Index data comes from secondary media only, with no NSE or BSE primary source. Every item is single source.",
+    "Without 20, 50 and 200 DMA and RSI, the trend context is unknown. One down day after four up days may only be a pullback.",
+    "The Fed hawkish-hike narrative is unverified here and is for the macro agents to check. Any reversal in global sentiment would invalidate the weak read.",
+    "A midday Hindi-language report showed broader declines than the Nifty 50 count. Full-market breadth is unconfirmed."
+  ],
+  "missing_data": [
+    "Nifty 50 low for 10 Dec: not stated by the sources found, so classic pivots (P, R1, R2, S1, S2) could not be calculated",
+    "Bank Nifty low for 10 Dec: not stated, so pivots could not be calculated",
+    "Sensex open, high and low for 10 Dec: not stated by any source",
+    "Bank Nifty close was not confirmed by a second source (The Library Estate had no Bank Nifty data)",
+    "20, 50 and 200 day moving averages for Nifty, Sensex and Bank Nifty: not found",
+    "RSI(14) and MACD: not found",
+    "NSE full-market advance-decline ratio: not found (only Nifty 50 constituent count available)",
+    "Midcap and smallcap multi-day trend: only the 10 Dec move found",
+    "thehawk.in 403; hdfcsky.com 10 Dec page returned no data; paisakaudi.com 404; nseindia.com not accessed (no tool path)"
+  ]
+}

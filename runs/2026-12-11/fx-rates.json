@@ -1,0 +1,94 @@
+{
+  "agent": "fx-rates",
+  "generated_at_ist": "2026-12-11T07:50:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "Rupee slipped 17 paise to 92.75 with a firmer dollar and a hawkish Fed tone, a mild headwind for foreign flows, though FIIs were net buyers on Dec 9.",
+  "evidence": [
+    {
+      "metric": "USD/INR onshore spot close (provisional), single source set of syndicated reports",
+      "value": 92.75,
+      "change_pct": 0.18,
+      "as_of_ist": "2026-12-10T16:27:00+05:30",
+      "data_type": "close",
+      "source": "Daily Excelsior (PTI-style report); same figure in Daily Pioneer",
+      "url": "https://www.dailyexcelsior.com/rupee-falls-17-paise-to-close-at-92-75-against-us-dollar/"
+    },
+    {
+      "metric": "US Dollar Index (DXY) during Indian afternoon Dec 10, single source",
+      "value": 104.76,
+      "change_pct": 0.11,
+      "as_of_ist": "2026-12-10T16:27:00+05:30",
+      "data_type": "delayed",
+      "source": "Daily Pioneer",
+      "url": "https://dailypioneer.com/business/rupee-falls-17-paise-to-close-at-9275-against-usd"
+    },
+    {
+      "metric": "US 10-year Treasury par yield (%)",
+      "value": 4.93,
+      "change_pct": null,
+      "as_of_ist": "2026-12-10T23:59:00+05:30",
+      "data_type": "close",
+      "source": "US Treasury daily par yield curve (XML feed, Dec 10 entry; exact IST publish time not stated)",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "metric": "US 2-year Treasury par yield (%)",
+      "value": 4.78,
+      "change_pct": null,
+      "as_of_ist": "2026-12-10T23:59:00+05:30",
+      "data_type": "close",
+      "source": "US Treasury daily par yield curve (XML feed, Dec 10 entry; exact IST publish time not stated)",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "metric": "Brent crude futures (context), single source",
+      "value": 90.32,
+      "change_pct": 0.69,
+      "as_of_ist": "2026-12-10T16:27:00+05:30",
+      "data_type": "delayed",
+      "source": "Daily Pioneer",
+      "url": "https://dailypioneer.com/business/rupee-falls-17-paise-to-close-at-9275-against-usd"
+    },
+    {
+      "metric": "FII net equity purchase on Dec 9, Rs crore (exchange data per report)",
+      "value": 3412.23,
+      "change_pct": null,
+      "as_of_ist": "2026-12-10T16:27:00+05:30",
+      "data_type": "close",
+      "source": "Daily Excelsior",
+      "url": "https://www.dailyexcelsior.com/rupee-falls-17-paise-to-close-at-92-75-against-us-dollar/"
+    },
+    {
+      "metric": "RBI repo rate after Aug 5, 2026 MPC (latest decision found): 5.25%, neutral stance, unchanged",
+      "value": 5.25,
+      "change_pct": null,
+      "as_of_ist": "2026-08-05T00:00:00+05:30",
+      "data_type": "close",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/finance/news/rbi-mpc-keeps-repo-rate-unchanged-at-5-25-maintains-neutral-stance-126080500231_1.html"
+    }
+  ],
+  "india_read_through": "A slightly weaker rupee (about 0.18%) and a firmer dollar, with a Fed reportedly signalling further hikes in 2027, keep a mild lid on foreign flows, although FIIs bought about Rs 3,412 crore on Dec 9. US 10-year at 4.93% keeps the yield differential vs India a watch point; high Brent near $90 adds to rupee and bond pressure. Rate-sensitive sectors (banks, NBFCs, realty, autos) face limited relief from the global rate backdrop. IT and pharma exporters gain from a softer rupee. Moves are below the 0.4% threshold, so the signal is only mildly negative.",
+  "sectors_positive": ["IT", "pharma"],
+  "sectors_negative": ["banks", "NBFCs", "realty", "autos", "oil marketing companies"],
+  "risks": [
+    "conflict: DXY 105.60 (Investing.com, page time 21:10 with no date or timezone) vs 104.76 (Daily Pioneer, 2026-12-10 afternoon IST); Investing value excluded because its date cannot be verified",
+    "US yield changes could not be computed because only the Dec 10 Treasury row was readable",
+    "Treasury values were read from a fetched summary of the XML feed, not independently cross-checked",
+    "Rupee quotes are provisional and may differ from the FBIL/RBI reference rate",
+    "Dec 11 Indian open and overnight NDF moves are not captured"
+  ],
+  "missing_data": [
+    "USD/INR RBI/FBIL reference rate: fbil.org.in page returned no rate",
+    "USD/INR NDF: not found",
+    "USD/JPY: Investing.com showed 161.56 but with no date or timezone, so excluded as unverifiable",
+    "USD/CNH: Investing.com showed 6.6821 but with no date or timezone, and the page showed two conflicting quotes, so excluded",
+    "India 10-year government bond yield: no Dec 2026 value found (latest dated was Oct 1, 2026)",
+    "RBI December 2026 policy decision: not found; latest found is the Aug 5, 2026 hold at 5.25%",
+    "RBI FX intervention reports: none found for the window",
+    "US 2-year and 10-year day-over-day change: previous-day Treasury row not retrieved",
+    "fxstreet.com 403"
+  ]
+}

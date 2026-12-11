@@ -1,0 +1,56 @@
+{
+  "agent": "bull-advocate",
+  "generated_at_ist": "2026-12-11 (exact time not recorded: no shell tool was available to run TZ=Asia/Kolkata date; written after data-verifier 2026-12-11T08:00:00+05:30)",
+  "status": "complete",
+  "signal": null,
+  "thesis": "Weak bull case: after a ~3% US selloff and a broad Asian rout, GIFT Nifty implies only about -73 points (-0.28%) against the verified 25,719.45 close, India VIX stayed calm at 14.52 and FIIs trimmed index-futures shorts on 10 Dec, so a small gap-down that recovers to close above 25,719.45 is possible but is not the likely outcome.",
+  "best_facts": [
+    {
+      "fact": "GIFT Nifty is only slightly lower despite the overnight global selloff. Against the verified 10 Dec Nifty close of 25,719.45 (india-technicals.json, as of 2026-12-10T15:30:00+05:30, verified by data-verifier), data-verifier computes an implied gap of about -73 points (-0.28%). That is a mild discount next to US index falls of about 3%. Caveat: single source, possibly delayed, contract month not stated, and unverified by data-verifier (warning, not critical).",
+      "source_file": "runs/2026-12-11/gift-nifty-tracker.json",
+      "metric": "GIFT Nifty last price (single source; contract month not stated on page), change_pct -0.12 vs its own prior close 25,678.5",
+      "value": 25646.5,
+      "as_of_ist": "2026-12-11T07:39:00+05:30"
+    },
+    {
+      "fact": "Local volatility stayed calm. India VIX closed at 14.52, up only 0.07 points, while the US VIX closed at 26.23 (us-markets.json). Indian option positioning shows no panic: PCR 0.92 and max pain 25,850, which is above the 25,719.45 close. Caveat: single source, unverified.",
+      "source_file": "runs/2026-12-11/derivatives-positioning.json",
+      "metric": "India VIX (single source), change_points +0.07",
+      "value": 14.52,
+      "as_of_ist": "2026-12-10T16:08:00+05:30"
+    },
+    {
+      "fact": "FIIs did not add index-futures shorts on the 10 Dec down day. Their net index-futures position narrowed by 3.21% (positive = less short). DIIs absorbed heavy FII cash selling earlier in December (DII 5-session net +18,330.78 crore to 09 Dec). That DII figure is used only as context because data-verifier flags the FII/DII cash series as stale and doubtful.",
+      "source_file": "runs/2026-12-11/institutional-flows.json",
+      "metric": "FII index futures net open interest contracts, 10 Dec EOD (single source, third-party tracker of NSE data), change_pct +3.21",
+      "value": -84703,
+      "as_of_ist": "2026-12-10T23:59:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "Nifty 50 fails to reclaim the 10 Dec close of 25,719.45 (verified, as of 2026-12-10T15:30 IST) by the 15:30 IST close on 2026-12-11. That is the primary forecast test.",
+    "Nifty breaks the source-stated support of 25,500 (india-technicals.json, as of 2026-12-10T15:30 IST) at any time during the 09:15 to 15:30 IST session on 2026-12-11.",
+    "GIFT Nifty trades further below 25,646.50 (07:39 IST) before the 09:15 IST open, pushing the implied gap well beyond -73 points. That would show the overnight discount is widening, not stabilising.",
+    "Asian indices extend their morning losses (Kospi -4.25%, Nikkei -2.75%, Hang Seng -2.29% at open, as recorded in asia-markets.json with no exact time) into the Indian session instead of stabilising.",
+    "US futures fall further from the 04:30 IST readings (S&P 500 futures -0.2%, Nasdaq 100 futures -0.4%) during Indian hours. That would be the fresh leg down that us-markets said was absent.",
+    "India VIX jumps sharply from 14.52 (2026-12-10 16:08 IST) after the open, showing that local calm has broken.",
+    "The missing 10 Dec FII cash print, when published after 15:30 IST on 2026-12-11 or via a later source, shows heavy FII selling that DIIs did not absorb. The resistance at 25,800 (source-stated) and the call wall at 26,000 also cap any recovery."
+  ],
+  "counter_arguments": [
+    "US selloff was severe and broad: S&P 500 -2.9% to 7,046.57, Nasdaq Composite -3.0%, Dow -3.1%, S&P IT -3.8%, VIX 26.23 (us-markets.json, close as of 2026-12-11T02:30 IST). Why it may matter less: GIFT Nifty at 07:39 IST already reflects this move, and the implied Nifty gap is only about -0.28%. US futures were only slightly lower by 04:30 IST. Honest caveat: a 3% US drop with AI and rate-shock drivers often carries into the next session, so this is the strongest bear point.",
+    "Asian rout this morning: Kospi -4.25%, Nikkei -2.75%, Topix -2.2%, Hang Seng -2.29% at open (asia-markets.json, exact times not stated, Nikkei flagged as a mismatch by data-verifier). Why it may matter less: it is the same overnight shock that GIFT Nifty already prices, and the asia data has no levels or exact timestamps. Honest caveat: GIFT at 07:39 IST may not fully reflect Asian losses that deepened after that time.",
+    "India's breadth was already weak on 10 Dec: Nifty -0.94% with 13/37 constituents advancing/declining, and midcaps and smallcaps -0.88% (india-technicals.json). Why it may matter less: the 10 Dec fall ended a four-day winning streak and was linked to the hawkish Fed hike, so part of the Fed shock is already in the 25,719.45 base. DMAs and RSI are missing, so a trend break is not proven.",
+    "Rupee at 92.75 (-17 paise), US 10-year at 4.92 to 4.93%, Fed hike of 25 bp (fx-rates.json, us-markets.json). Why it may matter less: the move is below fx-rates' own 0.4% threshold, and a weaker rupee helps IT and pharma exporters at the margin.",
+    "Crude: Brent settled at 90.18 (+0.5%) and WTI intraday was 82.75 (+0.8%) (us-markets.json, commodities.json). Why it may matter less: the moves are under 1%, and commodities noted that crude has been falling from early December.",
+    "FII cash selling: 5-session net -7,686.91 crore and MTD -5,794.45 crore to 09 Dec. Why it may matter less: DIIs bought +18,330.78 crore over the same 5 sessions. Caveat: data-verifier flags this series as stale (critical issue) and doubts the INDmoney series because of a 07 Dec sign conflict, so neither side should lean on it.",
+    "Score is -39.13, Bearish, with estimated probability up of 38.26% (heuristic, uncalibrated) at 92% coverage (score.json). The bull case does not dispute that the weight of evidence is bearish. It argues only that the bear signals overlap (see double_counting_notes), so the true margin is smaller than the score suggests."
+  ],
+  "double_counting_notes": [
+    "One overnight shock (the US selloff on Fed and AI-buildout worries) drives several scored signals: us-markets -2, asia-markets -2, fx-rates -1 (firmer dollar, hawkish Fed) and partly commodities via risk-off. score.json counts them separately, about -31 of the -39.13 score. GIFT Nifty (signal 0, weight 20) already prices the same event at 07:39 IST. I treated the global selloff as one bear reason, and GIFT's small discount as the market's net pricing of it.",
+    "Bull side: the small GIFT Nifty discount (-0.12% vs its own close, about -0.28% implied vs spot) and the mild US futures declines at 04:30 IST (S&P -0.2%, Nasdaq 100 -0.4%) both say 'no fresh leg down overnight'. I counted them once, as best fact 1, and did not cite US futures as a separate fact.",
+    "The 09 Dec FII cash buy of 3,412.23 crore appears in both institutional-flows.json and fx-rates.json. It is one fact, and data-verifier flags it as a stale critical issue, so I did not use it as a best fact.",
+    "Brent appears in us-markets (90.18 settle) and fx-rates (90.32 afternoon IST). It is one data point on crude, counted once and only as a counter-argument.",
+    "India VIX calm and balanced option positioning (PCR 0.92, max pain 25,850) come from the same derivatives-positioning source page, so I grouped them in one fact."
+  ],
+  "case_strength": "weak"
+}

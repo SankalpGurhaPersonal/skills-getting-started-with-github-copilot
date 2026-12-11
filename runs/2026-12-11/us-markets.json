@@ -1,0 +1,157 @@
+{
+  "agent": "us-markets",
+  "generated_at_ist": "2026-12-11T07:50:00+05:30",
+  "status": "partial",
+  "signal": -2,
+  "signal_confidence": "medium",
+  "headline": "Wall Street suffered a near-uniform 3% selloff on Dec 10 (S&P -2.9%, VIX 26.23, tech -3.8%) and futures stayed lower overnight, so the US lead for Nifty is strongly negative, especially for IT.",
+  "evidence": [
+    {
+      "metric": "S&P 500 close",
+      "value": 7046.57,
+      "change_pct": -2.9,
+      "as_of_ist": "2026-12-11T02:30:00+05:30",
+      "data_type": "close",
+      "source": "AP via La Nacion, How major US stock indexes fared Thursday 12/10/2026",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12102026-nid10122026/"
+    },
+    {
+      "metric": "Dow Jones Industrial Average close",
+      "value": 49148.59,
+      "change_pct": -3.1,
+      "as_of_ist": "2026-12-11T02:30:00+05:30",
+      "data_type": "close",
+      "source": "AP via La Nacion, How major US stock indexes fared Thursday 12/10/2026",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12102026-nid10122026/"
+    },
+    {
+      "metric": "Nasdaq Composite close (Nasdaq 100 close not found)",
+      "value": 23334.34,
+      "change_pct": -3.0,
+      "as_of_ist": "2026-12-11T02:30:00+05:30",
+      "data_type": "close",
+      "source": "AP via La Nacion, How major US stock indexes fared Thursday 12/10/2026",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12102026-nid10122026/"
+    },
+    {
+      "metric": "Russell 2000 close",
+      "value": 2653.03,
+      "change_pct": -3.0,
+      "as_of_ist": "2026-12-11T02:30:00+05:30",
+      "data_type": "close",
+      "source": "AP via La Nacion, How major US stock indexes fared Thursday 12/10/2026",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12102026-nid10122026/"
+    },
+    {
+      "metric": "CBOE VIX close (single source; change is +5.5 points)",
+      "value": 26.23,
+      "change_pct": null,
+      "as_of_ist": "2026-12-11T02:30:00+05:30",
+      "data_type": "close",
+      "source": "Yahoo Finance market wrap, Wall St futures slip / Nvidia",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+    },
+    {
+      "metric": "Nasdaq 100 futures (single source; level not given)",
+      "value": null,
+      "change_pct": -0.4,
+      "as_of_ist": "2026-12-11T04:30:00+05:30",
+      "data_type": "delayed",
+      "source": "CNBC live updates, Dec 10 2026 (just after 6 pm ET reading)",
+      "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "S&P 500 futures (single source; level not given)",
+      "value": null,
+      "change_pct": -0.2,
+      "as_of_ist": "2026-12-11T04:30:00+05:30",
+      "data_type": "delayed",
+      "source": "CNBC live updates, Dec 10 2026 (just after 6 pm ET reading)",
+      "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "Dow futures, change in points: -65 (single source; level not given)",
+      "value": null,
+      "change_pct": -0.1,
+      "as_of_ist": "2026-12-11T04:30:00+05:30",
+      "data_type": "delayed",
+      "source": "CNBC live updates, Dec 10 2026 (just after 6 pm ET reading)",
+      "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "S&P 500 information technology sector (single source)",
+      "value": null,
+      "change_pct": -3.8,
+      "as_of_ist": "2026-12-11T02:30:00+05:30",
+      "data_type": "close",
+      "source": "Yahoo Finance market wrap",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+    },
+    {
+      "metric": "Technology Select Sector SPDR ETF (XLK)",
+      "value": null,
+      "change_pct": -4.0,
+      "as_of_ist": "2026-12-11T02:30:00+05:30",
+      "data_type": "close",
+      "source": "CNBC live updates",
+      "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "S&P 500 bank index (single source)",
+      "value": null,
+      "change_pct": -3.0,
+      "as_of_ist": "2026-12-11T02:30:00+05:30",
+      "data_type": "close",
+      "source": "Yahoo Finance market wrap",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+    },
+    {
+      "metric": "S&P 500 energy sector (single source; strongest of 11 sectors, all fell)",
+      "value": null,
+      "change_pct": -1.6,
+      "as_of_ist": "2026-12-11T02:30:00+05:30",
+      "data_type": "close",
+      "source": "Yahoo Finance market wrap",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html"
+    },
+    {
+      "metric": "Brent crude settle",
+      "value": 90.18,
+      "change_pct": 0.5,
+      "as_of_ist": "2026-12-11T02:30:00+05:30",
+      "data_type": "close",
+      "source": "AP closing bell via WPTF",
+      "url": "https://www.wptf.com/2026/12/10/19866/"
+    },
+    {
+      "metric": "US 10-year Treasury yield (percent; high 4.99)",
+      "value": 4.92,
+      "change_pct": null,
+      "as_of_ist": "2026-12-11T02:30:00+05:30",
+      "data_type": "close",
+      "source": "AP closing bell via WPTF",
+      "url": "https://www.wptf.com/2026/12/10/19866/"
+    }
+  ],
+  "india_read_through": "Strongly negative lead. Nifty IT is most exposed: Nasdaq fell 3%, the US tech sector fell about 4%, and the AI trade is breaking down, so expect heavy pressure on Infosys, TCS, Wipro, HCLTech and mid-cap IT. Private banks (HDFC Bank, ICICI Bank) face risk-off pressure. US banks fell about 3% and the Fed hiked 25 bp to about 4.1% with 10-year yields near 4.92%. That hurts foreign-flow sentiment and the rupee. Overall risk appetite is hit by the VIX jump to 26.23, a 3% small-cap fall and 94% of S&P stocks lower. Energy was the relative outperformer, with Brent up 0.5% to 90.18. High crude is a mild negative for India's import bill. Indian ADR closes could not be found, so the read on IT, private banks and pharma comes only from US sector proxies. GIFT Nifty may already price part of this move, so check its level and gap before reading the opening. Futures were only modestly lower (S&P -0.2%, Nasdaq 100 -0.4% around 04:30 IST), so there is no rebound reversal, but also no fresh leg down.",
+  "sectors_positive": [],
+  "sectors_negative": ["Nifty IT", "Private banks", "Metals and capital goods (risk-off, high US yields)", "Small and mid caps"],
+  "risks": [
+    "conflict: S&P 500 close 7,046.57 -2.91% (AP/Reuters final, Dec 10 close) vs 7,044.14 -2.95% (globaleye24 article written before final close); used the AP final",
+    "conflict: Semiconductor index move reported as nearly -4% (wisevoter) vs -4.7% for the 'broader semiconductor index' (Yahoo); not confirmed to be SOX so SOX left out of evidence",
+    "Futures readings were taken around 04:30 IST, about 3 hours before this run. Check the live GIFT Nifty and US futures before the open",
+    "Fed rate hike of 25 bp with two more seen next year, and November CPI at 3.7% y/y, keep rate-shock risk alive",
+    "AI financing worries (Nscale data-center pause) and Nvidia at a 52-week low could continue to hit IT sentiment",
+    "A violent rebound is possible after a near-record uniform selloff (SOX fell 6.4% on Dec 4 and 7.9% on Nov 24), so volatility is very high",
+    "Indian ADR moves were not found, so the IT, bank and pharma read-through is inferred from US sector moves"
+  ],
+  "missing_data": [
+    "SOX (Philadelphia Semiconductor Index) Dec 10 close and percent change: no source gave an explicit SOX figure for Dec 10",
+    "Nasdaq 100 close and percent change: sources gave only the Nasdaq Composite and 'more than 3%' for the Nasdaq 100",
+    "VIX percent change: only the +5.5 point change was found",
+    "Futures price levels for S&P 500, Nasdaq 100 and Dow: only percent and point changes found",
+    "Indian ADRs INFY, WIT, HDB, IBN, RDY closes and percent changes: search returned no Dec 10 2026 data",
+    "Financials sector ETF or index (XLF) percent: only the S&P bank index figure found",
+    "ap.org / Reuters primary pages were not fetched directly; AP data was read via syndication"
+  ]
+}

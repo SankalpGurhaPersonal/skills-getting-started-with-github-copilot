@@ -1,0 +1,23 @@
+{
+  "agent": "india-news-policy",
+  "generated_at_ist": "2026-12-11T07:50:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No verifiable RBI, SEBI, government or Nifty-constituent news found for the overnight window; no signal supported.",
+  "evidence": [],
+  "india_read_through": "Nothing could be confirmed for the window from 15:30 IST on 2026-12-10 to 07:50 IST on 2026-12-11. No sector or stock view is made.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Searches returned mostly 2025 items for 10 and 11 December, which are stale. They were excluded.",
+    "Unscreened news may exist on rbi.org.in, sebi.gov.in, pib.gov.in, nseindia.com or bseindia.com. These sites were not checked directly."
+  ],
+  "missing_data": [
+    "RBI announcements and circulars for the window: no dated 2026-12-10 or 2026-12-11 item found via web search",
+    "SEBI orders and circulars for the window: none found via web search",
+    "Government policy, tax, trade and tariff changes: none found",
+    "Nifty constituent corporate developments (deals, filings, ratings, block deals): the Angel One 'stocks to watch 11 December' page could not be tied to 2026",
+    "Primary sources rbi.org.in, sebi.gov.in, pib.gov.in, nseindia.com and bseindia.com were not fetched"
+  ]
+}

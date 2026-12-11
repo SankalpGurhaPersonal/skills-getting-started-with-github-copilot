@@ -1,0 +1,21 @@
+{
+  "agent": "india-earnings",
+  "generated_at_ist": "2026-12-11T07:50:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No results calendar or dated results news could be opened for 2026-12-11; 11 Dec is outside the usual Q2/Q3 results windows, so material Nifty 50 results are unlikely but unverified.",
+  "evidence": [],
+  "india_read_through": "Unverified. Mid-December is between results seasons (Q3 starts mid-January), so no earnings-driven Nifty impact is expected, but this was not confirmed against an exchange calendar.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Absence of results was not confirmed from any calendar; the parent should treat this agent as unscored rather than as a confirmed quiet day."
+  ],
+  "missing_data": [
+    "moneycontrol.com earnings calendar: fetch blocked by tool",
+    "business-standard.com quarterly results: HTTP 403",
+    "web search for 2026-12-11 results calendar: returned only older (2024-2025) articles, nothing dated in the window",
+    "nseindia.com and bseindia.com board meetings/announcements: not reached in this run"
+  ]
+}

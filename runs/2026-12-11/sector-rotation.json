@@ -1,0 +1,77 @@
+{
+  "agent": "sector-rotation",
+  "generated_at_ist": "2026-12-11T07:55:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No fresh overnight sector cues found; map rests on stale Dec 8 NSE sector moves, so all sectors are low-confidence.",
+  "evidence": [
+    {
+      "metric": "NSE sectoral moves, Dec 8 2026 (consumer durables +2.2%, realty +2%, media -1%, banks lower; single source, stale, not previous session)",
+      "value": null,
+      "change_pct": null,
+      "as_of_ist": "2026-12-08T15:30:00+05:30",
+      "data_type": "close",
+      "source": "HDFC Sky sectoral snapshot (via search summary)",
+      "url": "https://hdfcsky.com/news/sectoral-snapshot-today-december-8-2026-consumer-durables-lead-it-gains-ahead-of-fed-banking-stocks-drag"
+    },
+    {
+      "metric": "Nifty 50 close Dec 8 2026 (single source, stale)",
+      "value": 25935.35,
+      "change_pct": 0.05,
+      "as_of_ist": "2026-12-08T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Business Today / HDFC Sky (via search summary)",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-8-2026-benchmarks-end-flat-ahead-of-fed"
+    },
+    {
+      "metric": "Brent Feb futures, Dec 8 2026 (single source, stale; page URL not retained)",
+      "value": 89.70,
+      "change_pct": -0.3,
+      "as_of_ist": "2026-12-08T00:00:00+05:30",
+      "data_type": "delayed",
+      "source": "Search result summary of market report",
+      "url": null
+    }
+  ],
+  "india_read_through": "No Dec 10 US close, Nasdaq/SOX, ADR, US 10-year, LME copper or Dec 10 NSE sector data could be verified. Search results mixed 2025 and 2026 pages. The only 2026 sector data is Dec 8, which is outside the overnight window. Lead and lag calls are therefore tentative. If anything, IT and metals have recent momentum (Dec 7-8 gains) and Brent near $90 is a mild headwind for OMCs. Banks lagged on Dec 8 ahead of the Fed decision. Re-check after the Fed outcome and the Dec 10 US close.",
+  "sectors_positive": [],
+  "sectors_negative": [
+    "oil marketing companies: Brent about $89.70 on Dec 8, elevated crude is a margin headwind (low)"
+  ],
+  "risks": [
+    "neutral (low): IT, momentum Dec 7-8 but no Nasdaq/ADR data found",
+    "neutral (low): banks, lagged Dec 8, no US yield or bank ADR data found",
+    "neutral (low): financials, no cue found",
+    "neutral (low): auto, gained Dec 8 per HDFC Sky, no fresh cue",
+    "neutral (low): pharma, gained Dec 8, no ADR or FDA cue found",
+    "neutral (low): metals, gained Dec 8, no LME or China cue found",
+    "neutral (low): energy, Brent near $90 but only stale single-source",
+    "neutral (low): FMCG, gained Dec 8, no fresh cue",
+    "neutral (low): realty, +2% Dec 8, no US 10-year cue found",
+    "neutral (low): defence, gained Dec 8, no fresh cue",
+    "conflict: an unreliable DSIJ item dated Dec 10 claims Nifty Auto +1.11%, Metal +1.06%, IT -0.89%, but its wording matches a Dec 10 2025 report; ignored",
+    "Fed decision of Dec 9-10 outcome not verified"
+  ],
+  "missing_data": [
+    "Dec 10 2026 US close, Nasdaq 100, SOX not found",
+    "Infosys, Wipro, HDFC Bank, ICICI Bank, Dr Reddy's ADRs not found",
+    "US 10-year yield not found",
+    "LME copper/aluminium and China news not found",
+    "Dec 10 2026 NSE sector index closes not found; searches returned 2025 pages",
+    "niftyindices.com not fetched"
+  ],
+  "sector_map": [
+    {"sector": "IT", "cue": "Dec 7-8 NSE IT gains; no Nasdaq/ADR data", "direction": "neutral", "confidence": "low", "evidence_ref": "evidence[0]"},
+    {"sector": "banks", "cue": "Banks lagged Dec 8 ahead of Fed; no US 10-year", "direction": "neutral", "confidence": "low", "evidence_ref": "evidence[0]"},
+    {"sector": "financials", "cue": "none found", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "auto", "cue": "Gained Dec 8 (stale)", "direction": "neutral", "confidence": "low", "evidence_ref": "evidence[0]"},
+    {"sector": "pharma", "cue": "Gained Dec 8 (stale); no ADR", "direction": "neutral", "confidence": "low", "evidence_ref": "evidence[0]"},
+    {"sector": "metals", "cue": "Gained Dec 8 (stale); no LME/China", "direction": "neutral", "confidence": "low", "evidence_ref": "evidence[0]"},
+    {"sector": "energy", "cue": "Brent about $89.70 Dec 8 (stale)", "direction": "neutral", "confidence": "low", "evidence_ref": "evidence[2]"},
+    {"sector": "oil marketing companies", "cue": "Brent about $89.70 elevated, margin headwind", "direction": "negative", "confidence": "low", "evidence_ref": "evidence[2]"},
+    {"sector": "FMCG", "cue": "Gained Dec 8 (stale)", "direction": "neutral", "confidence": "low", "evidence_ref": "evidence[0]"},
+    {"sector": "realty", "cue": "+2% Dec 8 (stale); no yield data", "direction": "neutral", "confidence": "low", "evidence_ref": "evidence[0]"},
+    {"sector": "defence", "cue": "Gained Dec 8 (stale)", "direction": "neutral", "confidence": "low", "evidence_ref": "evidence[0]"}
+  ]
+}

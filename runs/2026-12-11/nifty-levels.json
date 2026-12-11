@@ -1,0 +1,63 @@
+{
+  "agent": "nifty-levels",
+  "generated_at_ist": "2026-12-11T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Nifty sits near 25,719 after a 0.94% fall; 25,500 (S2 plus put base) is key support and 26,000 (call wall plus prior high) is key resistance.",
+  "evidence": [
+    {"metric": "Nifty 50 prev session OHLC 2026-12-10: O 25891.15 H 26008.25 L 25704.40 C 25719.45 (single source)", "value": 25719.45, "change_pct": -0.94, "as_of_ist": "2026-12-10T15:30:00+05:30", "data_type": "close", "source": "Oquilia market closing report (cites NSE files)", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-10-december-2026/llms.txt"},
+    {"metric": "Bank Nifty prev session H 64492.40 L 63833.45 C 63869.55; open not stated (single source)", "value": 63869.55, "change_pct": -0.66, "as_of_ist": "2026-12-10T15:30:00+05:30", "data_type": "close", "source": "Oquilia market closing report (cites NSE files)", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-10-december-2026/llms.txt"},
+    {"metric": "Nifty pivots, calculated from H 26008.25, L 25704.40, C 25719.45: P=(26008.25+25704.40+25719.45)/3=77432.10/3=25810.70; R1=2P-L=51621.40-25704.40=25917.00; S1=2P-H=51621.40-26008.25=25613.15; R2=P+(H-L)=25810.70+303.85=26114.55; S2=P-303.85=25506.85; R3=H+2(P-L)=26008.25+212.60=26220.85; S3=L-2(H-P)=25704.40-395.10=25309.30", "value": 25810.70, "change_pct": null, "as_of_ist": "2026-12-11T07:50:00+05:30", "data_type": "close", "source": "calculated", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-10-december-2026/llms.txt"},
+    {"metric": "Bank Nifty pivots, calculated from H 64492.40, L 63833.45, C 63869.55: P=192195.40/3=64065.13; R1=128130.27-63833.45=64296.82; S1=128130.27-64492.40=63637.87; R2=P+658.95=64724.08; S2=P-658.95=63406.18; R3=64492.40+2*(64065.13-63833.45)=64955.77; S3=63833.45-2*(64492.40-64065.13)=62978.92", "value": 64065.13, "change_pct": null, "as_of_ist": "2026-12-11T07:50:00+05:30", "data_type": "close", "source": "calculated", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-10-december-2026/llms.txt"},
+    {"metric": "Nifty highest put OI area 25,500 (call wall 26,000); strike-level OI counts not given; expiry not stated; single source", "value": 25500, "change_pct": null, "as_of_ist": "2026-12-10T15:30:00+05:30", "data_type": "close", "source": "Chanakya Nipothi outlook for 11 Dec 2026", "url": "https://chanakyanipothi.com/nifty-bank-nifty-outlook-10-december-2026/"},
+    {"metric": "Bank Nifty highest put OI area 63,000 (call wall 64,000); strike-level OI counts not given; expiry not stated; single source", "value": 63000, "change_pct": null, "as_of_ist": "2026-12-10T15:30:00+05:30", "data_type": "close", "source": "Chanakya Nipothi outlook for 11 Dec 2026", "url": "https://chanakyanipothi.com/nifty-bank-nifty-outlook-10-december-2026/"},
+    {"metric": "Nifty 8 Dec 2026 H 26142.05 L 25873.95 C 25935.35 (partial 5-session swing data; single source)", "value": 26142.05, "change_pct": null, "as_of_ist": "2026-12-08T15:30:00+05:30", "data_type": "close", "source": "Oquilia market closing report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-8-december-2026"}
+  ],
+  "india_read_through": "Nifty closed near the day's low after a 0.94% fall, so the open is likely to be weak or flat with sellers defending 25,800-26,000. Nifty likely range 25,500-25,920 and Bank Nifty likely range 63,400-64,300. A break below Nifty 25,500 (Bank Nifty 63,000) would change the day to a deeper correction. A move above Nifty 26,000 (Bank Nifty 64,300) would negate the fall. This range is a judgement from the levels. It is not a forecast of direction. No expected open could be computed because GIFT Nifty was unavailable.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Option OI levels come from a commentary article and describe OI areas rather than exact strike OI counts; max pain not found; expiry not stated.",
+    "Nifty open 25891.15 from one source; Bank Nifty open not stated."
+  ],
+  "missing_data": [
+    "GIFT Nifty last price and implied open for 2026-12-11: not found in search",
+    "Max pain for Nifty and Bank Nifty: not found",
+    "Bank Nifty previous session open: not stated by source",
+    "20/50/200 day moving averages: no sourced value found",
+    "5-day and 20-day swing high/low: full daily history not found, so not calculated; only partial 8 Dec and 10 Dec data exist",
+    "Official NSE OHLC not fetched directly; single secondary source used"
+  ],
+  "levels": {
+    "nifty": {
+      "previous_close": 25719.45,
+      "expected_open": null,
+      "supports": [
+        {"level": 25613.15, "strength": "normal", "methods": ["pivot S1"], "if_broken": "opens the way to the 25,500 zone"},
+        {"level": 25506.85, "strength": "strong", "methods": ["pivot S2", "highest put OI area 25,500"], "if_broken": "bearish, targets 25,309 (S3) and 25,200"}
+      ],
+      "resistances": [
+        {"level": 25810.70, "strength": "normal", "methods": ["pivot P"], "if_broken": "recovery toward 25,917"},
+        {"level": 25917.00, "strength": "normal", "methods": ["pivot R1"], "if_broken": "tests the 26,000 call wall"},
+        {"level": 26000, "strength": "strong", "methods": ["highest call OI area 26,000", "prev high 26,008.25"], "if_broken": "bullish, targets 26,115 (R2) and 26,100+"}
+      ],
+      "pivots": {"P": 25810.70, "R1": 25917.00, "R2": 26114.55, "R3": 26220.85, "S1": 25613.15, "S2": 25506.85, "S3": 25309.30},
+      "likely_range": [25500, 25920]
+    },
+    "banknifty": {
+      "previous_close": 63869.55,
+      "supports": [
+        {"level": 63637.87, "strength": "normal", "methods": ["pivot S1"], "if_broken": "opens the way to 63,400"},
+        {"level": 63406.18, "strength": "normal", "methods": ["pivot S2"], "if_broken": "weak, 63,000 put base next"},
+        {"level": 63000, "strength": "strong", "methods": ["highest put OI area 63,000", "pivot S3 62,978.92"], "if_broken": "bearish, targets 62,500"}
+      ],
+      "resistances": [
+        {"level": 64065.13, "strength": "strong", "methods": ["pivot P", "highest call OI area 64,000"], "if_broken": "recovery toward 64,300"},
+        {"level": 64296.82, "strength": "normal", "methods": ["pivot R1"], "if_broken": "bullish, targets 64,724 (R2)"}
+      ],
+      "pivots": {"P": 64065.13, "R1": 64296.82, "R2": 64724.08, "R3": 64955.77, "S1": 63637.87, "S2": 63406.18, "S3": 62978.92},
+      "likely_range": [63400, 64300]
+    }
+  }
+}
