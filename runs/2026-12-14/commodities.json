@@ -1,0 +1,71 @@
+{
+  "agent": "commodities",
+  "generated_at_ist": "2026-12-14T07:45:00+05:30",
+  "status": "partial",
+  "signal": 2,
+  "signal_confidence": "low",
+  "headline": "Brent plunged 6.0% to $84.77 on Friday's settle, a strongly bullish crude signal for India, though only one source supports it and natural gas and aluminium are missing.",
+  "evidence": [
+    {
+      "metric": "Brent crude (Feb) settle, single source",
+      "value": 84.77,
+      "change_pct": -6.0,
+      "as_of_ist": "2026-12-12T02:30:00+05:30",
+      "data_type": "close",
+      "source": "The Star Malaysia, crude futures settle report, ICE Futures Europe. Change was -$5.41. The as-of time is approximate, set to the ICE settle on Fri 2026-12-11. The page gave no explicit time.",
+      "url": "https://www.thestar.com.my/news/world/2026/12/12/crude-futures-settle-lower"
+    },
+    {
+      "metric": "WTI crude (Jan) settle, single source",
+      "value": 77.20,
+      "change_pct": -5.75,
+      "as_of_ist": "2026-12-12T02:30:00+05:30",
+      "data_type": "close",
+      "source": "The Star Malaysia, crude futures settle report, NYMEX. Change was -$4.71. The as-of time is approximate, set to the NYMEX settle on Fri 2026-12-11. The page gave no explicit time.",
+      "url": "https://www.thestar.com.my/news/world/2026/12/12/crude-futures-settle-lower"
+    },
+    {
+      "metric": "Gold (USD/oz), single source",
+      "value": 3732.06,
+      "change_pct": 1.32,
+      "as_of_ist": "2026-12-12T04:00:00+05:30",
+      "data_type": "close",
+      "source": "metalcharts.org market report for Fri 2026-12-11, published 22:30 UTC. Change is measured from the prior 5 PM New York close.",
+      "url": "https://metalcharts.org/market-report/2026-12-11"
+    },
+    {
+      "metric": "Silver (USD/oz), single source",
+      "value": 43.84,
+      "change_pct": 1.62,
+      "as_of_ist": "2026-12-12T04:00:00+05:30",
+      "data_type": "close",
+      "source": "metalcharts.org market report for Fri 2026-12-11, published 22:30 UTC.",
+      "url": "https://metalcharts.org/market-report/2026-12-11"
+    },
+    {
+      "metric": "Copper COMEX futures (USD/lb), single source",
+      "value": 5.4885,
+      "change_pct": -0.29,
+      "as_of_ist": "2026-12-12T04:00:00+05:30",
+      "data_type": "close",
+      "source": "metalcharts.org market report for Fri 2026-12-11, published 22:30 UTC.",
+      "url": "https://metalcharts.org/market-report/2026-12-11"
+    }
+  ],
+  "india_read_through": "Brent down more than 2% scores +2 under the crude rule. Lower crude eases pressure on India's import bill and current account, supports the rupee and reduces imported inflation, which helps the case for RBI easing. OMCs (BPCL, HPCL, IOC) gain from wider marketing margins and lower under-recovery risk. Paints (raw materials are crude derivatives), aviation (ATF is a large share of costs) and tyres (synthetic rubber and carbon black) benefit from lower input costs. Upstream oil (ONGC, Oil India) is negative because realisations fall. Copper is slightly lower, so the metals read is neutral, and base metals matter less for the index than crude. Gold and silver are firm, which is a mild positive for gold financiers (Muthoot, Manappuram) through collateral values. Higher gold prices also widen the import bill slightly, but this is minor next to the crude move.",
+  "sectors_positive": ["OMCs (BPCL, HPCL, IOC)", "Paints", "Aviation", "Tyres", "Gold financiers"],
+  "sectors_negative": ["Upstream oil (ONGC, Oil India)"],
+  "risks": [
+    "single source: the Brent and WTI settles come from one report (The Star Malaysia). A 6% one-day drop is large and should be cross-checked against ICE or CME data.",
+    "conflict: Brent change 6.0% on Dec 11 sits oddly with earlier reports of Brent at $89.70 on Dec 9 (Nation Thailand) and $90.18 on Dec 10 (Dec 11 article). A drop to $84.77 implies a roughly $5 fall. This is consistent in size with 90.18 less 5.41, so the figures agree, but the Dec 11 level is not independently confirmed.",
+    "The Brent move was not checked against Monday Asian trading. A rebound could change the signal at the open.",
+    "Metals sources show high volatility: gold fell 3.9% and silver fell 8.2% on Dec 10 before rebounding on Dec 11 (metalcharts.org).",
+    "Gulf tanker attacks and Middle East supply risk could reverse the crude decline quickly."
+  ],
+  "missing_data": [
+    "Natural gas (Henry Hub): no exchange settlement found for Dec 11. Only a Kalshi digest and an index reading were available, and both are non-primary and inconsistent ($3.73 vs $3.515), so they were left out.",
+    "Aluminium (LME): no 2026-12-11 price found. The SMM page had empty price fields and the alcircle Dec 11 figure appeared to be from 2025.",
+    "Copper LME price: only a COMEX figure was found, and the Fastmarkets Dec 13 page turned out to be dated 2017, so it was discarded.",
+    "Monday 2026-12-14 Asian-session crude price: no dated report found."
+  ]
+}

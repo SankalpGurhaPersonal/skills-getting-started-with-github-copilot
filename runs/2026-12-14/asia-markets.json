@@ -1,0 +1,68 @@
+{
+  "agent": "asia-markets",
+  "generated_at_ist": "2026-12-14T07:50:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "Asia firmer on a chip-led tech rebound (Nikkei +2.34%, Kospi +2.1%, Taiwan +2%+, MSCI Asia-Pacific +0.6%), but Hang Seng and China data are missing.",
+  "evidence": [
+    {
+      "metric": "Nikkei 225 (single source; article says 'closed' but Tokyo's session ends about 12:00 IST, so treat as intraday)",
+      "value": 58911.64,
+      "change_pct": 2.34,
+      "as_of_ist": "2026-12-14T06:47:00+05:30",
+      "data_type": "delayed",
+      "source": "Global Eye 24",
+      "url": "https://globaleye24.com/news/asian-stocks-rally-as-nikkei-jumps-2-3-pct-and-kospi-2-1-pct-5282"
+    },
+    {
+      "metric": "Kospi change (single source; level not given, ticker 5,146.75 +1.63% has no stated time and is not used)",
+      "value": null,
+      "change_pct": 2.1,
+      "as_of_ist": "2026-12-14T06:47:00+05:30",
+      "data_type": "delayed",
+      "source": "Global Eye 24",
+      "url": "https://globaleye24.com/news/asian-stocks-rally-as-nikkei-jumps-2-3-pct-and-kospi-2-1-pct-5282"
+    },
+    {
+      "metric": "Taiwan shares, 'up over 2%' (single source; index level not given)",
+      "value": null,
+      "change_pct": 2.0,
+      "as_of_ist": "2026-12-14T06:47:00+05:30",
+      "data_type": "delayed",
+      "source": "Global Eye 24",
+      "url": "https://globaleye24.com/news/asian-stocks-rally-as-nikkei-jumps-2-3-pct-and-kospi-2-1-pct-5282"
+    },
+    {
+      "metric": "MSCI Asia-Pacific index change (single source)",
+      "value": null,
+      "change_pct": 0.6,
+      "as_of_ist": "2026-12-14T06:47:00+05:30",
+      "data_type": "delayed",
+      "source": "Global Eye 24",
+      "url": "https://globaleye24.com/news/asian-stocks-rally-as-nikkei-jumps-2-3-pct-and-kospi-2-1-pct-5282"
+    }
+  ],
+  "india_read_through": "A chip and AI led rebound across Japan, Korea and Taiwan is mildly supportive for emerging-market risk appetite and could help foreign flows. It would favour Indian IT and electronics through the Taiwan and Korea tech read. There is no confirmed Hang Seng or mainland China data, so the metals read via China is unknown. The move is tech-concentrated, and it follows a sharp sell-off on Friday Dec 11 (Nikkei -3.76%, Kospi -5.36% per one report), so part of it may be a bounce.",
+  "sectors_positive": ["IT", "Electronics/semiconductors"],
+  "sectors_negative": [],
+  "risks": [
+    "Friday Dec 11 sell-off (Nikkei -3.76%, Hang Seng -1.15%, Shanghai -0.16%, Kospi -5.36%) makes today's gains a possible rebound, and volatility is high.",
+    "conflict: Hang Seng Dec 11 change -1.15% (squawknews.com report) vs -0.88% to 22,227.41 (another listing); the sources have different as-of times and are not clearly in conflict.",
+    "All values come from one secondary source with a 06:47 IST timestamp; breadth is only partly known.",
+    "Oil is near $85."
+  ],
+  "missing_data": [
+    "Hang Seng: no confirmed Monday value found",
+    "Hang Seng Tech: not found",
+    "Shanghai Composite: no Monday value found",
+    "CSI 300: not found",
+    "TOPIX: not found",
+    "ASX 200: not found",
+    "Straits Times Index: not found",
+    "Taiex level: not found, only 'up over 2%' from the article",
+    "Kospi level: not found",
+    "cnbc.com/world-markets: no index data on the page",
+    "Holiday status: no holiday found, but not verified for every market"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "agent": "nifty-levels",
+  "generated_at_ist": "2026-12-14T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Nifty pivot 25,808.53 with strong support near 25,663/25,600 and strong resistance near 26,000/26,067; Bank Nifty pivot 64,210.90, range 63,782-64,982. GIFT Nifty, max pain and moving averages not found.",
+  "evidence": [
+    {"metric": "Nifty 50 previous session OHLC (11 Dec 2026): O 25,590.35 H 25,953.90 L 25,549.90 C 25,921.80 (+202.35, +0.79%); single source", "value": 25921.80, "change_pct": 0.79, "as_of_ist": "2026-12-11T15:30:00+05:30", "data_type": "close", "source": "Oquilia closing report; close cross-checked with Kotak Neo (25,921.80, posted 16:25 IST)", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-11-december-2026"},
+    {"metric": "Bank Nifty previous session OHLC (11 Dec 2026): O 63,536.35 H 64,639.85 L 63,439.95 C 64,552.90 (prev close 63,869.55); single source", "value": 64552.90, "change_pct": 1.07, "as_of_ist": "2026-12-11T15:30:00+05:30", "data_type": "close", "source": "Univest closing note", "url": "https://univest.in/blogs/bank-nifty-today-closes-above-64500-axis-bank-kotak-hdfc-bank-lead-gains-december-11-2026"},
+    {"metric": "Nifty classic pivots, calculated from H 25,953.90 L 25,549.90 C 25,921.80: P=(25953.90+25549.90+25921.80)/3=77425.60/3=25808.53; range=404.00; R1=2P-L=51617.07-25549.90=26067.17; S1=2P-H=51617.07-25953.90=25663.17; R2=P+404=26212.53; S2=P-404=25404.53; R3=H+2(P-L)=25953.90+517.27=26471.17; S3=L-2(H-P)=25549.90-290.73=25259.17; single source", "value": 25808.53, "change_pct": null, "as_of_ist": "2026-12-14T07:50:00+05:30", "data_type": "close", "source": "calculated", "url": ""},
+    {"metric": "Bank Nifty classic pivots, calculated from H 64,639.85 L 63,439.95 C 64,552.90: P=192632.70/3=64210.90; range=1199.90; R1=128421.80-63439.95=64981.85; S1=128421.80-64639.85=63781.95; R2=64210.90+1199.90=65410.80; S2=64210.90-1199.90=63011.00; R3=64639.85+2(770.95)=66181.75; S3=63439.95-2(428.95)=62582.05; single source", "value": 64210.90, "change_pct": null, "as_of_ist": "2026-12-14T07:50:00+05:30", "data_type": "close", "source": "calculated", "url": ""},
+    {"metric": "Nifty option OI, 15 Dec 2026 weekly expiry: highest call OI 26,000 (~1.79 cr), 2nd 25,900 (~1.26 cr); highest put OI 25,500 (~1.59 cr), 2nd 25,600 (~1.44 cr); PCR ~0.92; single source, intraday snapshot from the prior session so may have changed", "value": null, "change_pct": null, "as_of_ist": "2026-12-11T10:33:00+05:30", "data_type": "delayed", "source": "Univest pre-open levels note", "url": "https://univest.in/blogs/nifty-support-and-resistance-today-nifty-50-bank-nifty-levels-options-data-december-11-2026"},
+    {"metric": "Bank Nifty option OI, 29 Dec 2026 monthly expiry: no strike-level figures; source only says 64,000 has large call and put OI; PCR ~0.89; single source", "value": 64000, "change_pct": null, "as_of_ist": "2026-12-11T10:33:00+05:30", "data_type": "delayed", "source": "Univest pre-open levels note", "url": "https://univest.in/blogs/nifty-support-and-resistance-today-nifty-50-bank-nifty-levels-options-data-december-11-2026"},
+    {"metric": "Nifty recent session highs and lows used as swing points: 9 Dec H 26,041.85 L 25,840.20 C 25,963.35; 10 Dec O 25,891.15 H 26,008.25 L 25,704.40 C 25,719.45; 11 Dec H 25,953.90 L 25,549.90. Covers only 3 sessions; 5- and 20-session swings are incomplete", "value": 26041.85, "change_pct": null, "as_of_ist": "2026-12-11T15:30:00+05:30", "data_type": "close", "source": "Oquilia closing reports (9, 10, 11 Dec)", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-09-december-2026"}
+  ],
+  "india_read_through": "No GIFT Nifty reading was found, so ranking is measured from the 11 Dec close (Nifty 25,921.80, Bank Nifty 64,552.90). Nifty closed above its pivot (25,808.53) after a rebound from the 25,549.90 low, and sits just under a strong resistance zone at 26,000-26,067 (26,000 highest call OI, 10 Dec high 26,008.25, R1 26,067.17). Strong support is at 25,663 (S1) / 25,600 (2nd-highest put OI). Likely Nifty range 25,663-26,067. Bank Nifty likely range 63,782-64,982, with 64,640 (prior high) then 64,982/65,000 above and the 64,211 pivot and 64,000 below. Level most likely to change direction: Nifty 26,000 (sustained break above opens 26,067/26,213; rejection returns it to the pivot 25,808); for Bank Nifty, 64,000.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Nifty OI levels are from a 10:33 IST 11 Dec snapshot and the weekly expiry is 15 Dec, so OI may shift or unwind today",
+    "Opening gap unknown: GIFT Nifty not found, so levels are ranked against the previous close and may need re-ranking after the open",
+    "Prior session OHLC from a single source for each index"
+  ],
+  "missing_data": [
+    "GIFT Nifty last price and implied open: no 14 Dec 2026 report found",
+    "Max pain for Nifty and Bank Nifty: not found for the current expiry",
+    "Bank Nifty strike-level highest call and put OI: not found",
+    "20, 50 and 200 day moving averages for both indices: no sourced value found",
+    "5-session and 20-session swing high and low: only 9-11 Dec found for Nifty; none for Bank Nifty",
+    "oquilia 8 Dec closing report 404; official NSE values not fetched"
+  ],
+  "levels": {
+    "nifty": {
+      "previous_close": 25921.80,
+      "expected_open": null,
+      "supports": [
+        {"level": 25808.53, "strength": "normal", "methods": ["classic pivot P"], "if_broken": "loses the day's balance point; opens a drop to 25,663"},
+        {"level": 25663.17, "strength": "strong", "methods": ["pivot S1", "2nd-highest put OI 25,600 (within 0.25%)"], "if_broken": "bearish shift, targets 25,550 low and the 25,500 put OI wall"}
+      ],
+      "resistances": [
+        {"level": 25953.90, "strength": "normal", "methods": ["previous session high"], "if_broken": "clears the way to the 26,000 zone"},
+        {"level": 26000.00, "strength": "strong", "methods": ["highest call OI 26,000", "10 Dec high 26,008.25", "pivot R1 26,067.17 (within 0.26%)"], "if_broken": "bullish breakout toward 26,213 (R2) and the 9 Dec high 26,041.85 area first"}
+      ],
+      "pivots": {"P": 25808.53, "R1": 26067.17, "R2": 26212.53, "R3": 26471.17, "S1": 25663.17, "S2": 25404.53, "S3": 25259.17},
+      "likely_range": [25663, 26067]
+    },
+    "banknifty": {
+      "previous_close": 64552.90,
+      "supports": [
+        {"level": 64210.90, "strength": "normal", "methods": ["classic pivot P"], "if_broken": "momentum fades; opens a move toward 64,000"},
+        {"level": 64000.00, "strength": "normal", "methods": ["large call and put OI per Univest (no figures)", "round level near P, 0.33% away"], "if_broken": "bearish, targets S1 63,782 and the 63,440 low"}
+      ],
+      "resistances": [
+        {"level": 64639.85, "strength": "normal", "methods": ["previous session high"], "if_broken": "extends rally toward 64,982"},
+        {"level": 64981.85, "strength": "normal", "methods": ["pivot R1", "Univest resistance 65,000 (price-based, not OI)"], "if_broken": "bullish breakout toward R2 65,411"}
+      ],
+      "pivots": {"P": 64210.90, "R1": 64981.85, "R2": 65410.80, "R3": 66181.75, "S1": 63781.95, "S2": 63011.00, "S3": 62582.05},
+      "likely_range": [63782, 64982]
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "agent": "india-earnings",
+  "generated_at_ist": "2026-12-14T07:50:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No results calendar for 12-14 could be opened; mid-December is outside results season so few or no Nifty 50 results are expected, but this is unverified.",
+  "evidence": [],
+  "india_read_through": "Unverified. Mid-December falls between the Q2 (ends mid-Nov) and Q3 (starts mid-Jan) seasons, so no earnings-driven Nifty move is expected. No calendar confirmed this.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Absence of results is inferred from the season calendar only, not from a dated results calendar."
+  ],
+  "missing_data": [
+    "nseindia.com board meetings 503 (one attempt, no retry)",
+    "moneycontrol.com results calendar blocked by fetch tool",
+    "trendlyne.com results calendar 405",
+    "web search returned only 2025 and Oct-Nov results pages, nothing dated 2026-12-12 to 2026-12-14",
+    "bseindia.com, Economic Times, Business Standard dated pages, Tickertape not tried"
+  ]
+}

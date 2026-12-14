@@ -1,0 +1,47 @@
+{
+  "agent": "india-technicals",
+  "generated_at_ist": "2026-12-14T07:55:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Nifty closed Friday at 25,921.80 (+0.79%) above its 20 DMA but under 26,000 resistance, with weak breadth and a down smallcap index, so the structure reads range-bound; pivots, RSI, MACD and the 50/200 DMA could not be sourced.",
+  "evidence": [
+    {"metric": "Nifty 50 close (single source for OHLC)", "value": 25921.80, "change_pct": 0.79, "as_of_ist": "2026-12-11T15:30:00+05:30", "data_type": "close", "source": "Free Press Journal (close, change); Kotak Neo (close)", "url": "https://freepressjournal.in/business/sensex-settles-765-points-higher-nifty-closes-above-25900-as-banking-stocks-fuel-market-recovery"},
+    {"metric": "Nifty 50 open (single source)", "value": 25590, "change_pct": null, "as_of_ist": "2026-12-11T15:30:00+05:30", "data_type": "close", "source": "Liquide blog", "url": "https://blog.liquide.life/share-market-today-nifty-gains-202-points-to-25-921-sensex-rallies-765-points-amid-broad-based-buying/"},
+    {"metric": "Nifty 50 high (single source)", "value": 25953, "change_pct": null, "as_of_ist": "2026-12-11T15:30:00+05:30", "data_type": "close", "source": "Liquide blog", "url": "https://blog.liquide.life/share-market-today-nifty-gains-202-points-to-25-921-sensex-rallies-765-points-amid-broad-based-buying/"},
+    {"metric": "Nifty 50 previous close before Friday (calculated: 25,921.80 - 202.35)", "value": 25719.45, "change_pct": null, "as_of_ist": "2026-12-10T15:30:00+05:30", "data_type": "close", "source": "Calculated from Free Press Journal close and point change", "url": "https://freepressjournal.in/business/sensex-settles-765-points-higher-nifty-closes-above-25900-as-banking-stocks-fuel-market-recovery"},
+    {"metric": "Sensex close", "value": 84605.19, "change_pct": 0.91, "as_of_ist": "2026-12-11T15:30:00+05:30", "data_type": "close", "source": "Free Press Journal; Kotak Neo", "url": "https://www.kotakneo.com/news/market-news/closing-bell-11-december-2026-benchmarks-recover-from-early-selling-pressure-close-in-positive-territory/"},
+    {"metric": "Bank Nifty close", "value": 64552.90, "change_pct": 1.07, "as_of_ist": "2026-12-11T15:30:00+05:30", "data_type": "close", "source": "Liquide blog (close); change from search summary of newkerala.com", "url": "https://blog.liquide.life/share-market-today-nifty-gains-202-points-to-25-921-sensex-rallies-765-points-amid-broad-based-buying/"},
+    {"metric": "Bank Nifty open (single source)", "value": 63536, "change_pct": null, "as_of_ist": "2026-12-11T15:30:00+05:30", "data_type": "close", "source": "Liquide blog", "url": "https://blog.liquide.life/share-market-today-nifty-gains-202-points-to-25-921-sensex-rallies-765-points-amid-broad-based-buying/"},
+    {"metric": "Bank Nifty high (single source)", "value": 64639, "change_pct": null, "as_of_ist": "2026-12-11T15:30:00+05:30", "data_type": "close", "source": "Liquide blog", "url": "https://blog.liquide.life/share-market-today-nifty-gains-202-points-to-25-921-sensex-rallies-765-points-amid-broad-based-buying/"},
+    {"metric": "Nifty support/resistance (broker commentary): support 25,800 and 25,700; resistance 26,000 and 26,000-26,100", "value": "S 25800/25700; R 26000/26100", "change_pct": null, "as_of_ist": "2026-12-11T16:30:00+05:30", "data_type": "close", "source": "Liquide blog (25,800/26,000); DD India quoting analysts (25,700; 26,000-26,100)", "url": "https://ddindia.co.in/2026/12/sensex-climbs-765-points-nifty-tops-25900-as-auto-banks-lead-rally/"},
+    {"metric": "Bank Nifty support/resistance (broker commentary)", "value": "S 64200; R 64800", "change_pct": null, "as_of_ist": "2026-12-11T16:30:00+05:30", "data_type": "close", "source": "Liquide blog", "url": "https://blog.liquide.life/share-market-today-nifty-gains-202-points-to-25-921-sensex-rallies-765-points-amid-broad-based-buying/"},
+    {"metric": "Nifty vs 20 DMA: holding above (qualitative, DMA value not given; single source)", "value": "above 20 DMA", "change_pct": null, "as_of_ist": "2026-12-11T16:30:00+05:30", "data_type": "close", "source": "DD India quoting analysts", "url": "https://ddindia.co.in/2026/12/sensex-climbs-765-points-nifty-tops-25900-as-auto-banks-lead-rally/"},
+    {"metric": "Market breadth advancing/declining/unchanged (exchange not named; single source)", "value": "1873 / 2305 / 199", "change_pct": null, "as_of_ist": "2026-12-11T16:13:00+05:30", "data_type": "close", "source": "Free Press Journal", "url": "https://freepressjournal.in/business/sensex-settles-765-points-higher-nifty-closes-above-25900-as-banking-stocks-fuel-market-recovery"},
+    {"metric": "Advance-decline ratio (calculated: 1873 / 2305)", "value": 0.81, "change_pct": null, "as_of_ist": "2026-12-11T16:13:00+05:30", "data_type": "close", "source": "Calculated from Free Press Journal breadth counts", "url": "https://freepressjournal.in/business/sensex-settles-765-points-higher-nifty-closes-above-25900-as-banking-stocks-fuel-market-recovery"},
+    {"metric": "Nifty Midcap 100", "value": "flat/modestly higher", "change_pct": 0.13, "as_of_ist": "2026-12-11T15:30:00+05:30", "data_type": "close", "source": "Kotak Neo", "url": "https://www.kotakneo.com/news/market-news/closing-bell-11-december-2026-benchmarks-recover-from-early-selling-pressure-close-in-positive-territory/"},
+    {"metric": "Nifty Smallcap 100", "value": "lower", "change_pct": -0.40, "as_of_ist": "2026-12-11T15:30:00+05:30", "data_type": "close", "source": "Kotak Neo", "url": "https://www.kotakneo.com/news/market-news/closing-bell-11-december-2026-benchmarks-recover-from-early-selling-pressure-close-in-positive-territory/"},
+    {"metric": "India VIX", "value": 14.83, "change_pct": 2.0, "as_of_ist": "2026-12-11T16:13:00+05:30", "data_type": "close", "source": "Free Press Journal (change is 'over 2%')", "url": "https://freepressjournal.in/business/sensex-settles-765-points-higher-nifty-closes-above-25900-as-banking-stocks-fuel-market-recovery"}
+  ],
+  "india_read_through": "Nifty: 26,000 is the key level. A decisive close above it (analysts cite 26,100 then about 26,500) would turn the structure bullish, while a break below 25,800 then 25,700 would undo Friday's recovery and point to a range-bound or weaker session. Bank Nifty: 64,800 is resistance and 64,200 is support. Holding above 64,800 would confirm bank-led leadership, and a slide below 64,200 would put Friday's close of 64,552.90 and the lower half of the day's 63,536 to 64,639 range back in play. Classic pivots could not be computed because the Friday low was not sourced for either index.",
+  "sectors_positive": ["Auto", "Private Banks", "PSU Banks", "Financial Services", "Realty"],
+  "sectors_negative": ["IT", "Metal"],
+  "risks": [
+    "Friday's rally came off an early sell-off and breadth stayed negative (A/D 0.81), so the move was narrow and led by banks and autos.",
+    "Smallcap index fell 0.40% while the Nifty rose, which is a divergence.",
+    "Nifty 26,000 is a round-number resistance that has capped the index.",
+    "Nifty open, high and Bank Nifty OHLC each come from a single blog source. The Nifty low was not found.",
+    "Signal 0 reflects incomplete data, not a measured neutral. Price above the 20 DMA and a rising index would lean +1, while weak breadth leans the other way."
+  ],
+  "missing_data": [
+    "Nifty 50 previous-session low: not stated by any source found, so classic pivots (P, R1, R2, S1, S2) not calculated",
+    "Bank Nifty previous-session low: not stated by any source found, so classic pivots not calculated",
+    "Sensex open, high, low: not stated by any source found",
+    "20, 50 and 200 DMA values: not found (only a qualitative 'above 20 DMA' for Nifty); Bank Nifty DMAs not found",
+    "RSI(14) and MACD for Nifty, Sensex, Bank Nifty: not found",
+    "Official NSE advance-decline ratio: nseindia.com not queried; breadth taken from a media report with no named exchange",
+    "Nifty Midcap and Smallcap multi-day trend: only the single-day change found",
+    "trendlyne.com technical page returned HTTP 405",
+    "Pre-market outlook for 2026-12-14 not found"
+  ]
+}

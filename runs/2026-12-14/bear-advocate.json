@@ -1,0 +1,55 @@
+{
+  "agent": "bear-advocate",
+  "generated_at_ist": "2026-12-14 (exact time not recorded: no shell access to run TZ=Asia/Kolkata date; written after data-verifier at 2026-12-14T08:10:00+05:30)",
+  "status": "complete",
+  "signal": null,
+  "thesis": "Friday's +0.79% Nifty rally was narrow (A/D 0.81, Smallcap 100 -0.40%), and the implied GIFT gap-up of about +158 points opens straight into the 26,000-26,100 resistance band. Max pain at 25,900 sits just below the 25,921.80 previous close ahead of the 15 Dec weekly expiry, so a fade of the gap toward or below the previous close is plausible. Still, the whole gap has to be erased for a Bearish close, so the case is weak.",
+  "best_facts": [
+    {
+      "fact": "Friday's rally had negative breadth: decliners outnumbered advancers while the Nifty rose 0.79%, and the Smallcap 100 fell 0.40% (Kotak Neo, same report file). The move was narrow and led by banks and autos.",
+      "source_file": "runs/2026-12-14/india-technicals.json",
+      "metric": "Advance-decline ratio (calculated: 1873 / 2305; exchange not named; single source)",
+      "value": 0.81,
+      "as_of_ist": "2026-12-11T16:13:00+05:30"
+    },
+    {
+      "fact": "Broker-cited resistance sits at 26,000 and 26,000-26,100, the same zone as the GIFT Nifty quote of 26,080 (gift-nifty-tracker, 2026-12-14T07:39:00+05:30, single source, unverified per data-verifier). That GIFT quote is -0.02% on its own previous close and sits mid-range between 26,050 and 26,131.5. So the implied open starts at resistance, with no momentum shown yet.",
+      "source_file": "runs/2026-12-14/india-technicals.json",
+      "metric": "Nifty support/resistance (broker commentary)",
+      "value": "S 25800/25700; R 26000/26100",
+      "as_of_ist": "2026-12-11T16:30:00+05:30"
+    },
+    {
+      "fact": "Option max pain is 25,900, just below the 25,921.80 previous close, and the child report reads it as a pinning pull ahead of the weekly expiry. A pin toward 25,900 would put the close below the previous close.",
+      "source_file": "runs/2026-12-14/derivatives-positioning.json",
+      "metric": "Nifty max pain (single source)",
+      "value": 25900,
+      "as_of_ist": "2026-12-11T16:08:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "Nifty 50 closes above the 25,921.80 previous close at 15:30 IST on 2026-12-14. This is the definitional invalidation.",
+    "Nifty opens at or near the GIFT-implied 26,080 at 09:15 IST and holds above 26,000 through the first hour (to about 10:15 IST). A gap that holds above the resistance zone makes a full fade unlikely.",
+    "Nifty takes out 26,100 (the upper analyst resistance) at any time during the 2026-12-14 cash session (09:15-15:30 IST).",
+    "Breadth turns clearly positive in the opening hour, with the Smallcap 100 trading up alongside the Nifty. That would remove the narrow-rally argument.",
+    "Hang Seng and Shanghai, both missing from the run, open firm on 2026-12-14 (around 07:15 IST for Hong Kong). Together with the Nikkei/Kospi/Taiwan rally, that would confirm a broad Asian risk-on move rather than a tech-only bounce.",
+    "Nifty holds above 25,800 (first support) all session. A bear case needs at least a revisit of 25,900-25,920, so a dip that stops well above that level weakens it."
+  ],
+  "counter_arguments": [
+    "GIFT Nifty at 26,080 implies about +158 points (+0.61%) over the previous close. To close Bearish the market must give back the entire gap plus more. This is the strongest bull point and the main reason this case is weak. It matters somewhat less because the quote is single source, the contract month and basis are unverified (data-verifier status: unverified), and the futures premium to spot is unknown, so the true spot-equivalent gap is probably smaller.",
+    "Brent fell 6.0% to 84.77 (commodities, 2026-12-12T02:30:00+05:30, verified by data-verifier). That is a real macro positive for India and carries the only +2 signal. It matters less for today's close because no Monday Asian crude price was found, the move came 2.5 days before the open, and some of it is probably already in GIFT Nifty.",
+    "Asia is rallying: Nikkei +2.34%, Kospi +2.1%, Taiwan +2%+ (asia-markets, 2026-12-14T06:47:00+05:30). It matters less because data-verifier flags the Nikkei as unverified and intraday. The gains follow Friday's sharp Asian sell-off (Nikkei -3.76%, Kospi -5.36%), are concentrated in chips, and MSCI Asia-Pacific is only +0.6%. Hang Seng and China are missing.",
+    "Derivatives lean bullish: PCR 1.206 with put support at 25,500. This matters less because data-verifier lists the PCR as unverified, the child reports a conflicting 0.76 (Quantsapp, undated), and the highest-put-OI strike conflicts (25,500 vs 25,000).",
+    "DIIs bought +22,786.27 cr over 5 sessions and +1,272.32 cr on 11 Dec (institutional-flows), and FII index-futures net short narrowed by 1,953 contracts. Domestic buying cushions dips. This matters, but it describes a floor, not a reason to close above the previous close after a gap-up fade. FII cash was -444.45 cr on 11 Dec and has been two-way month to date, and data-verifier notes the sign flips on an NSE-only basis.",
+    "Private-bank ADRs were strong (HDB +3.06%, IBN +0.95%) and Nifty held above its 20 DMA. This is a bank-led bull argument. It is largely the same Friday US rebound that GIFT Nifty already reflects, so it does not add an independent reason."
+  ],
+  "double_counting_notes": [
+    "Group A, global risk-off (counted once, and only as background, not as a best fact): the S&P 500 weekly -3.17%, the CBOE VIX close of 23.31, the Thursday Nasdaq-100/SOX AI-financing sell-off, the Fed rate hike, the DAX -1.31% and Euro Stoxx 50 -0.11% on Friday, and Friday's Asian sell-off (Nikkei -3.76%, Kospi -5.36%) all come from one global risk-off episode in the week to 11 Dec. All of it predates or is already netted into the GIFT Nifty quote, so none of it is a fresh bear reason for 14 Dec.",
+    "Group B, rebound (counted once on the bull side): the Friday Nasdaq +1.1%/SOXX +3.89% bounce, the HDB/IBN ADR gains, Monday's Nikkei/Kospi/Taiwan rally and the GIFT Nifty gap-up are one risk-on rebound. They are listed together as a single counter-argument, not three.",
+    "Group C, crude: Brent -6.0% (commodities) and WTI -5.98%/-5.75% (us-markets and commodities) are one oil event reported by two agents. The us-markets energy sector -4.5% is the same event seen in US equities.",
+    "Europe's -1 signal is not used as a separate bear fact. Its own report says the US Friday close probably supersedes it, and it is part of Group A.",
+    "The RBI 50 bp hike to 6.00% (fx-rates, 2026-12-04) is not used. india-news-policy says it is already priced in, and it falls outside the overnight window.",
+    "Breadth (A/D 0.81) and the Smallcap 100 -0.40% are one narrow-rally observation from the same session, so they are counted as one fact."
+  ],
+  "case_strength": "weak"
+}

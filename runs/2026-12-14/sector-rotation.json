@@ -1,0 +1,57 @@
+{
+  "agent": "sector-rotation",
+  "generated_at_ist": "2026-12-14T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Only Friday's NSE sector closes and Brent were sourced; US overnight, ADR, LME and yield data not found, so most sectors are low-confidence.",
+  "evidence": [
+    {"metric": "Nifty 50 close (Fri 11 Dec) - single source", "value": 25921.80, "change_pct": 0.79, "as_of_ist": "2026-12-11T16:25:00+05:30", "data_type": "close", "source": "Kotak Neo closing bell", "url": "https://www.kotakneo.com/news/market-news/closing-bell-11-december-2026-benchmarks-recover-from-early-selling-pressure-close-in-positive-territory/"},
+    {"metric": "Nifty IT close (Fri 11 Dec) - single source", "value": null, "change_pct": -0.88, "as_of_ist": "2026-12-11T16:25:00+05:30", "data_type": "close", "source": "Kotak Neo closing bell", "url": "https://www.kotakneo.com/news/market-news/closing-bell-11-december-2026-benchmarks-recover-from-early-selling-pressure-close-in-positive-territory/"},
+    {"metric": "Nifty Metal close (Fri 11 Dec) - single source", "value": null, "change_pct": -0.87, "as_of_ist": "2026-12-11T16:25:00+05:30", "data_type": "close", "source": "Kotak Neo closing bell", "url": "https://www.kotakneo.com/news/market-news/closing-bell-11-december-2026-benchmarks-recover-from-early-selling-pressure-close-in-positive-territory/"},
+    {"metric": "Nifty Healthcare close (Fri 11 Dec) - single source", "value": null, "change_pct": 0.07, "as_of_ist": "2026-12-11T16:25:00+05:30", "data_type": "close", "source": "Kotak Neo closing bell", "url": "https://www.kotakneo.com/news/market-news/closing-bell-11-december-2026-benchmarks-recover-from-early-selling-pressure-close-in-positive-territory/"},
+    {"metric": "Brent crude Feb-2027 (Fri intraday, fell on easing geopolitics) - single source", "value": 86.11, "change_pct": null, "as_of_ist": "2026-12-11T15:33:00+05:30", "data_type": "delayed", "source": "Kotak Neo closing bell", "url": "https://www.kotakneo.com/news/market-news/closing-bell-11-december-2026-benchmarks-recover-from-early-selling-pressure-close-in-positive-territory/"},
+    {"metric": "Nifty Auto close (Fri 11 Dec) - single source, from search snippet of market wrap", "value": null, "change_pct": 1.64, "as_of_ist": "2026-12-11T16:00:00+05:30", "data_type": "close", "source": "5paisa post-market update", "url": "https://www.5paisa.com/blog/post-market-update-11-dec-2026-sensex-surges-765-points-nifty-above-25900"}
+  ],
+  "india_read_through": "Likely leaders: autos and private banks (Friday momentum, Axis Bank, Bajaj Auto, M&M top Nifty gainers) and OMCs if Brent stays near 86 and below recent highs. Likely laggards: IT and metals (both fell about 0.9 percent Friday, no overnight US/LME confirmation) and pharma (Dr Reddy's among top losers). Neutral, low confidence: financials, energy upstream (ONGC a top loser as crude fell), FMCG, realty, defence. This is context only; overnight US close, ADRs, US 10-year yield and LME copper were not found.",
+  "sectors_positive": [
+    "auto: Nifty Auto +1.64% Friday, M&M, Bajaj Auto, Tata Motors PV top Nifty gainers (medium)",
+    "banks: Axis Bank a top Nifty gainer, banks drove about 46% of Nifty gains Friday; no ADR or US yield data (low)",
+    "oil marketing companies: Brent about 86 and easing on geopolitical de-escalation lowers input costs (low)"
+  ],
+  "sectors_negative": [
+    "IT: Nifty IT -0.88% Friday; no Nasdaq/ADR data found (low)",
+    "metals: Nifty Metal -0.87% Friday; no LME copper or China data found (low)",
+    "pharma: Dr Reddy's a top Nifty loser though Nifty Healthcare +0.07%; no FDA or ADR data (low)",
+    "energy: ONGC a top loser as Brent fell (low)"
+  ],
+  "risks": [
+    "neutral: financials (NBFC/insurers) - no cue found (low)",
+    "neutral: FMCG - no cue found (low)",
+    "neutral: realty - no US 10-year yield or sector close found (low)",
+    "neutral: defence - no cue found (low)",
+    "Search results for US Friday close, LME and ADRs returned only older dates; not used per data rules",
+    "Brent figure is from an intraday Friday snapshot, not a close; weekend geopolitical news could shift it"
+  ],
+  "missing_data": [
+    "US index closes for 11 Dec 2026 (Nasdaq 100, SOX, bank indices): not found",
+    "Infosys, Wipro, HDFC Bank, ICICI Bank, Dr Reddy's ADR moves: not found",
+    "US 10-year yield latest: not found",
+    "LME copper and aluminium current prices, China news: not found (only stale or old items)",
+    "Friday closes for Nifty Bank, Pharma, FMCG, Realty, Financial Services, Defence: not found",
+    "Other child reports in runs/2026-12-14/ not available at run time"
+  ],
+  "sector_map": [
+    {"sector": "IT", "cue": "Nifty IT -0.88% Friday; US tech cue unavailable", "direction": "negative", "confidence": "low", "evidence_ref": "Nifty IT close (Fri 11 Dec)"},
+    {"sector": "banks", "cue": "Axis Bank top gainer; banks led Friday rally; US yield and ADRs unavailable", "direction": "positive", "confidence": "low", "evidence_ref": "Nifty 50 close (Fri 11 Dec)"},
+    {"sector": "financials", "cue": "No cue found", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "auto", "cue": "Nifty Auto +1.64% Friday", "direction": "positive", "confidence": "medium", "evidence_ref": "Nifty Auto close (Fri 11 Dec)"},
+    {"sector": "pharma", "cue": "Dr Reddy's top loser; Healthcare +0.07%", "direction": "negative", "confidence": "low", "evidence_ref": "Nifty Healthcare close (Fri 11 Dec)"},
+    {"sector": "metals", "cue": "Nifty Metal -0.87% Friday; LME unavailable", "direction": "negative", "confidence": "low", "evidence_ref": "Nifty Metal close (Fri 11 Dec)"},
+    {"sector": "energy", "cue": "Brent about 86 and falling; ONGC a top loser", "direction": "negative", "confidence": "low", "evidence_ref": "Brent crude Feb-2027"},
+    {"sector": "oil marketing companies", "cue": "Lower Brent about 86 eases input costs", "direction": "positive", "confidence": "low", "evidence_ref": "Brent crude Feb-2027"},
+    {"sector": "FMCG", "cue": "No cue found", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "realty", "cue": "No US 10-year yield or sector data found", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "defence", "cue": "No cue found", "direction": "neutral", "confidence": "low", "evidence_ref": "none"}
+  ]
+}

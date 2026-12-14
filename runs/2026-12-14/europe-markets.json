@@ -1,0 +1,55 @@
+{
+  "agent": "europe-markets",
+  "generated_at_ist": "2026-12-14T07:45:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "Europe closed lower on Friday 11 Dec (DAX -1.31%, FTSE MIB -1.11%, IBEX -1.04%, Euro Stoxx 50 -0.11%, DAX -2.50% on the week), but only one source was found and key indices and sector data are missing.",
+  "evidence": [
+    {
+      "metric": "DAX close change, 11 Dec (single source; index level not stated)",
+      "value": null,
+      "change_pct": -1.31,
+      "as_of_ist": "2026-12-11T22:47:00+05:30",
+      "data_type": "close",
+      "source": "investinglive.com",
+      "url": "https://investinglive.com/stocks/european-stocks-close-lower-across-the-board-as-the-dax-leads-the-weekly-declines"
+    },
+    {
+      "metric": "Euro Stoxx 50 close change, 11 Dec (single source; index level not stated)",
+      "value": null,
+      "change_pct": -0.11,
+      "as_of_ist": "2026-12-11T22:47:00+05:30",
+      "data_type": "close",
+      "source": "investinglive.com",
+      "url": "https://investinglive.com/stocks/european-stocks-close-lower-across-the-board-as-the-dax-leads-the-weekly-declines"
+    },
+    {
+      "metric": "DAX weekly change to 11 Dec: -648.57 points (single source)",
+      "value": -648.57,
+      "change_pct": -2.5,
+      "as_of_ist": "2026-12-11T22:47:00+05:30",
+      "data_type": "close",
+      "source": "investinglive.com",
+      "url": "https://investinglive.com/stocks/european-stocks-close-lower-across-the-board-as-the-dax-leads-the-weekly-declines"
+    }
+  ],
+  "india_read_through": "Mildly negative tone for the Monday open. The DAX fell, and the article said early weakness in banks and energy added to the pressure. That could weigh slightly on Indian banks and energy shares. European-revenue exporters (IT services, pharma, auto components) get no clear read because there are no STOXX 600, FTSE or CAC figures. Europe has low weight and the US Friday close probably supersedes it.",
+  "sectors_positive": [],
+  "sectors_negative": ["European banks (early weakness, no % given)", "European energy (early weakness, no % given)"],
+  "risks": [
+    "single source: all figures come from one investinglive.com article",
+    "possible inconsistency: Euro Stoxx 50 -0.11% looks small next to DAX -1.31%, FTSE MIB -1.11% and IBEX -1.04%. Not verified against a second source.",
+    "US Friday session not checked here, so a reversal of the European move cannot be ruled out",
+    "No Euro Stoxx 50 futures found for Monday morning"
+  ],
+  "missing_data": [
+    "STOXX 600 close and % change: not found in any source",
+    "FTSE 100 close and % change: not found in any source",
+    "CAC 40 close and % change: not found in any source",
+    "DAX and Euro Stoxx 50 closing levels: article gave only percent changes",
+    "European banks sector % change: article gave only qualitative wording",
+    "European energy sector % change: article gave only qualitative wording",
+    "Euro Stoxx 50 futures: no current value found"
+  ]
+}

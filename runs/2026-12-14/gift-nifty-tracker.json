@@ -1,0 +1,54 @@
+{
+  "agent": "gift-nifty-tracker",
+  "generated_at_ist": "2026-12-14T07:45:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "GIFT Nifty near 26,080 implies a gap-up of about +158 points (+0.61% raw) over the 25,921.80 close, but contract month and session are unconfirmed and the basis is unverified.",
+  "evidence": [
+    {
+      "metric": "GIFT Nifty last price (single source; contract month not confirmed on page)",
+      "value": 26080.0,
+      "change_pct": -0.02,
+      "as_of_ist": "2026-12-14T07:39:00+05:30",
+      "data_type": "delayed",
+      "source": "Nifty Trader (public snapshot)",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    },
+    {
+      "metric": "GIFT Nifty day high / day low (labelled Day High/Day Low, not confirmed as overnight window): 26131.5 / 26050",
+      "value": 26080.0,
+      "change_pct": -0.02,
+      "as_of_ist": "2026-12-14T07:39:00+05:30",
+      "data_type": "delayed",
+      "source": "Nifty Trader (public snapshot)",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    },
+    {
+      "metric": "Nifty 50 previous close, 2026-12-11 (single source)",
+      "value": 25921.8,
+      "change_pct": 0.79,
+      "as_of_ist": "2026-12-11T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Kotak Neo Closing Bell (media report of NSE close, not NSE direct)",
+      "url": "https://www.kotakneo.com/news/market-news/closing-bell-11-december-2026-benchmarks-recover-from-early-selling-pressure-close-in-positive-territory/"
+    }
+  ],
+  "india_read_through": "Raw implied gap is +158.2 points (+0.61%) above the 25,921.80 close, pointing to a gap-up open for the Nifty 50. The normal near-month premium to spot is not verified, so the adjusted gap is probably smaller, near the +0.15% to +0.5% band or the upper edge of it, giving +1. GIFT Nifty is flat on its own previous close (-0.02%) and sits mid-range between 26,050 and 26,131.5, so the move looks neither clearly held nor faded. A partial fade of the gap during the cash session is plausible; hold is uncertain.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Contract month not confirmed on source page; Dec futures expire 29 Dec 2026, so the basis may be non-trivial",
+    "Quote is a public snapshot 'last updated 07:39 IST' and may be delayed; session status (GIFT Nifty trading now, which session) not confirmed by an exchange source",
+    "single source for GIFT Nifty price and for Nifty 50 previous close; NSE official close not retrieved",
+    "Overnight high/low and US-close level not available, so held/faded could not be tested rigorously",
+    "Web search results for 2026 data were inconsistent across sources and some cached pages were stale"
+  ],
+  "missing_data": [
+    "GIFT Nifty active contract month: not stated on source page",
+    "GIFT Nifty session status: no exchange (NSE IX) source retrieved",
+    "GIFT Nifty overnight high/low and level at US close: source shows only Day High/Low",
+    "Futures basis / fair-value premium: no verified figure found, not estimated",
+    "NSE official Nifty 50 close from nseindia.com: not retrieved, media report used instead"
+  ]
+}

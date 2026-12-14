@@ -1,0 +1,38 @@
+{
+  "agent": "fx-rates",
+  "generated_at_ist": "2026-12-14T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Rupee, dollar and US yields are essentially flat into the open (USD/INR +0.09%, DXY +0.06%, UST10Y 4.90%), so FX and rates are neutral for Nifty after the RBI's 50 bp hike.",
+  "evidence": [
+    {"metric": "USD/INR (offshore/quote, single source)", "value": 92.3886, "change_pct": 0.09, "as_of_ist": "2026-12-14 (time not stated, pre-open)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/india/currency"},
+    {"metric": "US Dollar Index DXY (single source)", "value": 105.565, "change_pct": 0.06, "as_of_ist": "2026-12-14 (time not stated)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/united-states/currency"},
+    {"metric": "USD/JPY (single source)", "value": 161.39, "change_pct": 0.0, "as_of_ist": "2026-12-14 (time not stated)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/japan/currency"},
+    {"metric": "USD/CNY onshore (CNH quote not available, single source)", "value": 6.6842, "change_pct": -0.02, "as_of_ist": "2026-12-14 (time not stated)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/china/currency"},
+    {"metric": "US 10-year Treasury yield (single source)", "value": 4.904, "change_pct": null, "as_of_ist": "2026-12-14 (time not stated); change about +0.006 pp", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/united-states/government-bond-yield"},
+    {"metric": "US 2-year Treasury yield (single source)", "value": 4.774, "change_pct": null, "as_of_ist": "2026-12-14 (time not stated); change about +0.01 pp", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/united-states/2-year-note-yield"},
+    {"metric": "India 10-year government bond yield, Dec 11 close (single source)", "value": 7.22, "change_pct": null, "as_of_ist": "2026-12-11 (time not stated); change -0.04 pp", "data_type": "close", "source": "Trading Economics", "url": "https://tradingeconomics.com/india/government-bond-yield"},
+    {"metric": "RBI repo rate after 4 Dec 2026 MPC (hike of 50 bp to 6.00%, vote 5-1, stance calibrated tightening; next MPC 3-5 Feb 2027)", "value": 6.0, "change_pct": null, "as_of_ist": "2026-12-04", "data_type": "close", "source": "RBI press release (as summarised by search; page not opened directly)", "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116"}
+  ],
+  "india_read_through": "FX and US rates are flat, so there is no fresh pressure on FPI flows. USD/INR near 92.4 is close to a nine-month rupee high, which helps foreign investors on currency risk. A US 10-year near 4.9% and a DXY above 105 stay restrictive, so flows remain sensitive to any rise. The RBI's 50 bp hike to 6.00% with a calibrated-tightening stance, plus an India 10-year near 7.2%, is a headwind for banks (margin gain offset by treasury and credit-cost risk), NBFCs, realty and autos. A flat rupee gives exporters (IT, pharma) no new boost.",
+  "sectors_positive": [],
+  "sectors_negative": ["Realty", "NBFCs", "Autos"],
+  "risks": [
+    "single source: all market values come from Trading Economics with no timestamp; no primary source (RBI/FBIL, US Treasury, CCIL) could be read",
+    "conflict: DXY 105.565 (Trading Economics quote) vs 105.5342 (Trading Economics summary text); USD/JPY 161.39 vs 161.368; USD/INR level differs from onshore closes of about 92.65-92.77 reported by Indian press on 10-11 Dec (Free Press Journal, Deccan Herald, FXStreet), so Trading Economics may be a different quote basis",
+    "Unverified reports (political.org) of RBI intervention speculation and heavy dollar bids by a state-run lender around 11 Dec; not confirmed by a reputable source",
+    "Sources disagree on recent US 10-year levels (one item said above 5% in the week to 4 Dec), so check Treasury par curve once published",
+    "Hawkish Fed hike mentioned in FXStreet headline of 11 Dec could keep US yields and the dollar elevated"
+  ],
+  "missing_data": [
+    "RBI reference rate / FBIL for USD/INR: not retrieved",
+    "USD/INR NDF: not found",
+    "USD/CNH: not found, USD/CNY onshore used instead",
+    "US Treasury par yield curve (home.treasury.gov): page did not load rates",
+    "CCIL India 10-year yield: not retrieved",
+    "Reported RBI FX intervention from a reputable source: none confirmed",
+    "fxstreet.com 403, deccanherald.com 403, newsquawk page was dated 6 Aug 2026 (stale, excluded)",
+    "marketwatch.com and reuters.com not accessible to search tool"
+  ]
+}

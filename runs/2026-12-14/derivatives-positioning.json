@@ -1,0 +1,35 @@
+{
+  "agent": "derivatives-positioning",
+  "generated_at_ist": "2026-12-14T07:55:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "Put-heavy OI (PCR ~1.21), put support 25,500 vs call wall 27,000 and spot 25,922 lean mildly bullish, but VIX ticked up to 14.85 and weekly expiry is tomorrow, so confidence is low.",
+  "evidence": [
+    {"metric": "India VIX (single source)", "value": 14.85, "change_pct": null, "change_abs": 0.33, "as_of_ist": "2026-12-11T16:08:00+05:30", "data_type": "close", "source": "NiftyTrader live Nifty open interest", "url": "https://www.niftytrader.in/live-nifty-open-interest"},
+    {"metric": "Nifty 50 spot close (single source)", "value": 25921.80, "change_pct": 0.79, "as_of_ist": "2026-12-11T16:08:00+05:30", "data_type": "close", "source": "NiftyTrader live Nifty open interest", "url": "https://www.niftytrader.in/live-nifty-open-interest"},
+    {"metric": "Nifty PCR (OI) (single source)", "value": 1.206, "change_pct": null, "as_of_ist": "2026-12-11T16:08:00+05:30", "data_type": "close", "source": "NiftyTrader live Nifty open interest", "url": "https://www.niftytrader.in/live-nifty-open-interest"},
+    {"metric": "Nifty highest call OI strike (single source)", "value": 27000, "change_pct": null, "as_of_ist": "2026-12-11T16:08:00+05:30", "data_type": "close", "source": "NiftyTrader live Nifty open interest", "url": "https://www.niftytrader.in/live-nifty-open-interest"},
+    {"metric": "Nifty highest put OI strike (single source)", "value": 25500, "change_pct": null, "as_of_ist": "2026-12-11T16:08:00+05:30", "data_type": "close", "source": "NiftyTrader live Nifty open interest", "url": "https://www.niftytrader.in/live-nifty-open-interest"},
+    {"metric": "Nifty max pain (single source)", "value": 25900, "change_pct": null, "as_of_ist": "2026-12-11T16:08:00+05:30", "data_type": "close", "source": "NiftyTrader live Nifty open interest", "url": "https://www.niftytrader.in/live-nifty-open-interest"}
+  ],
+  "india_read_through": "OI-implied range is roughly 25,500 (put support) to 27,000 (call wall, far above spot), with max pain 25,900 almost equal to the last close, suggesting a pinning pull ahead of the 15 Dec weekly expiry. PCR above 1.2 with a put base below spot is mildly supportive, but VIX rose 0.33 to 14.85 after a 0.79% rally, so the read is not clean. A VIX of 14.85 implies an annualised move of about 14.85%, which is roughly 0.9% a day by the usual divide-by-sqrt(252) rule of thumb (interpretation, not a sourced number). Expect expiry-driven noise on Tuesday.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: highest put OI strike 25,500 (NiftyTrader live page, 2026-12-11 16:08) vs 25,000 (Quantsapp/5paisa via search summary, 2026-12-11)",
+    "conflict: Nifty PCR 1.206 (NiftyTrader, 2026-12-11 16:08) vs 0.76 (Quantsapp PCR page via search summary, undated)",
+    "Weekly expiry 15 Dec 2026 (Tuesday) is the next session after today, so positioning may shift or roll sharply.",
+    "All data is Friday 11 Dec close from one page; no Monday pre-open update was found."
+  ],
+  "missing_data": [
+    "nseindia.com option-chain API 503 (one attempt; not retried before fallbacks)",
+    "Bank Nifty PCR: not found",
+    "Open interest change at key strikes: not on the source page",
+    "Nifty futures premium/discount to spot: not found",
+    "Futures build-up classification (long/short build-up, covering, unwinding): not found",
+    "Monthly expiry date for December 2026: not confirmed from a source",
+    "Weekly expiry date 15 Dec 2026 came only from search summaries, not an explicit page value, so it is not in evidence; NiftyTrader showed no expiry date value",
+    "niftytrader.in/nifty-options-chain 404"
+  ]
+}

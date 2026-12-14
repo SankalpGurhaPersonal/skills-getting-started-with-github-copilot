@@ -1,0 +1,42 @@
+{
+  "agent": "india-news-policy",
+  "generated_at_ist": "2026-12-14T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No market-moving RBI, SEBI or government item found since Friday's close; only routine RBI and SEBI releases were seen, and corporate and policy news could not be verified.",
+  "evidence": [
+    {
+      "metric": "RBI press release listing: latest items dated Dec 11 are routine (14-day VRR auction on Dec 14, NBFC registration cancellations, small penalties, draft grievance-redress directions); no policy action found in the overnight window. single source",
+      "value": "routine",
+      "change_pct": null,
+      "as_of_ist": "2026-12-14T07:48:00+05:30",
+      "data_type": "close",
+      "source": "RBI press releases (rbi.org.in)",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx"
+    },
+    {
+      "metric": "SEBI circulars listing: latest circular dated Dec 09, 2026 (extension of timelines for Separate Business Unit and half-yearly report). It predates the overnight window. single source",
+      "value": "no new circular since Dec 09",
+      "change_pct": null,
+      "as_of_ist": "2026-12-14T07:49:00+05:30",
+      "data_type": "close",
+      "source": "SEBI circulars (sebi.gov.in)",
+      "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0"
+    }
+  ],
+  "india_read_through": "No new policy or regulatory information that is not already priced in. The RBI MPC statement was on Dec 4, so it is already in the price. Routine NBFC cancellations and the draft rules have no index impact. Treat the day as neutral on news.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Corporate filings, block deals, rating changes and Nifty constituent news were not verified because searches returned no December 14 coverage.",
+    "Government tax, trade and tariff news (PIB) was not checked.",
+    "Dec 11 evening and weekend announcements may have been missed; exact IST publication times were not available on the RBI and SEBI listing pages."
+  ],
+  "missing_data": [
+    "Corporate developments for Nifty constituents: web search returned no coverage dated Dec 11 to Dec 14, 2026",
+    "PIB, government tariff, tax and trade announcements: not retrieved",
+    "NSE and BSE announcements and block deals: not retrieved",
+    "Exact IST publication times for RBI and SEBI items: listing pages show dates only"
+  ]
+}

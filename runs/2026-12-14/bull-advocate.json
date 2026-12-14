@@ -1,0 +1,62 @@
+{
+  "agent": "bull-advocate",
+  "generated_at_ist": "2026-12-14 (exact time not available: this agent had no shell to run TZ=Asia/Kolkata date; written after data-verifier.json, which is stamped 2026-12-14T08:10:00+05:30)",
+  "status": "complete",
+  "signal": null,
+  "thesis": "A single overnight risk-on move (Asian chip rebound, Friday Nasdaq bounce and a 6% fall in Brent) puts GIFT Nifty about +0.61% above Friday's 25,921.80 close. Steady DII buying should support that gap, so the bull case is that the Nifty closes above 25,921.80. It rests on one unverified GIFT quote and should hold only if 25,800 holds and 26,000 to 26,100 is cleared.",
+  "best_facts": [
+    {
+      "fact": "GIFT Nifty is quoted at 26,080 against the Nifty 50 previous close of 25,921.80 (gift-nifty-tracker evidence, 2026-12-11T15:30:00+05:30; data-verifier: verified). That is a raw implied gap of +158.2 points (+0.61%), the child's own figure. The day range was 26,050 to 26,131.5, so the quote has stayed above the previous close and above the 26,000 resistance named by india-technicals. Caveats: single source, near-month basis not verified (contract expires 29 Dec 2026), and data-verifier lists it as an 'unverified' warning, not a critical issue. A same-publisher check read 26,085.5 at 07:42 IST.",
+      "source_file": "runs/2026-12-14/gift-nifty-tracker.json",
+      "metric": "GIFT Nifty last price (single source; contract month not confirmed on page)",
+      "value": 26080.0,
+      "as_of_ist": "2026-12-14T07:39:00+05:30"
+    },
+    {
+      "fact": "Brent (Feb) settled at $84.77, down 6.0% (-$5.41), and WTI (Jan) at $77.20, down 5.75%. data-verifier verified Brent against STL.News citing the Financial Times. This is the only bullish input in the run with an independent verification. For India, cheaper crude lowers the import bill and imported inflation and helps OMCs, paints, aviation and tyres. That effect lasts through the cash session, not just the open. The child notes the as-of time is approximate (set to the ICE settle).",
+      "source_file": "runs/2026-12-14/commodities.json",
+      "metric": "Brent crude (Feb) settle, single source",
+      "value": 84.77,
+      "as_of_ist": "2026-12-12T02:30:00+05:30"
+    },
+    {
+      "fact": "DIIs bought a net +1,272.32 cr on 11 Dec (data-verifier: verified at +1,272 on an all-exchange provisional basis). The run also shows +22,786.27 cr over the 5 sessions from 7 to 11 Dec (computed) and +25,696.16 cr month to date. Over the same periods FIIs were roughly flat, at -1,593.41 cr over 5 sessions and -1,253.34 cr month to date. Domestic buying is a source of support that does not depend on the overnight move. FII index futures are heavily net short at -82,750 contracts but narrowed by 1,953 versus 10 Dec. That leaves room for short covering if the gap holds.",
+      "source_file": "runs/2026-12-14/institutional-flows.json",
+      "metric": "DII net cash, NSE provisional, 11 Dec (single source)",
+      "value": 1272.32,
+      "as_of_ist": "2026-12-11T18:00:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "Before the open: GIFT Nifty slips back to or below 25,921.80 (the 11 Dec Nifty close) by the 09:15 IST cash open on 2026-12-14. That would remove the gap cushion the case relies on.",
+    "Before the open: the GIFT day low of 26,050 (as of 07:39 IST) breaks and the quote falls below the 26,000 resistance. That would signal the overnight move is fading before the cash session.",
+    "During the session (09:15 to 15:30 IST, 2026-12-14): the Nifty fails at 26,000 to 26,100 and breaks the india-technicals supports of 25,800 and then 25,700. That would undo Friday's recovery and very likely produce a close below 25,921.80.",
+    "During the session: the Nifty trades below the 25,500 highest put OI strike from derivatives-positioning, an unverified single source. Losing that put base would invalidate the case outright.",
+    "During the session: Bank Nifty loses 64,200 support. Friday's rally and the HDB ADR +3.06% read are bank-led, so a bank breakdown would remove the main domestic leader.",
+    "Before and during the open: India VIX rises well above the 14.85 close from 11 Dec (16:08 IST), together with a fading gap. That would point to hedging into the 15 Dec weekly expiry rather than conviction.",
+    "Asia before about 12:00 IST: the Nikkei (+2.34%) and Kospi (+2.1%) gains, as of 06:47 IST, reverse before Tokyo closes. That would show the Asia leg was only a short-lived bounce after Friday's sell-off.",
+    "Monday Asian hours: Brent rebounds sharply from $84.77, for example on Gulf tanker or Middle East supply news. The run has no Monday crude price.",
+    "Monday Asian hours: US index futures reverse lower. They were not found in the run, so a weekend or Sunday-evening reversal would not show in any child report.",
+    "After 15:30 IST: the 14 Dec provisional FII/DII data (published around 18:00 IST, per the 11 Dec timestamp) shows heavy FII selling that DIIs do not absorb. This would not affect today's forecast, but it would weaken the flows argument for later sessions."
+  ],
+  "counter_arguments": [
+    "The key number is unverified. GIFT Nifty 26,080 comes from one source, the basis is unknown and data-verifier could not find an independent check. Why it may matter less: the same-publisher recheck at 26,085.5 (07:42 IST) agrees within 0.02%. The quote has also held above the previous close across its whole 26,050 to 26,131.5 range. But this is the biggest weakness in the case.",
+    "Part of the gap may be futures premium rather than a real gap. The Dec contract expires 29 Dec 2026, so some of the +0.61% may be carry. Why it may matter less: gift-nifty-tracker still puts the adjusted gap in the +0.15% to +0.5% band. Even a small positive gap leaves some cushion over 25,921.80.",
+    "US risk appetite is fragile. The S&P 500 fell 3.17% on the week, CBOE VIX is still at 23.31, the Fed reportedly hiked, and no US futures were found. Why it may matter less: the most recent US session (Friday) was positive, with the Nasdaq up 1.1%, SOXX up 3.89% and HDB ADR up 3.06%. GIFT Nifty is quoted after that session, so it already prices the US mood.",
+    "Friday's rally was narrow. Breadth was 1,873 advancing against 2,305 declining (A/D 0.81), the Smallcap 100 fell 0.40%, and 26,000 is round-number resistance. Why it may matter less: the target is the Nifty 50 versus its previous close, not breadth. The rally was led by banks and autos, which are heavy index weights, and the Nifty closed above its 20 DMA (a qualitative, single-source read).",
+    "Asia's gains may be only a bounce. Friday saw Nikkei -3.76% and Kospi -5.36%, and Hang Seng and China data are missing. Why it may matter less: a bounce still lifts risk appetite at the open. The bigger concern is whether the bounce lasts past 12:00 IST.",
+    "Europe was weak and the policy backdrop is tight. The DAX fell 1.31% on 11 Dec. The RBI raised rates 50 bp to 6.00% on 4 Dec with a calibrated-tightening stance, the India 10-year is at 7.22% and the US 10-year at 4.904%. Why it may matter less: Europe has a weight of 3 and closed before the US rebound. The RBI decision is 10 days old and already priced, and india-news-policy found no new policy action in the overnight window.",
+    "Positioning evidence is weak. The PCR of 1.206 is unverified and conflicts with an undated 0.76 from Quantsapp. Max pain at 25,900 sits almost on the previous close, which suggests pinning before the 15 Dec weekly expiry, and India VIX rose 0.33 to 14.85. Why it may matter less: I have deliberately not used PCR as a best fact. But the max-pain pull towards 25,900 is a real risk to a close above 25,921.80 if the gap fades.",
+    "FIIs are not buying. Their 5-session and month-to-date cash flows are negative, and they hold 82,750 net short index futures. On an NSE-only basis FIIs were +1,347 cr and DIIs -229 cr on 11 Dec, the opposite signs, per data-verifier. Why it may matter less: on the standard all-exchange basis DIIs more than absorbed FII selling. A large net short is also fuel for short covering. The definitional sign flip is a real caveat for the DII fact.",
+    "Evidence quality is low across the board. Every scored child is partial with low signal confidence, almost every input is single source, and the scorer's probability (57.65%) is labelled heuristic_uncalibrated. No answer: this lowers how much weight the case deserves and is the reason it is rated moderate, not strong."
+  ],
+  "double_counting_notes": [
+    "One overnight bundle, counted once: the Friday US bounce (Nasdaq +1.1%, SOXX +3.89%, HDB ADR +3.06%), Monday's Asian chip rebound (Nikkei +2.34%, Kospi +2.1%, Taiwan +2%+) and the GIFT Nifty gap-up are largely one global risk-on move. GIFT Nifty, quoted at 07:39 IST, already prices the US close and early Asia. I therefore used GIFT Nifty as the single fact for this bundle and did not cite US or Asia separately. In score.json, gift-nifty-tracker (+10.2) and asia-markets (+5.1) both add to this same move, and us-markets is 0.",
+    "The crude fall is partly the same overnight move. Brent's -6% settle (02:30 IST, 12 Dec) came before the GIFT quote and is likely already in it. It is also repeated in us-markets (WTI -5.98%, XLE about -4.5%) and in asia-markets risks ('Oil is near $85'). I kept Brent as a separate fact only for its lasting fundamental effect through the session (import bill, inflation, OMC margins), not as a separate reason for the gap. The score's commodities +5.1 contribution partly overlaps with the GIFT contribution.",
+    "Shared semiconductor driver: SOXX +3.89% (us-markets) and the Taiwan/Kospi tech rally (asia-markets) have the same AI/chip cause. Counted once inside the overnight bundle.",
+    "Shared source: India VIX 14.85 (derivatives-positioning) and 14.83 (india-technicals) are the same reading from two vendors, so the VIX point is counted once.",
+    "Shared source: the 11 Dec FII/DII figures in institutional-flows (Tapetide) and data-verifier's check (CompoundingAI) probably share upstream data, per data-verifier. They agree with each other but are not independent confirmation.",
+    "After grouping, the bull case has about two independent pillars, not five: (1) the overnight global risk-on move plus the crude fall, shown in GIFT Nifty, and (2) domestic institutional buying. Friday's bank-led price action is a possible third, but it is weak. The headline score of +25.51 overstates how independent the bullish evidence is."
+  ],
+  "case_strength": "moderate"
+}

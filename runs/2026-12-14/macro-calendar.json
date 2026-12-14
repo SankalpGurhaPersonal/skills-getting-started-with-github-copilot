@@ -1,0 +1,101 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2026-12-14T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No confirmed high-impact event inside Indian hours on Dec 14; India WPI due today (time unconfirmed), US PPI/retail sales/ECB later this week, after a Fed hike on Dec 9 and sticky core CPI.",
+  "evidence": [
+    {
+      "metric": "FOMC Dec 8-9 decision: 25bp hike to 4.00-4.25%, 12-0 vote, two more hikes signaled for 2027 (single secondary source; Fed calendar confirms meeting/statement date Dec 9 14:00 ET = Dec 10 00:30 IST)",
+      "value": "4.00-4.25%",
+      "change_pct": null,
+      "as_of_ist": "2026-12-10T00:30:00+05:30",
+      "data_type": "close",
+      "source": "journalarta.com (single source for hike details); federalreserve.gov (meeting date)",
+      "url": "https://journalarta.com/en/2026/12/10/economic-calendar-fed-cpi-ppi-key-dates-december-2026/"
+    },
+    {
+      "metric": "US Nov CPI y/y (released Dec 10; single source)",
+      "value": 3.7,
+      "change_pct": null,
+      "as_of_ist": "2026-12-10T19:00:00+05:30",
+      "data_type": "close",
+      "source": "journalarta.com",
+      "url": "https://journalarta.com/en/2026/12/10/economic-calendar-fed-cpi-ppi-key-dates-december-2026/"
+    }
+  ],
+  "events": [
+    {
+      "time_ist": "2026-12-14 time not confirmed (release due today; DPIIT states 14th of each month)",
+      "region": "India",
+      "event": "WPI inflation, November 2026",
+      "impact": "low",
+      "during_indian_hours": null,
+      "source": "PIB/DPIIT release schedule note via search summary; release time not confirmed",
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2084713"
+    },
+    {
+      "time_ist": "2026-12-15 19:00 (converted from 08:30 ET, assumed standard time UTC-5; time not stated by source)",
+      "region": "US",
+      "event": "US PPI",
+      "impact": "high",
+      "during_indian_hours": false,
+      "source": "journalarta.com (single source; time is standard BLS convention, unconfirmed)",
+      "url": "https://journalarta.com/en/2026/12/10/economic-calendar-fed-cpi-ppi-key-dates-december-2026/"
+    },
+    {
+      "time_ist": "2026-12-16 19:00 (converted from 08:30 ET, assumed; time not stated by source)",
+      "region": "US",
+      "event": "US retail sales",
+      "impact": "high",
+      "during_indian_hours": false,
+      "source": "journalarta.com (single source)",
+      "url": "https://journalarta.com/en/2026/12/10/economic-calendar-fed-cpi-ppi-key-dates-december-2026/"
+    },
+    {
+      "time_ist": "2026-12-17 time not stated by source (ECB decisions are usually in the European afternoon, outside Indian hours; unconfirmed)",
+      "region": "Europe",
+      "event": "ECB rate decision",
+      "impact": "high",
+      "during_indian_hours": false,
+      "source": "journalarta.com (single source)",
+      "url": "https://journalarta.com/en/2026/12/10/economic-calendar-fed-cpi-ppi-key-dates-december-2026/"
+    },
+    {
+      "time_ist": "2026-12-23 time not stated",
+      "region": "US",
+      "event": "US Q3 GDP (third estimate) and PCE",
+      "impact": "high",
+      "during_indian_hours": false,
+      "source": "journalarta.com (single source)",
+      "url": "https://journalarta.com/en/2026/12/10/economic-calendar-fed-cpi-ppi-key-dates-december-2026/"
+    },
+    {
+      "time_ist": "2026-12-30 time not stated",
+      "region": "US",
+      "event": "FOMC minutes (Dec 8-9 meeting)",
+      "impact": "medium",
+      "during_indian_hours": false,
+      "source": "journalarta.com (single source)",
+      "url": "https://journalarta.com/en/2026/12/10/economic-calendar-fed-cpi-ppi-key-dates-december-2026/"
+    }
+  ],
+  "high_impact_during_market_hours": false,
+  "india_read_through": "No confirmed high-impact event falls in 09:15-15:30 IST today. India WPI (low impact) is due today; a hot print would reinforce the inflation-above-band narrative (mildly negative for rate-sensitives and banks), a soft print mildly positive. Backdrop is hawkish: the Fed hiked and signaled more hikes (single source), which is a headwind for FII flows and the rupee. Hot US PPI (Dec 15, 19:00 IST) or retail sales (Dec 16) would push the Nifty lower on the next session; soft prints would help. ECB on Dec 17 is a secondary global-risk event.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "single source: Fed Dec 9 hike details, US Nov CPI and Dec 15-23 US/ECB dates come only from journalarta.com; a search summary also flagged the claim as needing confirmation against federalreserve.gov and BLS",
+    "India WPI release time not confirmed; assume none of today's confirmed events is high impact for Nifty",
+    "unscheduled geopolitical or other risk not checked in depth; no Indian events (RBI, GST, auctions, expiry, index rebalancing) confirmed for today"
+  ],
+  "missing_data": [
+    "India calendar for Dec 14 (WPI time, trade data, bond auctions, weekly F&O expiry, index rebalancing): no current source found",
+    "Asian data and central banks (BoJ, China activity data, Tankan, PMIs) for the week: not found",
+    "BoE and BoJ dates: not found",
+    "RBI December 2026 MPC date: not checked",
+    "Geopolitical and election scan: not completed",
+    "federalreserve.gov and bls.gov schedule pages not fetched to confirm PPI/retail sales dates"
+  ]
+}

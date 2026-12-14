@@ -1,0 +1,43 @@
+{
+  "agent": "us-markets",
+  "generated_at_ist": "2026-12-14T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Wall Street bounced Friday (S&P +0.3%, Nasdaq +1.1%, VIX down to 23.31 but elevated) after a sharp Thursday AI-led selloff and a -3.2% week; futures unavailable, so the read is mixed to cautious.",
+  "evidence": [
+    {"metric": "S&P 500 close", "value": 7066.17, "change_pct": 0.3, "as_of_ist": "2026-12-12T02:30:00+05:30", "data_type": "close", "source": "AP via La Nacion (How major US stock indexes fared Friday 12/11/2026)", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"},
+    {"metric": "Dow Jones Industrial Average close", "value": 48993.88, "change_pct": -0.3, "as_of_ist": "2026-12-12T02:30:00+05:30", "data_type": "close", "source": "AP via La Nacion", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"},
+    {"metric": "Nasdaq Composite close (Nasdaq 100 not found)", "value": 23587.96, "change_pct": 1.1, "as_of_ist": "2026-12-12T02:30:00+05:30", "data_type": "close", "source": "AP via La Nacion", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"},
+    {"metric": "Russell 2000 close", "value": 2646.16, "change_pct": -0.3, "as_of_ist": "2026-12-12T02:30:00+05:30", "data_type": "close", "source": "AP via La Nacion", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"},
+    {"metric": "S&P 500 weekly change", "value": 7066.17, "change_pct": -3.17, "as_of_ist": "2026-12-12T02:30:00+05:30", "data_type": "close", "source": "Investrade market review (week: S&P -3.17%, Nasdaq -2.48%, Dow -3.48%)", "url": "https://investrade.com/market-review-december-11-2026/"},
+    {"metric": "CBOE VIX close (single source)", "value": 23.31, "change_pct": -11.12, "as_of_ist": "2026-12-12T02:30:00+05:30", "data_type": "close", "source": "Vista P Global weekly summary (change -2.92 pts; Thursday VIX 26.23)", "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/"},
+    {"metric": "WTI crude Jan-27 futures close (single source)", "value": 77.01, "change_pct": -5.98, "as_of_ist": "2026-12-12T02:30:00+05:30", "data_type": "close", "source": "Vista P Global weekly summary", "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/"},
+    {"metric": "Energy sector (XLE) move (single source, reported as roughly -4.3% to -4.8%)", "value": null, "change_pct": -4.5, "as_of_ist": "2026-12-12T02:30:00+05:30", "data_type": "close", "source": "Investrade market review (midpoint of two figures given on page; technology bounced, no figure)", "url": "https://investrade.com/market-review-december-11-2026/"},
+    {"metric": "QQQ ETF close (proxy for Nasdaq 100, not the index)", "value": 640.57, "change_pct": 1.26, "as_of_ist": "2026-12-12T02:30:00+05:30", "data_type": "close", "source": "StockAnalysis.com QQQ history", "url": "https://stockanalysis.com/etf/qqq/history/"},
+    {"metric": "SOXX ETF close (proxy for SOX, not the index)", "value": 133.75, "change_pct": 3.89, "as_of_ist": "2026-12-12T02:30:00+05:30", "data_type": "close", "source": "StockAnalysis.com SOXX history", "url": "https://stockanalysis.com/etf/soxx/history/"},
+    {"metric": "Infosys ADR (INFY) close", "value": 12.88, "change_pct": -1.08, "as_of_ist": "2026-12-12T02:30:00+05:30", "data_type": "close", "source": "StockAnalysis.com", "url": "https://stockanalysis.com/stocks/infy/history/"},
+    {"metric": "Wipro ADR (WIT) close", "value": 2.19, "change_pct": 0.92, "as_of_ist": "2026-12-12T02:30:00+05:30", "data_type": "close", "source": "StockAnalysis.com", "url": "https://stockanalysis.com/stocks/wit/history/"},
+    {"metric": "HDFC Bank ADR (HDB) close", "value": 28.59, "change_pct": 3.06, "as_of_ist": "2026-12-12T02:30:00+05:30", "data_type": "close", "source": "StockAnalysis.com", "url": "https://stockanalysis.com/stocks/hdb/history/"},
+    {"metric": "ICICI Bank ADR (IBN) close", "value": 37.38, "change_pct": 0.95, "as_of_ist": "2026-12-12T02:30:00+05:30", "data_type": "close", "source": "StockAnalysis.com", "url": "https://stockanalysis.com/stocks/ibn/history/"},
+    {"metric": "Dr Reddy's ADR (RDY) close", "value": 14.71, "change_pct": -2.52, "as_of_ist": "2026-12-12T02:30:00+05:30", "data_type": "close", "source": "StockAnalysis.com", "url": "https://stockanalysis.com/stocks/rdy/history/"}
+  ],
+  "india_read_through": "Mixed, with a cautious tilt. Nasdaq rebounded 1.1% and semis bounced hard, which is a modest relief for Nifty IT, but it follows a roughly 3% Nasdaq-100 drop on Thursday and a down week driven by AI-financing worries. IT ADRs were split (INFY -1.1%, WIT +0.9%), so Nifty IT is likely flat to slightly weak. HDB +3.1% and IBN +0.95% are supportive for private banks. RDY -2.5% points to pharma pressure. Sharply lower crude (WTI -6%) is a positive for India's import bill and inflation, and a tailwind for OMCs and paint/aviation names, but a negative for ONGC and Oil India. VIX at 23 is still elevated, so risk appetite stays fragile. GIFT Nifty may already reflect part of this move; check it. Live US futures could not be found, so any weekend or Sunday-evening reversal is not captured.",
+  "sectors_positive": ["Private banks (HDB, IBN ADRs)", "US technology and semiconductors (rebound)", "Oil marketing companies and aviation (crude fall)"],
+  "sectors_negative": ["Pharma (RDY ADR -2.5%)", "IT services (INFY ADR -1.1%)", "Oil and gas producers (energy sector sharply lower)", "Small caps (Russell 2000 -0.3%)"],
+  "risks": [
+    "US index futures not found; a Sunday-evening reversal of Friday's rebound cannot be ruled out",
+    "conflict: VIX close 23.31 (Vista P Global, 2026-12-12 close) vs 22.85 (another source cited in search summary, same day, not opened)",
+    "conflict: Dow change -154.71 pts (AP) vs -155.60 pts (Investrade), same close, minor",
+    "Thursday Dec 10 selloff (Nasdaq-100 down more than 3%, SOX -4.7% per search summaries) was driven by AI data-center financing worries; renewed AI-funding news could reverse the bounce",
+    "Hawkish Fed (rate hike this week per weekly summaries) and elevated VIX leave risk appetite fragile",
+    "QQQ and SOXX are ETF proxies, not the indexes themselves"
+  ],
+  "missing_data": [
+    "Nasdaq 100 index close and percent change: not found on an accessible source (QQQ ETF proxy given)",
+    "PHLX Semiconductor Index (SOX) close and percent change: not found as index level (SOXX ETF proxy given)",
+    "S&P 500, Nasdaq 100 and Dow futures current price and change: no 2026-12-13/14 source found",
+    "US sector moves for technology and financials: no figures found (energy only)",
+    "nasdaq.com Stocks Finish Higher article: 503; marketscreener.com article returned empty"
+  ]
+}

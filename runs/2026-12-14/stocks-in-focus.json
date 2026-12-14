@@ -1,0 +1,56 @@
+{
+  "agent": "stocks-in-focus",
+  "generated_at_ist": "2026-12-14T07:55:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Auto and private banks led the last close (Fri 11 Dec) while IT, Dr Reddy's and metals lagged; no post-close company filings or pre-market lists could be found.",
+  "evidence": [
+    {
+      "metric": "Nifty 50 close 11 Dec 2026 (+0.79%, +202.35 pts)",
+      "value": 25921.80,
+      "change_pct": 0.79,
+      "as_of_ist": "2026-12-11T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Liquide market wrap (single source; 5paisa and DSIJ headlines consistent)",
+      "url": "https://blog.liquide.life/share-market-today-nifty-gains-202-points-to-25-921-sensex-rallies-765-points-amid-broad-based-buying/"
+    },
+    {
+      "metric": "Nasdaq Composite close 11 Dec 2026 (S&P 500 +0.28%, Dow -0.31%; all three down for the week)",
+      "value": 23587.96,
+      "change_pct": 1.09,
+      "as_of_ist": "2026-12-12T01:30:00+05:30",
+      "data_type": "close",
+      "source": "STL.News closing report (single source)",
+      "url": "https://www.stl.news/stock-market-closing-report-december-11-2026/"
+    }
+  ],
+  "stocks": [
+    {"rank": 1, "symbol": "TMPV", "name": "Tata Motors Passenger Vehicles", "index": "Nifty 50", "catalyst": "Top Nifty 50 gainer on 11 Dec at +3.35%, with Nifty Auto +1.64%.", "catalyst_type": "previous-day move", "source": "Angel One", "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-11-2026-tata-motors-pv-and-axis-bank-gain-while-dr-reddy-s-drops-over-3", "as_of_ist": "2026-12-11T21:17:00+05:30", "bias": "positive", "confidence": "low"},
+    {"rank": 2, "symbol": "AXISBANK", "name": "Axis Bank", "index": "Nifty 50", "catalyst": "Second-best Nifty 50 gainer on 11 Dec at +3.05%, with Nifty Private Bank +1.50%.", "catalyst_type": "previous-day move", "source": "Angel One", "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-11-2026-tata-motors-pv-and-axis-bank-gain-while-dr-reddy-s-drops-over-3", "as_of_ist": "2026-12-11T21:17:00+05:30", "bias": "positive", "confidence": "low"},
+    {"rank": 3, "symbol": "DRREDDY", "name": "Dr Reddy's Laboratories", "index": "Nifty 50", "catalyst": "Worst Nifty 50 performer on 11 Dec at -3.47%; no reason confirmed in the sources found.", "catalyst_type": "previous-day move", "source": "Angel One", "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-11-2026-tata-motors-pv-and-axis-bank-gain-while-dr-reddy-s-drops-over-3", "as_of_ist": "2026-12-11T21:17:00+05:30", "bias": "negative", "confidence": "low"},
+    {"rank": 4, "symbol": "INFY", "name": "Infosys", "index": "Nifty 50", "catalyst": "Fell 1.95% on 11 Dec, with Nifty IT -0.88%; Nasdaq rebounded +1.09% that night.", "catalyst_type": "previous-day move", "source": "Angel One; STL.News", "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-11-2026-tata-motors-pv-and-axis-bank-gain-while-dr-reddy-s-drops-over-3", "as_of_ist": "2026-12-11T21:17:00+05:30", "bias": "mixed", "confidence": "low"},
+    {"rank": 5, "symbol": "HCLTECH", "name": "HCL Technologies", "index": "Nifty 50", "catalyst": "Fell 1.31% on 11 Dec alongside Nifty IT -0.88%.", "catalyst_type": "previous-day move", "source": "Angel One", "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-11-2026-tata-motors-pv-and-axis-bank-gain-while-dr-reddy-s-drops-over-3", "as_of_ist": "2026-12-11T21:17:00+05:30", "bias": "mixed", "confidence": "low"},
+    {"rank": 6, "symbol": "INDIGO", "name": "InterGlobe Aviation", "index": "Nifty 50", "catalyst": "Gained 2.75% on 11 Dec, third-best Nifty 50 performer.", "catalyst_type": "previous-day move", "source": "Angel One", "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-11-2026-tata-motors-pv-and-axis-bank-gain-while-dr-reddy-s-drops-over-3", "as_of_ist": "2026-12-11T21:17:00+05:30", "bias": "positive", "confidence": "low"},
+    {"rank": 7, "symbol": "M&M", "name": "Mahindra & Mahindra", "index": "Nifty 50", "catalyst": "Gained 2.17% on 11 Dec as autos led (Bajaj Auto +2.20%).", "catalyst_type": "previous-day move", "source": "Angel One", "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-11-2026-tata-motors-pv-and-axis-bank-gain-while-dr-reddy-s-drops-over-3", "as_of_ist": "2026-12-11T21:17:00+05:30", "bias": "positive", "confidence": "low"},
+    {"rank": 8, "symbol": "ADANIENT", "name": "Adani Enterprises", "index": "Nifty 50", "catalyst": "Fell 1.48% on 11 Dec, third-worst Nifty 50 performer.", "catalyst_type": "previous-day move", "source": "Angel One", "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-11-2026-tata-motors-pv-and-axis-bank-gain-while-dr-reddy-s-drops-over-3", "as_of_ist": "2026-12-11T21:17:00+05:30", "bias": "negative", "confidence": "low"}
+  ],
+  "india_read_through": "Autos and private banks led the 11 Dec session and are the likeliest to stay in focus, while IT (Nifty IT -0.88%) and metals (Nifty Metal -0.87%) were the laggards. No overnight company filings or policy decisions were found, so these are previous-day moves only. Infosys is the single name that matters most for the index: it was the second-worst Nifty 50 stock and the US tech cue is mixed (Nasdaq +1.09% on Friday but all three US indices down for the week).",
+  "sectors_positive": ["Nifty Auto (+1.64%, 11 Dec close)", "Nifty Private Bank (+1.50%, 11 Dec close)", "Nifty Realty (+1.13%, 11 Dec close)"],
+  "sectors_negative": ["Nifty IT (-0.88%, 11 Dec close)", "Nifty Metal (-0.87%, 11 Dec close)"],
+  "india_headlines": [],
+  "risks": [
+    "unconfirmed: one aggregator snippet lists PI Industries (-15.27%) and Patanjali Foods (-15.20%) among 11 Dec midcap losers, but no dated source confirmed it or a cause; excluded as a catalyst.",
+    "US sell-off risk: US indices fell 2.5% to 3.5% for the week (STL.News, 12 Dec) on a paused AI data-centre project, sticky inflation and Fed rate-hike plans for 2027; this could weigh on Indian IT."
+  ],
+  "missing_data": [
+    "Stocks-to-watch lists for 14 Dec 2026 not found; no pre-market list published in search index",
+    "Indian company filings, results, orders and rating changes since 15:30 IST 11 Dec not found",
+    "Bulk/block deals, F&O build-up, 52-week highs and lows for 11 Dec not found",
+    "Indian ADR closes (Infosys, Wipro, HDFC Bank, ICICI Bank, Dr Reddy's) not found",
+    "Brent, LME metals, US FDA actions not found",
+    "RBI, SEBI and government decisions over the weekend not found",
+    "Indian headlines with IST publish times not found, so india_headlines is empty",
+    "No bash tool was available, so the current time was not checked with the date command; the run time was taken from the task message"
+  ]
+}
