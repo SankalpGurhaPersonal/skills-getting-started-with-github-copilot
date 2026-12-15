@@ -1,0 +1,24 @@
+{
+  "agent": "india-news-policy",
+  "generated_at_ist": "2026-12-15T07:55:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No index-moving RBI, SEBI, government or Nifty-constituent news found in the overnight window; only routine RBI releases seen.",
+  "evidence": [],
+  "india_read_through": "The RBI page showed only routine 14 Dec releases: a G-Sec auction notice, money market operations, and the 14-day VRR auction result. None carries a policy signal. The SEBI circulars page showed nothing dated 14 or 15 Dec; its latest entry was 9 Dec, outside the window. No sector or stock read-through. Default signal 0.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Coverage is incomplete: PIB, NSE and BSE corporate filings, block and bulk deals, rating actions and management changes were not checked directly.",
+    "Web searches returned no dated stocks-to-watch list for 15 Dec 2026.",
+    "RBI press release page gave no timestamps, and the RBI release items were not recorded as evidence because they carry no market number."
+  ],
+  "missing_data": [
+    "Nifty constituent corporate news, block deals and rating changes for the overnight window: search returned no current-dated results",
+    "PIB government policy, tax, trade and tariff announcements: not fetched",
+    "nseindia.com and bseindia.com filings: not fetched",
+    "SEBI press releases: only the circulars listing was available",
+    "Publication times (IST) for the 14 Dec RBI releases: the page showed none"
+  ]
+}

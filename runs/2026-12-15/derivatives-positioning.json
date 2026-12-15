@@ -1,0 +1,85 @@
+{
+  "agent": "derivatives-positioning",
+  "generated_at_ist": "2026-12-15T07:55:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Nifty options are balanced to mildly call-heavy (PCR 0.75, VIX 14.97), with 25,500 put and 26,000 call OI as the range and today a weekly expiry day.",
+  "evidence": [
+    {
+      "metric": "India VIX (single source)",
+      "value": 14.97,
+      "change_pct": null,
+      "change_abs": 0.12,
+      "as_of_ist": "2026-12-14T15:30:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/nifty-today"
+    },
+    {
+      "metric": "Nifty PCR by OI (single source)",
+      "value": 0.733,
+      "change_pct": null,
+      "as_of_ist": "2026-12-14T16:08:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader live open interest page (PCR ALL 0.7612; PCR page shows 0.7523)",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Highest call OI strike (resistance, single source)",
+      "value": 26000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-14T16:08:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Highest put OI strike (support, single source)",
+      "value": 25500,
+      "change_pct": null,
+      "as_of_ist": "2026-12-14T16:08:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Nifty max pain (single source)",
+      "value": 25900,
+      "change_pct": null,
+      "as_of_ist": "2026-12-14T16:08:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Nifty 50 spot (single source)",
+      "value": 25931.5,
+      "change_pct": 0.04,
+      "as_of_ist": "2026-12-14T15:30:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/nifty-today"
+    }
+  ],
+  "india_read_through": "Option OI brackets Nifty between 25,500 (highest put OI, support) and 26,000 (highest call OI, resistance), with spot at 25,931.5 and max pain at 25,900, so expiry-day pinning near 25,900 to 26,000 is plausible. PCR of 0.73 to 0.75 is slightly call-heavy but not extreme, and VIX at 14.97 (up 0.12) implies a moderate expected move of roughly 0.9 percent a day (VIX/sqrt(252), derived), about 235 points. No clear directional edge, so signal is neutral.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Today (Tuesday 2026-12-15) appears to be the weekly Nifty expiry per NiftyTrader's expiry table, so gamma and pinning noise are high and confidence is low. Not confirmed from NSE.",
+    "conflict: Nifty PCR 0.733 (NiftyTrader OI page, 2026-12-14 16:08) vs 0.7523 (NiftyTrader PCR page, 2026-12-14 session) vs 0.90 (Quantsapp, undated, likely stale)",
+    "conflict: max pain 25,900 (NiftyTrader, 2026-12-14) vs 26,000 (Quantsapp, undated, likely stale)",
+    "Data is from the 14 Dec close, not live. The page dates were inconsistent, so freshness is not fully verified.",
+    "Strike-wise OI change was not available, so put or call writing direction is unconfirmed.",
+    "Next monthly expiry is not confirmed from a source. By the usual last-Tuesday rule it would be 2026-12-29."
+  ],
+  "missing_data": [
+    "nseindia.com option chain 503 (tried twice)",
+    "Bank Nifty PCR, highest OI strikes and max pain: not found",
+    "Open interest change at key strikes: not shown on available pages",
+    "Nifty futures premium or discount to spot: not found",
+    "Futures build-up classification (long build-up, short build-up, short covering, long unwinding): not found",
+    "Confirmed expiry calendar (weekly and monthly dates) from NSE: not found",
+    "Pre-market India VIX and live data for 2026-12-15: not available"
+  ]
+}

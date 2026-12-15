@@ -1,0 +1,25 @@
+{
+  "agent": "india-technicals",
+  "generated_at_ist": "2026-12-15T07:50:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No sourced 2026-12-14 OHLC, moving averages, RSI or breadth could be found, so no technical signal is supported.",
+  "evidence": [],
+  "india_read_through": "No technical read-through can be given because the previous-session (Mon 2026-12-14) OHLC and indicator data were not found. Pivots were not calculated since no H/L/C inputs are sourced.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Search returned a Tribune/ANI article with Sensex 85,213.36 and Nifty 26,027.30 that is dated 15 Dec 2025 (a year earlier), so it was rejected as stale.",
+    "Kotak Neo closing bell dated 11 Dec 2026 (Fri) gives Sensex 84,605.19 and Nifty 25,921.80, but that is two sessions old, has no OHLC and no Bank Nifty, so it was left out of evidence."
+  ],
+  "missing_data": [
+    "Nifty 50 / Sensex / Bank Nifty OHLC for 2026-12-14: not found in search; only stale or wrong-year articles returned",
+    "Classic pivots: not calculated, no sourced H/L/C",
+    "20/50/200 DMA, RSI(14), MACD: not found",
+    "Support and resistance for 2026-12-15: not found (latest was Ventura note of 10 Dec 2026, stale)",
+    "NSE advance-decline ratio: not found for 2026-12-14",
+    "Nifty Midcap and Smallcap trend: not found for 2026-12-14 (only a 2025-dated article)",
+    "nseindia.com / bseindia.com not queried directly; only web search and two page fetches were done"
+  ]
+}

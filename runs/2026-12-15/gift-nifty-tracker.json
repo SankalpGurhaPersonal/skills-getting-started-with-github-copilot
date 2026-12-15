@@ -1,0 +1,81 @@
+{
+  "agent": "gift-nifty-tracker",
+  "generated_at_ist": "2026-12-15T07:50:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "GIFT Nifty 26,072 is 140.5 pts (+0.54%) above the Nifty 50 close of 25,931.50, but about +0.30% after the basis seen in GIFT's own prior close, so a mild gap-up (+1) on single-source, contract-unclear data.",
+  "evidence": [
+    {
+      "metric": "GIFT Nifty last price (single source; contract month not stated)",
+      "value": 26072.0,
+      "change_pct": 0.30,
+      "as_of_ist": "2026-12-15T07:39:00+05:30",
+      "data_type": "delayed",
+      "source": "NiftyTrader public snapshot (change +77.50 vs GIFT prev close 25,994.5)",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    },
+    {
+      "metric": "GIFT Nifty day high (single source)",
+      "value": 26092,
+      "change_pct": null,
+      "as_of_ist": "2026-12-15T07:39:00+05:30",
+      "data_type": "delayed",
+      "source": "NiftyTrader public snapshot",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    },
+    {
+      "metric": "GIFT Nifty day low (single source)",
+      "value": 26028,
+      "change_pct": null,
+      "as_of_ist": "2026-12-15T07:39:00+05:30",
+      "data_type": "delayed",
+      "source": "NiftyTrader public snapshot",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    },
+    {
+      "metric": "GIFT Nifty previous close (single source)",
+      "value": 25994.5,
+      "change_pct": null,
+      "as_of_ist": "2026-12-15T07:39:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader public snapshot",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    },
+    {
+      "metric": "Nifty 50 previous close, 2026-12-14 (single source; secondary media, not NSE)",
+      "value": 25931.5,
+      "change_pct": 0.04,
+      "as_of_ist": "2026-12-14T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Oquilia",
+      "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-14-december-2026"
+    },
+    {
+      "metric": "Implied gap vs Nifty close, unadjusted (derived: 26072 - 25931.5)",
+      "value": 140.5,
+      "change_pct": 0.54,
+      "as_of_ist": "2026-12-15T07:39:00+05:30",
+      "data_type": "delayed",
+      "source": "Derived from NiftyTrader and Oquilia",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    }
+  ],
+  "india_read_through": "Raw implied opening gap for the Nifty 50 is about +140 points (+0.54%) to roughly 26,072. GIFT's prior close of 25,994.5 sat about 63 points above the Nifty close of 25,931.5, which suggests a basis of around 0.24% (the two closes were not simultaneous, so this is a rough guide). Net of that, the gap is about +0.30%, a mild gap-up. Price is near the top of the early range (26,028-26,092), so the move looks to be holding, but the data is thin and the cash session may open nearer 26,000 to 26,070.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Contract month not stated on source; basis adjustment is derived from GIFT's prior close versus the Nifty close, not from spot/futures data",
+    "Session status on source showed Session 1 and 2 as Closed despite a 07:39 IST timestamp (inside the listed 06:30-15:40 IST window); the status may be stale",
+    "Single source for all GIFT Nifty values; the public snapshot may be delayed",
+    "Nifty previous close comes from secondary media (Oquilia), not NSE official",
+    "Overnight high/low shown is for the day's session so far, not the full overnight window, and the level at the US close was not found; the held-versus-faded call is only partial"
+  ],
+  "missing_data": [
+    "GIFT Nifty active contract month: not stated on the page",
+    "NSE IX official GIFT Nifty quote: not retrieved, only a third-party snapshot",
+    "NSE official Nifty 50 close for 2026-12-14: not retrieved, secondary source used",
+    "GIFT Nifty level at the US close: not found",
+    "Session status: source conflicted with its own timestamp, so the status is unverified"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "agent": "asia-markets",
+  "generated_at_ist": "2026-12-15T07:45:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No timestamped Asian index values for the 2026-12-15 overnight window could be found, so no signal is given.",
+  "evidence": [],
+  "india_read_through": "Not assessed because no supportable Asian market data was found.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Latest dated context only: HL Asia report of 2026-12-11 09:31 (time zone not stated) described a tech-led regional sell-off on US inflation and AI concerns. It has no index levels and is outside the overnight window, so it is not used as evidence."
+  ],
+  "missing_data": [
+    "Nikkei 225: no timestamped value for 2026-12-15 found (web search returned undated or older articles)",
+    "TOPIX: not found",
+    "Kospi: not found",
+    "Hang Seng: not found",
+    "Hang Seng Tech: not found",
+    "Shanghai Composite: not found",
+    "CSI 300: not found",
+    "Taiex: not found",
+    "ASX 200: not found",
+    "Straits Times Index: not found",
+    "Holiday status of Asian markets for 2026-12-15 not confirmed",
+    "cnbc.com/world-markets: page returned only headlines from May-June 2026, no index data",
+    "hl.co.uk market reports: latest report dated 2026-12-11, no index figures",
+    "Exchange sites (jpx.co.jp, hkex.com.hk, krx.co.kr, sse.com.cn, twse.com.tw) and Reuters, Bloomberg, Investing.com, Moneycontrol, Economic Times were not retrieved in this run"
+  ]
+}

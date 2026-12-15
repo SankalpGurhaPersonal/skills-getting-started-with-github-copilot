@@ -1,0 +1,31 @@
+{
+  "agent": "commodities",
+  "generated_at_ist": "2026-12-15T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Brent is flat at 84.84 (+0.07%), so crude is neutral for India, but the data is single-source and has no calendar date, and aluminium is missing.",
+  "evidence": [
+    {"metric": "Brent crude (BZ=F) - single source", "value": 84.84, "change_pct": 0.07, "as_of_ist": "2026-12-15T07:21:00+05:30", "data_type": "delayed", "source": "Yahoo Finance commodities (page shows 8:51 PM EST, no date; date inferred as latest session)", "url": "https://finance.yahoo.com/markets/commodities/"},
+    {"metric": "Brent crude - cross-check, 11-min delay, no date shown", "value": 84.84, "change_pct": 0.07, "as_of_ist": "2026-12-15T07:30:00+05:30", "data_type": "delayed", "source": "Oilprice.com", "url": "https://oilprice.com/oil-price-charts/"},
+    {"metric": "WTI crude (CL=F Jan 27) - single source", "value": 77.60, "change_pct": 0.10, "as_of_ist": "2026-12-15T07:27:00+05:30", "data_type": "delayed", "source": "Yahoo Finance commodities (8:57 PM EST, no date)", "url": "https://finance.yahoo.com/markets/commodities/"},
+    {"metric": "Natural gas (NG=F Jan 27) USD/MMBtu - single source", "value": 3.89, "change_pct": -1.32, "as_of_ist": "2026-12-15T07:27:00+05:30", "data_type": "delayed", "source": "Yahoo Finance commodities (8:57 PM EST, no date)", "url": "https://finance.yahoo.com/markets/commodities/"},
+    {"metric": "Gold (GC=F Feb 27) USD/oz - single source", "value": 3692.60, "change_pct": 0.08, "as_of_ist": "2026-12-15T07:27:00+05:30", "data_type": "delayed", "source": "Yahoo Finance commodities (8:57 PM EST, no date)", "url": "https://finance.yahoo.com/markets/commodities/"},
+    {"metric": "Silver (SI=F Mar 27) USD/oz - single source", "value": 42.10, "change_pct": -0.06, "as_of_ist": "2026-12-15T07:27:00+05:30", "data_type": "delayed", "source": "Yahoo Finance commodities (8:57 PM EST, no date)", "url": "https://finance.yahoo.com/markets/commodities/"},
+    {"metric": "Copper (HG=F Mar 27) USD/lb - single source", "value": 5.29, "change_pct": -0.40, "as_of_ist": "2026-12-15T07:27:00+05:30", "data_type": "delayed", "source": "Yahoo Finance commodities (8:57 PM EST, no date)", "url": "https://finance.yahoo.com/markets/commodities/"}
+  ],
+  "india_read_through": "Brent is within +/-0.5%, so the crude score is 0 and there is no new pressure on India's trade deficit, rupee or inflation. At about 85 dollars, Brent is well below the 100 to 115 dollar levels seen in Oct 2026 headlines. That is a supportive level for OMCs (BPCL, HPCL, IOC) marketing margins, paints, aviation and tyres, which benefit from lower input costs. Upstream (ONGC, Oil India) realisations are capped at this level. Copper is slightly lower (-0.4%), a small neutral-to-mild negative for Hindalco, Vedanta and Hindustan Copper. Gold is flat at a high level, which is steady for gold financiers (Muthoot, Manappuram) and keeps India's import bill elevated. Overall the commodity read is neutral.",
+  "sectors_positive": ["OMCs (BPCL, HPCL, IOC)", "Paints", "Aviation", "Tyres"],
+  "sectors_negative": ["Upstream oil (ONGC, Oil India) at capped realisations", "Copper-linked metals (marginal)"],
+  "risks": [
+    "Source dating: Yahoo and Oilprice pages show times only, with no calendar date. The as-of dates are inferred as the latest session. Contract months (Jan 27 CL/NG) fit mid-Dec 2026 but are not confirmed.",
+    "Single-source data for everything except Brent. Brent was cross-checked against Oilprice.com, which shows the same value.",
+    "Quotes are futures, not spot. Gold and silver may differ from MCX or spot prices.",
+    "Search snippets showed undated, conflicting values (for example gold 3,805 and silver 32 to 74), so they were excluded as unverifiable.",
+    "Geopolitical risk around Hormuz could cause sharp crude moves."
+  ],
+  "missing_data": [
+    "Aluminium (LME or MCX): no dated, reliable quote found in the time available",
+    "Official calendar dates for the Yahoo and Oilprice quotes (pages show time only)"
+  ]
+}

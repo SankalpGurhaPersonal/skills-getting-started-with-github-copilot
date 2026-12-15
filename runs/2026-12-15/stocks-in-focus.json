@@ -1,0 +1,27 @@
+{
+  "agent": "stocks-in-focus",
+  "generated_at_ist": "2026-12-15T07:55:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No dated, sourced catalysts from the 2026-12-14 session or the overnight window could be found, so no stocks are listed.",
+  "evidence": [],
+  "india_read_through": "No read-through can be given. The latest sourced session found was 2026-12-11 (Nifty 50 +0.79% to 25,921.80; Angel One), which is before the previous session and so stale for today's watchlist.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "unconfirmed: none recorded; no rumours were used as catalysts"
+  ],
+  "missing_data": [
+    "2026-12-14 (previous session) Nifty 50 gainers and losers: not found; Angel One's latest page was 2026-12-11",
+    "2026-12-14 close report and sector index performance: not found in search",
+    "F&O build-up, 52-week highs and lows, bulk and block deals, promoter pledges: not found",
+    "Overnight global cues (Indian ADRs, US tech, Brent, LME metals, FDA): not searched or found for the window",
+    "NSE and BSE filings, results today, RBI, SEBI and government decisions since 15:30 IST on 2026-12-14: not found",
+    "Broker rating changes since 15:30 IST on 2026-12-14: not found",
+    "Stocks-to-watch articles for 2026-12-15: search returned only 2025 pages",
+    "No shell tool was available to run TZ=Asia/Kolkata date; time taken from the task message"
+  ],
+  "stocks": [],
+  "india_headlines": []
+}

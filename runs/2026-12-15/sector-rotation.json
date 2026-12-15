@@ -1,0 +1,88 @@
+{
+  "agent": "sector-rotation",
+  "generated_at_ist": "2026-12-15T07:55:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Only the Friday 11 Dec US close could be found (Monday 14 Dec not found): oil slump favours OMCs and tech rebound favours IT, upstream energy lags, other sectors lack a fresh cue.",
+  "evidence": [
+    {
+      "metric": "Nasdaq Composite close (Fri 11 Dec US session; single source; Mon 14 Dec session not found, so stale for overnight window)",
+      "value": 23587.96,
+      "change_pct": 1.09,
+      "as_of_ist": "2026-12-12T02:30:00+05:30",
+      "data_type": "close",
+      "source": "Web search summary of Korea Times/Euronext wire reports; cross-check Virginia Business (AP) preliminary 23,584.28, +1.07%",
+      "url": "https://virginiabusiness.com/nasdaq-sp-500-rise-tech-stocks-oil-prices-fall/"
+    },
+    {
+      "metric": "Brent crude settle (Fri 11 Dec; lowest since August; stale vs Mon 14 Dec)",
+      "value": 84.77,
+      "change_pct": -6.0,
+      "as_of_ist": "2026-12-12T02:30:00+05:30",
+      "data_type": "close",
+      "source": "Korea Times (wire) via web search",
+      "url": "https://koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery"
+    },
+    {
+      "metric": "S&P 500 close (Fri 11 Dec); energy worst S&P sector, tech best, PHLX semiconductor index rebounded (no number found)",
+      "value": 7066.17,
+      "change_pct": 0.28,
+      "as_of_ist": "2026-12-12T02:30:00+05:30",
+      "data_type": "close",
+      "source": "Virginia Business (AP) / web search",
+      "url": "https://virginiabusiness.com/nasdaq-sp-500-rise-tech-stocks-oil-prices-fall/"
+    },
+    {
+      "metric": "LME copper close (1 Dec; stale, not overnight window; single source)",
+      "value": 12143.5,
+      "change_pct": -0.97,
+      "as_of_ist": "2026-12-01T00:00:00+05:30",
+      "data_type": "close",
+      "source": "SMM copper morning comment via web search (exact time not given)",
+      "url": "https://news.metal.com/newscontent/HI4UIPFTJAPJQCXFQVV5CPKAC2IHWYOWXUDYMVQ-us-dollar-and-us-treasury-yields-rose-in-tandem-pressuring-copper-prices-overnight-lme-and-shfe-copper-both-closed-lower-smm-copper-morning-comment"
+    }
+  ],
+  "india_read_through": "Likely leaders: oil marketing companies (Brent down 6% to 84.77 cuts under-recoveries and the import bill; also helps paints, aviation and the rupee) and IT (Nasdaq +1.09%, chips rebound), although the week was down 2.5% to 3.2% for US indices and AI-financing doubts persist. Likely laggards: upstream energy (ONGC, Oil India) on the crude slump. Banks, financials, auto, pharma, FMCG, realty, metals and defence have no fresh sourced cue and are neutral/low. Caveat: the Monday 14 Dec US session, Asian trading, Gift Nifty and the Indian 14 Dec sector closes were not found, so this map may be stale.",
+  "sectors_positive": [
+    "oil marketing companies: Brent -6.0% to $84.77, lowest since August (medium)",
+    "IT: Nasdaq Composite +1.09% on 11 Dec, chip stocks rebound (low)"
+  ],
+  "sectors_negative": [
+    "energy (upstream): Brent -6.0% to $84.77, energy worst S&P 500 sector on 11 Dec (medium)"
+  ],
+  "risks": [
+    "neutral (low): banks - no US 10-year yield, bank index or HDFC/ICICI ADR value found",
+    "neutral (low): financials (NBFC/insurers) - no sourced cue",
+    "neutral (low): auto - no previous-session NSE sector index move found; lower oil mildly supportive",
+    "neutral (low): pharma - no Dr Reddy's ADR or FDA cue found",
+    "neutral (low): metals - only stale LME copper from 1 Dec ($12,143.5, -0.97%); no China cue",
+    "neutral (low): FMCG - no sourced cue; lower crude mildly supportive for input costs",
+    "neutral (low): realty - no sourced yield cue; falling oil may ease yields",
+    "neutral (low): defence - no sourced cue; US House vote to curb Iran war and Israeli leadership change may cool the geopolitical premium",
+    "stale data: latest US session found is Fri 11 Dec; Mon 14 Dec moves not captured, so oil and tech cues may have reversed",
+    "Week to 11 Dec: S&P 500 -3.16%, Nasdaq -2.48%, Dow -3.48%; AI financing doubts persist",
+    "minor conflict: Nasdaq close 23,587.96 vs preliminary 23,584.28 (preliminary AP vs final), immaterial"
+  ],
+  "missing_data": [
+    "US session of Mon 14 Dec 2026 not found in searches",
+    "Gift Nifty for 15 Dec 2026 not found",
+    "NSE sector index moves for 14 Dec 2026 not found (hdfcsky and Business Standard results were older)",
+    "US 10-year yield, bank indices, HDFC/ICICI/Infosys/Wipro/Dr Reddy's ADRs not found",
+    "LME copper and aluminium for 14 Dec and China cues not found",
+    "other agent reports in runs/2026-12-15 not read; directory contents not checked"
+  ],
+  "sector_map": [
+    {"sector": "IT", "cue": "Nasdaq Composite +1.09% to 23,587.96 and chip rebound on 11 Dec", "direction": "positive", "confidence": "low", "evidence_ref": "Nasdaq Composite close"},
+    {"sector": "banks", "cue": "No sourced cue (US 10-year yield and ADRs not found)", "direction": "neutral", "confidence": "low", "evidence_ref": "missing_data"},
+    {"sector": "financials", "cue": "No sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": "missing_data"},
+    {"sector": "auto", "cue": "No NSE index move found; lower oil mildly supportive", "direction": "neutral", "confidence": "low", "evidence_ref": "Brent crude settle"},
+    {"sector": "pharma", "cue": "No Dr Reddy's ADR or FDA cue found", "direction": "neutral", "confidence": "low", "evidence_ref": "missing_data"},
+    {"sector": "metals", "cue": "Only stale LME copper of 1 Dec (-0.97%)", "direction": "neutral", "confidence": "low", "evidence_ref": "LME copper close"},
+    {"sector": "energy", "cue": "Brent -6.0% to $84.77; energy worst S&P sector", "direction": "negative", "confidence": "medium", "evidence_ref": "Brent crude settle"},
+    {"sector": "oil marketing companies", "cue": "Brent -6.0% to $84.77, lowest since August", "direction": "positive", "confidence": "medium", "evidence_ref": "Brent crude settle"},
+    {"sector": "FMCG", "cue": "No sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": "missing_data"},
+    {"sector": "realty", "cue": "No sourced yield cue", "direction": "neutral", "confidence": "low", "evidence_ref": "missing_data"},
+    {"sector": "defence", "cue": "No sourced cue; geopolitical premium easing", "direction": "neutral", "confidence": "low", "evidence_ref": "missing_data"}
+  ]
+}

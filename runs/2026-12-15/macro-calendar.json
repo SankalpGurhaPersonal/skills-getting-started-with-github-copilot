@@ -1,0 +1,128 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2026-12-15T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No confirmed high-impact event inside Indian hours; US PPI (19:00 IST) and a heavy central bank week (ECB/BoE 17 Dec, BoJ 18 Dec) loom; Indian WPI/trade dates unconfirmed.",
+  "evidence": [
+    {
+      "metric": "US PPI (Nov) scheduled 08:30 ET (EST, UTC-5) = 19:00 IST",
+      "value": null,
+      "change_pct": null,
+      "as_of_ist": "2026-12-15T07:45:00+05:30",
+      "data_type": "close",
+      "source": "BLS release schedule December 2026 (single source for time; schedule last modified Feb 2026)",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "metric": "FOMC decision already held 8-9 Dec 2026 (decision 9 Dec 14:00 ET); next meeting reportedly 26-27 Jan 2027",
+      "value": null,
+      "change_pct": null,
+      "as_of_ist": "2026-12-15T07:45:00+05:30",
+      "data_type": "close",
+      "source": "Federal Reserve",
+      "url": "https://federalreserve.gov/monetarypolicy/fomcpresconf20261209.htm"
+    }
+  ],
+  "events": [
+    {
+      "time_ist": "2026-12-15 time not confirmed (typically ~07:30)",
+      "region": "China",
+      "event": "Chinese activity data (Nov): retail sales, IP, FAI. Source gives no time; typical 10:00 Beijing (UTC+8) = 07:30 IST is an assumption",
+      "impact": "medium",
+      "during_indian_hours": false,
+      "source": "Newsquawk weekly calendar",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026"
+    },
+    {
+      "time_ist": "2026-12-15 time not confirmed (typically ~12:30)",
+      "region": "UK",
+      "event": "UK jobs report (Oct). Typical 07:00 GMT = 12:30 IST, assumption",
+      "impact": "low",
+      "during_indian_hours": true,
+      "source": "Newsquawk weekly calendar",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026"
+    },
+    {
+      "time_ist": "2026-12-15 time not confirmed (typically ~15:30)",
+      "region": "Europe",
+      "event": "EU/German ZEW survey (Dec). Typical 11:00 CET = 15:30 IST, assumption",
+      "impact": "low",
+      "during_indian_hours": true,
+      "source": "Newsquawk weekly calendar",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026"
+    },
+    {
+      "time_ist": "2026-12-15 19:00 (from 08:30 ET, EST UTC-5)",
+      "region": "US",
+      "event": "US PPI (Nov)",
+      "impact": "medium",
+      "during_indian_hours": false,
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "time_ist": "2026-12-15 time not confirmed",
+      "region": "US/Canada",
+      "event": "Speakers: Fed's Williams, BoC's Macklem; Hungary NBH policy announcement",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "Newsquawk weekly calendar",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026"
+    },
+    {
+      "time_ist": "2026-12-15 time not confirmed (typically afternoon/evening)",
+      "region": "India",
+      "event": "India Nov merchandise trade data (usually released around the 15th); date not confirmed from a current source. India Nov WPI date also not confirmed (one search snippet said 14 Dec, unreliable)",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "No confirming source found (prior-year pattern only)",
+      "url": "https://www.business-standard.com/industry/news/india-s-trade-deficit-narrows-to-five-month-low-of-24-53-bn-in-november-125121501047_1.html"
+    },
+    {
+      "time_ist": "2026-12-16 date only",
+      "region": "Europe/US",
+      "event": "Riksbank decision (16 Dec); US retail sales and industrial production reported for 16 Dec by calendar summaries, not verified against primary source",
+      "impact": "medium",
+      "during_indian_hours": false,
+      "source": "Newsquawk; journalarta.com",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026"
+    },
+    {
+      "time_ist": "2026-12-17 date only",
+      "region": "Europe/Global",
+      "event": "ECB, Bank of England, Norges Bank, CNB, Banxico decisions (17 Dec)",
+      "impact": "high",
+      "during_indian_hours": false,
+      "source": "Newsquawk weekly calendar",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026"
+    },
+    {
+      "time_ist": "2026-12-18 date only",
+      "region": "Japan",
+      "event": "Bank of Japan policy announcement (18 Dec)",
+      "impact": "high",
+      "during_indian_hours": true,
+      "source": "Newsquawk weekly calendar",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026"
+    }
+  ],
+  "high_impact_during_market_hours": false,
+  "india_read_through": "No confirmed high-impact event falls inside 09:15-15:30 IST today. Low-impact UK jobs and ZEW may land in the window but are unlikely to move the Nifty. China activity data (pre-open) is the main Asia input: a miss would weigh on metals and cyclicals, a beat would help them. US PPI at 19:00 IST comes after the Indian close, so it affects the next session. A hot PPI would push the Nifty lower via higher US yields and FPI outflow risk. A soft PPI would help it. Central bank events on 17 and 18 Dec (ECB, BoE, BoJ) are the main risks later this week. Conviction cap suggestion: no event-driven cap today beyond normal uncertainty.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Indian economic calendar (WPI, trade data, any RBI or SEBI events, index rebalancing) not confirmed from a current primary source",
+    "Event times for China, UK and ZEW are typical release times, not source-confirmed",
+    "Geopolitical and unscheduled risk not searched in depth",
+    "conflict: Fed policy rate range 3.50-3.75% (fedratecalc.com, pre-meeting page) vs 3.75-4.00% (stockmarketwatch.com, 9 Dec); one source also claimed a 9 Dec hike, unverified; outcome of 9 Dec FOMC not confirmed from the Fed statement",
+    "BLS schedule was last modified Feb 2026; the time could have changed"
+  ],
+  "missing_data": [
+    "India Nov 2026 WPI and trade data release dates not found (search returned only 2025 data)",
+    "NSE/BSE holiday, expiry and index-rebalancing calendar for 15 Dec not checked",
+    "Consensus and prior values for US PPI not found",
+    "Geopolitical and election developments not searched in depth"
+  ]
+}
