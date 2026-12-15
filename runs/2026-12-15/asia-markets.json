@@ -1,31 +1,92 @@
 {
   "agent": "asia-markets",
-  "generated_at_ist": "2026-12-15T07:45:00+05:30",
-  "status": "failed",
-  "signal": null,
+  "generated_at_ist": "2026-12-15T08:05:00+05:30",
+  "status": "partial",
+  "signal": -1,
   "signal_confidence": "low",
-  "headline": "No timestamped Asian index values for the 2026-12-15 overnight window could be found, so no signal is given.",
-  "evidence": [],
-  "india_read_through": "Not assessed because no supportable Asian market data was found.",
+  "headline": "Kospi down 2.9% and Hang Seng Tech down 1.4% in early Dec 15 trade reverse Monday's Asia gains, but only two live prints were found, so the read is low confidence.",
+  "evidence": [
+    {
+      "metric": "Kospi intraday (single source)",
+      "value": 4980.19,
+      "change_pct": -2.9,
+      "as_of_ist": "2026-12-15T06:54:00+05:30",
+      "data_type": "live",
+      "source": "SquawkNews headline (Kospi extends losses, last 2.9% lower)",
+      "url": "https://squawknews.com/news/1059848-south-korea-s-kospi-extends-losses-last-2-9-lower-at-4980-19"
+    },
+    {
+      "metric": "Hang Seng Tech open (single source)",
+      "value": 3580.45,
+      "change_pct": -1.4,
+      "as_of_ist": "2026-12-15T06:52:00+05:30",
+      "data_type": "live",
+      "source": "SquawkNews headline (Hang Seng Tech opens 1.4% lower)",
+      "url": "https://squawknews.com/news/1059842-hang-seng-tech-index-opens-1-4-lower-at-3580-45"
+    },
+    {
+      "metric": "Nikkei 225 previous close (Dec 14)",
+      "value": 58683.56,
+      "change_pct": 1.94,
+      "as_of_ist": "2026-12-14 close (exact time not stated in source)",
+      "data_type": "close",
+      "source": "CNBC Asia markets page via search summary, Dec 15 market report (single source for level)",
+      "url": "https://www.cnbc.com/markets/asia-markets/"
+    },
+    {
+      "metric": "Kospi previous close (Dec 14)",
+      "value": 5131.24,
+      "change_pct": 1.32,
+      "as_of_ist": "2026-12-14 close (exact time not stated in source)",
+      "data_type": "close",
+      "source": "CNBC Asia markets page via search summary",
+      "url": "https://www.cnbc.com/markets/asia-markets/"
+    },
+    {
+      "metric": "Hang Seng previous close (Dec 14)",
+      "value": 22332.37,
+      "change_pct": 0.47,
+      "as_of_ist": "2026-12-14 close (exact time not stated in source)",
+      "data_type": "close",
+      "source": "CNBC Asia markets page via search summary",
+      "url": "https://www.cnbc.com/markets/asia-markets/"
+    },
+    {
+      "metric": "Shanghai Composite previous close (Dec 14)",
+      "value": 3632.59,
+      "change_pct": 0.1,
+      "as_of_ist": "2026-12-14 close (exact time not stated in source)",
+      "data_type": "close",
+      "source": "CNBC Asia markets page via search summary",
+      "url": "https://www.cnbc.com/markets/asia-markets/"
+    },
+    {
+      "metric": "Taiex previous close (Dec 14)",
+      "value": 37028.17,
+      "change_pct": 0.58,
+      "as_of_ist": "2026-12-14 close (exact time not stated in source)",
+      "data_type": "close",
+      "source": "Dec 15 market report via search summary (single source)",
+      "url": "https://squawknews.com/news/1055837-asian-markets-close-nikkei-1-9-hang-seng-0-5-shanghai-0-1-kospi-1-3"
+    }
+  ],
+  "india_read_through": "Early Dec 15 weakness in Korea (chips/AI exposure) and Hong Kong tech is a mild negative for foreign flows into emerging markets and for Indian IT and electronics via the Korea/Taiwan tech link. The prior session's gains in Japan, Korea, Hong Kong and China had been supportive. China's mainland indices were not found live, so the read-through for Indian metals is unconfirmed. Treat the signal as tentative until Nikkei, Hang Seng and Shanghai live prints are available.",
   "sectors_positive": [],
-  "sectors_negative": [],
+  "sectors_negative": ["IT", "electronics"],
   "risks": [
-    "Latest dated context only: HL Asia report of 2026-12-11 09:31 (time zone not stated) described a tech-led regional sell-off on US inflation and AI concerns. It has no index levels and is outside the overnight window, so it is not used as evidence."
+    "conflict: Nikkei 225 Dec 14 close 58683.56 (+1.94%, Dec 15 market report) vs 58771.65 (+2.1%, AP intraday report, Dec 14) - different times, likely intraday vs close",
+    "Both live prints come from headline snippets on a single aggregator; no Nikkei, Hang Seng, Shanghai, CSI 300, ASX or STI live values were found, so breadth is unknown",
+    "Kospi is a high-volatility, chip-heavy index and has swung by several percent on AI/tech sentiment in recent weeks, so a single-market move may overstate region-wide risk-off"
   ],
   "missing_data": [
-    "Nikkei 225: no timestamped value for 2026-12-15 found (web search returned undated or older articles)",
+    "Nikkei 225 live Dec 15: no timestamped live value found (CNBC page empty, tradingeconomics.com 'Loading')",
     "TOPIX: not found",
-    "Kospi: not found",
-    "Hang Seng: not found",
-    "Hang Seng Tech: not found",
-    "Shanghai Composite: not found",
-    "CSI 300: not found",
-    "Taiex: not found",
+    "Hang Seng Index live Dec 15: not found",
+    "Shanghai Composite and CSI 300 live Dec 15: not found",
+    "Taiex live Dec 15: not found",
     "ASX 200: not found",
     "Straits Times Index: not found",
-    "Holiday status of Asian markets for 2026-12-15 not confirmed",
-    "cnbc.com/world-markets: page returned only headlines from May-June 2026, no index data",
-    "hl.co.uk market reports: latest report dated 2026-12-11, no index figures",
-    "Exchange sites (jpx.co.jp, hkex.com.hk, krx.co.kr, sse.com.cn, twse.com.tw) and Reuters, Bloomberg, Investing.com, Moneycontrol, Economic Times were not retrieved in this run"
+    "Holiday status: no holiday found, not explicitly verified",
+    "cnbc.com/markets/asia-markets showed no index table; tradingeconomics.com/stocks returned no data"
   ]
 }

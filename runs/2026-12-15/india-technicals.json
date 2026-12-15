@@ -1,25 +1,46 @@
 {
   "agent": "india-technicals",
-  "generated_at_ist": "2026-12-15T07:50:00+05:30",
-  "status": "failed",
-  "signal": null,
+  "generated_at_ist": "2026-12-15T08:10:00+05:30",
+  "status": "partial",
+  "signal": 0,
   "signal_confidence": "low",
-  "headline": "No sourced 2026-12-14 OHLC, moving averages, RSI or breadth could be found, so no technical signal is supported.",
-  "evidence": [],
-  "india_read_through": "No technical read-through can be given because the previous-session (Mon 2026-12-14) OHLC and indicator data were not found. Pivots were not calculated since no H/L/C inputs are sourced.",
-  "sectors_positive": [],
-  "sectors_negative": [],
+  "headline": "Nifty closed flat at 25,931.50 inside a 25,798-26,046 range with weak breadth (967 advances vs 1,793 declines) and Bank Nifty lagging; DMAs and RSI unavailable, so the read is range-bound.",
+  "evidence": [
+    {"metric": "Nifty 50 previous session open (single source)", "value": 25989.15, "change_pct": null, "as_of_ist": "2026-12-14T19:03:00+05:30", "data_type": "close", "source": "Oquilia market close report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-14-december-2026"},
+    {"metric": "Nifty 50 previous session high (single source)", "value": 26046.40, "change_pct": null, "as_of_ist": "2026-12-14T19:03:00+05:30", "data_type": "close", "source": "Oquilia market close report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-14-december-2026"},
+    {"metric": "Nifty 50 previous session low (single source)", "value": 25798.10, "change_pct": null, "as_of_ist": "2026-12-14T19:03:00+05:30", "data_type": "close", "source": "Oquilia market close report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-14-december-2026"},
+    {"metric": "Nifty 50 close (3 sources: Oquilia, Kotak Neo, Liquide; Business Standard headline 25,932)", "value": 25931.50, "change_pct": 0.04, "as_of_ist": "2026-12-14T19:03:00+05:30", "data_type": "close", "source": "Oquilia; Kotak Neo closing bell (16:28 IST); Liquide", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-14-december-2026"},
+    {"metric": "Sensex close", "value": 84602.55, "change_pct": 0.0, "as_of_ist": "2026-12-14T16:28:00+05:30", "data_type": "close", "source": "Kotak Neo closing bell (matches Liquide, Business Standard headline: ends flat)", "url": "https://www.kotakneo.com/news/market-news/closing-bell-14-december-2026-benchmarks-finish-flat-at-the-end-of-todays-trade-amid-domestic-and-global-headwinds/"},
+    {"metric": "Bank Nifty close", "value": 64391.65, "change_pct": -0.25, "as_of_ist": "2026-12-14T19:03:00+05:30", "data_type": "close", "source": "Oquilia (matches Liquide)", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-14-december-2026"},
+    {"metric": "Bank Nifty previous session high (single source)", "value": 64682.60, "change_pct": null, "as_of_ist": "2026-12-14T19:03:00+05:30", "data_type": "close", "source": "Oquilia market close report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-14-december-2026"},
+    {"metric": "Bank Nifty previous session low (single source)", "value": 63899.45, "change_pct": null, "as_of_ist": "2026-12-14T19:03:00+05:30", "data_type": "close", "source": "Oquilia market close report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-14-december-2026"},
+    {"metric": "Bank Nifty previous session open (single source)", "value": 64640, "change_pct": null, "as_of_ist": "2026-12-14T19:00:00+05:30", "data_type": "close", "source": "Liquide market blog (time not stated; date only)", "url": "https://blog.liquide.life/share-market-today-nifty-ends-flat-at-25-931-sensex-remains-unchanged-amid-mixed-sectoral-performance/"},
+    {"metric": "NSE advances/declines/unchanged (ratio calculated 967/1793 = 0.54)", "value": "967 / 1793 / 44", "change_pct": null, "as_of_ist": "2026-12-14T19:03:00+05:30", "data_type": "close", "source": "Oquilia market close report (single source); ratio calculated from these inputs", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-14-december-2026"},
+    {"metric": "Nifty Midcap 100 close (single source)", "value": 62346.75, "change_pct": -0.02, "as_of_ist": "2026-12-14T19:03:00+05:30", "data_type": "close", "source": "Oquilia (Kotak Neo also shows -0.02%)", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-14-december-2026"},
+    {"metric": "Nifty Smallcap 100 close (single source)", "value": 19834.55, "change_pct": -0.05, "as_of_ist": "2026-12-14T19:03:00+05:30", "data_type": "close", "source": "Oquilia (Kotak Neo also shows -0.05%)", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-14-december-2026"},
+    {"metric": "Nifty support (single source)", "value": 25800, "change_pct": null, "as_of_ist": "2026-12-14T19:00:00+05:30", "data_type": "close", "source": "Liquide market blog (sourced level)", "url": "https://blog.liquide.life/share-market-today-nifty-ends-flat-at-25-931-sensex-remains-unchanged-amid-mixed-sectoral-performance/"},
+    {"metric": "Nifty resistance (single source)", "value": 26000, "change_pct": null, "as_of_ist": "2026-12-14T19:00:00+05:30", "data_type": "close", "source": "Liquide market blog (sourced level)", "url": "https://blog.liquide.life/share-market-today-nifty-ends-flat-at-25-931-sensex-remains-unchanged-amid-mixed-sectoral-performance/"},
+    {"metric": "Bank Nifty support (single source)", "value": 64100, "change_pct": null, "as_of_ist": "2026-12-14T19:00:00+05:30", "data_type": "close", "source": "Liquide market blog (sourced level)", "url": "https://blog.liquide.life/share-market-today-nifty-ends-flat-at-25-931-sensex-remains-unchanged-amid-mixed-sectoral-performance/"},
+    {"metric": "Bank Nifty resistance (single source)", "value": 64600, "change_pct": null, "as_of_ist": "2026-12-14T19:00:00+05:30", "data_type": "close", "source": "Liquide market blog (sourced level)", "url": "https://blog.liquide.life/share-market-today-nifty-ends-flat-at-25-931-sensex-remains-unchanged-amid-mixed-sectoral-performance/"},
+    {"metric": "Nifty classic pivots, calculated from H 26046.40, L 25798.10, C 25931.50: P=25925.33, R1=26052.57, R2=26173.63, S1=25804.27, S2=25677.03", "value": 25925.33, "change_pct": null, "as_of_ist": "2026-12-15T08:10:00+05:30", "data_type": "close", "source": "Calculated by formula in agent spec from Oquilia OHLC inputs", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-14-december-2026"},
+    {"metric": "Bank Nifty classic pivots, calculated from H 64682.60, L 63899.45, C 64391.65: P=64324.57, R1=64749.68, R2=65107.72, S1=63966.53, S2=63541.42", "value": 64324.57, "change_pct": null, "as_of_ist": "2026-12-15T08:10:00+05:30", "data_type": "close", "source": "Calculated by formula in agent spec from Oquilia OHLC inputs", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-14-december-2026"}
+  ],
+  "india_read_through": "Nifty: 25,800-25,805 (Liquide support, S1 25,804) is the floor, and 26,000-26,053 (Liquide resistance, R1 26,053; day high 26,046) is the cap. A close above 26,053 would turn the range bullish toward R2 25,174 area (26,174). A break below 25,798 (day low) would open S2 25,677. Bank Nifty: support 63,967-64,100, resistance 64,600-64,750. Banks lagged (-0.25%) and Nifty failed to hold above 26,000 intraday, so a Bank Nifty move above 64,750 would be needed to confirm upside, and a break under 63,900 (day low) would be bearish for the index. Breadth was weak (about 0.54 advance/decline) while the index was flat, a mild caution. Without DMA or RSI data the range-bound read is low confidence.",
+  "sectors_positive": ["Realty", "Pharma", "Metal"],
+  "sectors_negative": ["Bank", "IT", "FMCG"],
   "risks": [
-    "Search returned a Tribune/ANI article with Sensex 85,213.36 and Nifty 26,027.30 that is dated 15 Dec 2025 (a year earlier), so it was rejected as stale.",
-    "Kotak Neo closing bell dated 11 Dec 2026 (Fri) gives Sensex 84,605.19 and Nifty 25,921.80, but that is two sessions old, has no OHLC and no Bank Nifty, so it was left out of evidence."
+    "conflict: Nifty close 25,885.10 (Tradebrains, page updated 17:23 IST, likely a pre-final snapshot) vs 25,931.50 (Kotak Neo 16:28 IST, Oquilia 19:03 IST, Liquide). Final close 25,931.50 used.",
+    "conflict: Bank Nifty change -0.49% (Tradebrains, level not stated) vs -0.25% to 64,391.65 (Oquilia, Liquide). The latter used.",
+    "Nifty high, low and Bank Nifty high and low come from one source (Oquilia), so pivots are low confidence.",
+    "Weak breadth with FII selling noted by Kotak Neo."
   ],
   "missing_data": [
-    "Nifty 50 / Sensex / Bank Nifty OHLC for 2026-12-14: not found in search; only stale or wrong-year articles returned",
-    "Classic pivots: not calculated, no sourced H/L/C",
-    "20/50/200 DMA, RSI(14), MACD: not found",
-    "Support and resistance for 2026-12-15: not found (latest was Ventura note of 10 Dec 2026, stale)",
-    "NSE advance-decline ratio: not found for 2026-12-14",
-    "Nifty Midcap and Smallcap trend: not found for 2026-12-14 (only a 2025-dated article)",
-    "nseindia.com / bseindia.com not queried directly; only web search and two page fetches were done"
+    "Sensex open, high, low: not found in any source; Sensex pivots not calculated",
+    "Bank Nifty open: only from Liquide (single source); not cross-checked",
+    "20, 50, 200 day moving averages for Nifty, Sensex, Bank Nifty: not found in any source",
+    "RSI(14) and MACD: not found in any source",
+    "Midcap and smallcap multi-day trend: only one-day change found",
+    "business-standard.com 403 on fetch",
+    "nseindia.com and bseindia.com not retrieved; no primary exchange OHLC verified"
   ]
 }

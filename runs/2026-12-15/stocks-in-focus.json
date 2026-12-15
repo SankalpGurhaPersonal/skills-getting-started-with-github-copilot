@@ -1,27 +1,58 @@
 {
   "agent": "stocks-in-focus",
-  "generated_at_ist": "2026-12-15T07:55:00+05:30",
-  "status": "failed",
+  "generated_at_ist": "2026-12-15T08:05:00+05:30",
+  "status": "partial",
   "signal": null,
   "signal_confidence": "low",
-  "headline": "No dated, sourced catalysts from the 2026-12-14 session or the overnight window could be found, so no stocks are listed.",
-  "evidence": [],
-  "india_read_through": "No read-through can be given. The latest sourced session found was 2026-12-11 (Nifty 50 +0.79% to 25,921.80; Angel One), which is before the previous session and so stale for today's watchlist.",
-  "sectors_positive": [],
-  "sectors_negative": [],
+  "headline": "Flat Dec 14 close (Nifty 25,931.50, +0.04%) with PSU banks -2.59%; GIFT Nifty ~26,060 points to a gap-up; UltraTech capex and L&T AI news lead the watchlist.",
+  "evidence": [
+    {"metric": "Nifty 50 close (single source for % and level cross-checked across Upstox and Kotak Neo)", "value": 25931.5, "change_pct": 0.04, "as_of_ist": "2026-12-14T15:30:00+05:30", "data_type": "close", "source": "Upstox / Kotak Neo", "url": "https://www.kotakneo.com/news/market-news/closing-bell-14-december-2026-benchmarks-finish-flat-at-the-end-of-todays-trade-amid-domestic-and-global-headwinds/"},
+    {"metric": "GIFT Nifty", "value": 26060, "change_pct": 0.25, "as_of_ist": "2026-12-15T07:12:00+05:30", "data_type": "live", "source": "Upstox", "url": "https://upstox.com/news/market-news/stocks/can-indian-stocks-rally-today-gift-nifty-futures-hint-gap-up-opening-on-dec-15-key-things-which-could-move-markets/article-205021"},
+    {"metric": "Nifty PSU Bank index (worst sector)", "value": null, "change_pct": -2.59, "as_of_ist": "2026-12-14T15:30:00+05:30", "data_type": "close", "source": "Kotak Neo closing bell", "url": "https://www.kotakneo.com/news/market-news/closing-bell-14-december-2026-benchmarks-finish-flat-at-the-end-of-todays-trade-amid-domestic-and-global-headwinds/"},
+    {"metric": "Nifty Media index (best sector found)", "value": null, "change_pct": 0.76, "as_of_ist": "2026-12-14T15:30:00+05:30", "data_type": "close", "source": "Kotak Neo closing bell", "url": "https://www.kotakneo.com/news/market-news/closing-bell-14-december-2026-benchmarks-finish-flat-at-the-end-of-todays-trade-amid-domestic-and-global-headwinds/"},
+    {"metric": "Nifty 50 top gainer Sun Pharma", "value": null, "change_pct": 3.11, "as_of_ist": "2026-12-14T16:10:00+05:30", "data_type": "close", "source": "Upstox", "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-14-sun-pharma-jumps-3-hindalco-rises-2-itc-falls-2-check-list/article-205007/"},
+    {"metric": "Nifty 50 top loser ITC", "value": null, "change_pct": -1.92, "as_of_ist": "2026-12-14T16:10:00+05:30", "data_type": "close", "source": "Upstox", "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-14-sun-pharma-jumps-3-hindalco-rises-2-itc-falls-2-check-list/article-205007/"},
+    {"metric": "Brent crude (Feb 2027) at 15:32 IST Dec 14", "value": 85.92, "change_pct": null, "as_of_ist": "2026-12-14T15:32:00+05:30", "data_type": "delayed", "source": "Kotak Neo", "url": "https://www.kotakneo.com/news/market-news/closing-bell-14-december-2026-benchmarks-finish-flat-at-the-end-of-todays-trade-amid-domestic-and-global-headwinds/"}
+  ],
+  "india_read_through": "Defensive/pharma and metals (Sun Pharma, Hindalco) held up while PSU banks, IT and FMCG led the drag on Dec 14; with Wall Street (S&P -1.15%, Nasdaq 100 -1.37% on AI financing and rate-hike worries) and Asia weaker, IT and PSU banks look likely to lag, while cement, capital goods and pharma may lead on company-specific news and a gap-up GIFT Nifty. The single stock news most relevant to the index is UltraTech's reported Rs 13,779 crore capex (single source); among heavyweights, L&T AI-infrastructure headlines and a second-day test of ITC and Infosys after sharp falls matter for index weight.",
+  "sectors_positive": ["Pharma (Sun Pharma +3.11% on Dec 14; sector index % not found)", "Media (Nifty Media +0.76% Dec 14)", "Cement / capital goods (UltraTech capex, L&T news; unconfirmed beyond single source)"],
+  "sectors_negative": ["PSU Banks (Nifty PSU Bank -2.59% Dec 14; cause not found)", "IT (Infosys -1.55% Dec 14; US tech/AI selloff Dec 14 -- ADR data not found)"],
   "risks": [
-    "unconfirmed: none recorded; no rumours were used as catalysts"
+    "unconfirmed: Upstox says optimism over a US-India trade deal concluded between Modi and Trump on Monday (US time); no primary or second source found, and searches only returned the Feb 2026 interim tariff framework.",
+    "unconfirmed: Zeebiz headline that Nvidia is investing in L&T subsidiary LTN Compute could not be verified; the only confirmed item is the Nov 23, 2026 LTN Compute large order for NVIDIA B300 GPUs (not within the overnight window).",
+    "Iran claims of mine hits on tankers in Strait of Hormuz and no visible progress on a peace deal (Upstox, 07:31 IST Dec 15) could move Brent.",
+    "conflict: Nifty Dec 14 move +0.79% to 25,921.80 (BusinessToday) vs +0.04% to 25,931.50 (Upstox 16:10 IST; Kotak Neo); the latter is consistent across two sources and used.",
+    "conflict: Brent ~$85.92 at 15:32 IST Dec 14 (Kotak Neo) vs ~$84.57 at 07:31 IST Dec 15 (Upstox); different times, not a true conflict.",
+    "ECB hike expected Thursday and US rate-hike concerns (context from other agents) are global risks."
   ],
   "missing_data": [
-    "2026-12-14 (previous session) Nifty 50 gainers and losers: not found; Angel One's latest page was 2026-12-11",
-    "2026-12-14 close report and sector index performance: not found in search",
-    "F&O build-up, 52-week highs and lows, bulk and block deals, promoter pledges: not found",
-    "Overnight global cues (Indian ADRs, US tech, Brent, LME metals, FDA): not searched or found for the window",
-    "NSE and BSE filings, results today, RBI, SEBI and government decisions since 15:30 IST on 2026-12-14: not found",
-    "Broker rating changes since 15:30 IST on 2026-12-14: not found",
-    "Stocks-to-watch articles for 2026-12-15: search returned only 2025 pages",
-    "No shell tool was available to run TZ=Asia/Kolkata date; time taken from the task message"
+    "zeebiz.com article returned HTTP 402; UltraTech and L&T catalysts rest on search-result summaries only",
+    "UltraTech Rs 13,779 crore capex: no NSE/BSE filing or second source found (search returned older capex announcements)",
+    "Reason for Sun Pharma +3.11% and PSU bank fall on Dec 14 not found",
+    "NSE/BSE corporate announcements and bulk/block deals for Dec 14-15 not retrieved",
+    "52-week highs/lows, F&O build-up, delivery data not found",
+    "Indian ADR (Infosys, Wipro, HDFC Bank, ICICI Bank, Dr Reddy's) overnight moves not found",
+    "Results scheduled today, broker rating changes, RBI/SEBI/ministry decisions not found",
+    "Sector index percentages for IT, Pharma, FMCG, Metal, Auto, Realty on Dec 14 not found",
+    "No Moneycontrol, ET, Business Standard, Mint, NDTV Profit or Hindu BusinessLine stocks-to-watch page retrieved"
   ],
-  "stocks": [],
-  "india_headlines": []
+  "stocks": [
+    {"rank": 1, "symbol": "ULTRACEMCO", "name": "UltraTech Cement", "index": "Nifty 50", "catalyst": "Board reportedly approved a Rs 13,779 crore capex plan (single source, not verified against exchange filing).", "catalyst_type": "other", "source": "Zee Business (via search summary)", "url": "https://www.zeebiz.com/market-news/news-stocks-to-watch-today-dec-15-ultratech-cement-lt-itc-delhivery-capri-global-and-more-407015", "as_of_ist": "2026-12-15T07:30:00+05:30", "bias": "positive", "confidence": "low"},
+    {"rank": 2, "symbol": "LT", "name": "Larsen & Toubro", "index": "Nifty 50", "catalyst": "Named in focus on corporate updates; Zee Business cites Nvidia investing in L&T unit LTN Compute (unverified; confirmed L&T AI GPU order dates to Nov 23).", "catalyst_type": "other", "source": "Upstox / Zee Business", "url": "https://upstox.com/news/market-news/stocks/can-indian-stocks-rally-today-gift-nifty-futures-hint-gap-up-opening-on-dec-15-key-things-which-could-move-markets/article-205021", "as_of_ist": "2026-12-15T07:31:00+05:30", "bias": "positive", "confidence": "low"},
+    {"rank": 3, "symbol": "SUNPHARMA", "name": "Sun Pharmaceutical Industries", "index": "Nifty 50", "catalyst": "Top Nifty 50 gainer on Dec 14 at +3.11%; cause not found.", "catalyst_type": "previous-day move", "source": "Upstox", "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-14-sun-pharma-jumps-3-hindalco-rises-2-itc-falls-2-check-list/article-205007/", "as_of_ist": "2026-12-14T16:10:00+05:30", "bias": "positive", "confidence": "low"},
+    {"rank": 4, "symbol": "SBIN", "name": "State Bank of India", "index": "Nifty 50", "catalyst": "Fell 1.42% on Dec 14 as Nifty PSU Bank index dropped 2.59%.", "catalyst_type": "previous-day move", "source": "Upstox / Kotak Neo", "url": "https://www.kotakneo.com/news/market-news/closing-bell-14-december-2026-benchmarks-finish-flat-at-the-end-of-todays-trade-amid-domestic-and-global-headwinds/", "as_of_ist": "2026-12-14T16:10:00+05:30", "bias": "negative", "confidence": "low"},
+    {"rank": 5, "symbol": "ITC", "name": "ITC", "index": "Nifty 50", "catalyst": "Biggest Nifty 50 loser on Dec 14 at -1.92%; ITC Infotech separately raised its stake in Happiest Minds.", "catalyst_type": "previous-day move", "source": "Upstox / Zee Business", "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-14-sun-pharma-jumps-3-hindalco-rises-2-itc-falls-2-check-list/article-205007/", "as_of_ist": "2026-12-14T16:10:00+05:30", "bias": "negative", "confidence": "low"},
+    {"rank": 6, "symbol": "INFY", "name": "Infosys", "index": "Nifty 50", "catalyst": "Fell 1.55% on Dec 14; Nasdaq 100 fell 1.37% on Dec 14 on AI financing and rate-hike worries.", "catalyst_type": "global cue", "source": "Upstox", "url": "https://upstox.com/news/market-news/stocks/can-indian-stocks-rally-today-gift-nifty-futures-hint-gap-up-opening-on-dec-15-key-things-which-could-move-markets/article-205021", "as_of_ist": "2026-12-15T07:31:00+05:30", "bias": "negative", "confidence": "medium"},
+    {"rank": 7, "symbol": "HINDALCO", "name": "Hindalco Industries", "index": "Nifty 50", "catalyst": "Second-biggest Nifty 50 gainer on Dec 14 at +2.03%.", "catalyst_type": "previous-day move", "source": "Upstox", "url": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-14-sun-pharma-jumps-3-hindalco-rises-2-itc-falls-2-check-list/article-205007/", "as_of_ist": "2026-12-14T16:10:00+05:30", "bias": "positive", "confidence": "low"},
+    {"rank": 8, "symbol": "TMPV", "name": "Tata Motors Passenger Vehicles", "index": "Nifty 50", "catalyst": "Fell 1.52% on Dec 14 amid selling in auto and bank stocks; Hyundai Motor India plans price rises of up to Rs 30,000 from Jan 2027 (sector read).", "catalyst_type": "previous-day move", "source": "Upstox / Kotak Neo", "url": "https://www.kotakneo.com/news/market-news/closing-bell-14-december-2026-benchmarks-finish-flat-at-the-end-of-todays-trade-amid-domestic-and-global-headwinds/", "as_of_ist": "2026-12-14T16:10:00+05:30", "bias": "mixed", "confidence": "low"}
+  ],
+  "india_headlines": [
+    {"headline": "GIFT Nifty about 26,060 (+0.25%) signals gap-up open on Dec 15", "affects": "Nifty 50, Sensex", "bias": "positive", "source": "Upstox", "url": "https://upstox.com/news/market-news/stocks/can-indian-stocks-rally-today-gift-nifty-futures-hint-gap-up-opening-on-dec-15-key-things-which-could-move-markets/article-205021", "published_ist": "2026-12-15T07:31:00+05:30"},
+    {"headline": "Sensex, Nifty end flat on Dec 14; Nifty PSU Bank down 2.59%, profit booking and FII selling", "affects": "PSU banks, SBIN, Nifty", "bias": "negative", "source": "Kotak Neo", "url": "https://www.kotakneo.com/news/market-news/closing-bell-14-december-2026-benchmarks-finish-flat-at-the-end-of-todays-trade-amid-domestic-and-global-headwinds/", "published_ist": "2026-12-14 (evening; exact time not shown)"},
+    {"headline": "UltraTech Cement board approves Rs 13,779 crore capex plan (single source, unverified)", "affects": "ULTRACEMCO, cement", "bias": "positive", "source": "Zee Business (via search summary)", "url": "https://www.zeebiz.com/market-news/news-stocks-to-watch-today-dec-15-ultratech-cement-lt-itc-delhivery-capri-global-and-more-407015", "published_ist": "2026-12-15 (time not retrieved)"},
+    {"headline": "Capri Global opens QIP; ITC Infotech buys additional Happiest Minds shares", "affects": "CGCL, ITC, HAPPSTMNDS", "bias": "mixed", "source": "Zee Business (via search summary)", "url": "https://www.zeebiz.com/market-news/news-stocks-to-watch-today-dec-15-ultratech-cement-lt-itc-delhivery-capri-global-and-more-407015", "published_ist": "2026-12-15 (time not retrieved)"},
+    {"headline": "Wall Street falls Dec 14: Dow -1.01%, S&P 500 -1.15%, Nasdaq 100 -1.37%; Asia lower (KOSPI -2.88%)", "affects": "IT, Nifty", "bias": "negative", "source": "Upstox", "url": "https://upstox.com/news/market-news/stocks/can-indian-stocks-rally-today-gift-nifty-futures-hint-gap-up-opening-on-dec-15-key-things-which-could-move-markets/article-205021", "published_ist": "2026-12-15T07:31:00+05:30"},
+    {"headline": "Brent steady near $84.57, down about 7% on the week; Hormuz mine claims keep risk alive", "affects": "OMCs, upstream, paints, aviation", "bias": "mixed", "source": "Upstox", "url": "https://upstox.com/news/market-news/stocks/can-indian-stocks-rally-today-gift-nifty-futures-hint-gap-up-opening-on-dec-15-key-things-which-could-move-markets/article-205021", "published_ist": "2026-12-15T07:31:00+05:30"},
+    {"headline": "Hyundai Motor India to raise prices by up to Rs 30,000 from January 2027", "affects": "Autos, Hyundai Motor India", "bias": "mixed", "source": "Kotak Neo", "url": "https://www.kotakneo.com/news/market-news/closing-bell-14-december-2026-benchmarks-finish-flat-at-the-end-of-todays-trade-amid-domestic-and-global-headwinds/", "published_ist": "2026-12-14 (evening; exact time not shown)"}
+  ]
 }
