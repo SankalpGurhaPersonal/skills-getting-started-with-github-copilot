@@ -1,41 +1,83 @@
 {
   "agent": "fx-rates",
-  "generated_at_ist": "2026-12-15T07:55:00+05:30",
-  "status": "failed",
-  "signal": null,
+  "generated_at_ist": "2026-12-15T08:00:00+05:30",
+  "status": "partial",
+  "signal": 0,
   "signal_confidence": "low",
-  "headline": "No core FX or yield data inside the overnight window could be verified, so no signal is given; the latest figures found are from the Dec 11 close or earlier.",
+  "headline": "Mixed: DXY at a 21-month high near 105.9 is a headwind, but the rupee is steady near 92.18 and US yields eased slightly (10Y 4.86%), so the net FX and rates read is neutral.",
   "evidence": [
     {
-      "metric": "RBI repo rate decision (MPC, announced 2026-12-04): +50 bps to 6.00%, stance calibrated tightening, vote 5-1",
+      "metric": "USD/INR (single source, no timestamp on page; likely prior-session or early-Asia quote)",
+      "value": 92.1848,
+      "change_pct": 0.02,
+      "as_of_ist": "2026-12-15 (time not stated on page)",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/india/currency"
+    },
+    {
+      "metric": "US Dollar Index (DXY) (single source; page also shows 105.9301 and 105.9501 in other fields)",
+      "value": 105.937,
+      "change_pct": 0.01,
+      "as_of_ist": "2026-12-15 (time not stated on page)",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/united-states/currency"
+    },
+    {
+      "metric": "US 10-year Treasury par yield close, 2026-12-14 (prior close 4.88 on 12-11, change -2 bp)",
+      "value": 4.86,
+      "change_pct": null,
+      "as_of_ist": "2026-12-14 close (US session, published after 2026-12-14 US close)",
+      "data_type": "close",
+      "source": "US Treasury daily par yield curve (CSV)",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+    },
+    {
+      "metric": "US 2-year Treasury par yield close, 2026-12-14 (prior close 4.74 on 12-11, change -2 bp)",
+      "value": 4.72,
+      "change_pct": null,
+      "as_of_ist": "2026-12-14 close (US session)",
+      "data_type": "close",
+      "source": "US Treasury daily par yield curve (CSV)",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+    },
+    {
+      "metric": "India 10-year government bond yield (single source)",
+      "value": 7.22,
+      "change_pct": null,
+      "as_of_ist": "2026-12-14 (page updated 2026-12-15, time not stated)",
+      "data_type": "close",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/india/government-bond-yield"
+    },
+    {
+      "metric": "RBI policy action (single source via search snippets): surprise 50 bp repo hike to 6.00% on 2026-12-04; stance not found",
       "value": 6.0,
       "change_pct": null,
-      "as_of_ist": "2026-12-04T10:00:00+05:30",
+      "as_of_ist": "2026-12-04",
       "data_type": "close",
-      "source": "RBI press release (via search result; page not opened, vote detail from RBI snippet and Moneylife/Swarajya)",
-      "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"
+      "source": "Bloomberg headline / Business Standard / Trading Economics",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/indian-bonds-drop-as-rbi-surprises-with-50-basis-point-rate-hike"
     }
   ],
-  "india_read_through": "Not scored. Context only: the RBI hiked 50 bps to 6.00% on Dec 4 with a calibrated tightening stance, which is a headwind for banks, NBFCs, realty and autos. Reported FPI buying of about USD 18 billion across Nov and Dec up to Dec 10 (HDFC Sky, Dec 12) suggests flows were supportive before this run, but the latest rupee, DXY and US yield moves for the overnight window are not verified.",
-  "sectors_positive": [],
-  "sectors_negative": [],
+  "india_read_through": "FPI flows: the rupee is stable near 92.2 after recovering from about 92.9 earlier in December, and foreign equity buying has been strong (about $18bn across November and December per Trading Economics). A DXY at a 21-month high is the main threat to that. US yields eased about 2 bp on Dec 14 and the 10Y is down about 10 bp on the week, which is mildly supportive. Rate-sensitive sectors: the 50 bp RBI hike to 6% and an India 10Y near 7.22% (two-week low) keep banks' funding costs and NBFC, realty and auto financing costs elevated, though falling yields are a small relief. Exporters (IT, pharma): a rupee holding near 92 gives no extra tailwind today, and a stronger dollar would help them if the rupee weakens. Net effect on the Nifty is neutral.",
+  "sectors_positive": ["IT", "Pharma"],
+  "sectors_negative": ["Realty", "NBFCs", "Autos"],
   "risks": [
-    "stale: rupee 92.42 close on Fri Dec 11 (up 35 paise from 92.77), DXY 105.59 (-0.5% on day), US 10Y 4.94% close on Thu Dec 10 (HDFC Sky, last modified 2026-12-12 09:46 IST). These predate the overnight window (Mon Dec 14 sessions missing), so they are excluded from evidence and not scored.",
-    "conflict: DXY 105.59 (HDFC Sky, Dec 11 close) vs 104.76 (Deccan Herald, undated, rupee 92.73) - dates differ or unverified, not resolved",
-    "conflict: US 10Y 4.94% (HDFC Sky, Dec 10 close) vs 5.0764% (Global Banking & Finance, Dec 2 Asia) - different dates",
-    "conflict: RBI hike size 50 bps to 6.00% (RBI, Moneylife, Swarajya, Deccan Herald) vs 25 bps to 5.75% (Goodreturns headline, treated as outlier/error)",
-    "RBI reportedly unwinding emergency currency-support measures and favouring selective intervention; forex reserves USD 698.6 bn as of Dec 4 (HDFC Sky, secondary source, unnamed people)",
-    "Treasury CSV fetched returned only January 2026 rows, so it gave no usable December data"
+    "DXY at a 21-month high (about 105.9) could pressure the rupee and FPI flows if it extends.",
+    "Reports of possible RBI dollar buying to rebuild reserves (Trading Economics, Dec 10-11) may cap rupee gains.",
+    "conflict: India 10Y 7.22% (Trading Economics, Dec 14) vs 7.26% (Trading Economics, Dec 10 text) and 7.29% (Business Standard, date unclear, likely Dec 7); the 7.22% figure was used as the latest.",
+    "Trading Economics DXY page gives 105.937, 105.9301 and 105.9501 for the same day, and its news text mentions an 85% chance of a January Fed cut next to Fed hike expectations; the text is internally inconsistent, so only the index level was used.",
+    "USD/INR and DXY come from a single source with no timestamp. The Treasury yields are Dec 14 closes, which is a stale-by-design previous close."
   ],
   "missing_data": [
-    "USD/INR: no Dec 14 close or Dec 15 onshore/NDF value found; RBI/FBIL pages not reached; deccanherald.com 403",
-    "DXY: no Dec 14-15 value found",
-    "USD/JPY: no dated value in the overnight window (search snippets conflicted, 158.40 vs 160.90, undated)",
+    "USD/INR RBI reference rate / FBIL: fbil.org.in page returned no rate; RBI reference rate not retrieved",
+    "NDF USD/INR: not found",
+    "USD/JPY: not found",
     "USD/CNH: not found",
-    "US 2-year yield: not found for Dec 14 (Treasury CSV only showed Jan 2026; the Treasury HTML table did not load)",
-    "US 10-year yield: not found for Dec 14",
-    "India 10-year G-sec yield: not searched successfully; no value found",
-    "Reported RBI FX intervention within the overnight window: none found",
-    "businesstoday.com.my 403"
+    "babypips.com Dec 14 recap: 403",
+    "RBI stance (policy stance wording) and any reported FX intervention from a reputable source: not confirmed",
+    "Intraday timestamps for Trading Economics quotes: not stated on pages"
   ]
 }
