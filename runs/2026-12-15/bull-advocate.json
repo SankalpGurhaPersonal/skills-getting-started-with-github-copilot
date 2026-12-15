@@ -1,0 +1,63 @@
+{
+  "agent": "bull-advocate",
+  "generated_at_ist": null,
+  "status": "complete",
+  "signal": null,
+  "thesis": "GIFT Nifty is holding a mild premium over Monday's Nifty close even after the US sell-off and the early Kospi and Hang Seng Tech drops, and FIIs turned net cash buyers on 14 Dec on top of heavy December DII buying, so a small close above 25,931.50 is plausible. The case rests on one unverified GIFT print and a basis-adjusted gap of only about +0.30%, so it is weak.",
+  "best_facts": [
+    {
+      "fact": "GIFT Nifty at 07:39 IST traded at 26,072, +0.30% (+77.50) over GIFT's own previous close of 25,994.5 and +140.5 points (+0.54%, unadjusted) over the Nifty 50 previous close of 25,931.50. It was near the top of its early range of 26,028 to 26,092. This print comes after the US close (02:30 IST) and the Kospi and HS Tech prints (06:52 to 06:54 IST). data-verifier rates it 'unverified': single source, contract month not stated.",
+      "source_file": "runs/2026-12-15/gift-nifty-tracker.json",
+      "metric": "GIFT Nifty last price (single source; contract month not stated)",
+      "value": 26072.0,
+      "as_of_ist": "2026-12-15T07:39:00+05:30"
+    },
+    {
+      "fact": "FII/FPI net cash turned positive on 14 Dec at +1,741.99 crore, matched by two aggregators (Kotak Neo, Groww). The December MTD total is about +489 crore. data-verifier's CRITICAL date_error applies to the stale 11 Dec value (-444.45 crore), which is NOT used here. Disclosure: the updated institutional-flows report (08:35 IST) came out after data-verifier ran (08:30 IST), so data-verifier has not checked this 14 Dec figure.",
+      "source_file": "runs/2026-12-15/institutional-flows.json",
+      "metric": "FII/FPI net cash provisional, 14 Dec 2026 (INR crore, NSE+BSE)",
+      "value": 1741.99,
+      "as_of_ist": "2026-12-14T19:00:00+05:30"
+    },
+    {
+      "fact": "DII net cash buying in December through 14 Dec is +26,508.49 crore (computed, and consistent with Compounding AI's MTD figure). This is a steady domestic bid that tends to absorb dips in index heavyweights. It is a structural flow and does not depend on the overnight global cue.",
+      "source_file": "runs/2026-12-15/institutional-flows.json",
+      "metric": "DII net cash provisional, December MTD through 14 Dec 2026 (INR crore; computed)",
+      "value": 26508.49,
+      "as_of_ist": "2026-12-14T19:00:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "Nifty 50 closes at or below the 14 Dec close of 25,931.50 at 15:30 IST on 2026-12-15. That is the primary forecast test.",
+    "GIFT Nifty slips below its 07:39 IST early low of 26,028 before the 09:15 IST cash open, and especially below its own previous close of 25,994.5. That would erase the basis-adjusted gap-up (gift-nifty-tracker.json).",
+    "Nifty trades below the 14 Dec low of 25,798.10 / classic S1 of 25,804.27 during the session. That would open S2 at 25,677.03 (india-technicals.json).",
+    "Bank Nifty breaks below the 14 Dec low of 63,899.45 (india-technicals.json). Banks lagged on 14 Dec, and the bull case needs them to at least hold.",
+    "Expiry-day pinning toward max pain of 25,900, which is below the previous close, with heavy 26,000 call OI capping rallies (derivatives-positioning.json, data as of 2026-12-14T16:08 IST). A fade back under 25,931.50 into the 15:30 IST weekly expiry close would invalidate the call.",
+    "US index futures give back the Oracle-led rebound (+0.4% S&P, about +0.5% Nasdaq 100, +0.2% Dow; time not stated in us-markets.json) during Indian hours.",
+    "Kospi extends beyond its -2.9% print (4,980.19 at 06:54 IST), or live Nikkei and Hang Seng prints show broad Asia risk-off once they become available during the Indian session.",
+    "India VIX opens sharply above its 14 Dec close of 14.97 (as of 2026-12-14T15:30 IST)."
+  ],
+  "counter_arguments": [
+    "US sell-off: S&P 500 -1.2% (6,984.58), Nasdaq Composite -1.2% (23,308.75), CBOE VIX 24.61, all as of 2026-12-15T02:30 IST or with no timestamp. Why it matters less: these closes came out about five hours before the 07:39 IST GIFT print, and GIFT still holds above the Nifty close. US futures were also up after the Oracle beat. Still a real risk: IT and financials were named weak, and Micron earnings and the Fed decision this week could renew the selling.",
+    "Asia opening weakness: Kospi -2.9% (06:54 IST) and Hang Seng Tech -1.4% (06:52 IST). Why it matters less: both prints come before the 07:39 IST GIFT print, which still sits near the top of its range. Both are single-source headline snippets from a chip-heavy, high-volatility market, and no Nikkei, Hang Seng or Shanghai live values were found. Still a fair concern for Indian IT and FPI risk appetite.",
+    "The deterministic score is -2.55 (Bearish), with heuristic_uncalibrated P(up) of 49.23%. Why it matters less: the score is essentially a coin flip. It also counts the US (-1) and Asia (-1) signals separately from GIFT (+1), even though GIFT already prices most of both (see double_counting_notes). Note: score.json was produced at 07:44:51 IST, before several child reports were dated (07:50 to 08:35 IST), so the parent should check whether it needs a rerun.",
+    "FIIs are heavily net short index futures (-86,149 contracts, shorts up 3,399 on 14 Dec; single source). Why it matters less: the child notes these shorts are partly hedges against cash holdings, and a crowded short adds short-covering fuel if the gap-up holds. It still shows no foreign conviction for a rally.",
+    "Weak breadth on 14 Dec: 967 advances vs 1,793 declines while the index was flat. Midcaps and smallcaps fell slightly, and Bank Nifty fell 0.25%. This is a real caution, because a flat index on poor breadth often precedes weakness. It is a one-day reading and no DMA or RSI data was available.",
+    "Today is likely a weekly Nifty expiry (not confirmed from NSE). Max pain is 25,900, below the 25,931.50 previous close, and 26,000 has the highest call OI. Pinning could drag the close back below the previous close even after a gap-up. This may be the strongest intraday counter, because the bull edge is small (about +0.30% basis-adjusted).",
+    "Macro headwinds: DXY at a 21-month high near 105.937, the RBI's surprise 50 bp hike to 6.00% on 2026-12-04, and an ECB hike expected on 17 Dec. Why it matters less: USD/INR was steady at 92.1848 (+0.02%), US 10Y eased 2 bp to 4.86% (US Treasury primary source), and Brent was flat at 84.84. None of these is a new overnight shock.",
+    "Data quality: the GIFT price, previous close and range all come from one third-party snapshot. The contract month is unknown, the source's own session status conflicts with its timestamp, and data-verifier lists GIFT as 'unverified'. The bull case's main pillar is fragile."
+  ],
+  "double_counting_notes": [
+    "Grouped as one overnight cause, counted once: the US cash sell-off (S&P/Nasdaq -1.2%, VIX 24.61), the Oracle-led US futures rebound (+0.2% to +0.5%), and the GIFT Nifty level at 07:39 IST. GIFT trades through the US session and after it, so its 07:39 IST level already includes both the US close and the futures rebound. US futures are therefore not a separate bullish fact, and the US close is not a separate bearish fact on top of GIFT.",
+    "Grouped: the Asia opening prints (Kospi -2.9% at 06:54 IST, HS Tech -1.4% at 06:52 IST) and the US AI/chip weakness share one cause, tech and AI risk-off. Both also come before the 07:39 IST GIFT print, so GIFT partly reflects them. They should not count as a third independent bearish factor beyond the US move.",
+    "The score.json contributions (GIFT +10.2, US -7.65, Asia -5.1) add these overlapping cues together. That probably overstates the bearish tilt from the shared tech/AI cause, and it equally stops the GIFT premium from being counted as an extra bull factor.",
+    "Not double counted: FII 14 Dec cash buying and DII December MTD buying are domestic flow facts from the previous session and month. They are independent of the overnight global cue. They come from the same report but measure different investor groups.",
+    "Previous Nifty close 25,931.50 appears in gift-nifty-tracker, derivatives-positioning and india-technicals (verified by data-verifier against Kotak Neo). It is used only as the reference level, not as evidence."
+  ],
+  "case_strength": "weak",
+  "notes": [
+    "generated_at_ist is null: this agent had no shell access to run `TZ=Asia/Kolkata date`, so the time was not assumed.",
+    "Not used: FII cash -444.45 crore and DII cash +1,272.32 crore for 11 Dec. data-verifier flags these as a critical issue and a warning (date_error).",
+    "Brent 84.84 vs 85.92 is a data-verifier warning. Brent is not used as a bull fact."
+  ]
+}

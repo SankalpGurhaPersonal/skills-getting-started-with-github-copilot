@@ -1,0 +1,60 @@
+{
+  "agent": "bear-advocate",
+  "generated_at_ist": "2026-12-15 (clock time not recorded: this agent had no shell to run TZ=Asia/Kolkata date; written after institutional-flows.json generated_at 2026-12-15T08:35:00+05:30)",
+  "status": "complete",
+  "signal": null,
+  "thesis": "The overnight AI/chip sell-off (S&P 500 -1.2%, Kospi -2.9% early Dec 15) plus weak domestic breadth, a cap from expiry-day call OI at 26,000, and FIIs adding index-futures shorts could fade GIFT Nifty's mild implied gap-up into a close below 25,931.50. This is a weak case, because GIFT Nifty at 07:39 IST already prices the overnight selling and is still about +0.30% net of basis.",
+  "best_facts": [
+    {
+      "fact": "US equities fell about 1% on 14 Dec on AI/chip and hyperscaler weakness. The S&P 500 closed -1.2%, the Nasdaq Composite -1.2% and CBOE VIX was 24.61. The same risk-off theme carried into Asia, with Kospi at 4,980.19 (-2.9%, asia-markets.json, 2026-12-15T06:54:00+05:30) and Hang Seng Tech opening -1.4% (06:52 IST). Counted once as a single cause. data-verifier marks the S&P 500 'unverified' (single AP source), not critical.",
+      "source_file": "us-markets.json",
+      "metric": "S&P 500 close",
+      "value": 6984.58,
+      "as_of_ist": "2026-12-15T02:30:00+05:30"
+    },
+    {
+      "fact": "Domestic breadth was weak on a flat index day: NSE advances/declines/unchanged were 967/1,793/44 (A/D ratio about 0.54). Bank Nifty lagged at -0.25% to 64,391.65, and Nifty failed to hold above 26,000 intraday (high 26,046.40, close 25,931.50). Underlying distribution like this tends to cap gap-ups.",
+      "source_file": "india-technicals.json",
+      "metric": "NSE advances/declines/unchanged (single source)",
+      "value": "967 / 1793 / 44",
+      "as_of_ist": "2026-12-14T19:03:00+05:30"
+    },
+    {
+      "fact": "FIIs remain heavily net short Nifty index futures at -86,149 contracts and added to shorts on 14 Dec (net change -3,399: longs -908, shorts +2,491), even on a day they were cash buyers. This shows no foreign conviction for a rally. Single source (MarketCalls participant OI). Not flagged by data-verifier. The critical-flagged FII cash value of -444.45 cr (11 Dec) is deliberately NOT used.",
+      "source_file": "institutional-flows.json",
+      "metric": "FII index futures net position, 14 Dec 2026 (contracts) - single source",
+      "value": -86149,
+      "as_of_ist": "2026-12-14T18:00:00+05:30"
+    }
+  ],
+  "supporting_context_not_counted_separately": [
+    "derivatives-positioning.json: highest call OI at 26,000 and max pain at 25,900 (as of 2026-12-14T16:08:00+05:30). 15 Dec appears to be a weekly expiry (not confirmed from NSE). A GIFT-implied open of about 26,072 sits above the call wall, so expiry pinning could pull price back toward 25,900-26,000.",
+    "fx-rates.json: DXY 105.937, described as a 21-month high (time not stated on page), a headwind for FPI flows.",
+    "europe-markets.json: STOXX 600 -0.23% on 14 Dec, a third straight fall. Small and before the US session, so it is not used as an independent reason."
+  ],
+  "invalidation": [
+    "GIFT Nifty holding at or above 26,072 (07:39 IST print) into the 09:15 IST cash open, with the Nifty opening and staying above the 26,000 call-OI strike through the first hour (to about 10:15 IST).",
+    "Nifty trading above R1 26,052.57 / prior high 26,046.40 after 09:15 IST. A close above 26,053 at 15:30 IST turns the range bullish toward R2 26,173.63 per india-technicals.",
+    "Any Nifty 50 close above 25,931.50 at 15:30 IST on 2026-12-15 directly falsifies the bearish forecast.",
+    "Bank Nifty moving above 64,750 (R1 64,749.68) during the session, confirming upside per india-technicals.",
+    "US index futures keeping or extending the post-Oracle gains (S&P +0.4%, Nasdaq 100 about +0.5%) through the Indian session, and Kospi/Hang Seng Tech recovering their early Dec 15 losses by about 12:30 IST.",
+    "India VIX falling from 14.97 on the open, suggesting the risk-off is not carrying into India.",
+    "Bear confirmation, for contrast: Nifty breaking below the 14 Dec low of 25,798.10 / S1 25,804.27 opens S2 25,677.03."
+  ],
+  "counter_arguments": [
+    "GIFT Nifty 26,072 at 2026-12-15T07:39:00+05:30 is +140.5 pts (+0.54%) raw and about +0.30% net of basis versus the 25,931.50 close. This print comes AFTER the US close (02:30 IST) and after the Kospi/HS Tech prints (06:52-06:54 IST), so it already prices the overnight selling and still points up. This is the strongest bullish point and it largely neutralises fact 1. It matters less only if the gap fades, and the data is single-source with an unclear contract month (data-verifier: 'unverified').",
+    "US futures rose 0.2-0.5% after an Oracle earnings beat (us-markets.json, time not stated), so the US sell-off is partly reversing. It matters less because the move has no price level or timestamp and Micron earnings and the Fed decision are still ahead.",
+    "FII cash turned positive on 14 Dec at +1,741.99 cr (two aggregators agree), and DII December MTD is +26,508.49 cr, a strong domestic dip-buying bid. It matters less because the futures short grew the same day, which suggests cash buying was hedged.",
+    "Nikkei closed +1.94% on 14 Dec and Asia was broadly up on Monday. This matters less because it predates the US sell-off and the early Dec 15 Asian reversal.",
+    "Brent is flat at 84.84 (+0.07%), US 10Y eased 2 bp to 4.86%, and no index-moving Indian news was found. These remove extra bearish catalysts. They are neutral, not bullish.",
+    "The composite score is only -2.55 with estimated_probability_up 49.23% (heuristic, uncalibrated). That is essentially a coin flip, and the Bearish label rests on a very thin margin."
+  ],
+  "double_counting_notes": [
+    "Grouped as ONE cause (AI/chip tech risk-off): S&P 500 -1.2%, Nasdaq Composite -1.2%, Nasdaq 100 proxy -1.37%, CBOE VIX 24.61 (us-markets.json) together with Kospi -2.9% and Hang Seng Tech -1.4% (asia-markets.json). The score counts this cause twice (us-markets -7.65 and asia-markets -5.1). Here it is counted once.",
+    "GIFT Nifty (07:39 IST) is later than all of the above and already reflects them, so the US/Asia weakness cannot be added on top of GIFT as an extra bearish reason. The bear case depends on a fade of the gap, not on the overnight moves themselves.",
+    "Liquide resistance 26,000, the 14 Dec high 26,046.40 and R1 26,052.57 (india-technicals) and the 26,000 highest call OI (derivatives-positioning) are treated as one resistance zone, not separate reasons.",
+    "europe-markets STOXX 600 -0.23% closed before the US session and is not counted as an independent reason.",
+    "Procedural note: score.json scored_at_ist 2026-12-15T07:44:51+05:30 is earlier than every child's generated_at_ist (07:45-08:35). institutional-flows.json was rewritten at 08:35 with 14 Dec data after data-verifier (08:30) flagged it, so the verifier's critical issue relates to the earlier version. The signal is still 0, so the score sign is not affected, but the market-chief may want to rerun the scorer."
+  ],
+  "case_strength": "weak"
+}

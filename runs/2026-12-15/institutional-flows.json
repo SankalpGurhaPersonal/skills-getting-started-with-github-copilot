@@ -1,38 +1,42 @@
 {
   "agent": "institutional-flows",
-  "generated_at_ist": "2026-12-15T07:50:00+05:30",
+  "generated_at_ist": "2026-12-15T08:35:00+05:30",
   "status": "partial",
   "signal": 0,
   "signal_confidence": "low",
-  "headline": "FII cash flow is roughly flat to mildly negative (-1,253 cr MTD) and fully absorbed by DII buying (+25,696 cr), while FIIs stay heavily net short index futures (-86,149), so the read is mixed.",
+  "headline": "FIIs turned net cash buyers on 14 Dec (+1,742 cr) and are marginally positive for December (+489 cr) with DIIs adding +812 cr, but FIIs remain heavily net short index futures (-86,149 contracts), so the read is mixed.",
   "evidence": [
-    {"metric": "FII/FPI net cash provisional, 11 Dec 2026 (INR crore, NSE+BSE) - single source", "value": -444.45, "change_pct": null, "as_of_ist": "2026-12-11T18:00:00+05:30", "data_type": "close", "source": "INDmoney FII DII page (aggregating exchange provisional data)", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
-    {"metric": "DII net cash provisional, 11 Dec 2026 (INR crore, NSE+BSE) - single source", "value": 1272.32, "change_pct": null, "as_of_ist": "2026-12-11T18:00:00+05:30", "data_type": "close", "source": "INDmoney FII DII page (aggregating exchange provisional data)", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
-    {"metric": "FII/FPI net cash provisional, 5-session sum 7-11 Dec 2026 (INR crore; daily: +683.64, -10,230.39, +3,412.23, +4,985.56, -444.45) - single source", "value": -1593.41, "change_pct": null, "as_of_ist": "2026-12-11T18:00:00+05:30", "data_type": "close", "source": "INDmoney FII DII page (sum computed from listed daily values)", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
-    {"metric": "DII net cash provisional, 5-session sum 7-11 Dec 2026 (INR crore; daily: +3,344.60, +14,879.40, -654.44, +3,944.39, +1,272.32) - single source", "value": 22786.27, "change_pct": null, "as_of_ist": "2026-12-11T18:00:00+05:30", "data_type": "close", "source": "INDmoney FII DII page (sum computed from listed daily values)", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
-    {"metric": "FII/FPI net cash provisional, December MTD through 11 Dec 2026 (INR crore) - single source", "value": -1253.34, "change_pct": null, "as_of_ist": "2026-12-11T18:00:00+05:30", "data_type": "close", "source": "INDmoney FII DII page", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
-    {"metric": "DII net cash provisional, December MTD through 11 Dec 2026 (INR crore) - single source", "value": 25696.16, "change_pct": null, "as_of_ist": "2026-12-11T18:00:00+05:30", "data_type": "close", "source": "INDmoney FII DII page", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
+    {"metric": "FII/FPI net cash provisional, 14 Dec 2026 (INR crore, NSE+BSE)", "value": 1741.99, "change_pct": null, "as_of_ist": "2026-12-14T19:00:00+05:30", "data_type": "close", "source": "Kotak Neo FII DII data (matches Groww FII DII data)", "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"},
+    {"metric": "FII/FPI net cash provisional, 14 Dec 2026 (INR crore) - cross-check", "value": 1741.99, "change_pct": null, "as_of_ist": "2026-12-14T19:00:00+05:30", "data_type": "close", "source": "Groww FII DII data", "url": "https://www.groww.in/fii-dii-data"},
+    {"metric": "DII net cash provisional, 14 Dec 2026 (INR crore, NSE+BSE)", "value": 812.33, "change_pct": null, "as_of_ist": "2026-12-14T19:00:00+05:30", "data_type": "close", "source": "Kotak Neo FII DII data (matches Groww FII DII data)", "url": "https://www.kotakneo.com/share-market-today/fii-dii-data/"},
+    {"metric": "FII/FPI net cash provisional, 5-session sum 8-14 Dec 2026 (INR crore; daily: -10,230.39, +3,412.23, +4,985.56, -444.45, +1,741.99; sum computed)", "value": -535.06, "change_pct": null, "as_of_ist": "2026-12-14T19:00:00+05:30", "data_type": "close", "source": "INDmoney (8-11 Dec daily values) and Kotak Neo/Groww (14 Dec); sum computed from listed daily values", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
+    {"metric": "DII net cash provisional, 5-session sum 8-14 Dec 2026 (INR crore; daily: +14,879.40, -654.44, +3,944.39, +1,272.32, +812.33; sum computed)", "value": 20254.00, "change_pct": null, "as_of_ist": "2026-12-14T19:00:00+05:30", "data_type": "close", "source": "INDmoney (8-11 Dec daily values) and Kotak Neo/Groww (14 Dec); sum computed from listed daily values", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
+    {"metric": "FII/FPI net cash provisional, December MTD through 14 Dec 2026 (INR crore; INDmoney MTD to 11 Dec -1,253.34 plus 14 Dec +1,741.99, computed; compoundingai shows +489)", "value": 488.65, "change_pct": null, "as_of_ist": "2026-12-14T19:00:00+05:30", "data_type": "close", "source": "INDmoney + Kotak Neo (computed); consistent with Compounding AI MTD", "url": "https://compoundingai.in/fii-dii-data/2026-12"},
+    {"metric": "DII net cash provisional, December MTD through 14 Dec 2026 (INR crore; INDmoney MTD to 11 Dec +25,696.16 plus 14 Dec +812.33, computed; compoundingai shows +26,508)", "value": 26508.49, "change_pct": null, "as_of_ist": "2026-12-14T19:00:00+05:30", "data_type": "close", "source": "INDmoney + Kotak Neo (computed); consistent with Compounding AI MTD", "url": "https://compoundingai.in/fii-dii-data/2026-12"},
+    {"metric": "FII/FPI net cash provisional, 11 Dec 2026 (prior session, INR crore)", "value": -444.45, "change_pct": null, "as_of_ist": "2026-12-11T18:00:00+05:30", "data_type": "close", "source": "INDmoney FII DII page", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
+    {"metric": "DII net cash provisional, 11 Dec 2026 (prior session, INR crore)", "value": 1272.32, "change_pct": null, "as_of_ist": "2026-12-11T18:00:00+05:30", "data_type": "close", "source": "INDmoney FII DII page", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
     {"metric": "FII index futures net position, 14 Dec 2026 (contracts; long 47,607, short 1,33,756) - single source", "value": -86149, "change_pct": null, "as_of_ist": "2026-12-14T18:00:00+05:30", "data_type": "close", "source": "MarketCalls participant-wise OI tracker (NSE participant-wise OI)", "url": "https://www.marketcalls.in/participant-wise-open-interest"},
     {"metric": "FII index futures net position change vs prior session, 14 Dec 2026 (contracts; longs -908, shorts +2,491) - single source", "value": -3399, "change_pct": null, "as_of_ist": "2026-12-14T18:00:00+05:30", "data_type": "close", "source": "MarketCalls participant-wise OI tracker (NSE participant-wise OI)", "url": "https://www.marketcalls.in/participant-wise-open-interest"},
     {"metric": "DII index futures net position, 14 Dec 2026 (contracts; long 43,453, short 29,389) - single source", "value": 14064, "change_pct": null, "as_of_ist": "2026-12-14T18:00:00+05:30", "data_type": "close", "source": "MarketCalls participant-wise OI tracker (NSE participant-wise OI)", "url": "https://www.marketcalls.in/participant-wise-open-interest"},
     {"metric": "Pro index futures net position, 14 Dec 2026 (contracts; long 31,276, short 42,805) - single source", "value": -11529, "change_pct": null, "as_of_ist": "2026-12-14T18:00:00+05:30", "data_type": "close", "source": "MarketCalls participant-wise OI tracker (NSE participant-wise OI)", "url": "https://www.marketcalls.in/participant-wise-open-interest"},
     {"metric": "Client index futures net position, 14 Dec 2026 (contracts; long 1,63,879, short 80,265) - single source", "value": 83614, "change_pct": null, "as_of_ist": "2026-12-14T18:00:00+05:30", "data_type": "close", "source": "MarketCalls participant-wise OI tracker (NSE participant-wise OI)", "url": "https://www.marketcalls.in/participant-wise-open-interest"}
   ],
-  "india_read_through": "Large caps: FII cash selling is small over the month and the 8 Dec outflow of about 10,230 cr was largely reversed within two sessions, while DII buying of about 25,700 cr is a strong domestic bid that should cushion index heavyweights on dips. The large FII index-futures net short (about 86,000 contracts, shorts still rising) means a bounce risk from short covering but also no foreign conviction for a rally. Private banks: these are the most FII-owned large caps, so they are most sensitive to any renewed FII selling and would gain most if shorts are covered. Rupee: tepid FII cash demand plus persistent futures hedging gives no clear inflow support for INR, so the rupee read is neutral to mildly soft.",
+  "india_read_through": "Large caps: FII cash flow has swung to modest net buying on 14 Dec and is about flat for the month, while DII buying of about 26,500 cr MTD is a strong domestic bid that should cushion index heavyweights on dips. The FII index-futures net short (about 86,000 contracts, shorts still rising) means short-covering bounce risk but also shows no foreign conviction for a rally; it is partly a hedge against cash holdings. Private banks: these are the most FII-owned large caps, so they gain most if the 14 Dec cash buying continues or shorts are covered, and are most exposed if FII selling returns. Rupee: small FII cash inflows help marginally, but persistent futures hedging means no clear inflow support, so the rupee read is neutral.",
   "sectors_positive": [],
   "sectors_negative": [],
   "risks": [
-    "NSE/exchange cash figures are provisional and may be revised; data_type close reflects provisional values.",
-    "Cash and OI numbers come from third-party aggregators (INDmoney, MarketCalls), not the NSE or NSDL files directly; single source for each.",
-    "Cash flow data ends 11 Dec 2026; the 14 Dec session cash figures were not found, so the MTD and 5-session totals exclude it.",
-    "Cash flows (to 11 Dec) and futures OI (14 Dec) are on different dates.",
-    "Net short futures positions are partly hedges against cash holdings, so they overstate bearish intent.",
-    "One large day (8 Dec FII -10,230 cr, DII +14,879 cr) dominates the totals, so the 5-session figures are skewed."
+    "NSE provisional cash figures may be revised; data_type close reflects provisional values.",
+    "Cash figures come from third-party aggregators (Kotak Neo, Groww, INDmoney, Compounding AI), not NSE or NSDL files directly.",
+    "14 Dec daily figures are corroborated by two aggregators (Kotak Neo, Groww) and the MTD totals agree with Compounding AI (+489 / +26,508); the 8-11 Dec daily values come from INDmoney and Compounding AI, which agree.",
+    "Compounding AI notes that its own daily rows do not add up to its stated totals; the MTD figures here are computed from INDmoney MTD to 11 Dec plus the 14 Dec value and happen to match its headline totals.",
+    "One large day (8 Dec FII -10,230 cr, DII +14,879 cr) dominates the 5-session totals.",
+    "Participant OI (14 Dec) is single source from a third-party tracker.",
+    "Net short futures positions are partly hedges against cash holdings, so they overstate bearish intent."
   ],
   "missing_data": [
-    "FII/DII cash net for 14 Dec 2026: not found in INDmoney page (latest listed 11 Dec); NSE and NSDL not fetched",
     "FII index options positioning (net long/short, change): not found in any source fetched",
     "NSE/NSDL primary-source values: not retrieved; only aggregator pages used",
-    "Exact as-of timestamps of aggregators not stated; evening publication time assumed for as_of_ist"
+    "trendlyne.com cash page: HTTP 405",
+    "Exact aggregator publication timestamps not stated; 19:00 IST used as as_of_ist for NSE provisional data published around 18:00-19:00 IST"
   ]
 }
