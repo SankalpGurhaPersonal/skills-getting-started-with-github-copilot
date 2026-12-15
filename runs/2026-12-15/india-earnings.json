@@ -1,22 +1,26 @@
 {
   "agent": "india-earnings",
-  "generated_at_ist": "2026-12-15T07:50:00+05:30",
+  "generated_at_ist": "2026-12-15T08:10:00+05:30",
   "status": "failed",
   "signal": null,
   "signal_confidence": "low",
-  "headline": "Could not open any results calendar for 2026-12-15; mid-December is outside the results season, so few or no Nifty 50 results are expected, but this was not verified.",
+  "headline": "No Indian results calendar could be opened, so overnight and today's results are unverified; mid-December is outside the usual results seasons.",
   "evidence": [],
-  "india_read_through": "No verified results data. Mid-December falls between the Q2 season (ended mid-November) and the Q3 season (starts mid-January), so a material earnings catalyst is unlikely. This is a seasonal expectation, not a checked fact.",
+  "india_read_through": "Unverified. The Q2 season ended mid-November and Q3 starts mid-January, so few or no Nifty 50 results are expected today. This is a seasonal expectation, not a sourced finding. No sector or stock read-through can be given.",
   "sectors_positive": [],
   "sectors_negative": [],
   "risks": [
-    "Unverified: a Nifty constituent could have filed results or a guidance update that was not found."
+    "A material off-cycle result or guidance update may have been missed because no Indian calendar was readable.",
+    "Web search returned only US earnings calendars for 2026-12-15 (earningswhispers, Investing.com), which do not cover Indian companies."
   ],
   "missing_data": [
-    "Results calendar for 2026-12-14 to 2026-12-15: web search returned only older or undated articles, none dated to the window",
-    "moneycontrol.com results calendar: fetch blocked",
-    "trendlyne.com results calendar: HTTP 405",
-    "nseindia.com and bseindia.com: not attempted; the fetch tool could not reach the earlier sources, so the exchange filings were not checked",
-    "Guidance changes and management commentary: no source found"
+    "nseindia.com event-calendar 503 (retried once in the earlier attempt and again in this one)",
+    "bseindia.com Forth_Results.aspx 403",
+    "moneycontrol.com results calendar blocked (fetch refused)",
+    "trendlyne.com results calendar 405",
+    "business-standard.com quarterly-results 403, page-31 403",
+    "Economic Times and Tickertape not tried: search returned no dated Indian results for 2026-12-15",
+    "Results announced after the 2026-12-14 close: not found",
+    "Results scheduled for 2026-12-15 with timing: not found"
   ]
 }
