@@ -1,0 +1,90 @@
+{
+  "agent": "europe-markets",
+  "generated_at_ist": "2026-12-15T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Europe ended Monday mixed to slightly lower (STOXX 600 -0.23%, third straight fall) ahead of Thursday's expected ECB hike, a neutral read for Nifty.",
+  "evidence": [
+    {
+      "metric": "STOXX 600 close change (single source for level; change confirmed by Yahoo Finance)",
+      "value": null,
+      "change_pct": -0.23,
+      "as_of_ist": "2026-12-15T00:00:00+05:30",
+      "data_type": "close",
+      "source": "Edge Consultancy Europe Market Wrap, 14 Dec 2026",
+      "url": "https://edgeconsultancykw.com/europe-market-wrap-14-december-2026/"
+    },
+    {
+      "metric": "DAX close",
+      "value": 25358.32,
+      "change_pct": 0.17,
+      "as_of_ist": "2026-12-15T00:00:00+05:30",
+      "data_type": "close",
+      "source": "Edge Consultancy Europe Market Wrap, 14 Dec 2026",
+      "url": "https://edgeconsultancykw.com/europe-market-wrap-14-december-2026/"
+    },
+    {
+      "metric": "FTSE 100 close change (single source for level)",
+      "value": null,
+      "change_pct": -0.31,
+      "as_of_ist": "2026-12-15T00:00:00+05:30",
+      "data_type": "close",
+      "source": "Edge Consultancy Europe Market Wrap, 14 Dec 2026",
+      "url": "https://edgeconsultancykw.com/europe-market-wrap-14-december-2026/"
+    },
+    {
+      "metric": "CAC 40 close change",
+      "value": null,
+      "change_pct": -0.17,
+      "as_of_ist": "2026-12-15T00:00:00+05:30",
+      "data_type": "close",
+      "source": "Yahoo Finance, European stocks close weak after cautious session, 14 Dec 2026",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-weak-cautious-183329867.html"
+    },
+    {
+      "metric": "STOXX Europe basic resources sector change (close)",
+      "value": null,
+      "change_pct": -2.74,
+      "as_of_ist": "2026-12-15T00:00:00+05:30",
+      "data_type": "close",
+      "source": "Edge Consultancy Europe Market Wrap, 14 Dec 2026",
+      "url": "https://edgeconsultancykw.com/europe-market-wrap-14-december-2026/"
+    },
+    {
+      "metric": "STOXX Europe telecoms sector change (close)",
+      "value": null,
+      "change_pct": 1.58,
+      "as_of_ist": "2026-12-15T00:00:00+05:30",
+      "data_type": "close",
+      "source": "Edge Consultancy Europe Market Wrap, 14 Dec 2026",
+      "url": "https://edgeconsultancykw.com/europe-market-wrap-14-december-2026/"
+    },
+    {
+      "metric": "Brent crude change on the day (Europe wrap, single source)",
+      "value": null,
+      "change_pct": 0.54,
+      "as_of_ist": "2026-12-15T00:00:00+05:30",
+      "data_type": "close",
+      "source": "Edge Consultancy Europe Market Wrap, 14 Dec 2026",
+      "url": "https://edgeconsultancykw.com/europe-market-wrap-14-december-2026/"
+    }
+  ],
+  "india_read_through": "Neutral overall. Europe's close was small and mixed, so it adds little beyond the US session. Banks: Europe banks were up about 0.5% early on Monday (intraday only) after falling 2.1% on Friday, so there is no clear lead for Indian private or PSU banks. Energy: Brent rose modestly after hitting four-month lows, which is mildly supportive for upstream names like ONGC and Oil India but only a limited relief for OMCs, which gain from cheaper crude. Exporters: a weaker euro and sterling against the dollar trims rupee earnings from European revenue for IT services, pharma, and auto-components firms. A Thursday ECB hike and a weak UK economy (FTSE 100 down three sessions in a row) are the main overhangs for European-revenue exporters.",
+  "sectors_positive": ["Telecoms (Europe)"],
+  "sectors_negative": ["Basic resources/metals (Europe)", "Health care (Europe)"],
+  "risks": [
+    "ECB policy decision on Thursday 17 Dec 2026, with a 25 bp hike widely expected",
+    "Europe's close was before the US session, which may override it",
+    "conflict: STOXX 600 close 582.97 +0.82% (Reuters-attributed item dated Dec 15, found via search summary, unverified) vs 642.16 -0.23% (market wrap, 14 Dec); the first looks inconsistent and was not used",
+    "Banks sector earlier: -2.1% on Fri 11 Dec and energy -4.3% on Fri 11 Dec (Euronext/Reuters), so Monday's close does not reverse that"
+  ],
+  "missing_data": [
+    "European banks sector close change for 14 Dec 2026: only an intraday +0.5% at the open (Euronews, 10:26 CET) was found; not used as a close",
+    "European energy sector close change for 14 Dec 2026: not found in the sources checked",
+    "Euro Stoxx 50 futures: no dated quote found; the Investing.com page had no timestamp",
+    "STOXX 600 close level: a 642.16 level appeared in a search summary only, not confirmed on the fetched page, so it was left out",
+    "FTSE 100 and CAC 40 close levels: search summary showed 10,757.71 and 8,216.08, but the fetched pages did not confirm them, so they were left out",
+    "Exact close timestamps: sources give the date but no clock time, so as_of_ist is shown as the date only"
+  ]
+}

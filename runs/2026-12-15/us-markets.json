@@ -1,0 +1,36 @@
+{
+  "agent": "us-markets",
+  "generated_at_ist": "2026-12-15T07:50:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "Wall Street fell about 1% on Dec 14 on AI/chip weakness with VIX higher, but futures are rebounding 0.2-0.5% after an Oracle earnings beat, so the net read is mildly bearish with low confidence.",
+  "evidence": [
+    {"metric": "S&P 500 close", "value": 6984.58, "change_pct": -1.2, "as_of_ist": "2026-12-15T02:30:00+05:30", "data_type": "close", "source": "AP via La Nacion, How major US stock indexes fared Monday 12/14/2026", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12142026-nid14122026/"},
+    {"metric": "Dow Jones Industrial Average close", "value": 48499.55, "change_pct": -1.0, "as_of_ist": "2026-12-15T02:30:00+05:30", "data_type": "close", "source": "AP via La Nacion, How major US stock indexes fared Monday 12/14/2026", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12142026-nid14122026/"},
+    {"metric": "Nasdaq Composite close (not Nasdaq 100)", "value": 23308.75, "change_pct": -1.2, "as_of_ist": "2026-12-15T02:30:00+05:30", "data_type": "close", "source": "AP via La Nacion, How major US stock indexes fared Monday 12/14/2026", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12142026-nid14122026/"},
+    {"metric": "Russell 2000 close", "value": 2620.58, "change_pct": -1.0, "as_of_ist": "2026-12-15T02:30:00+05:30", "data_type": "close", "source": "AP via La Nacion, How major US stock indexes fared Monday 12/14/2026", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-monday-12142026-nid14122026/"},
+    {"metric": "Nasdaq 100 (Trading Economics US Tech 100 proxy) prior session, single source", "value": 26001.57, "change_pct": -1.37, "as_of_ist": "2026-12-15 (time not stated)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/united-states/stock-market"},
+    {"metric": "CBOE VIX (Trading Economics quote, single source)", "value": 24.61, "change_pct": 1.36, "as_of_ist": "2026-12-15 (time not stated)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/united-states/stock-market"},
+    {"metric": "S&P 500 futures, change only (price level not published), single source", "value": null, "change_pct": 0.4, "as_of_ist": "2026-12-15 (time not stated)", "data_type": "live", "source": "Trading Economics, US Futures Rise After Oracle Earnings Beat", "url": "https://tradingeconomics.com/united-states/stock-market"},
+    {"metric": "Nasdaq 100 futures, change only (price level not published), approx, single source", "value": null, "change_pct": 0.5, "as_of_ist": "2026-12-15 (time not stated)", "data_type": "live", "source": "Trading Economics, US Futures Rise After Oracle Earnings Beat", "url": "https://tradingeconomics.com/united-states/stock-market"},
+    {"metric": "Dow futures, change only (price level not published), single source", "value": null, "change_pct": 0.2, "as_of_ist": "2026-12-15 (time not stated)", "data_type": "live", "source": "Trading Economics, US Futures Rise After Oracle Earnings Beat", "url": "https://tradingeconomics.com/united-states/stock-market"}
+  ],
+  "india_read_through": "Nifty IT: the Nasdaq slid about 1.2-1.4% on chipmaker and hyperscaler weakness, which is a negative cue for IT at the open. IT ADR closes could not be verified, so the read is indirect. Futures are recovering after the Oracle beat, which may soften this and could help IT if the rebound holds. Private banks: HDB and IBN closes were not found, so there is no direct read. The Dow and JPMorgan were weak, which is a mild negative for global financials sentiment. Risk appetite: a VIX near 24.6 and a roughly 1% broad drop point to cautious sentiment. GIFT Nifty may already reflect part of this, so check it before treating the move as new.",
+  "sectors_positive": [],
+  "sectors_negative": ["Technology (AI names, chipmakers, hyperscalers)", "Financials (JPMorgan led Dow lower, per Trading Economics)"],
+  "risks": [
+    "conflict: S&P 500 close 6984.58 (AP via La Nacion, 2026-12-15 02:30 IST) vs 7001.19 (Trading Economics US Top 500 proxy, time not stated); both show about -1.15% to -1.2%",
+    "conflict: Dow change -494.33 pts / -1.0% (AP, close) vs -420 pts to 48,574 / -0.86% (Trading Economics article, Dec 14, likely intraday)",
+    "Futures changes are percentages only, with no timestamp or price level, and the Nasdaq 100 figure was given as about 0.5%.",
+    "Oracle beat is the futures catalyst and Micron earnings are still ahead, so the rebound could fade.",
+    "The Fed decision is reported to be this week, which is an event risk. Another source reported a 2.9% drop on Dec 10, so volatility is high."
+  ],
+  "missing_data": [
+    "SOX close and change: no source found",
+    "Sector moves (tech, financials, energy) as percentages: not found, only qualitative notes",
+    "INFY, WIT, HDB, IBN, RDY ADR closes: web search returned only stale 2025 and May 2026 pages",
+    "Futures price levels (S&P, Nasdaq 100, Dow) and as-of times: not published in the source",
+    "Primary-source VIX close: only a Trading Economics quote found"
+  ]
+}
