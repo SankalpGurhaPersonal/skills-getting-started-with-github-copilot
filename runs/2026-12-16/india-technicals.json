@@ -1,0 +1,27 @@
+{
+  "agent": "india-technicals",
+  "generated_at_ist": "2026-12-16T07:55:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No sourced 2026-12-15 OHLC or indicators found, so no technical signal can be supported.",
+  "evidence": [],
+  "india_read_through": "No technical read possible. Levels cannot be calculated without the 2026-12-15 OHLC. Other agents reported Nifty options pinned around 25,900-25,950 and VIX 14.25, but those are unverified by this agent and are not technical levels.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Latest 2026 closes found were for 2026-12-11 (stale, not the previous session): Nifty 50 25,921.80 (+0.79%), Sensex 84,605.19 (+0.91%), Bank Nifty 64,552.90 (H 64,639.85, L 63,439.95; univest.in). Excluded from evidence because the 12-14 and 12-15 sessions are missing.",
+    "Searches returned December 15, 2025 data (Nifty 26,027.30, Sensex 85,213.36), which is a different year and was ignored."
+  ],
+  "missing_data": [
+    "Nifty 50, Sensex, Bank Nifty OHLC for 2026-12-15: not found in WebSearch (two queries, no 2026-12-15 results indexed)",
+    "kotakneo.com closing bell 15 December 2026: 403 (and 403 on the 11 December page)",
+    "dhan.co closing-bell-15th-dec-2026: 404",
+    "Pivots (P, R1, R2, S1, S2): not calculable without 2026-12-15 H, L, C",
+    "Support and resistance levels: no sourced values",
+    "20, 50, 200 DMA: not found",
+    "RSI(14) and MACD: not found",
+    "NSE advance-decline ratio: not found",
+    "Nifty Midcap and Smallcap trend: not found"
+  ]
+}

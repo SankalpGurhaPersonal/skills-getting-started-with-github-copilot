@@ -1,0 +1,19 @@
+{
+  "agent": "india-earnings",
+  "generated_at_ist": "2026-12-16T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No material Nifty 50 results found for 2026-12-16; off-season, but no dated calendar for the day could be confirmed.",
+  "evidence": [],
+  "india_read_through": "16 Dec falls outside the Q2 (mid-Oct to mid-Nov) and Q3 (mid-Jan to mid-Feb) results windows, so Nifty 50 results are unlikely today. No earnings-driven sector read-through identified.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Absence of results is inferred from seasonality and search results only; no dated results calendar for 2026-12-16 was opened, so a late or off-cycle filing cannot be ruled out."
+  ],
+  "missing_data": [
+    "Dated results calendar for 2026-12-15 after close and 2026-12-16: web search returned only stale or older-period pages (NSE board-meetings page undated in snippet, Trendlyne snapshot from Jul 2026, tapetide last updated Sep 2026). Direct fetches of nseindia.com and bseindia.com were not attempted.",
+    "Guidance changes and management commentary: none found."
+  ]
+}

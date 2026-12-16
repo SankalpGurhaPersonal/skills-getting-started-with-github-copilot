@@ -1,0 +1,68 @@
+{
+  "agent": "commodities",
+  "generated_at_ist": "2026-12-16T07:40:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "Brent fell 1.9% to a four-month-low $83.17, which is mildly bullish for India's import bill, rupee and inflation; natural gas and aluminium could not be found.",
+  "evidence": [
+    {
+      "metric": "Brent crude settle (single source)",
+      "value": 83.17,
+      "change_pct": -1.9,
+      "as_of_ist": "2026-12-15 US settle (exact IST time not stated by source; article stamped 2026-12-15 17:33 AST)",
+      "data_type": "close",
+      "source": "The Circuitry (Reuters-sourced)",
+      "url": "https://thecircuitry.to/article/brent-settles-at-8317-and-wti-at-7608-four-month-lows-mxp7xtyw"
+    },
+    {
+      "metric": "WTI crude settle (single source)",
+      "value": 76.08,
+      "change_pct": -1.9,
+      "as_of_ist": "2026-12-15 US settle (exact IST time not stated by source)",
+      "data_type": "close",
+      "source": "The Circuitry (Reuters-sourced)",
+      "url": "https://thecircuitry.to/article/brent-settles-at-8317-and-wti-at-7608-four-month-lows-mxp7xtyw"
+    },
+    {
+      "metric": "Gold USD/oz (single source)",
+      "value": 3703.68,
+      "change_pct": 1.03,
+      "as_of_ist": "2026-12-16T04:00:00+05:30",
+      "data_type": "close",
+      "source": "metalcharts.org daily report (published 22:30 UTC)",
+      "url": "https://metalcharts.org/market-report/2026-12-15"
+    },
+    {
+      "metric": "Silver USD/oz (single source)",
+      "value": 42.78,
+      "change_pct": 1.95,
+      "as_of_ist": "2026-12-16T04:00:00+05:30",
+      "data_type": "close",
+      "source": "metalcharts.org daily report (published 22:30 UTC)",
+      "url": "https://metalcharts.org/market-report/2026-12-15"
+    },
+    {
+      "metric": "Copper COMEX USD/lb (single source)",
+      "value": 5.3125,
+      "change_pct": 0.25,
+      "as_of_ist": "2026-12-16T04:00:00+05:30",
+      "data_type": "close",
+      "source": "metalcharts.org daily report (published 22:30 UTC)",
+      "url": "https://metalcharts.org/market-report/2026-12-15"
+    }
+  ],
+  "india_read_through": "Lower crude helps India's trade deficit, the rupee and CPI inflation, with Brent at its lowest since August. OMCs (BPCL, HPCL, IOC) gain from better marketing margins. Paints, tyres and aviation gain from lower input and fuel costs. Upstream oil (ONGC, Oil India) loses on lower realisations. Firmer copper is a modest help to metal stocks, but crude matters more for the index. Gold up about 1% helps gold financiers (Muthoot, Manappuram) through collateral value, and it can raise import-duty and rupee-demand worries at the margin.",
+  "sectors_positive": ["OMCs (BPCL, HPCL, IOC)", "Paints", "Aviation", "Tyres", "Gold financiers", "Metals (mild)"],
+  "sectors_negative": ["Upstream oil (ONGC, Oil India)"],
+  "risks": [
+    "Crude is volatile and driven by Gulf tanker-attack and Iran headlines. A supply shock could reverse the move quickly.",
+    "Brent and WTI come from a single secondary source, and the exact settle time was not given.",
+    "Brent's -1.9% is near the 2% boundary between signals +1 and +2."
+  ],
+  "missing_data": [
+    "Natural gas: only a stale Dec 9 2026 Henry Hub quote was found, outside the overnight window, so it was excluded",
+    "Aluminium: no 2026-12-15 price found on any source",
+    "Brent/WTI exact settle timestamp in IST not provided by source"
+  ]
+}

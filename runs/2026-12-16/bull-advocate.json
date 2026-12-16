@@ -1,0 +1,54 @@
+{
+  "agent": "bull-advocate",
+  "generated_at_ist": "2026-12-16T08:15:00+05:30",
+  "status": "complete",
+  "signal": null,
+  "thesis": "Domestic factors could limit a global sell-off: FIIs have been net cash buyers over the last five sessions, Brent is at a four-month low, and India VIX eased to 14.25. If the open holds the 25,900 put-OI support, Nifty could recover to close above 25,900.60. This is a weak case set against a broad, single-cause global risk-off.",
+  "best_facts": [
+    {
+      "fact": "FIIs were net cash buyers over the last five sessions (Dec 9-15), with +1,068.20 cr on 15 Dec, after DIIs absorbed the 8 Dec sale. This points to foreign buying support for large caps and private banks. Caveat: single source (Tapetide), and data-verifier could not independently confirm the 15 Dec figure (warning, not critical).",
+      "source_file": "institutional-flows.json",
+      "metric": "FII/FPI net cash provisional, 5-session sum Dec 9-15 (computed from daily rows, single source)",
+      "value": 10763.53,
+      "as_of_ist": "2026-12-15T19:00:00+05:30"
+    },
+    {
+      "fact": "Brent settled at a four-month low of $83.17 (-1.9%), which helps India's import bill, the rupee, CPI and OMC margins. Caveat: single secondary source and unverified (data-verifier warning, not critical), though it is consistent with the Gulf News 14 Dec settle of 84.77.",
+      "source_file": "commodities.json",
+      "metric": "Brent crude settle (single source)",
+      "value": 83.17,
+      "as_of_ist": "2026-12-15 US settle (exact IST time not stated by source; article stamped 2026-12-15 17:33 AST)"
+    },
+    {
+      "fact": "India VIX fell 0.72 points to 14.25, a moderate level with no sign of domestic panic. Data-verifier confirmed it within 0.3% (Angel One 14.21). Max pain (25,900) equals the spot close and the change-in-OI PCR of 1.9479 shows fresh put additions, so the options book is pinned near the previous close rather than set up for a large down move.",
+      "source_file": "derivatives-positioning.json",
+      "metric": "India VIX (single source)",
+      "value": 14.25,
+      "as_of_ist": "2026-12-15T16:10:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "Nifty 50 opens at or after 09:15 IST on 2026-12-16 and stays below the 25,900 put-OI wall (derivatives-positioning.json, OI as of 2026-12-15T16:08 IST) through the 15:30 IST close. A close below 25,900.60 proves the bull case wrong by definition.",
+    "GIFT Nifty trades below its session low of 25,833 (gift-nifty-tracker.json, as of 2026-12-16T07:30 IST) before the 09:15 IST cash open, showing the dip is extending rather than holding.",
+    "The opening gap matches the data-verifier basis-adjusted estimate of about -176 pts (-0.68%) against the 29 Dec Nifty futures 26,016.2 (NiftyTrader, 07:43 IST) instead of the child's -58.6 pts (-0.23%). A gap that size is hard to recover within one session.",
+    "NSE or NSDL confirmation of 15 Dec FII cash differs from the provisional +1,068.20 cr (Tapetide, 2026-12-15T19:00 IST) in sign, or FIIs sell heavily in the cash session on 16 Dec. The provisional figure for 16 Dec is not due until about 19:00 IST, after the close, so this is a check after the fact.",
+    "Asian indices extend losses during Indian hours, for example the Nikkei beyond the over -2% early-session move CNBC reported (asia-markets.json, exact time not given).",
+    "Brent rebounds above the 14 Dec settle of 84.77 (data-verifier.json, Gulf News) on Gulf or Iran supply headlines during the IST session, which would remove the crude tailwind."
+  ],
+  "counter_arguments": [
+    "The global sell-off was broad. S&P 500 -1.30% to its lowest close since April, Dow -1.62%, CBOE VIX 25.40 (us-markets.json, 2026-12-16T02:30 IST), STOXX 600 -1.2% (europe-markets.json, 2026-12-15T23:09 IST), Nikkei -1.52% and Hang Seng -1.71% (asia-markets.json; data-verifier flags the timing as stale or unverified). This is the strongest bear point. It weighs less here only because it is one cause, counted once below. The scorer counts it across four agents, which together contribute -42.22 of the -32.78 score.",
+    "GIFT Nifty 25,842 (verified at 25,840, 07:43 IST) points to a gap-down, and the verifier says the gap measured on a like-for-like futures basis is about -0.68%, not -0.23%. The bull reply is weak: the primary forecast is close against previous close, and a pinned options book (max pain 25,900, put wall 25,900) plus FII buying could pull price back. But recovering a gap of about 0.7% is a real hurdle, and this point matters a lot.",
+    "DIIs sold 2,475.95 cr on 15 Dec (institutional-flows.json, 2026-12-15T19:00 IST), and a stale, unverified 10 Dec snippet suggests FIIs are heavily net short in index futures. This matters less because DII month-to-date is still +24,032.54 cr and the futures snippet is unverified, but it undercuts the flow argument.",
+    "Bank weakness overseas (XLF -1.58%, European banks -2.6%) is a direct negative for Indian private banks, the main beneficiaries of FII buying. ADR moves for HDB and IBN were not found to confirm or rebut it.",
+    "The macro backdrop is restrictive. The RBI hiked 50 bp to 6.00% with a tightening stance on 4 Dec, USD/INR is near 92.01, and the India 10Y yield is 7.196% (fx-rates.json). The bull case has no domestic catalyst: india-news-policy and india-earnings both found nothing material.",
+    "india-technicals failed, so the bull case cannot cite trend, moving-average or pivot support beyond the options OI walls.",
+    "The score is -32.78 (Bearish), with an uncalibrated probability of an up close of 40.17% at 90% coverage (score.json, 2026-12-16T07:44:48 IST)."
+  ],
+  "double_counting_notes": [
+    "US close (us-markets), Europe close (europe-markets), Asia's 16 Dec session (asia-markets) and the GIFT Nifty dip (gift-nifty-tracker) share one overnight cause: global risk-off on hot US PPI, Fed-hike fears and AI or chip worries. GIFT Nifty already reflects the US and Asian moves. They are treated as a single bearish factor here, not four.",
+    "Lower Brent (-1.9%), slightly lower US yields (10Y 4.84%, -2 bp; 2Y 4.67%, -5 bp) and gold +1.03% are partly the same risk-off and growth-fear event, not independent good news. So only Brent is used as a best fact, and the yield dip is not argued as a separate bull reason. The same note applies to the commodities agent's +1 signal: it is partly a mirror of the global sell-off.",
+    "FII 15 Dec net buying (+1,068.20 cr) and the 5-session sum (+10,763.53 cr) come from the same Tapetide rows and are counted as one flow fact.",
+    "India VIX easing, max pain at 25,900, the 25,900 put wall and the change-in-OI PCR of 1.9479 all come from the same 15 Dec post-close NiftyTrader snapshot. They are counted as one positioning fact, and they predate the overnight sell-off."
+  ],
+  "case_strength": "weak"
+}

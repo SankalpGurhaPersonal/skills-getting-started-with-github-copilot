@@ -1,0 +1,50 @@
+{
+  "agent": "india-news-policy",
+  "generated_at_ist": "2026-12-16T07:55:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Only routine RBI and SEBI items found for 15 Dec 2026; no market-moving policy or Nifty-constituent news verified.",
+  "evidence": [
+    {
+      "metric": "RBI press release: Amendment Directions on Branch Authorisation (routine, dated 2026-12-15, time not published)",
+      "value": "issued",
+      "change_pct": null,
+      "as_of_ist": "2026-12-15 (time not shown)",
+      "data_type": "close",
+      "source": "RBI press releases (single source)",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx"
+    },
+    {
+      "metric": "RBI 14-day VRR auction under LAF announced for 2026-12-16 (scheduled liquidity operation)",
+      "value": "announced",
+      "change_pct": null,
+      "as_of_ist": "2026-12-15 (time not shown)",
+      "data_type": "close",
+      "source": "RBI press releases (single source)",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx"
+    },
+    {
+      "metric": "SEBI circulars dated 2026-12-15: CRA periodic reporting format review; AMC executive remuneration disclosure harmonisation",
+      "value": "2 circulars",
+      "change_pct": null,
+      "as_of_ist": "2026-12-15 (time not shown)",
+      "data_type": "close",
+      "source": "SEBI circulars listing (single source)",
+      "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0"
+    }
+  ],
+  "india_read_through": "Items are routine and administrative. The SEBI AMC remuneration disclosure rule is marginally relevant to listed AMCs but has no index effect. No signal.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Publication times were not available, so overnight-window membership is unconfirmed.",
+    "Searches returned mostly 2025 coverage for Dec 16, so corporate and government news may be missed."
+  ],
+  "missing_data": [
+    "Government policy, tax, trade and tariff news in the window: not found in searches",
+    "Nifty constituent corporate developments (deals, ratings, block deals): not found",
+    "Publication times for RBI and SEBI items: not shown on the listing pages",
+    "pib.gov.in, economictimes, moneycontrol, livemint and business-standard were not fetched; search results only returned 2025 pages"
+  ]
+}

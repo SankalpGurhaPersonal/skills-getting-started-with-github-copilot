@@ -1,0 +1,53 @@
+{
+  "agent": "bear-advocate",
+  "generated_at_ist": "unknown: no shell available to run TZ=Asia/Kolkata date; written after data-verifier.json (2026-12-16T08:10:00+05:30)",
+  "status": "complete",
+  "signal": null,
+  "thesis": "A single global risk-off shock (hot US PPI and Fed-hike fears, with AI and chip weakness) has pushed GIFT Nifty below the 25,900 put-OI wall where Nifty closed. The open is likely below support, and the gap may be larger than the -0.23% the tracker reported. Domestic buyers turned net sellers on 15 Dec, so the bear case is a close below 25,900.60.",
+  "best_facts": [
+    {
+      "fact": "GIFT Nifty was trading below both its own prior close (25,893) and the Nifty 50 close (25,900.60), near its session low of 25,833. data-verifier confirmed the level (25,840 at 07:43 IST) and found that, measured against Nifty December futures (26,016.2), the implied gap is about -176 pts (about -0.68%), roughly three times the child's -58.6 pts (-0.23%). This is a warning, not a critical issue.",
+      "source_file": "gift-nifty-tracker.json (level); data-verifier.json (verification and basis-adjusted gap)",
+      "metric": "GIFT Nifty last (single source; contract month not stated)",
+      "value": 25842,
+      "as_of_ist": "2026-12-16T07:30:00+05:30"
+    },
+    {
+      "fact": "S&P 500 closed down 1.30% at its lowest close since April. All 11 sectors fell, the Dow fell 1.62%, CBOE VIX closed at 25.40 and XLF fell 1.58%. data-verifier confirmed the S&P close. This is the root overnight shock, and it is counted once (see double_counting_notes).",
+      "source_file": "us-markets.json",
+      "metric": "S&P 500 close",
+      "value": 6893.46,
+      "as_of_ist": "2026-12-16T02:30:00+05:30"
+    },
+    {
+      "fact": "The highest Nifty put-OI strike (support) is 25,900, the same as the 15 Dec spot close of 25,900.60 and max pain of 25,900. A GIFT-implied open below 25,900 starts the session under the main support wall. derivatives-positioning says a break of either wall could trigger fast moves. India-specific weakness adds to this: Nifty fell 0.12% on 15 Dec, and DIIs were net sellers of -2,475.95 cr (provisional, single source, unverified per data-verifier warning).",
+      "source_file": "derivatives-positioning.json",
+      "metric": "Highest put OI strike (support) (single source)",
+      "value": 25900,
+      "as_of_ist": "2026-12-15T16:08:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "GIFT Nifty recovers to or above its prior close of 25,893, or above the Nifty close of 25,900.60, before the NSE open at 09:15 IST on 2026-12-16. That would remove the gap-down premise.",
+    "Nifty 50 opens or quickly recovers above 25,900 (the put-OI wall) in the cash session after 09:15 IST and holds there, especially if it moves through the 25,950 call-OI wall before the 15:30 IST close.",
+    "FII cash buying continues (as the 1,068.20 cr on 15 Dec, the 10,763.53 cr 5-session sum and the positive month-to-date figure suggest) and DIIs return to buying on dips during the 16 Dec session. The provisional figures arrive after 15:30 IST, so this would show up in intraday breadth and price first.",
+    "Asian markets visibly pare their losses during the Indian morning (Nikkei, Hang Seng, Kospi, ASX), or US index futures turn higher before 15:30 IST. Neither US futures nor Indian ADRs were found by us-markets, so a reversal there is an unmeasured risk.",
+    "Any India-specific positive policy or company news after 07:55 IST. india-news-policy found none, but its coverage was thin."
+  ],
+  "counter_arguments": [
+    "FII flows are supportive: +1,068.20 cr on 15 Dec, +10,763.53 cr over the 5 sessions from 9 to 15 Dec, and +1,556.85 cr month to date, with a DII month-to-date buffer of +24,032.54 cr. This is the strongest bull point and India-specific. It matters less here because the 15 Dec figure is single source and unverified, flows are backward-looking, and FII index futures were reportedly heavily net short (a stale 10 Dec snippet, not evidence).",
+    "Brent fell 1.9% to $83.17, a four-month low, which helps India's import bill, the rupee and OMCs. It matters less because it is partly a symptom of the same global risk-off (European energy -2.0%, XLE -2.26%) rather than an independent positive, Brent is unverified, and crude effects show up over days, not in one session.",
+    "The reported GIFT gap is small (-0.23%), and options were pinned at 25,900-25,950 with India VIX easing to 14.25, so a gap-down could be bought back to max pain at 25,900 and close near flat. This is a real risk to a close-below call: the market only needs a few points to finish above 25,900.60. Partly offset by the verifier's basis-adjusted gap of about -0.68%.",
+    "Asia data timing is unverified (Investing.com page time has no date or timezone), and the Nikkei move may be Japan-specific, so asia-markets' -2 may overstate the pressure. I agree, and I give Asia no independent weight.",
+    "US 10Y fell 2 bp to 4.84% and 2Y fell 5 bp to 4.67%, the rupee was flat near 92.01 and DXY was little changed, so there is no fresh FX stress. This argues against a disorderly sell-off but does not argue for a close above the previous close.",
+    "The bearish score (-32.78) depends mostly on the correlated global agents (US -16.67, Asia -11.11, GIFT -11.11, Europe -3.33). Remove the double counting and the edge narrows a lot. india-technicals failed, so there is no trend confirmation."
+  ],
+  "double_counting_notes": [
+    "Grouped as ONE overnight shock: US close (S&P -1.30%, Dow -1.62%, VIX 25.40, hot PPI and Fed-hike fears), Asia risk-off on 16 Dec (Nikkei -1.52%, Hang Seng -1.71%, ASX -1.64%, Kospi lower, AI and chip led), and GIFT Nifty at 25,842. GIFT trades through the US and Asian hours and already prices this shock, so it is the single best measure of it. US and Asia are cited only to explain the cause.",
+    "Europe (STOXX 600 -1.2%, banks -2.6%, energy -2.0%) closed before the US session and points the same global bank and energy weakness as XLF -1.58% and XLE -2.26%. It is treated as part of the same global risk-off theme, not as a separate reason.",
+    "Bank weakness in the US (XLF), Europe (banks -2.6%) and the read-through to Indian private banks is one sector theme, counted once.",
+    "The Brent fall is linked to the same risk-off and to the energy-sector weakness. I do not count it as both a bearish energy cue and a separate macro point.",
+    "In score.json the correlated global agents (us-markets, asia-markets, gift-nifty-tracker, europe-markets) contribute -42.22 of the -32.78 score. The decorrelated bear case is therefore one global shock plus a thin India-specific layer: the open below the 25,900 put wall, DII selling on 15 Dec, and the RBI 50 bp hike backdrop from fx-rates (an earlier event, not overnight)."
+  ],
+  "case_strength": "moderate"
+}

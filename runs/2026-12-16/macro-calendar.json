@@ -1,0 +1,35 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2026-12-16T07:45:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No high-impact event in Indian hours; UK CPI (12:30 IST) is the only in-hours release; US retail sales/PCE at 19:00 IST and ECB tomorrow are post-close risks.",
+  "evidence": [],
+  "events": [
+    {"time_ist": "2026-12-16T06:00:00+05:30", "region": "Japan", "event": "December flash manufacturing and services PMIs (09:30 JST, converted from JST)", "impact": "low", "during_indian_hours": false, "source": "StockHub weekly calendar", "url": "https://stockhub.kr/en/insights/macro-weekly-20261214"},
+    {"time_ist": "2026-12-16T12:30:00+05:30", "region": "UK", "event": "November CPI (07:00 GMT, converted from GMT)", "impact": "medium", "during_indian_hours": true, "source": "financecalendar.com / StockHub (via web search)", "url": "https://www.financecalendar.com/events/category/economic-indicators/2026-12/"},
+    {"time_ist": "2026-12-16T19:00:00+05:30", "region": "US", "event": "November retail sales advance estimate (08:30 ET, converted from ET)", "impact": "high", "during_indian_hours": false, "source": "StockHub weekly calendar", "url": "https://stockhub.kr/en/insights/macro-weekly-20261214"},
+    {"time_ist": "2026-12-16T19:00:00+05:30", "region": "US", "event": "November PCE personal income and outlays (08:30 ET, converted from ET)", "impact": "medium", "during_indian_hours": false, "source": "financecalendar.com (via web search)", "url": "https://www.financecalendar.com/events/category/economic-indicators/2026-12/"},
+    {"time_ist": "2026-12-16T19:45:00+05:30", "region": "US", "event": "November industrial production (09:15 ET, converted from ET)", "impact": "low", "during_indian_hours": false, "source": "StockHub weekly calendar", "url": "https://stockhub.kr/en/insights/macro-weekly-20261214"},
+    {"time_ist": "2026-12-16T20:15:00+05:30", "region": "US", "event": "December flash PMIs (09:45 ET, converted from ET)", "impact": "medium", "during_indian_hours": false, "source": "StockHub weekly calendar", "url": "https://stockhub.kr/en/insights/macro-weekly-20261214"},
+    {"time_ist": "2026-12-17", "region": "Europe", "event": "ECB rate decision (next day, outside the session; time not confirmed)", "impact": "high", "during_indian_hours": false, "source": "journalarta / StockHub calendars", "url": "https://journalarta.com/en/2026/12/10/economic-calendar-fed-cpi-ppi-key-dates-december-2026/"}
+  ],
+  "high_impact_during_market_hours": false,
+  "india_read_through": "No confirmed high-impact India or global event falls in 09:15-15:30 IST. UK CPI at 12:30 IST could move global yields and the dollar: a hot print is mildly negative for risk and Nifty, a soft print mildly positive. The US retail sales and PCE releases at 19:00 IST, and the ECB decision on 17 Dec, come after the close and will affect the next session's gap. Positioning before them may keep volumes subdued. Cap conviction modestly because Indian events could not be confirmed.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Unconfirmed: no Indian calendar item for 16 Dec was found (for example, any RBI event, auction, or corporate and index events). Monthly trade data usually comes around the 15th and was not verified.",
+    "NSE trading holiday status for 16 Dec was not verified from NSE, although it is a normal Wednesday.",
+    "Geopolitical and unscheduled event scan was not completed.",
+    "US data times came from secondary aggregators, not BLS, Census or BEA."
+  ],
+  "missing_data": [
+    "India data and events for 16 Dec (no confirmed source)",
+    "NSE holiday list confirmation",
+    "Eurozone and Germany flash PMI date and time",
+    "Central bank speeches for 16 Dec",
+    "Index rebalancing and corporate events"
+  ]
+}

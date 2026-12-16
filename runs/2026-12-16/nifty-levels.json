@@ -1,0 +1,59 @@
+{
+  "agent": "nifty-levels",
+  "generated_at_ist": "2026-12-16T08:05:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Pivot map built from 15 Dec OHLC (single source); option OI, GIFT Nifty, swings and moving averages not found.",
+  "evidence": [
+    {"metric": "Nifty 50 previous session OHLC 2026-12-15: O 26017.20, H 26050.20, L 25815.25, C 25900.60 (single source)", "value": 25900.60, "change_pct": -0.12, "as_of_ist": "2026-12-15T19:03:00+05:30", "data_type": "close", "source": "Oquilia closing report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-15-december-2026"},
+    {"metric": "Bank Nifty previous session H 64843.45, L 63950.05, C 64081.75; open not reported (single source)", "value": 64081.75, "change_pct": -0.48, "as_of_ist": "2026-12-15T19:03:00+05:30", "data_type": "close", "source": "Oquilia closing report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-15-december-2026"},
+    {"metric": "Nifty classic pivots, inputs H 26050.20, L 25815.25, C 25900.60: P=(77766.05)/3=25922.02; R1=2P-L=26028.78; S1=2P-H=25793.83; R2=P+(H-L=234.95)=26156.97; S2=25687.07; R3=H+2(P-L)=26263.73; S3=L-2(H-P)=25558.88 (single source)", "value": 25922.02, "change_pct": null, "as_of_ist": "2026-12-16T08:05:00+05:30", "data_type": "close", "source": "calculated (by hand, no shell available to run scripts/pivots.py)", "url": ""},
+    {"metric": "Bank Nifty classic pivots, inputs H 64843.45, L 63950.05, C 64081.75: P=(192875.25)/3=64291.75; R1=64633.45; S1=63740.05; R2=P+(H-L=893.40)=65185.15; S2=63398.35; R3=H+2(P-L)=65526.85; S3=L-2(H-P)=62846.65 (single source)", "value": 64291.75, "change_pct": null, "as_of_ist": "2026-12-16T08:05:00+05:30", "data_type": "close", "source": "calculated (by hand, no shell available to run scripts/pivots.py)", "url": ""}
+  ],
+  "india_read_through": "Nifty closed 25900.60, just below the 25922.02 pivot, so the pivot is first resistance and S1 25793.83 sits just under the 25815.25 prior low. Bank Nifty closed 64081.75 below its 64291.75 pivot. A hold above the pivot favours a range-to-up day. A break below S1 would put S2 in play. Levels are mechanical and use the previous day only.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "single source for previous OHLC (Oquilia aggregator, not on the preferred list); Nifty close 25900.60 matches another agent's figure",
+    "Pivots hand-calculated; scripts/pivots.py not run because no shell tool was available",
+    "No option OI, max pain, GIFT Nifty, swing or moving-average levels, so no level is rated strong"
+  ],
+  "missing_data": [
+    "Nifty and Bank Nifty option OI and max pain not found",
+    "GIFT Nifty last price and implied open not found, so expected_open is null",
+    "5 and 20 session swing high and low not found",
+    "20, 50 and 200 day moving averages not found",
+    "Bank Nifty 2026-12-15 open not reported",
+    "Web search found no 15 Dec 2026 OHLC, nseindia not tried"
+  ],
+  "levels": {
+    "nifty": {
+      "previous_close": 25900.60,
+      "expected_open": null,
+      "supports": [
+        {"level": 25793.83, "strength": "normal", "methods": ["pivot S1", "near prior day low 25815.25"], "if_broken": "opens room to S2 25687.07, bearish tilt"},
+        {"level": 25687.07, "strength": "normal", "methods": ["pivot S2"], "if_broken": "weakness extends toward S3 25558.88"}
+      ],
+      "resistances": [
+        {"level": 25922.02, "strength": "normal", "methods": ["pivot P"], "if_broken": "a close above shifts bias to up toward R1"},
+        {"level": 26028.78, "strength": "normal", "methods": ["pivot R1", "near prior day high 26050.20"], "if_broken": "opens R2 26156.97, bullish extension"}
+      ],
+      "pivots": {"P": 25922.02, "R1": 26028.78, "R2": 26156.97, "R3": 26263.73, "S1": 25793.83, "S2": 25687.07, "S3": 25558.88},
+      "likely_range": [25793.83, 26028.78]
+    },
+    "banknifty": {
+      "previous_close": 64081.75,
+      "supports": [
+        {"level": 63740.05, "strength": "normal", "methods": ["pivot S1"], "if_broken": "opens S2 63398.35, bearish tilt"},
+        {"level": 63398.35, "strength": "normal", "methods": ["pivot S2"], "if_broken": "weakness extends toward S3 62846.65"}
+      ],
+      "resistances": [
+        {"level": 64291.75, "strength": "normal", "methods": ["pivot P"], "if_broken": "a close above shifts bias up toward R1"},
+        {"level": 64633.45, "strength": "normal", "methods": ["pivot R1"], "if_broken": "opens R2 65185.15, bullish extension"}
+      ],
+      "pivots": {"P": 64291.75, "R1": 64633.45, "R2": 65185.15, "R3": 65526.85, "S1": 63740.05, "S2": 63398.35, "S3": 62846.65},
+      "likely_range": [63740.05, 64633.45]
+    }
+  }
+}

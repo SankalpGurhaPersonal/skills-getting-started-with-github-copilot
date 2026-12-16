@@ -1,0 +1,35 @@
+{
+  "agent": "derivatives-positioning",
+  "generated_at_ist": "2026-12-16T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Nifty options pinned around 25,900-25,950 with PCR about 0.82-0.89 and VIX easing to 14.25, a balanced read.",
+  "evidence": [
+    {"metric": "India VIX (single source)", "value": 14.25, "change_pct": null, "change_points": -0.72, "as_of_ist": "2026-12-15T16:10:00+05:30", "data_type": "close", "source": "NiftyTrader Nifty PCR page", "url": "https://www.niftytrader.in/nifty-put-call-ratio"},
+    {"metric": "Nifty PCR (OI) (single source)", "value": 0.82, "change_pct": null, "as_of_ist": "2026-12-15T16:10:00+05:30", "data_type": "close", "source": "NiftyTrader Nifty PCR page", "url": "https://www.niftytrader.in/nifty-put-call-ratio"},
+    {"metric": "Nifty change-in-OI PCR (single source)", "value": 1.9479, "change_pct": null, "as_of_ist": "2026-12-15T16:10:00+05:30", "data_type": "close", "source": "NiftyTrader Nifty PCR page", "url": "https://www.niftytrader.in/nifty-put-call-ratio"},
+    {"metric": "Nifty max pain (single source)", "value": 25900, "change_pct": null, "as_of_ist": "2026-12-15T16:10:00+05:30", "data_type": "close", "source": "NiftyTrader Nifty PCR page", "url": "https://www.niftytrader.in/nifty-put-call-ratio"},
+    {"metric": "Nifty spot (single source)", "value": 25900.60, "change_pct": -0.12, "as_of_ist": "2026-12-15T16:10:00+05:30", "data_type": "close", "source": "NiftyTrader Nifty PCR page", "url": "https://www.niftytrader.in/nifty-put-call-ratio"},
+    {"metric": "Highest call OI strike (resistance) (single source)", "value": 25950, "change_pct": null, "as_of_ist": "2026-12-15T16:08:00+05:30", "data_type": "close", "source": "NiftyTrader live open interest", "url": "https://www.niftytrader.in/live-nifty-open-interest"},
+    {"metric": "Highest put OI strike (support) (single source)", "value": 25900, "change_pct": null, "as_of_ist": "2026-12-15T16:08:00+05:30", "data_type": "close", "source": "NiftyTrader live open interest", "url": "https://www.niftytrader.in/live-nifty-open-interest"}
+  ],
+  "india_read_through": "Option OI points to a tight range around 25,900-25,950: put OI wall at 25,900 (support) and call OI wall at 25,950 (resistance), with max pain at 25,900 equal to the spot close, so the market is pinned and positioning is balanced. The PCR of 0.82-0.89 is neutral to slightly call-heavy, and the change-in-OI PCR of 1.95 suggests fresh put additions. VIX at 14.25, down 0.72, implies about 0.9% daily (14.25/sqrt(252)) and roughly 4% monthly expected move, which is moderate. No clear directional edge from derivatives. Bank Nifty data not found.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: Nifty PCR 0.82 (NiftyTrader PCR page, 2026-12-15 16:10 IST) vs 0.89 (NiftyTrader live OI page, 2026-12-15 16:08 IST)",
+    "Strike pair is only 50 points apart, so the walls are tight and a break of either could trigger fast moves",
+    "All figures come from one aggregator (NiftyTrader), and the page showed no expiry selected, so the expiry the PCR and max pain refer to is unconfirmed",
+    "Strike-level OI changes were not available, so put writing versus call writing cannot be confirmed"
+  ],
+  "missing_data": [
+    "nseindia.com option chain 503 (tried twice)",
+    "Bank Nifty PCR, highest OI strikes and max pain: not found",
+    "OI change at key strikes: not published on the pages reached",
+    "Nifty futures premium/discount to spot: not found",
+    "Futures build-up classification (long/short build-up, short covering, long unwinding): not found",
+    "Nearest weekly and monthly expiry dates: not confirmed from any source, so whether today is an expiry day is unverified",
+    "Percentage change in India VIX: only point change was available"
+  ]
+}

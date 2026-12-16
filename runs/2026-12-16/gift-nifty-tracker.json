@@ -1,0 +1,66 @@
+{
+  "agent": "gift-nifty-tracker",
+  "generated_at_ist": "2026-12-16T07:50:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "GIFT Nifty 25,842 is 0.20% lower on its own prior close and about 0.23% (58.6 pts) below the Nifty 50 close of 25,900.60, so it points to a mild gap-down.",
+  "evidence": [
+    {
+      "metric": "GIFT Nifty last (single source; contract month not stated)",
+      "value": 25842,
+      "change_pct": -0.20,
+      "as_of_ist": "2026-12-16T07:30:00+05:30",
+      "data_type": "live",
+      "source": "Angel One GIFT Nifty page",
+      "url": "https://www.angelone.in/indices/gift-nifty"
+    },
+    {
+      "metric": "GIFT Nifty previous close (single source)",
+      "value": 25893,
+      "change_pct": null,
+      "as_of_ist": "2026-12-16T07:30:00+05:30",
+      "data_type": "close",
+      "source": "Angel One GIFT Nifty page",
+      "url": "https://www.angelone.in/indices/gift-nifty"
+    },
+    {
+      "metric": "GIFT Nifty session range so far: open 25,871.5, high 25,895, low 25,833 (single source)",
+      "value": 25833,
+      "change_pct": null,
+      "as_of_ist": "2026-12-16T07:30:00+05:30",
+      "data_type": "live",
+      "source": "Angel One GIFT Nifty page",
+      "url": "https://www.angelone.in/indices/gift-nifty"
+    },
+    {
+      "metric": "Nifty 50 previous close, 15 Dec 2026 (single source, secondary aggregator, not NSE official)",
+      "value": 25900.60,
+      "change_pct": -0.12,
+      "as_of_ist": "2026-12-15T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Oquilia market report",
+      "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-15-december-2026"
+    }
+  ],
+  "india_read_through": "Implied opening gap versus the Nifty 50 close of 25,900.60 is -58.6 points (-0.23%). GIFT usually carries a small futures premium, so the gap adjusted for basis is probably a little wider, but the basis could not be sourced. That puts it in the -0.15% to -0.5% band, which scores -1. GIFT is trading near the low of its range, so the dip has held rather than faded. Expect a mild gap-down open. Whether it holds into the cash session depends on global cues, because the gap is small.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "GIFT data comes from one source (Angel One) and the page does not name the contract month.",
+    "The Nifty 50 close comes from a secondary aggregator, not NSE, and is not confirmed.",
+    "The futures basis was not sourced, so the adjusted gap is not exact. The -1 score assumes the basis is a small premium.",
+    "The overnight hold or fade test uses only the range since the session open, not the level at the US close.",
+    "conflict: GIFT Nifty search snapshots (Angel One, 31 Oct 2026, 23,223) are stale and were ignored."
+  ],
+  "missing_data": [
+    "nseix.com 503",
+    "moneycontrol.com and economictimes.indiatimes.com fetch blocked",
+    "investing.com 404",
+    "niftyindices.com timeout",
+    "GIFT Nifty active contract month not stated by source",
+    "Futures basis not sourced",
+    "GIFT Nifty level at the US close not sourced",
+    "Session label (Session 1 or 2) not stated by source"
+  ]
+}

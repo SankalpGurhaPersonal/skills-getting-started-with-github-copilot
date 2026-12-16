@@ -1,0 +1,34 @@
+{
+  "agent": "institutional-flows",
+  "generated_at_ist": "2026-12-16T07:40:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "FIIs were net buyers for a fourth session in five (+1,068 cr on Dec 15) and are positive month to date, but DIIs sold 2,476 cr and index futures positioning could not be confirmed.",
+  "evidence": [
+    {"metric": "FII/FPI net cash provisional, 15 Dec (single source)", "value": 1068.20, "change_pct": null, "as_of_ist": "2026-12-15T19:00:00+05:30", "data_type": "close", "source": "Tapetide (NSE/BSE/MSEI provisional aggregation)", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12.md"},
+    {"metric": "DII net cash provisional, 15 Dec (single source)", "value": -2475.95, "change_pct": null, "as_of_ist": "2026-12-15T19:00:00+05:30", "data_type": "close", "source": "Tapetide (NSE/BSE/MSEI provisional aggregation)", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12.md"},
+    {"metric": "FII/FPI net cash provisional, 5-session sum Dec 9-15 (computed from daily rows, single source)", "value": 10763.53, "change_pct": null, "as_of_ist": "2026-12-15T19:00:00+05:30", "data_type": "close", "source": "Tapetide (NSE/BSE/MSEI provisional aggregation)", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12.md"},
+    {"metric": "DII net cash provisional, 5-session sum Dec 9-15 (computed from daily rows, single source)", "value": 2898.65, "change_pct": null, "as_of_ist": "2026-12-15T19:00:00+05:30", "data_type": "close", "source": "Tapetide (NSE/BSE/MSEI provisional aggregation)", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12.md"},
+    {"metric": "FII/FPI net cash provisional, December month-to-date, 11 sessions (single source)", "value": 1556.85, "change_pct": null, "as_of_ist": "2026-12-15T19:00:00+05:30", "data_type": "close", "source": "Tapetide (NSE/BSE/MSEI provisional aggregation)", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12.md"},
+    {"metric": "DII net cash provisional, December month-to-date, 11 sessions (single source)", "value": 24032.54, "change_pct": null, "as_of_ist": "2026-12-15T19:00:00+05:30", "data_type": "close", "source": "Tapetide (NSE/BSE/MSEI provisional aggregation)", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12.md"},
+    {"metric": "FII net cash provisional, 8 Dec (largest outlier day, single source)", "value": -10230.39, "change_pct": null, "as_of_ist": "2026-12-08T19:00:00+05:30", "data_type": "close", "source": "Tapetide (NSE/BSE/MSEI provisional aggregation)", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12.md"}
+  ],
+  "india_read_through": "Flows are supportive. FIIs have turned net buyers over the last five sessions after the 8 Dec heavy sell-off (-10,230 cr) was absorbed by DIIs (+14,879 cr), and DIIs hold a large month-to-date buffer (+24,033 cr). Large caps and private banks, where FIIs hold most of their weight, tend to benefit from this kind of foreign buying. Renewed FII inflows would also help the rupee. DIIs sold on Dec 15, so domestic support is not guaranteed on dips. FII index futures positioning is unconfirmed, so the call stays at mild.",
+  "sectors_positive": ["Private banks", "Large-cap Nifty 50 heavyweights"],
+  "sectors_negative": [],
+  "risks": [
+    "NSE figures are provisional and may be revised against final NSDL data.",
+    "single source: all cash flow numbers come from one aggregator (Tapetide), and NSE direct access returned 503.",
+    "The 5-session sums are computed from the daily rows on that page, not published totals.",
+    "The 8 Dec FII sale of -10,230 cr is an outlier. The month-to-date FII figure is only slightly positive and could turn negative with one heavy sale.",
+    "A search snippet put FII index futures at 46,560 long vs 131,263 short on 10 Dec (a stale, unverified, secondary report). If right, FIIs are still heavily net short in index futures, which would argue against a stronger bullish read."
+  ],
+  "missing_data": [
+    "FII index futures net long/short and change as of 15 Dec: only a Dec 10 snippet from a secondary source was found, which is stale and unverified, so it is left out of evidence",
+    "FII index options positioning: not found",
+    "Participant-wise open interest (FII, DII, Pro, Client) for 15 Dec: not found",
+    "nseindia.com/api/fiidiiTradeReact 503 (tried twice)",
+    "NSDL FPI figures: not checked"
+  ]
+}

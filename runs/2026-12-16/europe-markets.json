@@ -1,0 +1,72 @@
+{
+  "agent": "europe-markets",
+  "generated_at_ist": "2026-12-16T07:45:00+05:30",
+  "status": "partial",
+  "signal": -2,
+  "signal_confidence": "low",
+  "headline": "European stocks fell about 1.2% on Dec 15 to a near three-week low, led by banks (-2.6%) and energy (-2%), a mildly negative cue for Indian banks and energy, with low confidence because the data is single source and the US session was not checked.",
+  "evidence": [
+    {
+      "metric": "STOXX 600 close (single source)",
+      "value": 634.71,
+      "change_pct": -1.2,
+      "as_of_ist": "2026-12-15T23:09:00+05:30",
+      "data_type": "close",
+      "source": "IUX24 (Reuters-style wrap), article timestamp",
+      "url": "https://www.iux24.com/news/european-shares-drop-over-one-percent-as-bank-losses-and-weak-data-weigh-on-markets-20261215/"
+    },
+    {
+      "metric": "DAX percent change (single source; close level not stated)",
+      "value": null,
+      "change_pct": -0.9,
+      "as_of_ist": "2026-12-15T23:09:00+05:30",
+      "data_type": "close",
+      "source": "IUX24",
+      "url": "https://www.iux24.com/news/european-shares-drop-over-one-percent-as-bank-losses-and-weak-data-weigh-on-markets-20261215/"
+    },
+    {
+      "metric": "FTSE 100 percent change (single source; close level not stated)",
+      "value": null,
+      "change_pct": -1.4,
+      "as_of_ist": "2026-12-15T23:09:00+05:30",
+      "data_type": "close",
+      "source": "IUX24",
+      "url": "https://www.iux24.com/news/european-shares-drop-over-one-percent-as-bank-losses-and-weak-data-weigh-on-markets-20261215/"
+    },
+    {
+      "metric": "European banks sector percent change (single source)",
+      "value": null,
+      "change_pct": -2.6,
+      "as_of_ist": "2026-12-15T23:09:00+05:30",
+      "data_type": "close",
+      "source": "IUX24",
+      "url": "https://www.iux24.com/news/european-shares-drop-over-one-percent-as-bank-losses-and-weak-data-weigh-on-markets-20261215/"
+    },
+    {
+      "metric": "European energy sector percent change (single source)",
+      "value": null,
+      "change_pct": -2.0,
+      "as_of_ist": "2026-12-15T23:09:00+05:30",
+      "data_type": "close",
+      "source": "IUX24",
+      "url": "https://www.iux24.com/news/european-shares-drop-over-one-percent-as-bank-losses-and-weak-data-weigh-on-markets-20261215/"
+    }
+  ],
+  "india_read_through": "Negative cue for Indian banks (global bank selloff, six-month low in European banks) and for energy and oil-linked names (European energy -2%, Brent reportedly at a four-month low, which helps oil importers and OMCs but hurts upstream names such as ONGC and Oil India). Exporters with large European revenue (IT services, pharma, auto components) face weaker European sentiment, and weak euro-area data adds to that. Europe carries a low weight, and the US close may have changed the picture.",
+  "sectors_positive": [],
+  "sectors_negative": ["European banks", "European energy", "European tech"],
+  "risks": [
+    "conflict: STOXX 600 change -1.2% at 634.71 (IUX24, 2026-12-15 23:09 IST) vs -0.7% in another Reuters-syndicated item (unverified)",
+    "conflict: euro zone banks -1.8% (Reuters-syndicated item) vs banks -2.6% (IUX24, 2026-12-15 23:09 IST)",
+    "conflict: DAX -0.9% (IUX24, close) vs Germany -1.19% (Trading Economics snapshot, 2026-12-16, timing unclear)",
+    "US session not checked, so any reversal after the European close is unknown",
+    "Most figures come from one secondary source (single source)"
+  ],
+  "missing_data": [
+    "CAC 40 close and percent change: not found for 2026-12-15 in a reliable source",
+    "DAX and FTSE 100 close levels: not stated in the source found",
+    "Euro Stoxx 50 futures: not found",
+    "Euro Stoxx 50 close: not found for 2026-12-15",
+    "Primary-source or Reuters original close report: not retrieved"
+  ]
+}

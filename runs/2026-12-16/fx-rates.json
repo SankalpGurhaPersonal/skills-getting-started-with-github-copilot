@@ -1,0 +1,95 @@
+{
+  "agent": "fx-rates",
+  "generated_at_ist": "2026-12-16T07:55:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Rupee flat near 92.01, dollar index little changed near 105.9 and US yields slightly lower, so FX and rates are neutral for Nifty.",
+  "evidence": [
+    {
+      "metric": "USD/INR spot (single source)",
+      "value": 92.0118,
+      "change_pct": -0.0001,
+      "as_of_ist": "2026-12-16 (page gives date only, no time)",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/india/currency"
+    },
+    {
+      "metric": "US Dollar Index (DXY)",
+      "value": 105.897,
+      "change_pct": 0.09,
+      "as_of_ist": "2026-12-16 (page gives date only, no time)",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/united-states/currency"
+    },
+    {
+      "metric": "USD/JPY",
+      "value": 161.737,
+      "change_pct": -0.07,
+      "as_of_ist": "2026-12-16 (page gives date only, no time)",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/japan/currency"
+    },
+    {
+      "metric": "US 10-year Treasury par yield close (%)",
+      "value": 4.84,
+      "change_pct": null,
+      "change_bp": -2,
+      "as_of_ist": "2026-12-15 close (US session, prior day 4.86)",
+      "data_type": "close",
+      "source": "US Treasury daily par yield curve (XML feed)",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "metric": "US 2-year Treasury par yield close (%)",
+      "value": 4.67,
+      "change_pct": null,
+      "change_bp": -5,
+      "as_of_ist": "2026-12-15 close (US session, prior day 4.72)",
+      "data_type": "close",
+      "source": "US Treasury daily par yield curve (XML feed)",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month=202612"
+    },
+    {
+      "metric": "India 10-year government bond yield (%) (single source)",
+      "value": 7.196,
+      "change_pct": null,
+      "change_bp": -2.8,
+      "as_of_ist": "2026-12-15 (page gives date only, no time)",
+      "data_type": "close",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/india/government-bond-yield"
+    },
+    {
+      "metric": "RBI policy repo rate decision, 2026-12-04: hike 50 bp to 6.00%, stance calibrated tightening, SDF 5.75%, MSF and Bank Rate 6.25%",
+      "value": 6.0,
+      "change_pct": null,
+      "change_bp": 50,
+      "as_of_ist": "2026-12-04",
+      "data_type": "close",
+      "source": "RBI press release (found via search; details not opened)",
+      "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116"
+    }
+  ],
+  "india_read_through": "FPI flows: little change in the rupee, DXY or US yields, so no fresh push on flows. The US 10-year at 4.84% is about 17 bp below its Dec 1 level of 5.06%, which is mildly supportive, but the rupee near 92 and the RBI's 50 bp hike to 6.00% with a tightening stance keep the backdrop cautious. Rate-sensitive sectors (banks, NBFCs, realty, autos): India 10Y near 7.20% and a hiking RBI keep funding costs and valuations a headwind, though a small dip in yields is slightly helpful. Exporters (IT, pharma): a stable rupee gives no new tailwind.",
+  "sectors_positive": [],
+  "sectors_negative": ["Realty", "NBFCs", "Autos"],
+  "risks": [
+    "conflict: DXY 105.897 (Trading Economics headline, 2026-12-16) vs 105.849 (Trading Economics stats section, 2026-12-16)",
+    "conflict: USD/JPY 161.737 (Trading Economics headline) vs 161.733 (stats section) and 161.727 (crosses table), all 2026-12-16",
+    "Timing: US yields are the 12-15 US close. Trading Economics pages gave dates only, so as-of times are not exact and the onshore market has not opened.",
+    "Search snippets disagree on the RBI vote (unanimous vs one dissent for 25 bp) and on the prior October move. The 6.00% outcome was not opened or checked on the RBI page.",
+    "USD/JPY near 161.7 and a hiking RBI leave room for sharp moves in yen and rupee."
+  ],
+  "missing_data": [
+    "USD/CNH: Trading Economics gave USD/CNY 6.71596 only (onshore, conflicting 6.7118), with no CNH quote; the offshore yuan was described only as 'around 6.69' in text, so no number was recorded",
+    "RBI reference rate / FBIL USD/INR: not retrieved",
+    "USD/INR NDF: not found",
+    "Reported RBI FX intervention: no reputable report found",
+    "India 10Y yield from CCIL: not retrieved; Trading Economics only",
+    "babypips.com 403; business-standard search results were old articles; economictimes, moneycontrol, livemint, fxstreet, investing.com and rbi.org.in were not fetched in this retry"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "agent": "asia-markets",
+  "generated_at_ist": "2026-12-16T07:55:00+05:30",
+  "status": "partial",
+  "signal": -2,
+  "signal_confidence": "low",
+  "headline": "Broad Asian risk-off on 16 Dec: Nikkei, Hang Seng and ASX down about 1.5% or more, Kospi and Shanghai lower, with AI and chip weakness leading.",
+  "evidence": [
+    {"metric": "Nikkei 225 (single source)", "value": 57311.00, "change_pct": -1.52, "as_of_ist": "2026-12-16 (page time 21:10:53, timezone unlabeled; exact IST not verified)", "data_type": "delayed", "source": "Investing.com major indices", "url": "https://www.investing.com/indices/major-indices"},
+    {"metric": "Hang Seng (single source)", "value": 21747.00, "change_pct": -1.71, "as_of_ist": "2026-12-16 (page time 21:10:53, timezone unlabeled; exact IST not verified)", "data_type": "delayed", "source": "Investing.com major indices", "url": "https://www.investing.com/indices/major-indices"},
+    {"metric": "Shanghai Composite (single source)", "value": 3610.42, "change_pct": -0.47, "as_of_ist": "2026-12-16 (page time 21:10:51, timezone unlabeled; exact IST not verified)", "data_type": "delayed", "source": "Investing.com major indices", "url": "https://www.investing.com/indices/major-indices"},
+    {"metric": "Kospi", "value": 4977.29, "change_pct": -0.65, "as_of_ist": "2026-12-16 (page time 21:10:50, timezone unlabeled; exact IST not verified)", "data_type": "delayed", "source": "Investing.com major indices", "url": "https://www.investing.com/indices/major-indices"},
+    {"metric": "S&P/ASX 200 (single source)", "value": 8693.50, "change_pct": -1.64, "as_of_ist": "2026-12-16 (page time 21:10:44, timezone unlabeled; exact IST not verified)", "data_type": "delayed", "source": "Investing.com major indices", "url": "https://www.investing.com/indices/major-indices"},
+    {"metric": "Kospi intraday change, early Asia trade (no level given)", "value": null, "change_pct": -1.82, "as_of_ist": "2026-12-16 early session, exact time not given", "data_type": "live", "source": "CNBC live blog via web search summary", "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"},
+    {"metric": "Nikkei 225 intraday change, early Asia trade (no level given)", "value": null, "change_pct": -2.0, "as_of_ist": "2026-12-16 early session, exact time not given; reported as 'over 2%'", "data_type": "live", "source": "CNBC live blog via web search summary", "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"},
+    {"metric": "Hang Seng intraday change, early Asia trade (no level given)", "value": null, "change_pct": -1.56, "as_of_ist": "2026-12-16 early session, exact time not given", "data_type": "live", "source": "CNBC live blog via web search summary", "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"},
+    {"metric": "ASX 200 intraday change, early Asia trade (no level given)", "value": null, "change_pct": -1.54, "as_of_ist": "2026-12-16 early session, exact time not given", "data_type": "live", "source": "CNBC live blog via web search summary", "url": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html"},
+    {"metric": "Previous close 15 Dec: Nikkei 225 / Hang Seng / Shanghai / Kospi / ASX 200 (levels used for cross-check)", "value": "58198.21 / 22126.36 / 3627.56 / 5010.04 / 8838.30", "change_pct": null, "as_of_ist": "2026-12-15 close", "data_type": "close", "source": "Web search summary of market wraps; the Investing.com levels plus changes reconcile to these closes", "url": "https://www.cnbc.com/markets/asia-markets/"}
+  ],
+  "india_read_through": "Region-wide risk-off led by AI and chip weakness is negative for foreign flows into emerging markets, since it raises the chance of FII selling in India. Kospi weakness (chips) points to pressure on Indian IT and electronics, and Taiwan could not be checked. Shanghai's smaller fall is mildly negative for Indian metals. The Nikkei move may be partly Japan-specific, so it deserves less weight.",
+  "sectors_positive": [],
+  "sectors_negative": ["IT", "Electronics", "Metals"],
+  "risks": [
+    "conflict: Kospi change -0.65% (Investing.com, page time 21:10 tz unlabeled) vs -1.82% (CNBC live blog, early Asia trade): as-of times differ, so this is probably intraday movement",
+    "conflict: Nikkei change -1.52% (Investing.com, 21:10 tz unlabeled) vs over -2% (CNBC live blog, early session): as-of times differ",
+    "Investing.com page timestamps have no date or timezone and the page says data may not be real-time. The 16 Dec date is inferred because level plus change reconcile to the 15 Dec closes.",
+    "The CNBC figures come from a search summary and I did not read the live blog page itself.",
+    "Most values are single source, so confidence is low."
+  ],
+  "missing_data": [
+    "TOPIX: not found",
+    "Hang Seng Tech: not found",
+    "CSI 300: not found",
+    "Taiex: not found",
+    "Straits Times Index: not found",
+    "Exact IST as-of time for each index: Investing.com timezone unlabeled",
+    "apnews.com: fetch blocked",
+    "cnbc.com/world-markets page: no current figures",
+    "Holiday status: none found for any market"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "agent": "stocks-in-focus",
+  "generated_at_ist": "2026-12-16T08:05:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No dated, sourced catalysts for 2026-12-16 could be found; no stocks listed.",
+  "evidence": [],
+  "india_read_through": "Not available. No sourced Dec 15 close or overnight catalysts were found, so no sector or stock lead/lag call is made. The caller supplied Brent -1.9% to $83.17, STOXX 600 -1.2% on Dec 15 and FII net buying of Rs 1,068 cr on Dec 15. These have no URL or timestamp from this run, so they are not used as evidence.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "stocks": [],
+  "india_headlines": [],
+  "risks": [
+    "Unconfirmed context only: the caller-provided Brent four-month low may help oil marketing and aviation and hurt upstream, but this has no source URL from this run."
+  ],
+  "missing_data": [
+    "Stocks-to-watch pages for 2026-12-16 from ET, Moneycontrol, Mint, Business Standard and NDTV Profit: web search returned only 2025 or earlier pages, so they are stale and were discarded",
+    "business-standard.com/markets/stocks-to-watch 403",
+    "trendlyne.com/posts/ 404",
+    "Dec 15 2026 Nifty gainers and losers, sector indices, F&O build-up, 52-week highs and lows, bulk and block deals",
+    "Indian ADR moves and US overnight cues for Dec 15 2026",
+    "NSE/BSE filings and post-close results since 15:30 IST on Dec 15 2026",
+    "Latest dated Indian market item found was Trendlyne's Dec 11 2026 close (Nifty 25,921.80). It is outside the overnight window and was not used."
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "agent": "sector-rotation",
+  "generated_at_ist": "2026-12-16T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Only stale Dec 11 US-close cues found (oil -6%, chips +4.2%, US banks weak); all sector calls low confidence, no Dec 15 close data.",
+  "evidence": [
+    {"metric": "Brent crude settle (Dec 11 session, stale: not in overnight window; single source)", "value": 84.77, "change_pct": -6.0, "as_of_ist": "2026-12-11 US close (article posted 2026-12-12 00:32, timezone not stated)", "data_type": "close", "source": "Reuters via Euronext Live", "url": "https://live.euronext.com/en/financial-news/us-futures-bounce-ai-selloff-knocks-asia-and-europe"},
+    {"metric": "US 10-year Treasury yield (Dec 11, stale)", "value": 4.881, "change_pct": null, "as_of_ist": "2026-12-11 US close (article posted 2026-12-12 00:32, timezone not stated)", "data_type": "close", "source": "Reuters via Euronext Live; AP via GV Wire (4.881%, down 4.8bp)", "url": "https://gvwire.com/2026/12/11/us-stocks-end-mostly-higher-and-bonds-gain-as-oil-drops/"},
+    {"metric": "Philadelphia Semiconductor Index (Dec 11, stale)", "value": null, "change_pct": 4.2, "as_of_ist": "2026-12-11 US close (article published 2026-12-11)", "data_type": "close", "source": "AP via GV Wire (level not given; fell 4.7% on Dec 10)", "url": "https://gvwire.com/2026/12/11/us-stocks-end-mostly-higher-and-bonds-gain-as-oil-drops/"},
+    {"metric": "Nasdaq Composite (Dec 11, stale)", "value": 23587.96, "change_pct": 1.09, "as_of_ist": "2026-12-11 US close (article posted 2026-12-12 00:32, timezone not stated)", "data_type": "close", "source": "Reuters via Euronext Live", "url": "https://live.euronext.com/en/financial-news/us-futures-bounce-ai-selloff-knocks-asia-and-europe"},
+    {"metric": "S&P 500 bank index (Dec 11, stale; 20.6% below mid-Aug record)", "value": null, "change_pct": -0.8, "as_of_ist": "2026-12-11 US close (article published 2026-12-11)", "data_type": "close", "source": "AP via GV Wire", "url": "https://gvwire.com/2026/12/11/us-stocks-end-mostly-higher-and-bonds-gain-as-oil-drops/"}
+  ],
+  "sector_map": [
+    {"sector": "IT", "cue": "Philadelphia Semiconductor Index +4.2% on Dec 11 after -4.7% on Dec 10; Nasdaq Composite +1.09% (stale, 2 sessions old)", "direction": "positive", "confidence": "low", "evidence_ref": "evidence[2], evidence[3]"},
+    {"sector": "banks", "cue": "S&P 500 bank index -0.8% (bear market); US 10Y 4.881%, down 4.8bp (stale)", "direction": "neutral", "confidence": "low", "evidence_ref": "evidence[4], evidence[1]"},
+    {"sector": "financials (NBFCs, insurers)", "cue": "Falling US yield mildly supportive for rate-sensitives; no direct NBFC or insurer cue found", "direction": "neutral", "confidence": "low", "evidence_ref": "evidence[1]"},
+    {"sector": "auto", "cue": "No sourced cue found", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "pharma", "cue": "No sourced cue found (no Dr Reddy's ADR or FDA data retrieved)", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "metals", "cue": "No LME copper or China data found", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "energy (upstream)", "cue": "Brent settled $84.77, -6% on Dec 11 (stale); negative for ONGC and Oil India realisations", "direction": "negative", "confidence": "low", "evidence_ref": "evidence[0]"},
+    {"sector": "oil marketing companies", "cue": "Brent -6% to $84.77 on Dec 11 (stale); lower crude cuts OMC under-recoveries", "direction": "positive", "confidence": "low", "evidence_ref": "evidence[0]"},
+    {"sector": "FMCG", "cue": "No sourced cue; lower crude is a mild input-cost positive", "direction": "neutral", "confidence": "low", "evidence_ref": "evidence[0]"},
+    {"sector": "realty", "cue": "US 10Y fell 4.8bp to 4.881% (stale); weak read-through only", "direction": "neutral", "confidence": "low", "evidence_ref": "evidence[1]"},
+    {"sector": "defence", "cue": "No sourced cue found", "direction": "neutral", "confidence": "low", "evidence_ref": "none"}
+  ],
+  "india_read_through": "Facts: the only retrievable cues are the Dec 11 US closes (Brent -6% to 84.77, US 10Y 4.881%, SOX +4.2%, US banks -0.8%). They are two sessions old, so they are stale by the overnight-window rule. Interpretation, low confidence: IT and OMCs are the likeliest relative leaders, and upstream energy the likeliest laggard. Banks, financials, auto, pharma, metals, FMCG, realty and defence have no usable cue today. Nothing here should drive the Nifty call. Check the Dec 15 US close and Dec 15 NSE sector closes first.",
+  "sectors_positive": [
+    "IT: Philadelphia Semiconductor Index +4.2% and Nasdaq +1.09% on Dec 11, stale (low)",
+    "oil marketing companies: Brent -6% to $84.77 on Dec 11, stale (low)"
+  ],
+  "sectors_negative": [
+    "energy (upstream): Brent -6% to $84.77 on Dec 11, stale (low)"
+  ],
+  "risks": [
+    "neutral/low: banks (US bank index -0.8%, bear market), financials, auto, pharma, metals, FMCG, realty, defence have no clear cue",
+    "conflict: Brent $84.77 (Reuters via Euronext, Dec 11 close) vs $92.06 (JournalArta, dated Dec 1); different dates, not a true conflict, but the oil path is volatile",
+    "stale: all global cues are from the Dec 11 session, with the Dec 14 and Dec 15 sessions missing; Iran war and oil headline risk can reverse the read"
+  ],
+  "missing_data": [
+    "US market close for 2026-12-15 (searches returned only Dec 11, 2026 or 2025 pages)",
+    "Nifty sector index closes for 2026-12-15 (niftyindices.com not queried successfully; search only returned Dec 7-9 snippets, not used as unverified)",
+    "LME copper and aluminium, China market and policy news",
+    "Infosys, Wipro, HDFC Bank, ICICI Bank and Dr Reddy's ADR moves",
+    "European bank index",
+    "FDA actions",
+    "Sector news for auto, FMCG, realty, defence",
+    "Other child reports in runs/2026-12-16/ not read"
+  ]
+}

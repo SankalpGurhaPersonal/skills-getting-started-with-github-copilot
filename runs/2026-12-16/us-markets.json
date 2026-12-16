@@ -1,0 +1,36 @@
+{
+  "agent": "us-markets",
+  "generated_at_ist": "2026-12-16T07:55:00+05:30",
+  "status": "partial",
+  "signal": -2,
+  "signal_confidence": "low",
+  "headline": "Wall Street fell broadly on Dec 15 (S&P 500 -1.30% to lowest close since April, Dow -1.62%, VIX 25.40) on hot PPI and Fed-hike fears; futures and Indian ADRs not found.",
+  "evidence": [
+    {"metric": "S&P 500 close", "value": 6893.46, "change_pct": -1.30, "as_of_ist": "2026-12-16T02:30:00+05:30", "data_type": "close", "source": "Associated Press via Yahoo Finance", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"},
+    {"metric": "Dow Jones Industrial Average close", "value": 47713.51, "change_pct": -1.62, "as_of_ist": "2026-12-16T02:30:00+05:30", "data_type": "close", "source": "Associated Press via Yahoo Finance", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"},
+    {"metric": "Nasdaq Composite close", "value": 23106.43, "change_pct": -0.87, "as_of_ist": "2026-12-16T02:30:00+05:30", "data_type": "close", "source": "Associated Press via Yahoo Finance", "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"},
+    {"metric": "Nasdaq 100 close (single source)", "value": 25728.48, "change_pct": -0.86, "as_of_ist": "2026-12-16T02:30:00+05:30", "data_type": "close", "source": "investingLive", "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains"},
+    {"metric": "Russell 2000 close", "value": 2585.55, "change_pct": -1.34, "as_of_ist": "2026-12-16T02:30:00+05:30", "data_type": "close", "source": "Associated Press via Yahoo Finance; swingfolio", "url": "https://swingfolio.com/daily/us/2026-12-15/afternoon"},
+    {"metric": "CBOE VIX close (single source)", "value": 25.40, "change_pct": 3.21, "as_of_ist": "2026-12-16T02:30:00+05:30", "data_type": "close", "source": "swingfolio", "url": "https://swingfolio.com/daily/us/2026-12-15/afternoon"},
+    {"metric": "SOX close change only, level not reported (single source)", "value": null, "change_pct": -0.5, "as_of_ist": "2026-12-16T02:30:00+05:30", "data_type": "close", "source": "swingfolio", "url": "https://swingfolio.com/daily/us/2026-12-15/afternoon"},
+    {"metric": "Financials sector ETF XLF (single source)", "value": null, "change_pct": -1.58, "as_of_ist": "2026-12-16T02:30:00+05:30", "data_type": "close", "source": "swingfolio", "url": "https://swingfolio.com/daily/us/2026-12-15/afternoon"},
+    {"metric": "Energy sector ETF XLE (single source)", "value": null, "change_pct": -2.26, "as_of_ist": "2026-12-16T02:30:00+05:30", "data_type": "close", "source": "swingfolio", "url": "https://swingfolio.com/daily/us/2026-12-15/afternoon"},
+    {"metric": "Chip ETF SMH (single source)", "value": null, "change_pct": -1.28, "as_of_ist": "2026-12-16T02:30:00+05:30", "data_type": "close", "source": "swingfolio", "url": "https://swingfolio.com/daily/us/2026-12-15/afternoon"},
+    {"metric": "Software ETF IGV (single source)", "value": null, "change_pct": 0.62, "as_of_ist": "2026-12-16T02:30:00+05:30", "data_type": "close", "source": "swingfolio", "url": "https://swingfolio.com/daily/us/2026-12-15/afternoon"}
+  ],
+  "india_read_through": "Broad US risk-off (all 11 S&P sectors lower, VIX above 25) is negative for Indian risk appetite and likely pressures the open. Banks fell hard in the US (XLF -1.58%; Europe banks -2.6% per the Europe agent), a negative for Indian private banks, though HDB and IBN moves were not found to confirm. Nasdaq 100 -0.86% with SOX -0.5% is a mild negative for Nifty IT; software held up (IGV +0.62%) and Oracle rallied on its cloud outlook, which may cushion IT services, but INFY and WIT ADRs were not found. Energy -2.3% is a mixed to negative cue for index heavyweights in oil and gas. GIFT Nifty may already reflect part of this move; compare before assuming a fresh gap.",
+  "sectors_positive": ["Software (IGV +0.62%)"],
+  "sectors_negative": ["Financials", "Energy", "Industrials", "Materials", "Health care", "Semiconductors"],
+  "risks": [
+    "conflict: Dow close 47713.51 (AP via Yahoo Finance, 2026-12-16 02:30 IST) vs 47718.78 (investingLive, 2026-12-15 21:42 IST); AP value used",
+    "Drivers per media: hot November PPI lifting Fed January hike odds, AI-profit worries, Nvidia China shipment report; Dec 16 US retail sales at 8:30 ET is a next event risk",
+    "Signal confidence low because live US futures and Indian ADR moves are missing; futures could reverse the close",
+    "Nasdaq 100, VIX, SOX and sector ETF figures are each from one source"
+  ],
+  "missing_data": [
+    "US index futures (S&P 500, Nasdaq 100, Dow): not found in any fetched source; cnbc.com page had no quote text, apnews.com and marketwatch.com blocked, stockanalysis.com 404",
+    "Indian ADRs INFY, WIT, HDB, IBN, RDY close and percent change: not found for Dec 15 2026",
+    "SOX index level: only percent change found",
+    "VIX is single source; Nasdaq 100 level single source"
+  ]
+}
