@@ -1,0 +1,146 @@
+{
+  "agent": "derivatives-positioning",
+  "generated_at_ist": "2026-12-17T07:50:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "Nifty fell 0.9% on 16 Dec with India VIX up 2.3% to 14.58 and spot below max pain 25,800, leaning mildly bearish, but OI walls are wide (25,200 to 27,500) and PCR is mid-range.",
+  "evidence": [
+    {
+      "metric": "India VIX close (single source)",
+      "value": 14.58,
+      "change_pct": 2.33,
+      "as_of_ist": "2026-12-16T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Quantsapp",
+      "url": "https://www.quantsapp.com/india-vix"
+    },
+    {
+      "metric": "Nifty PCR (OI)",
+      "value": 0.87,
+      "change_pct": null,
+      "as_of_ist": "2026-12-16T16:08:00+05:30",
+      "data_type": "delayed",
+      "source": "NiftyTrader live OI",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Nifty PCR 22 Dec weekly expiry (as of 15 Dec close data)",
+      "value": 0.84,
+      "change_pct": null,
+      "as_of_ist": "2026-12-16T08:15:00+05:30",
+      "data_type": "close",
+      "source": "MarketCalls pre-market report 16 Dec",
+      "url": "https://marketcalls.in/futures-and-options/pre-market-report-16-december-2026.html"
+    },
+    {
+      "metric": "Nifty highest call OI strike (resistance)",
+      "value": 27500,
+      "change_pct": null,
+      "as_of_ist": "2026-12-16T16:08:00+05:30",
+      "data_type": "delayed",
+      "source": "NiftyTrader live OI",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Nifty highest put OI strike (support)",
+      "value": 25200,
+      "change_pct": null,
+      "as_of_ist": "2026-12-16T16:08:00+05:30",
+      "data_type": "delayed",
+      "source": "NiftyTrader live OI",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Nifty 22 Dec weekly: highest call OI strike 27,500 (about 1.12 lakh lots), second 26,000; highest put OI strike 26,000 (as of 15 Dec data)",
+      "value": 27500,
+      "change_pct": null,
+      "as_of_ist": "2026-12-16T08:15:00+05:30",
+      "data_type": "close",
+      "source": "MarketCalls pre-market report 16 Dec",
+      "url": "https://marketcalls.in/futures-and-options/pre-market-report-16-december-2026.html"
+    },
+    {
+      "metric": "Nifty max pain",
+      "value": 25800,
+      "change_pct": null,
+      "as_of_ist": "2026-12-16T16:08:00+05:30",
+      "data_type": "delayed",
+      "source": "NiftyTrader live OI",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Nifty spot (single source)",
+      "value": 25666.70,
+      "change_pct": -0.90,
+      "as_of_ist": "2026-12-16T16:08:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader live OI",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Nifty PCR 29 Dec monthly expiry (as of 15 Dec data)",
+      "value": 1.02,
+      "change_pct": null,
+      "as_of_ist": "2026-12-16T08:15:00+05:30",
+      "data_type": "close",
+      "source": "MarketCalls pre-market report 16 Dec",
+      "url": "https://marketcalls.in/futures-and-options/pre-market-report-16-december-2026.html"
+    },
+    {
+      "metric": "Bank Nifty PCR (OI)",
+      "value": 0.98,
+      "change_pct": null,
+      "as_of_ist": "2026-12-16T16:08:00+05:30",
+      "data_type": "delayed",
+      "source": "NiftyTrader Bank Nifty OI tracker",
+      "url": "https://www.niftytrader.in/banknifty-live-oi-tracker"
+    },
+    {
+      "metric": "Bank Nifty highest call OI strike 66,000; highest put OI strike 65,000; max pain 64,000",
+      "value": 66000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-16T16:08:00+05:30",
+      "data_type": "delayed",
+      "source": "NiftyTrader Bank Nifty OI tracker",
+      "url": "https://www.niftytrader.in/banknifty-live-oi-tracker"
+    },
+    {
+      "metric": "Bank Nifty spot (single source)",
+      "value": 63250.95,
+      "change_pct": -1.30,
+      "as_of_ist": "2026-12-16T16:08:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader Bank Nifty OI tracker",
+      "url": "https://www.niftytrader.in/banknifty-live-oi-tracker"
+    },
+    {
+      "metric": "Expiry calendar: Nifty weekly 22 Dec 2026 (Tue), monthly 29 Dec 2026 (Tue); Bank Nifty monthly only, 29 Dec; today (Thu 17 Dec) is not an expiry day",
+      "value": "2026-12-22",
+      "change_pct": null,
+      "as_of_ist": "2026-12-17T07:45:00+05:30",
+      "data_type": "close",
+      "source": "Strota expiry schedule; MarketCalls",
+      "url": "https://strota.in/india-expiry-schedule"
+    }
+  ],
+  "india_read_through": "Option OI range for the 22 Dec expiry is wide: support zone 25,200 (highest put OI, NiftyTrader) to 26,000 (put OI, MarketCalls), resistance 26,000 to 27,500 (call OI). Nifty at 25,667 closed below max pain 25,800 after a 0.9% fall, and VIX rose to 14.58, so positioning leans mildly bearish with 25,200 to 25,800 as the likely working zone. PCR 0.84 to 0.87 is mid-range, not an extreme. A VIX near 14.6 implies an annualised move of about 14.6%, or roughly 0.9% a day (about 230 points), so a daily range of roughly 25,450 to 25,900 is plausible (interpretation). Bank Nifty (PCR 0.98, spot 63,251 below max pain 64,000) is weaker than Nifty.",
+  "sectors_positive": [],
+  "sectors_negative": ["Banks"],
+  "risks": [
+    "conflict: Nifty highest put OI strike 25,200 (NiftyTrader, 2026-12-16 16:08) vs 26,000 (MarketCalls, 2026-12-16 08:15, based on 15 Dec data and 22 Dec expiry)",
+    "conflict: Nifty PCR 0.87 (NiftyTrader, 2026-12-16 16:08) vs 0.84 (MarketCalls weekly, 2026-12-16 08:15); NiftyTrader also shows PCR (ALL) 0.5956",
+    "conflict: India VIX 14.58 close (Quantsapp, 2026-12-16 close) vs 14.25 (MarketCalls, 2026-12-16 morning, which is the 15 Dec close)",
+    "single source: VIX, spot levels and Bank Nifty OI each come from one site; the NiftyTrader expiry label was blank",
+    "Nifty fell 0.9% and VIX rose, so a rebound or an extended sell-off could shift OI walls quickly",
+    "OI quantities and change in OI by strike are not available, so writing versus unwinding cannot be assessed"
+  ],
+  "missing_data": [
+    "nseindia.com option-chain API 503 (tried once; retry not needed after fallbacks succeeded)",
+    "Open interest change at key strikes: not shown on any source reached",
+    "Nifty futures premium or discount to spot: not found",
+    "Nifty futures build-up classification (long build-up, short build-up, short covering, long unwinding): not found",
+    "Bank Nifty weekly-expiry PCR: Bank Nifty has monthly expiry only; PCR taken from the NiftyTrader tracker, expiry not stated",
+    "India VIX live pre-open value for 17 Dec: not available before market open"
+  ]
+}

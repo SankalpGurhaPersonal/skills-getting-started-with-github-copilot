@@ -1,0 +1,61 @@
+{
+  "agent": "nifty-levels",
+  "generated_at_ist": "2026-12-17T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Nifty fell 0.90% to 25,666.70 on 16 Dec; pivot P 25,728 is first resistance, 25,575/25,500 support zone is key; Bank Nifty OHLC not found so no pivots.",
+  "evidence": [
+    {"metric": "Nifty 50 prev session OHLC (open 25791.15, high 25880.40, low 25637.00, close 25666.70, -233.90 pts, -0.90%); single source", "value": 25666.70, "change_pct": -0.90, "as_of_ist": "2026-12-16T15:30:00+05:30", "data_type": "close", "source": "Oquilia (single source for O/H/L); close corroborated by BusinessToday (~25,666, -234)", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-16-december-2026/llms.txt"},
+    {"metric": "Nifty pivot P = (25880.40+25637.00+25666.70)/3 = 77184.10/3; inputs H 25880.40, L 25637.00, C 25666.70; single source", "value": 25728.03, "change_pct": null, "as_of_ist": "2026-12-17T07:50:00+05:30", "data_type": "close", "source": "calculated", "url": ""},
+    {"metric": "Nifty R1 = 2P-L = 51456.07-25637.00; S1 = 2P-H = 51456.07-25880.40", "value": "R1 25819.07 / S1 25575.67", "change_pct": null, "as_of_ist": "2026-12-17T07:50:00+05:30", "data_type": "close", "source": "calculated", "url": ""},
+    {"metric": "Nifty R2 = P+(H-L) = 25728.03+243.40; S2 = P-(H-L) = 25728.03-243.40", "value": "R2 25971.43 / S2 25484.63", "change_pct": null, "as_of_ist": "2026-12-17T07:50:00+05:30", "data_type": "close", "source": "calculated", "url": ""},
+    {"metric": "Nifty R3 = H+2(P-L) = 25880.40+2*91.03; S3 = L-2(H-P) = 25637.00-2*152.37", "value": "R3 26062.47 / S3 25332.27", "change_pct": null, "as_of_ist": "2026-12-17T07:50:00+05:30", "data_type": "close", "source": "calculated", "url": ""},
+    {"metric": "Nifty analyst levels: support 25,500 (HST Wealth), zone 25,500-25,600 (Religare); resistance 25,885; single source", "value": "S 25500-25600 / R 25885", "change_pct": null, "as_of_ist": "2026-12-16T16:00:00+05:30", "data_type": "close", "source": "BusinessToday closing bell", "url": "https://businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-plunges-over-900-pts-factors-behind-the-market-crash-573748-2026-12-16"},
+    {"metric": "Bank Nifty analyst levels: support 62,950, resistance 63,500 (HST Wealth); single source", "value": "S 62950 / R 63500", "change_pct": null, "as_of_ist": "2026-12-16T16:00:00+05:30", "data_type": "close", "source": "BusinessToday closing bell", "url": "https://businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-plunges-over-900-pts-factors-behind-the-market-crash-573748-2026-12-16"}
+  ],
+  "india_read_through": "Nifty closed near the low after breaking 25,885 and 25,775, so the bias into the open is weak while it stays under pivot 25,728 and R1 25,819. The 25,500-25,600 zone is where pivot S1/S2 meet analyst support, so a break would open S3 25,332. Bank Nifty is also below broken support, with 62,950 and 63,500 as the only sourced markers.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: Nifty 16 Dec close 25,666.70 (Oquilia, close) vs 25,900 (BusinessToday, same article, internally inconsistent text; the 25,900 appears to be the 15 Dec close)",
+    "Option max pain unverified: Nifty 25,800 for 22 Dec expiry and Bank Nifty ~64,000 (aggregator pages, dates unclear, possibly stale), so not used as levels",
+    "Nifty prev session OHLC is from a single source; Bank Nifty levels are analyst-quoted only"
+  ],
+  "missing_data": [
+    "Bank Nifty 16 Dec OHLC: not found, so no Bank Nifty pivots calculated",
+    "GIFT Nifty last price and implied open for 17 Dec: not found, so expected_open is null",
+    "Option OI highest put and call strikes (Nifty, Bank Nifty): not found in a dated source",
+    "Verified max pain: not found",
+    "5 and 20 session swing high/low: only partial daily data found (not complete), not reported",
+    "20/50/200 DMA: not found",
+    "NSE official OHLC: nseindia.com not retrieved; moneycontrol.com and economictimes were not accessible to the search tool"
+  ],
+  "levels": {
+    "nifty": {
+      "previous_close": 25666.70,
+      "expected_open": null,
+      "supports": [
+        {"level": 25575.67, "strength": "strong", "methods": ["pivot S1 (calculated)", "Religare support zone 25,500-25,600"], "if_broken": "opens a test of 25,500 and S2"},
+        {"level": 25484.63, "strength": "strong", "methods": ["pivot S2 (calculated)", "HST Wealth support 25,500"], "if_broken": "targets S3 25,332 and signals trend selling"}
+      ],
+      "resistances": [
+        {"level": 25728.03, "strength": "normal", "methods": ["pivot P (calculated)"], "if_broken": "allows a move to R1 25,819"},
+        {"level": 25819.07, "strength": "strong", "methods": ["pivot R1 (calculated)", "analyst resistance 25,885 within 0.3%", "prior day high 25,880"], "if_broken": "recovers the 25,885 breakdown level and eases the selling"}
+      ],
+      "pivots": {"P": 25728.03, "R1": 25819.07, "R2": 25971.43, "R3": 26062.47, "S1": 25575.67, "S2": 25484.63, "S3": 25332.27},
+      "likely_range": [25484.63, 25819.07]
+    },
+    "banknifty": {
+      "previous_close": null,
+      "supports": [
+        {"level": 62950, "strength": "normal", "methods": ["analyst support (HST Wealth)"], "if_broken": "deeper selling in private banks"}
+      ],
+      "resistances": [
+        {"level": 63500, "strength": "normal", "methods": ["analyst resistance (HST Wealth)"], "if_broken": "relief rally toward 64,000"}
+      ],
+      "pivots": {"P": null, "R1": null, "R2": null, "R3": null, "S1": null, "S2": null, "S3": null},
+      "likely_range": [62950, 63500]
+    }
+  }
+}

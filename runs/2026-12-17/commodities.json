@@ -1,0 +1,45 @@
+{
+  "agent": "commodities",
+  "generated_at_ist": "2026-12-17T07:50:00+05:30",
+  "status": "partial",
+  "signal": -2,
+  "signal_confidence": "low",
+  "headline": "Brent jumped about 3.6% to 86.18 on Gulf tanker attacks and a US crude draw, a strong negative for India; gas and metals data could not be found.",
+  "evidence": [
+    {
+      "metric": "Brent (G7) settle, USD/bbl; prior settle 83.17 implies +3.01, from search summary of Newsquawk wrap, CNBC confirms close 86.18 up 3.6%",
+      "value": 86.18,
+      "change_pct": 3.62,
+      "as_of_ist": "2026-12-17T03:12:00+05:30",
+      "data_type": "close",
+      "source": "CNBC (Newsquawk wrap timestamp 21:42 UTC 16 Dec)",
+      "url": "https://cnbc.com/2026/12/16/oi-price-today-wti-brent-hormuz.html"
+    },
+    {
+      "metric": "WTI (F7) settle, USD/bbl; change +2.26 per Newsquawk wrap summary, CNBC confirms 78.34 up about 3%",
+      "value": 78.34,
+      "change_pct": 2.97,
+      "as_of_ist": "2026-12-17T03:12:00+05:30",
+      "data_type": "close",
+      "source": "CNBC (Newsquawk wrap timestamp 21:42 UTC 16 Dec)",
+      "url": "https://cnbc.com/2026/12/16/oi-price-today-wti-brent-hormuz.html"
+    }
+  ],
+  "india_read_through": "A roughly 3.6% one-day rise in Brent maps to -2 on the crude rule. Higher crude widens India's trade and current account deficit, pressures the rupee, and adds to fuel-linked inflation and RBI rate worries. OMCs (BPCL, HPCL, IOC) face margin pressure if retail fuel prices stay fixed. Paints, tyres and aviation (IndiGo, SpiceJet) are hurt through petrochemical-derived inputs and ATF costs. Upstream producers (ONGC, Oil India) benefit from higher realisations. Metals and gold financiers cannot be assessed because no metals data was found. Brent is still below its early-December levels (about 90 to 93), which partly limits the damage.",
+  "sectors_positive": ["ONGC", "Oil India"],
+  "sectors_negative": ["BPCL", "HPCL", "IOC", "Paints", "Aviation", "Tyres"],
+  "risks": [
+    "Gulf tanker attacks and Strait of Hormuz tension could extend the rise, or fade quickly.",
+    "Weak demand and a forecast supply surplus cap crude; Brent fell to four-month lows on 15 Dec before the rebound.",
+    "date note: CNBC page shows a publication stamp of 15 Dec 10:32 PM EST while the Newsquawk wrap is stamped 16 Dec 21:42 UTC; settlement date taken as 16 Dec because Brent was 84.78 on 14 Dec and 83.17 on 15 Dec per search summaries (not fetched directly).",
+    "Prior-session settle 83.17 and 76.08 come from a search summary of a Newsquawk headline, not a fetched page.",
+    "Only crude was verified, so the signal rests on one input and confidence is low."
+  ],
+  "missing_data": [
+    "Natural gas: no verified 16 Dec 2026 settle; latest found was a Kalshi AI digest for 14 Dec (unverified, stale)",
+    "Gold: no verified 16 or 17 Dec 2026 value found",
+    "Silver: no verified 16 or 17 Dec 2026 value found",
+    "Copper: no verified 16 or 17 Dec 2026 value found",
+    "Aluminium: no verified 16 or 17 Dec 2026 value found"
+  ]
+}

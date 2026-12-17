@@ -1,0 +1,51 @@
+{
+  "agent": "india-news-policy",
+  "generated_at_ist": "2026-12-17T08:10:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No verifiable index-moving India news found since the 16 Dec close; only routine SEBI circulars (e-gold receipts, grey market premium advisory) and routine RBI operations, so signal is 0.",
+  "evidence": [
+    {
+      "metric": "SEBI circular: Framework for Electronic Gold Receipts and SOP for vaulting services for bullion (single source; publication time not shown, may predate 15:30 IST)",
+      "value": "published 2026-12-16",
+      "change_pct": null,
+      "as_of_ist": "2026-12-16 (time not published)",
+      "data_type": "delayed",
+      "source": "SEBI",
+      "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=0&smid=0"
+    },
+    {
+      "metric": "SEBI advisory on publication and dissemination of Grey Market Premium information (single source; publication time not shown)",
+      "value": "published 2026-12-16",
+      "change_pct": null,
+      "as_of_ist": "2026-12-16 (time not published)",
+      "data_type": "delayed",
+      "source": "SEBI",
+      "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=0&smid=0"
+    },
+    {
+      "metric": "RBI press releases 16 Dec: T-bill auction results, 14-day VRR auction result, G-sec switch (routine, no policy action; single source)",
+      "value": "routine operations only",
+      "change_pct": null,
+      "as_of_ist": "2026-12-16 (time not published)",
+      "data_type": "delayed",
+      "source": "RBI",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx"
+    }
+  ],
+  "india_read_through": "Nothing new and price-relevant was verified. The SEBI e-gold receipt framework is mildly relevant to exchanges, depositories and bullion platforms, but it is not index-moving. The grey market premium advisory is relevant to the IPO ecosystem only. RBI showed no 17 Dec releases and no policy action.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Search and media sources did not surface any 17 Dec or overnight-window Indian news, so absence of news is not proof of no news; corporate filings (NSE/BSE), block deals, PIB cabinet decisions and tariff or trade headlines were not verified.",
+    "conflict: Nifty 16 Dec close 25,771.15 (tradingeconomics, as-of 16 Dec, unreliable and internally inconsistent) vs 25,666.70 (caller brief); not used as evidence",
+    "A claim of an RBI rate hike on a Trading Economics page could not be confirmed and is undated; ignored."
+  ],
+  "missing_data": [
+    "PIB government policy, tax, trade and tariff releases for the overnight window: not retrieved through search",
+    "NSE/BSE corporate announcements, block deals and rating changes for Nifty constituents: not retrieved",
+    "Reuters, Economic Times, Livemint, Business Standard and NDTV Profit articles for 16-17 Dec: search returned no relevant dated results",
+    "Publication times for the SEBI and RBI 16 Dec items: not shown on the pages"
+  ]
+}

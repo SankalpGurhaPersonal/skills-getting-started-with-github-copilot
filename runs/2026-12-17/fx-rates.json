@@ -1,0 +1,93 @@
+{
+  "agent": "fx-rates",
+  "generated_at_ist": "2026-12-17T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Rupee, dollar index and US yields are all little changed overnight (USD/INR 92.10, DXY 106.52, US 10-year 4.91%), so FX and rates pressure on FPI flows is neutral, though the levels are high.",
+  "evidence": [
+    {
+      "metric": "USD/INR spot (single source)",
+      "value": 92.0954,
+      "change_pct": -0.05,
+      "as_of_ist": "2026-12-17 (time not stated on page, fetched ~07:42)",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/india/currency"
+    },
+    {
+      "metric": "US Dollar Index DXY (single source)",
+      "value": 106.52,
+      "change_pct": -0.07,
+      "as_of_ist": "2026-12-17 (time not stated on page, fetched ~07:42)",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/united-states/currency"
+    },
+    {
+      "metric": "USD/JPY (single source)",
+      "value": 162.078,
+      "change_pct": -0.06,
+      "as_of_ist": "2026-12-17 (time not stated on page, fetched ~07:42)",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/japan/currency"
+    },
+    {
+      "metric": "US 10-year Treasury yield, % (single source; change is about +1 bp)",
+      "value": 4.91,
+      "change_pct": null,
+      "as_of_ist": "2026-12-17 (time not stated on page, fetched ~07:42)",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+    },
+    {
+      "metric": "US 2-year Treasury yield, % (single source; change is about +0.2 bp)",
+      "value": 4.73,
+      "change_pct": null,
+      "as_of_ist": "2026-12-17 (time not stated on page, fetched ~07:42)",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/united-states/2-year-note-yield"
+    },
+    {
+      "metric": "India 10-year government bond yield, % (single source; roughly unchanged)",
+      "value": 7.20,
+      "change_pct": null,
+      "as_of_ist": "2026-12-16 close (page updated 2026-12-17)",
+      "data_type": "close",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/india/government-bond-yield"
+    },
+    {
+      "metric": "RBI MPC decision 2-4 Dec 2026 (single source, news report): repo rate raised 50 bp to 6.00%, stance calibrated tightening, SDF 5.75%, MSF and Bank Rate 6.25%, vote 5-1",
+      "value": 6.0,
+      "change_pct": null,
+      "as_of_ist": "2026-12-04",
+      "data_type": "close",
+      "source": "Deccan Herald (from search summary, page not opened; RBI press release not retrieved)",
+      "url": "https://www.deccanherald.com/business/rbi-mpc-meeting-live-updtaes-repo-rate-hiked-by-50-bps-to-6-4241534"
+    }
+  ],
+  "india_read_through": "FX and rates are roughly neutral for the Nifty today. The rupee is slightly firmer, DXY is slightly lower, and US yields are flat. FPI flows: the US 10-year near 4.9% and a dollar index above 106 keep the carry and valuation case against Indian equities tight, but nothing changed overnight to worsen it. The 7.20% India 10-year is stable. Rate-sensitive sectors (banks, NBFCs, realty, autos): the RBI hiked 50 bp to 6.00% on 4 Dec with a calibrated-tightening stance. That is a headwind for NBFC and realty funding costs and for auto demand, and it may help bank margins in the short run, but it is already known. Exporters: USD/INR near 92 and USD/JPY above 162 support IT and pharma earnings, and the rupee was flat overnight.",
+  "sectors_positive": ["IT", "Pharma"],
+  "sectors_negative": ["Realty", "NBFCs", "Autos"],
+  "risks": [
+    "All numbers come from Trading Economics only (single source, delayed, no time of day on the pages). The RBI reference rate, FBIL, CCIL and the Treasury par curve could not be used. The Treasury page loaded without its table.",
+    "USD/INR above 92 and USD/JPY above 162 are stretched levels, so an intervention or sharp reversal is possible.",
+    "A US 10-year yield near 4.9% is a standing headwind for FPI flows if it breaks higher.",
+    "Minor internal discrepancies on Trading Economics: DXY change -0.07% vs -0.08%, USD/JPY 162.078 vs 162.102.",
+    "The RBI hike details rely on a news report seen only in a search summary. The prior repo rate was reported as 5.50%, and one stale result described a 5.25% cut from Dec 2025.",
+    "USD/CNH was not available. USD/CNY of 6.7145 (-0.06%) is onshore, not the offshore CNH quote, so it was left out of evidence."
+  ],
+  "missing_data": [
+    "USD/CNH: Trading Economics shows only USD/CNY (about 6.71), not CNH",
+    "USD/INR NDF: not found",
+    "RBI reference rate / FBIL USD/INR: not retrieved, used Trading Economics instead",
+    "Reported RBI FX intervention: no reputable report found",
+    "US Treasury daily par yield curve (home.treasury.gov): page loaded without table values",
+    "babypips.com 403 Forbidden",
+    "Investing.com, CNBC, MarketWatch, CCIL: not tried or not retrieved"
+  ]
+}

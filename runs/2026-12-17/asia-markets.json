@@ -1,0 +1,74 @@
+{
+  "agent": "asia-markets",
+  "generated_at_ist": "2026-12-17T07:40:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Asia mixed: Korea and Japan firm (Kospi +1.56%, Nikkei +1.19%) while Hang Seng and Shanghai are lower, so no region-wide signal.",
+  "evidence": [
+    {
+      "metric": "Nikkei 225 change (single source; level not given)",
+      "value": null,
+      "change_pct": 1.19,
+      "as_of_ist": "2026-12-17T05:50:00+05:30",
+      "data_type": "live",
+      "source": "ABC News Australia markets live blog snapshot",
+      "url": "https://abc.net.au/news/2026-12-17/jobs-report-test-asx-woolworths-boss-speaks/107509740"
+    },
+    {
+      "metric": "Kospi change (single source; level not given)",
+      "value": null,
+      "change_pct": 1.56,
+      "as_of_ist": "2026-12-17T05:50:00+05:30",
+      "data_type": "live",
+      "source": "ABC News Australia markets live blog snapshot",
+      "url": "https://abc.net.au/news/2026-12-17/jobs-report-test-asx-woolworths-boss-speaks/107509740"
+    },
+    {
+      "metric": "ASX 200 (single source)",
+      "value": 8744,
+      "change_pct": 0.25,
+      "as_of_ist": "2026-12-17T05:50:00+05:30",
+      "data_type": "live",
+      "source": "ABC News Australia markets live blog snapshot",
+      "url": "https://abc.net.au/news/2026-12-17/jobs-report-test-asx-woolworths-boss-speaks/107509740"
+    },
+    {
+      "metric": "Hang Seng change (single source; level not given; snapshot predates 06:45 IST HK open, so likely previous close or futures)",
+      "value": null,
+      "change_pct": -0.8,
+      "as_of_ist": "2026-12-17T05:50:00+05:30",
+      "data_type": "close",
+      "source": "ABC News Australia markets live blog snapshot",
+      "url": "https://abc.net.au/news/2026-12-17/jobs-report-test-asx-woolworths-boss-speaks/107509740"
+    },
+    {
+      "metric": "Shanghai Composite change (single source; level not given; snapshot predates 07:00 IST China open, so likely previous close)",
+      "value": null,
+      "change_pct": -0.15,
+      "as_of_ist": "2026-12-17T05:50:00+05:30",
+      "data_type": "close",
+      "source": "ABC News Australia markets live blog snapshot",
+      "url": "https://abc.net.au/news/2026-12-17/jobs-report-test-asx-woolworths-boss-speaks/107509740"
+    }
+  ],
+  "india_read_through": "Mixed Asia gives no clear lead for Nifty. Korea and Japan strength points to some risk appetite in tech and semiconductors, mildly supportive for Indian IT and electronics sentiment, though Taiwan is unconfirmed. Weakness in Hong Kong and China keeps metals without a positive China cue. Foreign flows into emerging markets look neutral, since gains are concentrated in North Asia tech rather than region-wide.",
+  "sectors_positive": ["IT"],
+  "sectors_negative": ["Metals"],
+  "risks": [
+    "single source: all values come from one ABC News blog snapshot taken about 05:50 IST, before Hong Kong and China opened, so HK and Shanghai figures are not live",
+    "context (Dec 16 reports): MSCI Asia Pacific hit its lowest level since April and S&P 500 was at its lowest since April, so risk sentiment is fragile",
+    "Japan-specific and Korea-specific moves may be less relevant to India than a region-wide move"
+  ],
+  "missing_data": [
+    "TOPIX: not found",
+    "Hang Seng Tech: not found",
+    "CSI 300: not found",
+    "Taiex: not found",
+    "Straits Times Index: not found",
+    "Index levels for Nikkei 225, Kospi, Hang Seng, Shanghai: not found for 2026-12-17 (only percentage changes)",
+    "Exchange sites (jpx, hkex, krx, sse, twse) not queried successfully; search results had no timestamped Dec 17 values",
+    "Reuters/CNBC/Bloomberg Dec 17 Asia reports not retrieved",
+    "bifu.co and AP figures are dated 16 Dec and were excluded as stale"
+  ]
+}

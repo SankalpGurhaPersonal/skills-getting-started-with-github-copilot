@@ -1,0 +1,61 @@
+{
+  "agent": "sector-rotation",
+  "generated_at_ist": "2026-12-17T07:55:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Lower Brent favours OMCs, AI/chip rebound mildly supports IT, while Fed-hike worries and weak prior-session breadth leave banks, realty and metals soft; most cues are stale or single-source.",
+  "evidence": [
+    {"metric": "Brent crude Feb settle, -6.00% (single source, stale: Dec 11 close)", "value": 84.77, "change_pct": -6.0, "as_of_ist": "2026-12-12T01:30:00+05:30", "data_type": "close", "source": "GVWire (Reuters wire)", "url": "https://gvwire.com/2026/12/11/us-stocks-end-mostly-higher-and-bonds-gain-as-oil-drops/"},
+    {"metric": "US 10-year Treasury yield, lowest close since Nov 25 (single source, stale: Dec 11 close)", "value": 4.88, "change_pct": null, "as_of_ist": "2026-12-12T01:30:00+05:30", "data_type": "close", "source": "GVWire (Reuters wire)", "url": "https://gvwire.com/2026/12/11/us-stocks-end-mostly-higher-and-bonds-gain-as-oil-drops/"},
+    {"metric": "Nasdaq intraday Wed Dec 16 about +0.6% at 11:55 ET on Nvidia/Micron chip rebound (single source, snapshot conflicts with a flash showing Nasdaq -0.17%; close not found)", "value": null, "change_pct": 0.6, "as_of_ist": "2026-12-16T22:25:00+05:30", "data_type": "live", "source": "Yahoo Finance live blog", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html"},
+    {"metric": "LME copper $/t (single source, Dec 14 session)", "value": 11857.5, "change_pct": -0.5, "as_of_ist": "2026-12-15T00:00:00+05:30", "data_type": "close", "source": "The Edge Malaysia", "url": "https://theedgemalaysia.com/node/829583"},
+    {"metric": "LME aluminium $/t (single source, Dec 14 session)", "value": 2724, "change_pct": -0.6, "as_of_ist": "2026-12-15T00:00:00+05:30", "data_type": "close", "source": "The Edge Malaysia", "url": "https://theedgemalaysia.com/node/829583"},
+    {"metric": "Nifty PSU Bank index, Dec 14 (single source)", "value": null, "change_pct": -2.59, "as_of_ist": "2026-12-14T15:30:00+05:30", "data_type": "close", "source": "Kotak Neo closing bell", "url": "https://www.kotakneo.com/news/market-news/closing-bell-14-december-2026-benchmarks-finish-flat-at-the-end-of-todays-trade-amid-domestic-and-global-headwinds/"},
+    {"metric": "Nifty 50 close, Dec 14 (Nifty FMCG and PSU Bank among worst sectors; Infosys among top losers)", "value": 25931.5, "change_pct": null, "as_of_ist": "2026-12-14T15:30:00+05:30", "data_type": "close", "source": "Business Today closing bell", "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-close-on-flat-note-trent-itc-infosys-among-top-losers-573177-2026-12-14"},
+    {"metric": "Nifty 50 close 25,860.10 (-0.64%); realty, metals, financials weak; date uncertain (Dec 15 vs 16)", "value": 25860.1, "change_pct": -0.64, "as_of_ist": "2026-12-16T15:30:00+05:30", "data_type": "close", "source": "Bajaj Broking / Latestly", "url": "https://www.bajajbroking.in/share-market-news/indian-markets-end-lower-as-rupee-weakness-and-fii-outflows-weigh-on-sentiment"}
+  ],
+  "india_read_through": "Likely leaders: oil marketing companies (Brent down about 6% in the latest close found) and IT (AI/chip rebound on Nasdaq, though Infosys lagged on Dec 14 and Micron results are due after the US close on Dec 17). Likely laggards: realty and PSU/private banks (hawkish Fed repricing, US 10-year near 4.9%, rupee weakness and FII outflows), and metals (copper and aluminium softer, weak Indian metal index). Upstream energy is pressured by lower crude. Auto, FMCG, pharma, financials and defence have no clear overnight cue. Most numbers are stale or single-source and the Dec 16 US close was not found, so this map is context only.",
+  "sectors_positive": [
+    "oil marketing companies: Brent -6.00% to 84.77 on Dec 11 close, lower input cost (low)",
+    "IT: Nasdaq/chip rebound on Dec 16 intraday, Micron results due Dec 17 (low)"
+  ],
+  "sectors_negative": [
+    "banks: US 10-year at 4.88% with Fed-hike expectations, PSU Bank -2.59% on Dec 14, FII outflows (low)",
+    "realty: rate-hike worries and realty named as a drag on the Nifty (low)",
+    "metals: LME copper -0.5% and aluminium -0.6% on Dec 14, Indian metals weak (low)",
+    "energy (upstream): lower Brent (low)"
+  ],
+  "risks": [
+    "neutral: financials (NBFCs, insurers): no sourced cue, rate-sensitive, mild downside bias (low)",
+    "neutral: auto: no sourced cue (low)",
+    "neutral: pharma: no Dr Reddy's ADR or FDA data found (low)",
+    "neutral: FMCG: weak on Dec 14 but no overnight cue (low)",
+    "neutral: defence: no sourced cue (low)",
+    "conflict: Nasdaq Dec 16 intraday +0.6% (Yahoo Finance, 22:25 IST) vs -0.17% (KuCoin flash, time unknown)",
+    "conflict: Nifty close 25,860.10 reported as Dec 15 or Dec 16 (Latestly vs Bajaj Broking), date unresolved",
+    "Fed rate hike expected next month; Micron earnings after the US close on Dec 17 could swing tech"
+  ],
+  "missing_data": [
+    "Dec 16 US index closes, Brent and US 10-year yield (only Dec 11 and 14 values found)",
+    "Infosys, Wipro, HDFC Bank, ICICI Bank and Dr Reddy's ADR moves",
+    "Philadelphia Semiconductor Index value",
+    "NSE sector index closes for the previous session (niftyindices.com not fetched)",
+    "China market and policy news",
+    "kotakneo.com 403 on fetch",
+    "other agent reports in runs/2026-12-17 not read"
+  ],
+  "sector_map": [
+    {"sector": "IT", "cue": "Nasdaq and chip rebound Dec 16; Micron results Dec 17", "direction": "positive", "confidence": "low", "evidence_ref": "Nasdaq intraday Dec 16 (Yahoo Finance)"},
+    {"sector": "banks", "cue": "US 10-year 4.88%, Fed-hike expectations, PSU Bank -2.59% Dec 14", "direction": "negative", "confidence": "low", "evidence_ref": "US 10-year yield (GVWire); Nifty PSU Bank (Kotak Neo)"},
+    {"sector": "financials", "cue": "No direct cue", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "auto", "cue": "No direct cue", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "pharma", "cue": "No ADR or FDA data found", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "metals", "cue": "LME copper -0.5% to $11,857.5, aluminium -0.6% on Dec 14", "direction": "negative", "confidence": "low", "evidence_ref": "LME copper and aluminium (The Edge Malaysia)"},
+    {"sector": "energy", "cue": "Brent -6% to 84.77 weighs on upstream", "direction": "negative", "confidence": "low", "evidence_ref": "Brent crude (GVWire)"},
+    {"sector": "oil marketing companies", "cue": "Brent -6% to 84.77 lowers input cost", "direction": "positive", "confidence": "medium", "evidence_ref": "Brent crude (GVWire)"},
+    {"sector": "FMCG", "cue": "Among worst sectors on Dec 14, no overnight cue", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty 50 close Dec 14 (Business Today)"},
+    {"sector": "realty", "cue": "Rate-hike worries, realty a drag in the latest session", "direction": "negative", "confidence": "low", "evidence_ref": "Nifty 50 close 25,860.10 (Bajaj Broking / Latestly)"},
+    {"sector": "defence", "cue": "No direct cue", "direction": "neutral", "confidence": "low", "evidence_ref": "none"}
+  ]
+}

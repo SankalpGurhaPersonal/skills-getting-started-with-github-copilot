@@ -1,0 +1,24 @@
+{
+  "agent": "europe-markets",
+  "generated_at_ist": "2026-12-17T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No verifiable dated European close found; one undated snapshot shows a mixed picture (DAX up, FTSE/CAC down), so signal is neutral with low confidence.",
+  "evidence": [],
+  "india_read_through": "No reliable read-through. Without confirmed bank and energy sector moves, no inference is drawn for Indian banks, energy, or European-revenue exporters (IT services, pharma, autos). Europe carries low weight and the US close would take precedence.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "unverified snapshot (single source, tradingeconomics.com, https://tradingeconomics.com/euro-area/stock-market/news, no as-of time or close/live flag): DAX 25,068 +0.99%, FTSE 100 10,497 -1.02%, CAC 40 8,013 -1.37%. Not used as evidence because the timestamp and data type are unknown.",
+    "The same snapshot is internally mixed (DAX up while FTSE and CAC fall about 1%), so it would score 0 even if taken at face value.",
+    "Search results for the Euro Stoxx 50 December 2026 contract showed an undated TradingView price of 5,504 (-1.22% over 24h). It is not usable."
+  ],
+  "missing_data": [
+    "STOXX 600 close and percent change: no dated 2026-12-16 close report found",
+    "DAX, FTSE 100, CAC 40 verified closes with as-of timestamps: only an unverified snapshot found",
+    "European banks sector percent change: not found",
+    "European energy sector percent change: not found",
+    "Euro Stoxx 50 futures: no dated quote found (investing.com and tradingview pages are cached and undated)"
+  ]
+}

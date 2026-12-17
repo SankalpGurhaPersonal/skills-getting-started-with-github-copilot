@@ -1,0 +1,93 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2026-12-17T07:45:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "2026-12-17 (Thu) is an NSE trading day by holiday lists (official NSE circular not read); BoE, ECB and US claims/Philly Fed all land after the 15:30 IST close, so no confirmed high-impact event falls in market hours.",
+  "trading_day_check": {
+    "date": "2026-12-17",
+    "weekday": "Thursday",
+    "is_nse_trading_day": true,
+    "basis": "Holiday lists show Dec 25 (Fri) as the only NSE holiday in Dec 2026; Dec 17 is not listed. NSE circular PDF could not be read, so this is secondary-source confirmation only.",
+    "url": "https://www.kotakneo.com/news/market-news/stock-market-holiday-2026-nse-bse-closed-on-december-25-for-christmas-december-trading-schedule/"
+  },
+  "events": [
+    {
+      "time_ist": "06:00 (approx, source time not published; assumed 11:30 AEDT, UTC+11)",
+      "region": "Asia-Pacific",
+      "event": "Australia Nov jobs report (consensus employment +20k, unemployment 4.9%)",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "Newsquawk week in focus (lists date and consensus, no time)",
+      "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+    },
+    {
+      "time_ist": "14:30 (approx, source time not published; assumed 10:00 CET, UTC+1)",
+      "region": "Europe",
+      "event": "German Ifo (Dec)",
+      "impact": "low",
+      "during_indian_hours": true,
+      "source": "Newsquawk week in focus (date only)",
+      "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18-th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+    },
+    {
+      "time_ist": "17:30 (source: 12:00 GMT / 14:00 Kyiv, converted)",
+      "region": "UK",
+      "event": "Bank of England rate decision (consensus split: hike 25bp vs hold at 4.00%)",
+      "impact": "medium",
+      "during_indian_hours": false,
+      "source": "Newsquawk (consensus); kurs.com.ua (time)",
+      "url": "https://kurs.com.ua/en/novost/1492333-britanska-infljacija-ta-dva-rishennja-shodo-stavok-golovni-podiyi-nastupnogo-tizhnja-dlja-evro-ta-funta"
+    },
+    {
+      "time_ist": "18:15 (source: 13:45 CET, UTC+1, converted)",
+      "region": "Europe",
+      "event": "ECB rate decision (consensus 25bp deposit rate hike to 2.75%)",
+      "impact": "high",
+      "during_indian_hours": false,
+      "source": "financecalendar.com (time); Newsquawk (consensus)",
+      "url": "https://www.financecalendar.com/events/2026-12-17/"
+    },
+    {
+      "time_ist": "19:00 (source: 08:30 ET, UTC-5, converted)",
+      "region": "US",
+      "event": "Initial jobless claims; Philly Fed (Dec), housing starts, import/export prices (times for the latter three assumed to match, not confirmed)",
+      "impact": "medium",
+      "during_indian_hours": false,
+      "source": "financecalendar.com (claims time); Newsquawk (other items, date only)",
+      "url": "https://www.financecalendar.com/events/2026-12-17/"
+    },
+    {
+      "time_ist": "not published",
+      "region": "Europe",
+      "event": "Norges Bank (hold 4.50% expected), Banxico (hold 6.25%), CNB decisions; European Council summit Dec 17-18",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "Newsquawk week in focus",
+      "url": "https://www.newsquawk.com/daily/5903-week-in-focus-14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+    }
+  ],
+  "high_impact_during_market_hours": false,
+  "evidence": [],
+  "india_read_through": "No confirmed high-impact scheduled event falls inside 09:15-15:30 IST. ECB (18:15 IST) and BoE (17:30 IST) decisions come after the close, so they matter for the next session and for overnight GIFT Nifty. Surprise direction: hawkish ECB/BoE (hike beyond consensus or hawkish guidance) lifts global yields and strengthens the dollar, which is mildly negative for Nifty via FPI flows and the rupee. A hold or dovish tone is mildly supportive. Intraday, German Ifo (about 14:30 IST, time unconfirmed) is the only in-hours data and is low impact. Event risk is back-loaded, so conviction should be capped mainly by after-close risk, not in-session risk. No Indian data release, RBI event or F&O expiry was found for today. This is absence of evidence, not confirmation.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: BoE expectation: hike to 4.25% (preview, MNI/other, unclear date) vs split hike/hold (Newsquawk week in focus, Dec 2026) vs Dow Jones piece with 29% hike probability (date unclear); treat BoE outcome as uncertain",
+    "conflict: Japanese CPI listed under Thursday in Newsquawk calendar but its own section says Friday Dec 18; treated as not today",
+    "Newsquawk lists a US Fed 25bp hike to 4.00-4.25% in the Dec 7-11 review and no FOMC in the Dec 14-18 week, which is unusual; not independently verified, no FOMC event assumed today",
+    "Several event times (Australia jobs, Ifo, Philly Fed, housing starts) are not published by the sources and are assumed from standard release conventions, which is unverified",
+    "NSE trading calendar confirmed only via secondary sources; Indian domestic events (RBI, auctions, index rebalancing, corporate events, F&O expiry) not found",
+    "No geopolitical or election scan completed beyond calendar sources"
+  ],
+  "missing_data": [
+    "NSE official holiday circular PDF not readable (nsearchives.nseindia.com circulars returned only as search listings)",
+    "Indian data releases, RBI events, G-sec auctions for 2026-12-17: not found",
+    "F&O expiry for today: not confirmed from a source",
+    "Index rebalancing / major corporate events for today: not found",
+    "Geopolitical and election developments: not searched in depth",
+    "Consensus for US claims, Philly Fed, housing starts, Ifo, EZ final CPI: not published in sources",
+    "Exact times for Australia jobs, Ifo, EZ final CPI, Philly Fed, housing starts: not published"
+  ]
+}

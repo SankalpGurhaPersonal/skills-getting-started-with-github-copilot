@@ -1,0 +1,23 @@
+{
+  "agent": "india-earnings",
+  "generated_at_ist": "2026-12-17T08:05:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No material Nifty 50 results found for 16-17 Dec 2026 (off-season, mid-Q3 gap), but no dated calendar could be opened to confirm.",
+  "evidence": [],
+  "india_read_through": "Dec 17 falls between the Q2 season (ended mid-Nov) and the Q3 season (starts mid-Jan), so no Nifty heavyweight results are expected. No earnings-driven direction for the Nifty. Stock-specific flows (block deals, order wins) are possible but none dated 16-17 Dec were found.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Absence of results was inferred from searches and the seasonal calendar, not from a dated exchange or news calendar for 17 Dec 2026.",
+    "Latest block-deal reports found were Paytm (2 Dec) and Meesho (2 Dec), Schaeffler India and LG Electronics India (26 Nov). These are stale for the overnight window and not scored.",
+    "No 16 Dec 2026 market close found; search results for 16 Dec were 2025 articles and were discarded."
+  ],
+  "missing_data": [
+    "NSE board meetings / BSE results calendar for 16-17 Dec 2026: not retrieved by search (no direct exchange page fetched in this retry)",
+    "Moneycontrol, Economic Times, Livemint: blocked for the search tool (400 domain not accessible)",
+    "Stocks-to-watch list for 17 Dec 2026: no matching page found",
+    "Results, order wins, stake sales and block deals dated 16-17 Dec 2026: none found"
+  ]
+}
