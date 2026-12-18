@@ -1,0 +1,93 @@
+{
+  "agent": "gift-nifty-tracker",
+  "generated_at_ist": "2026-12-18T08:20:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "GIFT Nifty 25,756.50 implies a +96.25 point (+0.38%) gap over the 25,660.25 Nifty close, but after the roughly 0.26% futures premium the adjusted gap is about +0.11%, which is neutral.",
+  "evidence": [
+    {
+      "metric": "GIFT Nifty last (single source; contract month not stated, near-month Nifty futures expiry listed as 29 Dec 2026)",
+      "value": 25756.5,
+      "change_pct": -0.2,
+      "as_of_ist": "2026-12-18T07:34:00+05:30",
+      "data_type": "live",
+      "source": "NiftyTrader (public snapshot, secondary)",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    },
+    {
+      "metric": "GIFT Nifty previous close (single source)",
+      "value": 25808,
+      "change_pct": null,
+      "as_of_ist": "2026-12-18T07:34:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader (public snapshot, secondary)",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    },
+    {
+      "metric": "GIFT Nifty day high / day low (single source; labelled day, not overnight)",
+      "value": "25808 / 25754",
+      "change_pct": null,
+      "as_of_ist": "2026-12-18T07:34:00+05:30",
+      "data_type": "live",
+      "source": "NiftyTrader (public snapshot, secondary)",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    },
+    {
+      "metric": "Nifty 50 close, 17 Dec 2026 (NSE official close as reported; used as previous close)",
+      "value": 25660.25,
+      "change_pct": -0.03,
+      "as_of_ist": "2026-12-17T15:30:00+05:30",
+      "data_type": "close",
+      "source": "BusinessToday closing bell (matches Kotak Neo, HDFC Sky and other closing reports)",
+      "url": "https://www.businesstoday.in/markets/stocks/story/closing-bell-sensex-rises-49-points-nifty-ends-at-25660-it-shares-top-losers-574074-2026-12-17"
+    },
+    {
+      "metric": "Nifty futures (29 Dec 2026 expiry), used to read the futures basis (single source)",
+      "value": 25728,
+      "change_pct": -0.02,
+      "as_of_ist": "2026-12-18T07:34:00+05:30",
+      "data_type": "live",
+      "source": "NiftyTrader (public snapshot, secondary)",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    },
+    {
+      "metric": "Implied gap: GIFT last minus previous Nifty close (calculated)",
+      "value": "+96.25 points / +0.375%",
+      "change_pct": 0.375,
+      "as_of_ist": "2026-12-18T07:34:00+05:30",
+      "data_type": "live",
+      "source": "Calculated from GIFT 25,756.50 (NiftyTrader) and Nifty close 25,660.25 (BusinessToday)",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    },
+    {
+      "metric": "Observed futures basis: Nifty futures minus Nifty close (calculated)",
+      "value": "+67.75 points / +0.264%",
+      "change_pct": 0.264,
+      "as_of_ist": "2026-12-18T07:34:00+05:30",
+      "data_type": "live",
+      "source": "Calculated from Nifty futures 25,728 (NiftyTrader) and Nifty close 25,660.25 (BusinessToday)",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    }
+  ],
+  "india_read_through": "Raw implied gap for the Nifty 50 is +96.25 points (+0.38%) over the 25,660.25 close. Net of the observed futures premium of about 0.26%, the adjusted gap is about +0.11% (about +28 points), so the opening looks flat to marginally positive. GIFT is down 0.20% from its own prior close and sits near the day low, so the soft move looks to be holding rather than fading. A flat open is the more likely outcome. The raw +0.38% gap would probably narrow by the cash open, because most of it is basis rather than a real premium.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: Nifty 50 previous close 25,669.25 (Trading Economics, 2026-12-18 fetch) vs 25,660.25 (BusinessToday, Kotak Neo and others, 17 Dec close). Used 25,660.25 because several closing-bell reports agree on it and Trading Economics lags.",
+    "conflict: Nifty 50 previous close 25,662.55 (Tradebrains) vs 25,660.25 (BusinessToday). Quantsapp's 25,707 was not verified and was not used.",
+    "NSE official close not directly retrieved; niftyindices.com timed out, so 25,660.25 comes from reputable media.",
+    "single source for all GIFT Nifty values; no NSE IX primary quote retrieved; snapshot was taken at 07:34 IST, so it may be more than 30 minutes old",
+    "contract month not explicitly stated on the source page; the basis was approximated from the 29 Dec Nifty futures price on the same page, and that price may be stale in the pre-open",
+    "day high/low is not the overnight high/low, so held-or-faded is only inferred from price near the day low",
+    "sensitivity: with Trading Economics 25,669.25 the raw gap is +87.25 points (+0.34%) and the adjusted gap is about +0.08%, so the signal stays 0",
+    "the source page labelled the implied open as Gap-Up Expected (+28.5), which matches the GIFT-minus-futures spread"
+  ],
+  "missing_data": [
+    "Overnight high/low and US-close level for GIFT Nifty: not provided by the source",
+    "Active GIFT Nifty contract month: not explicitly stated",
+    "Session status: not stated on source page (snapshot at 07:34 IST)",
+    "NSE IX primary quote: not retrieved",
+    "niftyindices.com live index watch: timed out, NSE official close not directly verified"
+  ]
+}

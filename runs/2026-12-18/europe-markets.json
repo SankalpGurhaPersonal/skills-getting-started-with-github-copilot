@@ -1,0 +1,53 @@
+{
+  "agent": "europe-markets",
+  "generated_at_ist": "2026-12-18T07:45:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "Europe closed broadly higher on 17 Dec (Euro Stoxx 50 +1.71%, DAX +1.40%, FTSE +0.95%) per a single, internally inconsistent source, so only a low-confidence mild positive.",
+  "evidence": [
+    {
+      "metric": "Euro Stoxx 50 close (single source)",
+      "value": 6050,
+      "change_pct": 1.71,
+      "as_of_ist": "2026-12-18T03:19:00+05:30",
+      "data_type": "close",
+      "source": "Newsquawk US Market Wrap (published 17 Dec 2026 21:49 UTC)",
+      "url": "https://www.newsquawk.com/headlines/us-market-wrap-stocks-rally-in-tech-led-rebound-weighing-on-bonds"
+    },
+    {
+      "metric": "DAX 40 close (single source)",
+      "value": 25171,
+      "change_pct": 1.40,
+      "as_of_ist": "2026-12-18T03:19:00+05:30",
+      "data_type": "close",
+      "source": "Newsquawk US Market Wrap (published 17 Dec 2026 21:49 UTC)",
+      "url": "https://www.newsquawk.com/headlines/us-market-wrap-stocks-rally-in-tech-led-rebound-weighing-on-bonds"
+    },
+    {
+      "metric": "FTSE 100 close (single source)",
+      "value": 10596,
+      "change_pct": 0.95,
+      "as_of_ist": "2026-12-18T03:19:00+05:30",
+      "data_type": "close",
+      "source": "Newsquawk US Market Wrap (published 17 Dec 2026 21:49 UTC)",
+      "url": "https://www.newsquawk.com/headlines/us-market-wrap-stocks-rally-in-tech-led-rebound-weighing-on-bonds"
+    }
+  ],
+  "india_read_through": "A broad European rally is mildly supportive for sentiment, and for IT and pharma exporters with large European revenue through a firmer euro-area risk appetite. Without sector data, no read-through can be drawn for Indian banks or energy. Europe has low weight and the US session (tech-led rebound) likely dominates.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Source is internally inconsistent: the same page lists CAC 40 at 18,838 (other Newsquawk closes show CAC near 8,150-8,376) and two conflicting FTSE MIB figures, so the percentage changes may be unreliable.",
+    "Single source for all index figures; signal capped at low confidence.",
+    "Found Newsquawk European close of 10 Dec 2026 (Euro Stoxx 50 -1.49%) is stale and was not used.",
+    "Euro Stoxx 50 Dec-2026 futures expire 18 Dec, so quoted futures prices may be roll/expiry-distorted even if found."
+  ],
+  "missing_data": [
+    "STOXX 600 close and percent change: not found in any dated source",
+    "CAC 40 close and percent change: only figure found (18,838) conflicts with the index's known scale, so it was left out",
+    "European banks sector percent change: not found",
+    "European energy sector percent change: not found",
+    "Euro Stoxx 50 futures: only undated quote pages found, no timestamped value"
+  ]
+}

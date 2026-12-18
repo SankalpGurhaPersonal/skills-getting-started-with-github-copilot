@@ -1,0 +1,24 @@
+{
+  "agent": "asia-markets",
+  "generated_at_ist": "2026-12-18T07:40:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No 18 Dec Asian session prices could be found, so no Asia signal is given.",
+  "evidence": [],
+  "india_read_through": "Not assessed. No in-window Asian prices were found, so there is no read-through for foreign flows, metals via China, or IT and electronics via Taiwan and Korea.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Context only, not scored: Asia closes for 17 Dec 2026 were Nikkei 59,765.96 (+2.99%), Kospi 5,153.66 (+2.26%), Taiex 38,267.23 (+3.80%), Hang Seng 21,872.67 (-0.38%), Shanghai 3,616.04 (-0.17%), Straits Times 4,687.85 (-1.41%), ASX 200 8,724.40 (+0.03%). Source: edgeconsultancykw.com Asia Market Wrap 17 December (https://edgeconsultancykw.com/asia-market-wrap-17-december-2026/). These closes fall before the overnight window, so they are treated as stale and left out of evidence.",
+    "BOJ policy decision due 18 Dec; outcome not found. Japan-specific yen moves could distort Nikkei and TOPIX.",
+    "Micron weak forecast pulled Nasdaq futures about 0.9% lower per an investingLive item timestamped about 02:00 IST on 18 Dec. This could weigh on Korea and Taiwan chip stocks. It is a secondary headline, not an Asia price."
+  ],
+  "missing_data": [
+    "Nikkei 225, TOPIX, Kospi, Hang Seng, Hang Seng Tech, Shanghai Composite, CSI 300, Taiex, ASX 200, Straits Times: no 18 Dec live, delayed or close value found. Web searches returned nothing dated 18 Dec.",
+    "cnbc.com/asia-markets: index table did not render, so no values were available.",
+    "investinglive.com/news: latest items were about 02:00 IST on 18 Dec, with no Asian index levels.",
+    "Holiday status: no market was found to be closed for a holiday, but none was confirmed either.",
+    "Exchange sites (jpx.co.jp, hkex.com.hk, krx.co.kr, sse.com.cn, twse.com.tw) were not tried."
+  ]
+}

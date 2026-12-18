@@ -1,0 +1,21 @@
+{
+  "agent": "stocks-in-focus",
+  "generated_at_ist": "2026-12-18T07:45:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No verifiable dated catalysts for 2026-12-18 could be found; watchlist left empty rather than filled from memory or prior-year data.",
+  "evidence": [],
+  "india_read_through": "Not available. No sourced 2026-12-17 close data, overnight global cues or post-close Indian filings were found, so no sector lead/lag or single-stock index call is made.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [],
+  "missing_data": [
+    "Previous session (2026-12-17) Nifty 50 gainers/losers, sector indices, F&O build-up, 52-week highs/lows, bulk/block deals: web search returned only 2024 and 2025 coverage",
+    "Overnight global cues (Indian ADRs, US tech/banks, LME, Brent, FDA): not found for the window",
+    "Indian news since 15:30 IST on 2026-12-17 (filings, results, RBI/SEBI/government decisions, broker rating changes): not found, search returned only 2025 items",
+    "nseindia.com and bseindia.com filings were not fetched; two web searches found no 2026-dated results"
+  ],
+  "stocks": [],
+  "india_headlines": []
+}

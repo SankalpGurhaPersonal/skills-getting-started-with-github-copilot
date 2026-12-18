@@ -1,0 +1,42 @@
+{
+  "agent": "institutional-flows",
+  "generated_at_ist": "2026-12-18T07:40:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "FIIs net buyers in 4 of last 5 sessions with DIIs also buying, but FII index futures stay heavily net short, so a mild positive tilt only.",
+  "evidence": [
+    {"metric": "FII/FPI net cash provisional (NSE+BSE), INR crore, single source", "value": 1472.66, "change_pct": null, "as_of_ist": "2026-12-17 (end of day, time not stated)", "data_type": "close", "source": "Indmoney FII DII data (provisional)", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
+    {"metric": "DII net cash provisional (NSE+BSE), INR crore, single source", "value": 1350.49, "change_pct": null, "as_of_ist": "2026-12-17 (end of day, time not stated)", "data_type": "close", "source": "Indmoney FII DII data (provisional)", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
+    {"metric": "FII/FPI net cash provisional, 5 sessions 11-17 Dec (-444.45, +1741.99, +1068.20, +1984.41, +1472.66), INR crore sum, single source", "value": 5822.81, "change_pct": null, "as_of_ist": "2026-12-17 (end of day, time not stated)", "data_type": "close", "source": "Indmoney FII DII data (provisional), sum computed from listed daily values", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
+    {"metric": "DII net cash provisional, 5 sessions 11-17 Dec (+1272.32, +812.33, -2475.95, -426.36, +1350.49), INR crore sum, single source", "value": 523.83, "change_pct": null, "as_of_ist": "2026-12-17 (end of day, time not stated)", "data_type": "close", "source": "Indmoney FII DII data (provisional), sum computed from listed daily values", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
+    {"metric": "FII/FPI net cash provisional month-to-date Dec 2026, INR crore, single source", "value": 5013.92, "change_pct": null, "as_of_ist": "2026-12-17 (end of day, time not stated)", "data_type": "close", "source": "Indmoney FII DII data (provisional)", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
+    {"metric": "DII net cash provisional month-to-date Dec 2026, INR crore, single source", "value": 24956.67, "change_pct": null, "as_of_ist": "2026-12-17 (end of day, time not stated)", "data_type": "close", "source": "Indmoney FII DII data (provisional)", "url": "https://www.indmoney.com/share-market-today/fii-dii-data"},
+    {"metric": "FII index futures net position (long 44,412, short 1,42,605), contracts, change is net contracts vs 16 Dec (-95,753), single source", "value": -98193, "change_pct": null, "as_of_ist": "2026-12-17 (end of day, time not stated)", "data_type": "close", "source": "Tapetide participant-wise OI (from NSE data)", "url": "https://tapetide.com/insight/participant-wise-open-interest"},
+    {"metric": "DII index futures net position (long 44,934, short 28,938), contracts, change +1,354 net vs 16 Dec, single source", "value": 15996, "change_pct": null, "as_of_ist": "2026-12-17 (end of day, time not stated)", "data_type": "close", "source": "Tapetide participant-wise OI (from NSE data)", "url": "https://tapetide.com/insight/participant-wise-open-interest"},
+    {"metric": "Pro index futures net position (long 26,095, short 49,383), contracts, change -3,716 net vs 16 Dec, single source", "value": -23288, "change_pct": null, "as_of_ist": "2026-12-17 (end of day, time not stated)", "data_type": "close", "source": "Tapetide participant-wise OI (from NSE data)", "url": "https://tapetide.com/insight/participant-wise-open-interest"},
+    {"metric": "Client index futures net position (long 1,78,968, short 73,483), contracts, change +4,802 net vs 16 Dec, single source", "value": 105485, "change_pct": null, "as_of_ist": "2026-12-17 (end of day, time not stated)", "data_type": "close", "source": "Tapetide participant-wise OI (from NSE data)", "url": "https://tapetide.com/insight/participant-wise-open-interest"},
+    {"metric": "FII index call options net position (long 6,03,870, short 7,68,492), contracts, single source", "value": -164622, "change_pct": null, "as_of_ist": "2026-12-17 (end of day, time not stated)", "data_type": "close", "source": "Tapetide participant-wise OI (from NSE data)", "url": "https://tapetide.com/insight/participant-wise-open-interest"},
+    {"metric": "FII index put options net position (long 7,99,966, short 5,16,391), contracts, single source", "value": 283575, "change_pct": null, "as_of_ist": "2026-12-17 (end of day, time not stated)", "data_type": "close", "source": "Tapetide participant-wise OI (from NSE data)", "url": "https://tapetide.com/insight/participant-wise-open-interest"}
+  ],
+  "india_read_through": "Large caps: steady FII cash buying (about INR 5,800 crore over 5 sessions) with DIIs also net buying supports index heavyweights, though DII buying was negative on 15-16 Dec while FIIs bought, so domestic support is not uniform. Private banks: FIIs are typically the largest holders of HDFC Bank, ICICI Bank and Axis Bank, so persistent FII cash inflow is a tailwind, but no sector-level flow data was obtained. Rupee: net FPI equity inflows are mildly supportive, but FII index futures net short of about 98,000 contracts (shorts rising slightly) and net short calls suggest hedged or cautious positioning, which caps conviction. Overall mild positive, not strong.",
+  "sectors_positive": ["Private banks", "Large-cap index heavyweights"],
+  "sectors_negative": [],
+  "risks": [
+    "NSE/exchange provisional cash data is provisional and may be revised when final data is published.",
+    "Cash flow figures are combined NSE+BSE from an aggregator (Indmoney); NSE primary page was not reachable, so single source.",
+    "Participant-wise OI and options come from Tapetide, a secondary aggregator; NSE primary file was not reachable, so single source.",
+    "FII index futures net short widened by about 2,440 contracts on 17 Dec despite cash buying, a divergence that may reflect hedging or a short build and could cap upside.",
+    "FII buying on 14-17 Dec contrasts with a -444 crore day on 11 Dec; the 5-session trend is positive but short.",
+    "Index options day-over-day change not available, so only the 17 Dec snapshot is reported.",
+    "Search snippet earlier cited FII long share of index futures at 11.7% on 28 Oct 2026 with a similarly short-dominated book, so the current short skew is persistent rather than new."
+  ],
+  "missing_data": [
+    "nseindia.com/api/fiidiiTradeReact 503 (NSE primary FII/DII provisional)",
+    "nsearchives.nseindia.com fao_participant_oi_17122026.csv 503 (NSE primary participant OI)",
+    "trendlyne.com cash-pastmonth 405",
+    "NSDL FPI sector-wise/daily data not checked",
+    "FII index options day-over-day change not available",
+    "Exact publication timestamp (IST) of provisional data not stated by sources"
+  ]
+}

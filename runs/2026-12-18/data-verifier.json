@@ -1,0 +1,35 @@
+{
+  "agent": "data-verifier",
+  "generated_at_ist": "2026-12-18T08:10:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "critical_issues": [
+    {"item": "GIFT Nifty", "owner_agent": "gift-nifty-tracker", "issue": "missing", "reported_value": 25756.5, "check_value": 25669.25, "check_source": "Trading Economics (Nifty 50 close 17 Dec 2026, vs GIFT last)", "check_url": "https://tradingeconomics.com/india/stock-market", "detail": "Child had no Nifty close and signalled -1 from GIFT's change vs its own prior close (-0.20%). Against the Nifty close of 25,669.25 (derivatives-positioning used 25,707), GIFT 25,756.50 implies a gap-up of about +87 pts (+0.34%) or +50 pts (+0.19%), so the sign of the signal may be wrong. GIFT itself is single-source and could not be second-sourced."},
+    {"item": "Previous Nifty 50 close", "owner_agent": "gift-nifty-tracker", "issue": "missing", "reported_value": null, "check_value": 25669.25, "check_source": "Trading Economics", "check_url": "https://tradingeconomics.com/india/stock-market", "detail": "gift-nifty-tracker and india-technicals did not find the 17 Dec 2026 close. derivatives-positioning reports 25,707 (Quantsapp), a 0.15% difference from the check, within tolerance but unreconciled. Pivots and the gap were not computed."},
+    {"item": "FII cash", "owner_agent": "institutional-flows", "issue": "missing", "reported_value": 1472.66, "check_value": null, "check_source": "compoundingai.in (data ends 16 Dec)", "check_url": "https://compoundingai.in/fii-dii-data/2026-12", "detail": "17 Dec FII value is single-source (Indmoney) and could not be confirmed. Second source matches the 15 and 16 Dec values (+1,068 and +1,984 FII; -2,476 and -426 DII), so the series is consistent."}
+  ],
+  "warnings": [
+    {"item": "Nikkei 225 / Hang Seng", "owner_agent": "asia-markets", "issue": "missing", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "detail": "Asia report failed. Only 17 Dec closes appear in risks (context, out of window)."},
+    {"item": "USD/INR", "owner_agent": "fx-rates", "issue": "missing", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "detail": "fx-rates failed. No dated value."},
+    {"item": "Brent crude", "owner_agent": "commodities", "issue": "stale", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "detail": "commodities failed. Only the 4 Dec settle (92.94) was found, which is stale. A second search found no 17 Dec 2026 settle."},
+    {"item": "US 10-year yield", "owner_agent": "fx-rates", "issue": "missing", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "detail": "Not reported."},
+    {"item": "India VIX", "owner_agent": "derivatives-positioning", "issue": "missing", "reported_value": 14.16, "check_value": null, "check_source": "", "check_url": "", "detail": "Single source. No second source found. Treat as unverified."},
+    {"item": "S&P 500 / Nasdaq", "owner_agent": "us-markets", "issue": "missing", "reported_value": 7197, "check_value": null, "check_source": "web search returned only Dec 2025 and 15 Dec 2026 results", "check_url": "", "detail": "No second source for the 17 Dec 2026 close. us-markets itself noted a conflicting S&P value of about 7,164 on Trading Economics. Nasdaq 24,420 is unverified."},
+    {"item": "DII cash", "owner_agent": "institutional-flows", "issue": "missing", "reported_value": 1350.49, "check_value": null, "check_source": "compoundingai.in (data ends 16 Dec)", "check_url": "https://compoundingai.in/fii-dii-data/2026-12", "detail": "17 Dec value unconfirmed."},
+    {"item": "Nifty PCR", "owner_agent": "derivatives-positioning", "issue": "missing", "reported_value": 0.68, "check_value": 0.68, "check_source": "Quantsapp (the child's own second source)", "check_url": "https://www.quantsapp.com/support-resistance/nifty", "detail": "Child's two sources agree. I did not independently re-fetch it."}
+  ],
+  "checked_items": [
+    {"item": "GIFT Nifty", "owner_agent": "gift-nifty-tracker", "reported_value": 25756.5, "check_value": null, "check_source": "none", "check_url": "", "as_of_ist": "2026-12-18T07:34:00+05:30", "status": "unverified"},
+    {"item": "Previous Nifty 50 close", "owner_agent": "gift-nifty-tracker", "reported_value": null, "check_value": 25669.25, "check_source": "Trading Economics", "check_url": "https://tradingeconomics.com/india/stock-market", "as_of_ist": "2026-12-17T15:30:00+05:30", "status": "missing"},
+    {"item": "S&P 500", "owner_agent": "us-markets", "reported_value": 7197, "check_value": null, "check_source": "none", "check_url": "", "as_of_ist": "2026-12-18T03:36:00+05:30", "status": "unverified"},
+    {"item": "Nasdaq", "owner_agent": "us-markets", "reported_value": 24420, "check_value": null, "check_source": "none", "check_url": "", "as_of_ist": "2026-12-18T03:36:00+05:30", "status": "unverified"},
+    {"item": "Nikkei 225 or Hang Seng", "owner_agent": "asia-markets", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "as_of_ist": "", "status": "missing"},
+    {"item": "USD/INR", "owner_agent": "fx-rates", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "as_of_ist": "", "status": "missing"},
+    {"item": "Brent crude", "owner_agent": "commodities", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "as_of_ist": "", "status": "missing"},
+    {"item": "India VIX", "owner_agent": "derivatives-positioning", "reported_value": 14.16, "check_value": null, "check_source": "none", "check_url": "", "as_of_ist": "2026-12-17T15:30:00+05:30", "status": "unverified"},
+    {"item": "FII cash", "owner_agent": "institutional-flows", "reported_value": 1472.66, "check_value": null, "check_source": "compoundingai.in", "check_url": "https://compoundingai.in/fii-dii-data/2026-12", "as_of_ist": "2026-12-17", "status": "unverified"},
+    {"item": "DII cash", "owner_agent": "institutional-flows", "reported_value": 1350.49, "check_value": null, "check_source": "compoundingai.in", "check_url": "https://compoundingai.in/fii-dii-data/2026-12", "as_of_ist": "2026-12-17", "status": "unverified"},
+    {"item": "Nifty PCR", "owner_agent": "derivatives-positioning", "reported_value": 0.6816, "check_value": 0.68, "check_source": "Quantsapp", "check_url": "https://www.quantsapp.com/support-resistance/nifty", "as_of_ist": "2026-12-17T21:15:00+05:30", "status": "verified"},
+    {"item": "US 10-year yield", "owner_agent": "fx-rates", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "as_of_ist": "", "status": "missing"}
+  ]
+}

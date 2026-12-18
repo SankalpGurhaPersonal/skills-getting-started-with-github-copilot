@@ -1,0 +1,26 @@
+{
+  "agent": "commodities",
+  "generated_at_ist": "2026-12-18T07:50:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No Brent, WTI, gas or metals prices could be sourced for the overnight window, so no commodity signal is given.",
+  "evidence": [],
+  "india_read_through": "No signal. Without a verified overnight Brent change the crude rule cannot be applied. The latest 2026 context found was from 4 Dec (Brent settled near 92.94, well below the year's peak near 115), but that is stale and was not used as evidence.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Stale context only: nst.com.my reported Brent 92.94 and WTI 84.36 settles on 2026-12-04 (outside overnight window)",
+    "Undated or conflicting snapshots (commodity.com, mining.com, oilprice.com, Kalshi summaries) were rejected as unreliable",
+    "Gulf tanker attacks and Hormuz risk could move crude sharply"
+  ],
+  "missing_data": [
+    "Brent: no dated overnight quote found via web search (5paisa, fortune.com 12-18 URL 404)",
+    "WTI: same reason",
+    "Natural gas: only undated, conflicting snapshots",
+    "Gold: only undated, conflicting snapshots",
+    "Silver: only undated, conflicting snapshots",
+    "Copper: only undated, conflicting snapshots",
+    "Aluminium: only undated, conflicting snapshots"
+  ]
+}

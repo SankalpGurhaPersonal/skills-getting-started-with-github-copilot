@@ -1,0 +1,102 @@
+{
+  "agent": "derivatives-positioning",
+  "generated_at_ist": "2026-12-18T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Nifty options lean range-bound: 26,000 call wall vs 25,500 put support, PCR 0.68 and VIX 14.16 easing, so neutral.",
+  "evidence": [
+    {
+      "metric": "India VIX (single source)",
+      "value": 14.16,
+      "change_pct": null,
+      "change_points": -0.42,
+      "as_of_ist": "2026-12-17T15:30:00+05:30 (session of 17 Dec; exact time not stated on page)",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    },
+    {
+      "metric": "Nifty PCR by OI, 22 Dec expiry",
+      "value": 0.6816,
+      "change_pct": null,
+      "as_of_ist": "2026-12-17T16:10:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    },
+    {
+      "metric": "Nifty PCR by OI, 22 Dec expiry",
+      "value": 0.68,
+      "change_pct": null,
+      "as_of_ist": "2026-12-17T21:15:00+05:30",
+      "data_type": "close",
+      "source": "Quantsapp",
+      "url": "https://www.quantsapp.com/support-resistance/nifty"
+    },
+    {
+      "metric": "Highest call OI strike (26,000; OI 1.32 Cr)",
+      "value": 26000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-17T21:15:00+05:30",
+      "data_type": "close",
+      "source": "Quantsapp",
+      "url": "https://www.quantsapp.com/support-resistance/nifty"
+    },
+    {
+      "metric": "Highest put OI strike (25,500; OI 84.37 L)",
+      "value": 25500,
+      "change_pct": null,
+      "as_of_ist": "2026-12-17T21:15:00+05:30",
+      "data_type": "close",
+      "source": "Quantsapp",
+      "url": "https://www.quantsapp.com/support-resistance/nifty"
+    },
+    {
+      "metric": "Nifty max pain, 22 Dec expiry",
+      "value": 25700,
+      "change_pct": null,
+      "as_of_ist": "2026-12-17T21:15:00+05:30",
+      "data_type": "close",
+      "source": "Quantsapp",
+      "url": "https://www.quantsapp.com/support-resistance/nifty"
+    },
+    {
+      "metric": "Nifty close 17 Dec (used for pivots)",
+      "value": 25707,
+      "change_pct": null,
+      "as_of_ist": "2026-12-17T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Quantsapp",
+      "url": "https://www.quantsapp.com/support-resistance/nifty"
+    },
+    {
+      "metric": "Nifty 22 Dec futures last traded (single source)",
+      "value": 25730,
+      "change_pct": -0.10,
+      "as_of_ist": "2026-12-17T21:15:00+05:30",
+      "data_type": "delayed",
+      "source": "Quantsapp",
+      "url": "https://www.quantsapp.com/support-resistance/nifty"
+    }
+  ],
+  "india_read_through": "Option OI points to a 25,500 to 26,000 range, with 26,000 the heavy call-writing resistance and 25,500 the main put support. Max pain at 25,700 sits almost on the previous close of 25,707, which suggests pinning and little directional pull. PCR of 0.68 is on the low side, so call writing dominates, but VIX of 14.16 and falling does not signal stress. VIX of 14.16 implies an expected daily move of about 0.9 percent (14.16/sqrt(252), arithmetic from the VIX value), roughly 230 points. Net read is neutral to range-bound. Today is not an expiry day.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: highest put OI strike 25,500 (Quantsapp support-resistance page, 17 Dec 21:15) vs 25,800 (Quantsapp OI page, 16 Dec 09:30; older) and 25,200 / highest call 27,500 (Quantsapp option-chain page, undated)",
+    "conflict: PCR 0.68 (NiftyTrader and Quantsapp, 17 Dec) vs 0.59 (options-trader.co, 16 Dec late evening; older)",
+    "Futures last 25,730 vs Quantsapp quoted fair price 25,681.45 and spot close 25,707; timestamps differ, so a futures premium was not computed",
+    "Low PCR may mean call-heavy crowding; a squeeze above 26,000 is possible if puts are added",
+    "Single-source evidence for VIX and futures; NSE returned 503"
+  ],
+  "missing_data": [
+    "nseindia.com option chain API 503 (tried once; no retry succeeded in fallback path)",
+    "Bank Nifty PCR: niftytrader bank-nifty page 404, no other source found",
+    "OI change at key strikes: not found",
+    "Nifty futures premium/discount to spot: no timestamp-matched spot and futures",
+    "Futures build-up classification (long build-up, short build-up, short covering, long unwinding): not found",
+    "Monthly expiry date: not found on sources used (weekly expiry 22 Dec 2026 per Quantsapp; today 18 Dec is not an expiry day)",
+    "India VIX percentage change: not stated by source (only -0.42 points)"
+  ]
+}

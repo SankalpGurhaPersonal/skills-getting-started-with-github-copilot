@@ -1,0 +1,46 @@
+{
+  "agent": "india-technicals",
+  "generated_at_ist": "2026-12-18T08:10:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Only 17 Dec closes found (Nifty 25,660.25 flat, Bank Nifty 63,579.75 +0.52%); no H/L, pivots, DMAs, RSI or breadth, so signal is neutral at low confidence.",
+  "evidence": [
+    {
+      "metric": "Nifty 50 close (17 Dec 2026), single source",
+      "value": 25660.25,
+      "change_pct": -0.03,
+      "as_of_ist": "2026-12-17T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Arthneeti via nifty-levels agent",
+      "url": "https://www.arthneeti.com/news/nifty-bank-gains-052-to-6357975-on-17-dec-2026"
+    },
+    {
+      "metric": "Nifty Bank close (17 Dec 2026), single source",
+      "value": 63579.75,
+      "change_pct": 0.52,
+      "as_of_ist": "2026-12-17T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Arthneeti (published 19:40 IST 17 Dec 2026)",
+      "url": "https://www.arthneeti.com/news/nifty-bank-gains-052-to-6357975-on-17-dec-2026"
+    }
+  ],
+  "india_read_through": "No level map is possible. Pivots need the 17 Dec high and low, which were not found. Nifty closed flat and Bank Nifty outperformed, which is a neutral to mildly constructive tilt that is not backed by trend or breadth data.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Signal rests on two closes only. No moving average, RSI, MACD or breadth confirmation.",
+    "Searches returned 2025 and earlier-December 2026 articles. These were excluded as not belonging to the 17 Dec 2026 session."
+  ],
+  "missing_data": [
+    "Nifty, Sensex and Bank Nifty 17 Dec 2026 open/high/low (not found in any 2026 source)",
+    "Sensex 17 Dec 2026 close (not found)",
+    "Classic pivots (no H/L)",
+    "Support and resistance levels (not found)",
+    "20/50/200 DMA (not found)",
+    "RSI(14) and MACD (not found)",
+    "NSE advance-decline ratio (not found)",
+    "Nifty Midcap and Smallcap trend (not found)",
+    "hdfcsky.com 17 Dec 2026 close report URL returned no content"
+  ]
+}

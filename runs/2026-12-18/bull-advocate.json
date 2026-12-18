@@ -1,0 +1,53 @@
+{
+  "agent": "bull-advocate",
+  "generated_at_ist": "unknown: no shell access to run TZ=Asia/Kolkata date; written after the latest run file (gift-nifty-tracker 2026-12-18T08:20:00+05:30)",
+  "status": "complete",
+  "signal": null,
+  "thesis": "A tech-led global risk-on night (S&P 500 +3.19%, Nasdaq +4.14%, Europe higher), together with FII cash buying in 4 of the last 5 sessions and Bank Nifty outperforming on 17 Dec, gives the Nifty a modest edge to close above its 25,660.25 previous close. But the overnight boost is one event, it looks partly priced in and fading (GIFT adjusted gap only about +0.11%, US futures lower after Micron), and most inputs come from a single source. The case is weak.",
+  "best_facts": [
+    {
+      "fact": "Wall Street rallied hard on 17 Dec in a chip-led rebound. All 11 S&P sectors were reported higher (single source), the Nasdaq Composite rose +4.14% to 24,420, and CBOE VIX fell -14.26% to 20.38. This is the single overnight global driver; Europe and GIFT Nifty are counted inside it (see double_counting_notes). Verifier status: unverified warning, not a critical issue; us-markets also logged a conflicting S&P value of about 7,164 from Trading Economics.",
+      "source_file": "runs/2026-12-18/us-markets.json",
+      "metric": "S&P 500 close",
+      "value": 7197,
+      "as_of_ist": "2026-12-18T03:36:00+05:30"
+    },
+    {
+      "fact": "FIIs were net cash buyers in 4 of the 5 sessions from 11 to 17 Dec (-444.45, +1741.99, +1068.20, +1984.41, +1472.66 INR crore), with month-to-date FII net +5,013.92 crore and DII month-to-date +24,956.67 crore. CAVEAT: data-verifier flagged the 17 Dec FII value (1,472.66) as a CRITICAL issue (single source, Indmoney, unconfirmed), and the sum includes it. The verifier confirmed the 15 and 16 Dec values from a second source, so the buying streak through 16 Dec holds even without 17 Dec.",
+      "source_file": "runs/2026-12-18/institutional-flows.json",
+      "metric": "FII/FPI net cash provisional, 5 sessions 11-17 Dec, INR crore sum, single source",
+      "value": 5822.81,
+      "as_of_ist": "2026-12-17 (end of day, time not stated)"
+    },
+    {
+      "fact": "Bank Nifty rose +0.52% on 17 Dec while the Nifty 50 was flat (-0.03%). This is domestic leadership from the heaviest index sector, which lines up with FII buying in private-bank heavyweights. Single source and not flagged by data-verifier.",
+      "source_file": "runs/2026-12-18/india-technicals.json",
+      "metric": "Nifty Bank close (17 Dec 2026), single source",
+      "value": 63579.75,
+      "as_of_ist": "2026-12-17T15:30:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "Primary-forecast line: the Nifty 50 closes at or below the 17 Dec close of 25,660.25 (gift-nifty-tracker, BusinessToday, as of 2026-12-17T15:30 IST) at 15:30 IST on 18 Dec. Note the unresolved previous-close conflict: 25,669.25 (Trading Economics), 25,662.55 (Tradebrains), 25,707 (Quantsapp).",
+    "Opening: the cash open at 09:15 IST is at or below 25,660.25. GIFT 25,756.50 at 07:34 IST was down -0.20% from its own close and near its 25,754 day low, so any further slide in GIFT before 09:15 IST would remove the modest premium.",
+    "Break below the 25,500 highest-put-OI support (derivatives-positioning, Quantsapp, as of 2026-12-17T21:15 IST). That would mean the range has failed to the downside.",
+    "US futures extending losses from the untimed widget readings (S&P futures -0.43%, Nasdaq futures -0.76%, us-markets, 2026-12-18T03:36 IST or later) as the Micron sell-off spreads. That would show the 17 Dec rally fading.",
+    "Asian chip stocks (Kospi, Taiex) falling on the Micron news, or a hawkish BOJ decision on 18 Dec (outcome not found by asia-markets as of 07:40 IST). No 18 Dec Asian prices are in the run files.",
+    "NSE primary or final data showing FIIs were net sellers on 17 Dec, which would contradict the critical-flagged 1,472.66 crore provisional value."
+  ],
+  "counter_arguments": [
+    "The overnight move looks largely priced in and fading. GIFT's raw gap of +96.25 pts (+0.375%) shrinks to about +0.11% after the 0.26% futures basis, and gift-nifty-tracker rates it neutral (0). The rally may still keep the Nifty above a flat line. A small positive adjusted gap is still not negative.",
+    "US futures turned lower after Micron (Nasdaq futures -0.76%). The size of the fade is small next to the +4.14% cash move, but the widget has no timestamp. This is the strongest bear point, and it matters.",
+    "FII index futures net short of -98,193 contracts, widened on 17 Dec, plus FII net short calls (-164,622) suggest hedged or bearish positioning. The short skew is described as persistent (seen on 28 Oct too), so it is not a new bearish signal, and cash buying is the more direct flow.",
+    "Options point to a range: 26,000 call wall, PCR 0.68, max pain 25,700 close to the previous close. This argues for pinning, not a fall. It caps the upside, but it is not a bearish signal, and a low PCR can feed a short squeeze.",
+    "Nifty was flat on 17 Dec even though the global markets were already strong. The 17 Dec closes for Nikkei +2.99%, Taiex +3.80% and Kospi +2.26% came before the window. BusinessToday says IT shares were the top losers. This suggests weak domestic follow-through. Bank Nifty's +0.52% partly offsets this.",
+    "Data quality is poor. Five of 11 scored agents failed (asia, fx, commodities, news, earnings), so coverage is 73%. Every best fact is single-source, and GIFT and the 17 Dec FII value are critical issues. The bull score of 20.55 (heuristic, uncalibrated 56.16% up) rests on low-confidence +1 signals."
+  ],
+  "double_counting_notes": [
+    "Grouped as ONE overnight event (the 17 Dec US tech-led rally): S&P 500 +3.19%, Nasdaq +4.14%, Nvidia +11.9%, VIX -14.26%, Nasdaq 100 and Russell 2000 gains, Europe's higher closes (Euro Stoxx 50 +1.71%, DAX +1.40%, FTSE +0.95%; these are from the Newsquawk US Market Wrap and are partly in the same risk-on day), and the GIFT Nifty premium over the Nifty close. In score.json, us-markets (+1) and europe-markets (+1) both add to the bull score for this one event (10.27 + 2.05). That overstates independent support.",
+    "The GIFT Nifty implied gap was not used as a separate best fact. It already reflects the US move and is a critical issue in data-verifier (single source).",
+    "FII cash buying is treated as a separate driver because it comes from Indian sessions before the overnight window. The DII month-to-date total and the Bank Nifty outperformance may share a cause with it (FII buying in private banks). They are supporting context, not three separate reasons.",
+    "Process note: score.json was scored at 2026-12-18T07:39:25 IST, before the current gift-nifty-tracker file (08:20 IST) and data-verifier (08:10 IST). The verifier's GIFT critique refers to an earlier -1 signal. score.json shows gift signal 0, which matches the current file, but the caller should confirm the score was rerun on the final files."
+  ],
+  "case_strength": "weak"
+}

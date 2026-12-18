@@ -1,0 +1,27 @@
+{
+  "agent": "fx-rates",
+  "generated_at_ist": "2026-12-18T07:45:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No dated, verifiable USD/INR, DXY or US 10-year yield for the overnight window could be retrieved, so no signal is given.",
+  "evidence": [],
+  "india_read_through": "Not assessed. No verified, dated FX or yield data was available, so no view on FPI flows, rate-sensitive sectors or exporters is given.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Investing.com pages returned values with no date or time zone (USD/INR 92.353 at 17:00:09; DXY 105.96 at 20:57:27), so they cannot be placed in the overnight window and were excluded as stale or unverifiable.",
+    "Search snippets were undated or from October 2026 and conflict with each other (rupee about 96.4 vs 92.5), so they were not used."
+  ],
+  "missing_data": [
+    "USD/INR: only undated Investing.com quote; RBI/FBIL reference rate not retrieved",
+    "USD/INR NDF: not found",
+    "DXY: only undated Investing.com quote",
+    "USD/JPY: not retrieved",
+    "USD/CNH: not retrieved",
+    "US 2-year yield: home.treasury.gov page showed 'Loading selected Treasury rates' with no values; fallbacks not retrieved",
+    "US 10-year yield: same Treasury page failure; no dated fallback found",
+    "India 10-year yield: not retrieved (CCIL and fallbacks not reached)",
+    "RBI latest policy decision, rate, stance and FX intervention: not retrieved"
+  ]
+}

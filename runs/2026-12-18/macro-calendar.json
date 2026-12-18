@@ -1,0 +1,81 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2026-12-18T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "BoJ decision (about 08:30 IST) and Ueda press conference (12:00 IST, in Indian hours) are the main risks; no confirmed high-impact Indian release; US quad witching after the Indian close.",
+  "events": [
+    {
+      "time_ist": "2026-12-18T05:00:00+05:30",
+      "region": "Japan",
+      "event": "Japan November national and core CPI (source time 08:30 JST, UTC+9, converted to IST)",
+      "impact": "medium",
+      "during_indian_hours": false,
+      "source": "StockHub macro weekly Dec 14-18",
+      "url": "https://stockhub.kr/en/insights/macro-weekly-20261214"
+    },
+    {
+      "time_ist": "2026-12-18T08:30:00+05:30",
+      "region": "Japan",
+      "event": "BoJ rate decision and statement (source time approx. 12:00 JST, marked approximate; TD consensus 1.50% vs 1.25% prior)",
+      "impact": "high",
+      "during_indian_hours": false,
+      "source": "StockHub; TD Economics",
+      "url": "https://stockhub.kr/en/insights/macro-weekly-20261214"
+    },
+    {
+      "time_ist": "2026-12-18T12:00:00+05:30",
+      "region": "Japan",
+      "event": "BoJ Governor Ueda press conference (source time 15:30 JST, UTC+9)",
+      "impact": "medium",
+      "during_indian_hours": true,
+      "source": "StockHub macro weekly Dec 14-18",
+      "url": "https://stockhub.kr/en/insights/macro-weekly-20261214"
+    },
+    {
+      "time_ist": null,
+      "region": "UK/Germany",
+      "event": "UK retail sales (Nov) and German GfK consumer confidence (Jan); release time not given by source, so not converted",
+      "impact": "low",
+      "during_indian_hours": null,
+      "source": "Newsquawk weekly release calendar",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026"
+    },
+    {
+      "time_ist": "2026-12-18T20:30:00+05:30",
+      "region": "US",
+      "event": "Final Michigan sentiment/inflation expectations and Nov leading index (source time 10:00 ET, UTC-5, converted to IST)",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "StockHub macro weekly Dec 14-18",
+      "url": "https://stockhub.kr/en/insights/macro-weekly-20261214"
+    },
+    {
+      "time_ist": null,
+      "region": "US",
+      "event": "Quarterly futures/options expiry (quad witching) plus S&P 500, Nasdaq-100 and FTSE index rebalances; occurs in the US session, after the Indian close",
+      "impact": "medium",
+      "during_indian_hours": false,
+      "source": "StockHub macro weekly Dec 14-18",
+      "url": "https://stockhub.kr/en/insights/macro-weekly-20261214"
+    }
+  ],
+  "high_impact_during_market_hours": false,
+  "evidence": [],
+  "india_read_through": "BoJ is the main event. A hawkish surprise (a hike beyond the 1.50% consensus, or guidance on more hikes) would strengthen the yen and could trigger carry-trade unwinding and Asian risk-off, which is mildly negative for the Nifty and FII flows. A dovish hold or a signal of a slow pace would be mildly positive. Ueda's 12:00 IST press conference can move Asian markets during Indian hours. ECB and BoE decisions were on Dec 17 (after the Indian close), so their reaction will already be in the overnight data. Other overnight and US-session events are mostly low impact for the Nifty. I found no scheduled high-impact Indian data. The RBI MPC met Dec 2-4, so the next meeting is Feb 2027.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "BoJ time is only approximate (about 12:00 JST); announcements can be late",
+    "Indian weekly/monthly F&O expiry status for Dec 18 not confirmed; Nifty weekly expiry is believed to be Tuesday, not verified",
+    "Geopolitical and election headlines were not checked in depth"
+  ],
+  "missing_data": [
+    "Indian economic calendar for Dec 18 (no source found)",
+    "NSE index rebalancing and corporate events for Dec 18",
+    "Release times for UK retail sales and German GfK",
+    "Official BoJ, ECB and BoE pages not fetched; relied on aggregator calendars (stockhub.kr, newsquawk.com) and search summaries",
+    "Geopolitical scan not completed"
+  ]
+}

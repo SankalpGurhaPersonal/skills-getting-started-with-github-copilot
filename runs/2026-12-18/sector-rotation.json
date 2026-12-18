@@ -1,0 +1,87 @@
+{
+  "agent": "sector-rotation",
+  "generated_at_ist": "2026-12-18T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Chip-led Nasdaq surge favours IT; rising crude and 10y yield near 4.97% weigh on OMCs, banks, realty",
+  "evidence": [
+    {
+      "metric": "Nasdaq Composite close (single source, secondary aggregator)",
+      "value": 24420.18,
+      "change_pct": 4.14,
+      "as_of_ist": "2026-12-18T01:30:00+05:30",
+      "data_type": "close",
+      "source": "aroundprague.cz / eurasiabusinessnews.com (secondary media wrap of US close 17 Dec 2026)",
+      "url": "https://aroundprague.cz/en/news/us/why-the-stock-market-rose-today-nasdaq-surges-4-14-s-p-500-gains-3-19-and-dow"
+    },
+    {
+      "metric": "S&P 500 close (sources differ 7,195.20 to 7,198; all 11 US sectors up; Nvidia +~12%)",
+      "value": 7196.6,
+      "change_pct": 3.19,
+      "as_of_ist": "2026-12-18T01:30:00+05:30",
+      "data_type": "close",
+      "source": "swingfolio.com US close summary",
+      "url": "https://swingfolio.com/daily/us/2026-12-17/afternoon"
+    },
+    {
+      "metric": "US 10-year Treasury yield (single source, approx; Fed's Hammack hawkish)",
+      "value": 4.97,
+      "change_pct": null,
+      "as_of_ist": "2026-12-18T01:30:00+05:30",
+      "data_type": "close",
+      "source": "secondary media wrap of US close",
+      "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street/"
+    },
+    {
+      "metric": "Crude oil (WTI approx 81.48 per Babypips; ~80.63 per another source; tanker loss near Bab al-Mandab); Brent not found",
+      "value": 81.48,
+      "change_pct": 3.45,
+      "as_of_ist": "2026-12-18T01:30:00+05:30",
+      "data_type": "close",
+      "source": "Babypips daily recap",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17"
+    }
+  ],
+  "india_read_through": "Facts: US tech/chip rally on 17 Dec, higher US yields and crude. Interpretation: IT and chip-linked names likely lead; OMCs, rate-sensitive banks/financials and realty likely lag. Upstream energy mildly supported by crude. Metals, pharma, auto, FMCG, defence have no sourced overnight cue, so neutral/low. Prior NSE sector closes for 17 Dec 2026 not retrievable (moneycontrol/ET blocked, kotakneo 403).",
+  "sectors_positive": [
+    "IT: Nasdaq +4.14% on chip rally, Nvidia ~+12% (medium)",
+    "Energy (upstream): crude up ~3.5% on Red Sea tanker loss (low)"
+  ],
+  "sectors_negative": [
+    "Oil marketing companies: crude up ~3.45% raises under-recovery risk (medium)",
+    "Banks: US 10y near 4.97% and hawkish Fed comments (low)",
+    "Realty: US 10y near 4.97% rate-sensitivity (low)",
+    "Financials (NBFCs, insurers): higher yields, funding cost worry (low)"
+  ],
+  "risks": [
+    "neutral: metals (no LME copper/China data retrieved) (low)",
+    "neutral: pharma (no Dr Reddy's ADR or FDA data retrieved) (low)",
+    "neutral: auto (no sector data; higher crude mildly negative) (low)",
+    "neutral: FMCG (no cue) (low)",
+    "neutral: defence (no cue) (low)",
+    "Leaders: IT, upstream energy. Laggards: OMCs, realty, rate-sensitive banks/NBFCs.",
+    "Risk-on global tone may offset yield worry for banks; the cue is low confidence",
+    "Figures come from secondary aggregators with minor discrepancies (S&P 7,195.20 to 7,198)"
+  ],
+  "missing_data": [
+    "Brent crude price not found (WTI used)",
+    "LME copper/aluminium and China news not retrieved",
+    "Infosys/Wipro/HDFC Bank/ICICI/Dr Reddy's ADR moves not retrieved",
+    "NSE sector index moves for 17 Dec 2026 not retrieved (kotakneo.com 403; moneycontrol.com and economictimes blocked)",
+    "No other child reports read (no Bash tool to check runs directory)"
+  ],
+  "sector_map": [
+    {"sector": "IT", "cue": "Nasdaq +4.14%, Nvidia ~+12%", "direction": "positive", "confidence": "medium", "evidence_ref": "Nasdaq Composite close"},
+    {"sector": "Banks", "cue": "US 10y ~4.97%, hawkish Fed", "direction": "negative", "confidence": "low", "evidence_ref": "US 10-year Treasury yield"},
+    {"sector": "Financials", "cue": "US 10y ~4.97%", "direction": "negative", "confidence": "low", "evidence_ref": "US 10-year Treasury yield"},
+    {"sector": "Auto", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "Pharma", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "Metals", "cue": "no LME/China data; global risk-on", "direction": "neutral", "confidence": "low", "evidence_ref": "S&P 500 close"},
+    {"sector": "Energy", "cue": "crude up ~3.45%", "direction": "positive", "confidence": "low", "evidence_ref": "Crude oil"},
+    {"sector": "Oil marketing companies", "cue": "crude up ~3.45%", "direction": "negative", "confidence": "medium", "evidence_ref": "Crude oil"},
+    {"sector": "FMCG", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "Realty", "cue": "US 10y ~4.97%", "direction": "negative", "confidence": "low", "evidence_ref": "US 10-year Treasury yield"},
+    {"sector": "Defence", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": "none"}
+  ]
+}

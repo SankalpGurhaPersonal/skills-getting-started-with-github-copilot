@@ -1,0 +1,19 @@
+{
+  "agent": "india-earnings",
+  "generated_at_ist": "2026-12-18T07:45:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Could not open any dated results calendar for 17-18 Dec 2026; mid-December is outside the results season, so few Nifty 50 results are expected, but this is unverified.",
+  "evidence": [],
+  "india_read_through": "No verified results information. Unverified: the date is outside the Q2 and Q3 windows, so a material Nifty 50 result is unlikely.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": ["Results calendar not verified; an unscheduled or off-cycle Nifty 50 filing cannot be excluded."],
+  "missing_data": [
+    "moneycontrol.com results calendar: fetch blocked",
+    "business-standard.com/companies/results: 403",
+    "Web search returned only 2025 and early-2026 calendars, nothing dated 17-18 Dec 2026",
+    "nseindia.com and bseindia.com not tried"
+  ]
+}

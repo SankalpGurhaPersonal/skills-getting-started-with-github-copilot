@@ -1,0 +1,61 @@
+{
+  "agent": "nifty-levels",
+  "generated_at_ist": "2026-12-18T07:45:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Only the 17 Dec closes were found (Nifty 25,660.25, Bank Nifty 63,579.75); no high/low, so pivots, OI levels, swings, moving averages and GIFT Nifty are not available.",
+  "evidence": [
+    {
+      "metric": "Nifty 50 previous close (17 Dec 2026), single source",
+      "value": 25660.25,
+      "change_pct": -0.03,
+      "as_of_ist": "2026-12-17T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Arthneeti (Nifty Bank 17 Dec 2026 article)",
+      "url": "https://www.arthneeti.com/news/nifty-bank-gains-052-to-6357975-on-17-dec-2026"
+    },
+    {
+      "metric": "Nifty Bank previous close (17 Dec 2026), single source",
+      "value": 63579.75,
+      "change_pct": 0.52,
+      "as_of_ist": "2026-12-17T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Arthneeti",
+      "url": "https://www.arthneeti.com/news/nifty-bank-gains-052-to-6357975-on-17-dec-2026"
+    }
+  ],
+  "india_read_through": "No level map can be given. Pivots need the 17 Dec high and low, which were not found, and no option OI, swing, moving-average or GIFT Nifty values were sourced. Nifty closed almost flat (-0.03%) and Bank Nifty closed up 0.52%.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Pivots not calculated: 17 Dec 2026 open, high and low not found for either index.",
+    "The source gave closes only. Search results for 17 Dec mostly returned 2025 data, which was excluded."
+  ],
+  "missing_data": [
+    "Nifty and Bank Nifty 17 Dec 2026 open/high/low (only close found)",
+    "Classic pivots (no H/L)",
+    "Option OI max put/call strikes and max pain (not found)",
+    "5 and 20 session swing high/low (daily H/L not found)",
+    "20/50/200 DMA (not found)",
+    "GIFT Nifty last price and implied open (not found)",
+    "nseindia.com and niftyindices.com not tried; oquilia 17 Dec page 404"
+  ],
+  "levels": {
+    "nifty": {
+      "previous_close": 25660.25,
+      "expected_open": null,
+      "supports": [],
+      "resistances": [],
+      "pivots": {"P": null, "R1": null, "R2": null, "R3": null, "S1": null, "S2": null, "S3": null},
+      "likely_range": [null, null]
+    },
+    "banknifty": {
+      "previous_close": 63579.75,
+      "supports": [],
+      "resistances": [],
+      "pivots": {"P": null, "R1": null, "R2": null, "R3": null, "S1": null, "S2": null, "S3": null},
+      "likely_range": [null, null]
+    }
+  }
+}

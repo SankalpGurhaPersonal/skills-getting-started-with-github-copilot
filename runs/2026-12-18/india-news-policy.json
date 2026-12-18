@@ -1,0 +1,19 @@
+{
+  "agent": "india-news-policy",
+  "generated_at_ist": "2026-12-18T07:45:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No verifiable RBI, SEBI, government or Nifty-constituent news from the 2026-12-17 15:30 to 2026-12-18 07:40 IST window could be found.",
+  "evidence": [],
+  "india_read_through": "No dated item in the overnight window was found, so no read-through can be given.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": ["Absence of search results is not evidence that no news occurred; primary sites (rbi.org.in, sebi.gov.in, pib.gov.in, nseindia.com, bseindia.com) were not checked directly."],
+  "missing_data": [
+    "RBI announcements/circulars: web search returned no items dated 2026-12-17/18",
+    "SEBI orders/circulars: web search returned no items dated 2026-12-17/18",
+    "Government policy/tax/trade: web search returned no items dated 2026-12-17/18",
+    "Nifty constituent corporate news and stocks-to-watch: only 2024 and 2025 pages returned, which are stale"
+  ]
+}
