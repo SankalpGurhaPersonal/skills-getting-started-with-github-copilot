@@ -1,0 +1,24 @@
+{
+  "agent": "india-earnings",
+  "generated_at_ist": "2026-12-21T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No dated results calendar could be opened; web search found no results coverage for 21 Dec 2026 and this is off-season, so no earnings signal.",
+  "evidence": [],
+  "india_read_through": "Mid-to-late December is outside the Indian results seasons (Q3 begins mid-January), so Nifty 50 results are not expected. No stock or sector earnings catalyst was identified. This is not a confirmed absence, because no exchange calendar could be read.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Unverified: an unscheduled or off-cycle result or guidance update by a Nifty heavyweight could exist that the searches missed."
+  ],
+  "missing_data": [
+    "nseindia.com board meetings: 503 on the earlier attempt, not retried",
+    "bseindia.com results calendar: 403 Forbidden",
+    "economictimes.indiatimes.com: fetch blocked",
+    "Moneycontrol, Trendlyne, Business Standard: blocked on the earlier attempt",
+    "WebSearch for 'results today 21 December 2026' and 'stocks to watch December 21 2026': returned only older-season pages, nothing dated in the window",
+    "Results announced after the 2026-12-19 close: not found",
+    "Results scheduled for 2026-12-21: not found"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "agent": "india-technicals",
+  "generated_at_ist": "2026-12-21T07:40:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Nifty closed 25,728.55 (+0.27%) inside a 25,543-25,820 range with flat-to-negative breadth and down 0.8% on the week; DMAs and RSI could not be sourced, so the read is neutral.",
+  "evidence": [
+    {"metric": "Nifty 50 previous session high (single source)", "value": 25819.60, "change_pct": null, "as_of_ist": "2026-12-18T19:03:00+05:30", "data_type": "close", "source": "Oquilia (cites NSE end-of-day files)", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-18-december-2026/llms.txt"},
+    {"metric": "Nifty 50 previous session low (single source)", "value": 25543.30, "change_pct": null, "as_of_ist": "2026-12-18T19:03:00+05:30", "data_type": "close", "source": "Oquilia (cites NSE end-of-day files)", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-18-december-2026/llms.txt"},
+    {"metric": "Nifty 50 close", "value": 25728.55, "change_pct": 0.27, "as_of_ist": "2026-12-18T19:03:00+05:30", "data_type": "close", "source": "Oquilia; matched by HDFC Sky", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-18-december-2026/llms.txt"},
+    {"metric": "Sensex close", "value": 83654.40, "change_pct": 0.08, "as_of_ist": "2026-12-18T15:30:00+05:30", "data_type": "close", "source": "HDFC Sky market close report", "url": "https://hdfcsky.com/news/market-close-report-today-december-18-2026-nifty-edges-higher-sensex-flatlines-as-oil-surge-ai-pivot-weigh"},
+    {"metric": "Bank Nifty high (single source)", "value": 64037.00, "change_pct": null, "as_of_ist": "2026-12-18T19:03:00+05:30", "data_type": "close", "source": "Oquilia", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-18-december-2026/llms.txt"},
+    {"metric": "Bank Nifty low (single source)", "value": 63229.00, "change_pct": null, "as_of_ist": "2026-12-18T19:03:00+05:30", "data_type": "close", "source": "Oquilia", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-18-december-2026/llms.txt"},
+    {"metric": "Bank Nifty close (single source)", "value": 63909.60, "change_pct": 0.52, "as_of_ist": "2026-12-18T19:03:00+05:30", "data_type": "close", "source": "Oquilia", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-18-december-2026/llms.txt"},
+    {"metric": "Nifty weekly change (week to 18 Dec)", "value": -0.8, "change_pct": -0.8, "as_of_ist": "2026-12-18T15:30:00+05:30", "data_type": "close", "source": "HDFC Sky market close report", "url": "https://hdfcsky.com/news/market-close-report-today-december-18-2026-nifty-edges-higher-sensex-flatlines-as-oil-surge-ai-pivot-weigh"},
+    {"metric": "Nifty 50 classic pivot, calculated: P=(25819.60+25543.30+25728.55)/3", "value": 25697.15, "change_pct": null, "as_of_ist": "2026-12-21T07:40:00+05:30", "data_type": "close", "source": "Calculated from previous OHLC (H 25819.60, L 25543.30, C 25728.55) using the CLAUDE.md formula; R1=25851.00, R2=25973.45, S1=25574.70, S2=25420.85", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-18-december-2026/llms.txt"},
+    {"metric": "Bank Nifty classic pivot, calculated: P=(64037.00+63229.00+63909.60)/3", "value": 63725.20, "change_pct": null, "as_of_ist": "2026-12-21T07:40:00+05:30", "data_type": "close", "source": "Calculated from previous HLC (H 64037.00, L 63229.00, C 63909.60) using the CLAUDE.md formula; R1=64221.40, R2=64533.20, S1=63413.40, S2=62917.20", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-18-december-2026/llms.txt"},
+    {"metric": "NSE advance-decline (EQ series): 1358 advanced, 1407 declined, 38 unchanged; ratio 0.97 calculated (single source)", "value": 0.97, "change_pct": null, "as_of_ist": "2026-12-18T19:03:00+05:30", "data_type": "close", "source": "Oquilia; ratio calculated 1358/1407", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-18-december-2026/llms.txt"},
+    {"metric": "Nifty Midcap 100 close (single source)", "value": 62459.70, "change_pct": 0.57, "as_of_ist": "2026-12-18T19:03:00+05:30", "data_type": "close", "source": "Oquilia", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-18-december-2026/llms.txt"},
+    {"metric": "Nifty Smallcap 100 close (single source)", "value": 20004.20, "change_pct": 0.83, "as_of_ist": "2026-12-18T19:03:00+05:30", "data_type": "close", "source": "Oquilia", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-18-december-2026/llms.txt"}
+  ],
+  "india_read_through": "Key Nifty levels: pivot 25,697, R1 25,851, R2 25,973 (calculated); S1 25,575, S2 25,421; prior-day range 25,543-25,820. A sustained move above 25,820-25,851 would end the Friday range and point to a test of 25,973. A break below 25,575 and then 25,543 would mean sellers have control and open the way to 25,421. Key Bank Nifty levels: pivot 63,725, R1 64,221, R2 64,533, S1 63,413, S2 62,917; prior-day range 63,229-64,037. Above 64,037 to 64,221 would show financials leading. Below 63,413 would put the 63,229 low in play and weigh on the Nifty. Midcap and smallcap indices gained on Friday, but the Nifty was down 0.8% on the week and breadth was slightly negative. This does not support a directional call without the moving averages and RSI.",
+  "sectors_positive": ["PSU Bank", "IT", "Oil & Gas", "Pharma"],
+  "sectors_negative": ["Realty", "Media"],
+  "risks": [
+    "conflict: NSE advance-decline 1358 adv / 1407 dec (Oquilia, 2026-12-18 19:03) vs 2025 adv / 2221 dec (HDFC Sky, 2026-12-18 close); both show more decliners than advancers, so the direction is the same",
+    "conflict: Nifty Midcap change +0.57% (Oquilia, Midcap 100, 2026-12-18) vs +0.4% (HDFC Sky, 2026-12-18); the index definitions may differ",
+    "conflict: Nifty Smallcap change +0.83% (Oquilia, Smallcap 100, 2026-12-18) vs +0.7% (HDFC Sky, 2026-12-18); the index definitions may differ",
+    "20, 50 and 200 DMA and RSI were not found, so the trend and momentum parts of the signal rules could not be applied",
+    "Several high, low and Bank Nifty values rely on a single source (Oquilia)"
+  ],
+  "missing_data": [
+    "Nifty 50 previous session open: not reported by Oquilia or HDFC Sky",
+    "Sensex open, high and low: not reported by any source found",
+    "Bank Nifty open: not reported",
+    "Sensex classic pivots: not calculated because Sensex high and low are missing",
+    "Support and resistance levels from an analyst source dated 21 Dec 2026: none found",
+    "20, 50 and 200 day moving averages for Nifty, Sensex and Bank Nifty: no sourced values",
+    "RSI(14) and MACD: no sourced values",
+    "kotakneo.com closing bell page: 403 Forbidden"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "agent": "asia-markets",
+  "generated_at_ist": "2026-12-21T07:35:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "Asia broadly higher on Monday with Nikkei and Kospi up about 1% at the open on chip strength, Hang Seng and ASX up under 1% and China flat to slightly firm.",
+  "evidence": [
+    {
+      "metric": "Nikkei 225 open (single source)",
+      "value": 61112.32,
+      "change_pct": 1.04,
+      "as_of_ist": "2026-12-21T05:30:00+05:30 (approx; article stamped 00:09 with no timezone, assumed UTC)",
+      "data_type": "live",
+      "source": "Phemex News",
+      "url": "https://phemex.com/news/article/japan-and-south-korea-stocks-open-higher-nikkei-gains-1-kospi-rises-126-107138"
+    },
+    {
+      "metric": "Kospi open (single source)",
+      "value": 5215.33,
+      "change_pct": 1.26,
+      "as_of_ist": "2026-12-21T05:30:00+05:30 (approx; article stamped 00:09 with no timezone, assumed UTC)",
+      "data_type": "live",
+      "source": "Phemex News",
+      "url": "https://phemex.com/news/article/japan-and-south-korea-stocks-open-higher-nikkei-gains-1-kospi-rises-126-107138"
+    },
+    {
+      "metric": "Hang Seng previous close (Fri 2026-12-18)",
+      "value": 22006.64,
+      "change_pct": null,
+      "as_of_ist": "2026-12-18T13:30:00+05:30 (approx close)",
+      "data_type": "close",
+      "source": "CNBC live blog (page updated Dec 20 8:41 PM EST = Dec 21 07:11 IST)",
+      "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
+    }
+  ],
+  "india_read_through": "Gains led by Korea and Japan chip names are mildly supportive for risk appetite and for foreign flows into emerging markets, and for Indian IT and electronics via the Korea and Taiwan semiconductor read. China is only marginally firm (CSI 300 about +0.1% per CNBC summary), so the read for Indian metals is neutral. Broad regional gains support a mildly positive tone, but confidence is low because several levels are missing and timestamps are loose.",
+  "sectors_positive": ["IT", "Electronics"],
+  "sectors_negative": [],
+  "risks": [
+    "CNBC summary (relative timestamps, about 2 to 3 hours before 07:11 IST) gave moves without levels: Nikkei +0.83% to +1.45%, Topix +1.36%, Kospi +0.4% to +1.0%, Kosdaq +2.03%, ASX 200 +0.62% to +0.85%, Hang Seng +0.93%, CSI 300 +0.12%. These are not placed in evidence because no level or exact time was available.",
+    "conflict: Nikkei 225 change +1.04% (Phemex, ~05:30) vs +0.83% and +1.45% (CNBC, relative times); Kospi +1.26% (Phemex, ~05:30) vs +0.4% and +1% (CNBC); these are likely different times in a fast market.",
+    "Phemex timezone is unstated and the assumption of UTC is unverified.",
+    "Japan and Korea moves are chip-driven and less region-wide, so are less relevant to India. Previous Nikkei close was reportedly 60,482.35 per CNBC, so open levels need checking against it.",
+    "Overall breadth could not be fully counted because Taiex, STI, Shanghai Composite and TOPIX levels were not found."
+  ],
+  "missing_data": [
+    "TOPIX level: only a change figure from CNBC, no level or exact time",
+    "Hang Seng live level: only futures at 22,055 and a +0.93% change, no timestamped level",
+    "Hang Seng Tech: not found",
+    "Shanghai Composite: not found",
+    "CSI 300 level: only +0.12% change from CNBC, no level or time",
+    "Taiex: not found",
+    "ASX 200 level: only change from CNBC, no level",
+    "Straits Times Index: not found",
+    "Exchange sites (jpx, hkex, krx, sse, twse) not fetched; no holiday information found for any market",
+    "cnbc.com/world-markets page had no index values"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "agent": "commodities",
+  "generated_at_ist": "2026-12-21T07:50:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "Brent about $90.6 (+0.7%) on a single delayed-quote source, mildly bearish for India via oil import bill, rupee and inflation; gold and copper firm.",
+  "evidence": [
+    {"metric": "Brent crude (CFD, USD/bbl) - single source", "value": 90.639, "change_pct": 0.69, "as_of_ist": "2026-12-21 (page dated 21 Dec, no time of day shown; fetched ~07:45 IST)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/brent-crude-oil"},
+    {"metric": "WTI crude (CFD, USD/bbl) - single source", "value": 81.30, "change_pct": 0.75, "as_of_ist": "2026-12-21 (no time of day shown; fetched ~07:45 IST)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/crude-oil"},
+    {"metric": "Natural gas (USD/MMBtu) - single source", "value": 3.5119, "change_pct": -1.65, "as_of_ist": "2026-12-21 (no time of day shown; fetched ~07:45 IST)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/natural-gas"},
+    {"metric": "Gold (USD/oz) - single source", "value": 3665.81, "change_pct": 0.31, "as_of_ist": "2026-12-21 (no time of day shown; fetched ~07:45 IST)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/gold"},
+    {"metric": "Silver (USD/oz) - single source", "value": 43.16, "change_pct": 0.64, "as_of_ist": "2026-12-21 (no time of day shown; fetched ~07:45 IST)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/silver"},
+    {"metric": "Copper (USD/lb) - single source", "value": 5.46, "change_pct": 1.42, "as_of_ist": "2026-12-21 (no time of day shown; fetched ~07:45 IST)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/copper"},
+    {"metric": "Aluminium (USD/t, last close, single source)", "value": 2744.20, "change_pct": 0.67, "as_of_ist": "2026-12-18 (Friday; page updated 21 Dec, no time shown)", "data_type": "close", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/aluminum"}
+  ],
+  "india_read_through": "Brent is up about 0.7% to roughly $90.6, which maps to -1 on the crude guide. A higher oil price widens India's trade deficit, pressures the rupee and adds to fuel-linked inflation. OMCs (BPCL, HPCL, IOC) face margin pressure if retail prices stay fixed. Paints, tyres and aviation face higher input costs (crude derivatives, ATF). Upstream names (ONGC, Oil India) gain from better realisations. Firm copper and aluminium help metal stocks (Hindalco, Vedanta, Hindustan Copper, NALCO), but matter less for the index than crude. Gold up 0.3% is mildly positive for gold financiers (Muthoot, Manappuram) and raises India's gold import bill. Natural gas is down 1.65%, a mild relief for gas utilities and fertiliser and city-gas input costs.",
+  "sectors_positive": ["Upstream oil (ONGC, Oil India)", "Metals (Hindalco, Vedanta, Hindustan Copper, NALCO)", "Gold financiers (Muthoot, Manappuram)"],
+  "sectors_negative": ["OMCs (BPCL, HPCL, IOC)", "Paints", "Aviation", "Tyres"],
+  "risks": [
+    "single source: all values come from Trading Economics CFD quotes, which show no time of day, and they are not official ICE or NYMEX settlements.",
+    "conflict: Brent 90.639 (+0.69%) vs 90.47 (+0.50%) vs 90.688 (+0.74%) within Trading Economics page sections; the sections likely reflect different snapshot times.",
+    "conflict: Brent 90.639 (Trading Economics, 2026-12-21) vs about 89.66 (sector-rotation agent, source unverified); the latter was not verified and is not used.",
+    "Kalshi pages cited Brent at 88.85 at 18:00 UTC on Dec 18; the Monday move is relative to Friday's close, so the weekend gap is not confirmed.",
+    "Aluminium is a Friday close, not an overnight value. Copper is quoted in USD/lb (COMEX-style CFD).",
+    "Geopolitical risk from Gulf tanker attacks and reduced Hormuz traffic could extend the oil rally."
+  ],
+  "missing_data": [
+    "No exchange-timestamped quote for any item. Trading Economics shows only the date. Reuters, CNBC, Investing.com, MCX and Bloomberg were not fetched, and a WebSearch for Brent returned only undated or older quotes.",
+    "tradingeconomics.com/commodities table returned Loading with no prices.",
+    "Dollar index was not retrieved.",
+    "Aluminium has no Monday overnight value."
+  ]
+}

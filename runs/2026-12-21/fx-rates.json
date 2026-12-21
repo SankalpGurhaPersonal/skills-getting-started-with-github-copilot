@@ -1,0 +1,39 @@
+{
+  "agent": "fx-rates",
+  "generated_at_ist": "2026-12-21T07:40:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "medium",
+  "headline": "Rupee closed at 92.38 after a third straight loss, with DXY near 106, US 10-year near 4.98% and a January Fed hike priced, which is a mild headwind for FPI flows.",
+  "evidence": [
+    {"metric": "USD/INR onshore spot close (Fri 18 Dec; day change +11 paise from 92.27; week -16 paise; high 92.49, low 92.15)", "value": 92.38, "change_pct": 0.12, "as_of_ist": "2026-12-18T20:45:00+05:30", "data_type": "close", "source": "PTI via The Week", "url": "https://www.theweek.in/wire-updates/business/2026/12/18/rupee-falls-11-paise-to-close-at-92-38-against-us-dollar.html"},
+    {"metric": "US Dollar Index (DXY) at Friday close, per PTI", "value": 106.09, "change_pct": 0.04, "as_of_ist": "2026-12-18T20:45:00+05:30", "data_type": "close", "source": "PTI via The Week", "url": "https://www.theweek.in/wire-updates/business/2026/12/18/rupee-falls-11-paise-to-close-at-92-38-against-us-dollar.html"},
+    {"metric": "USD/JPY (single source)", "value": 161.712, "change_pct": -0.01, "as_of_ist": "2026-12-21T07:35:00+05:30", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/japan/currency"},
+    {"metric": "USD/CNY onshore, used as proxy because no CNH quote was found (single source)", "value": 6.7117, "change_pct": -0.01, "as_of_ist": "2026-12-21T07:35:00+05:30", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/china/currency"},
+    {"metric": "US 10-year Treasury yield, % (up about 9 bp on the week; single source)", "value": 4.98, "change_pct": null, "as_of_ist": "2026-12-21T07:35:00+05:30", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/united-states/government-bond-yield"},
+    {"metric": "US 2-year Treasury yield, % (single source)", "value": 4.82, "change_pct": null, "as_of_ist": "2026-12-21T07:35:00+05:30", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/united-states/2-year-note-yield"},
+    {"metric": "India 10-year G-sec yield, % (daily change +0.01; single source)", "value": 7.241, "change_pct": null, "as_of_ist": "2026-12-18T00:00:00+05:30", "data_type": "close", "source": "Trading Economics", "url": "https://tradingeconomics.com/india/government-bond-yield"},
+    {"metric": "RBI policy repo rate, % (MPC 4 Dec 2026, 50 bp hike, vote 5-1, stance calibrated tightening; previous 5.50)", "value": 6.0, "change_pct": null, "as_of_ist": "2026-12-04T00:00:00+05:30", "data_type": "close", "source": "Moneylife", "url": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"},
+    {"metric": "FII net equity purchases Fri 18 Dec, Rs crore", "value": 4126.17, "change_pct": null, "as_of_ist": "2026-12-18T20:45:00+05:30", "data_type": "close", "source": "PTI via The Week", "url": "https://www.theweek.in/wire-updates/business/2026/12/18/rupee-falls-11-paise-to-close-at-92-38-against-us-dollar.html"}
+  ],
+  "india_read_through": "A softer rupee for three sessions, DXY above 106 and a US 10-year near 4.98% with about 85% odds of a January Fed hike keep global yields restrictive, which is a mild drag on FPI flows. Friday's FII buying of Rs 4,126 crore and a Rs 16 paise weekly rupee gain limit the damage. Rate-sensitive sectors (banks, NBFCs, realty, autos) face pressure from a 7.24% 10-year, a 6.00% repo with a tightening stance, and CPI at 6.17%, which is above the RBI's 6% limit. Exporters (IT, pharma) gain from the weaker rupee. Oil importers and OMCs lose with Brent near $89.",
+  "sectors_positive": ["IT", "Pharma"],
+  "sectors_negative": ["Banks", "NBFCs", "Realty", "Autos", "Oil marketing companies"],
+  "risks": [
+    "conflict: RBI December repo rate 6.00% (Moneylife and most outlets, 2026-12-04) vs 5.75% (Goodreturns headline, 2026-12-04); the 6.00% figure is used",
+    "conflict: USD/INR Fri close 92.38 (PTI, 2026-12-18 20:45 IST) vs 92.35 provisional (Free Press Journal, 2026-12-18); different reporting times, PTI used",
+    "A Fed hike in January is priced at about 85%, so a hot US data print could push yields and DXY higher",
+    "USD/JPY at about 161.7 raises the chance of Japanese intervention and a sudden dollar reversal",
+    "Brent near $89 and a US-China trade truce expiring 10 Jan 2027 are external risks",
+    "Trading Economics values dated 21 Dec are weekend or early-Asia quotes and may move at the open"
+  ],
+  "missing_data": [
+    "USD/INR NDF: no source found",
+    "RBI reference rate and FBIL rate: not retrieved (rbi.org.in policy page returned an error)",
+    "USD/CNH offshore quote: not available, onshore USD/CNY used as proxy",
+    "US Treasury par yield curve (home.treasury.gov): table did not load, Trading Economics used instead",
+    "CNBC quote pages for US10Y and DXY: content did not load",
+    "Reported RBI FX intervention: none reported in sources found; reserves rose $3.454bn to $702.042bn in the week to 11 Dec",
+    "US 10-year and 2-year daily change figures: not reliably available"
+  ]
+}

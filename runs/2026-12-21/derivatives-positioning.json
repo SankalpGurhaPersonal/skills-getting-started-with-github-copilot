@@ -1,0 +1,41 @@
+{
+  "agent": "derivatives-positioning",
+  "generated_at_ist": "2026-12-21T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Balanced positioning into Monday: Nifty PCR 0.83, VIX 14.16 easing, fresh puts at 25,500 offset by fresh calls at 25,600, futures short build-up with 46-point premium; range 25,500-26,000.",
+  "evidence": [
+    {"metric": "India VIX (single source)", "value": 14.16, "change_pct": null, "change_abs": -0.42, "as_of_ist": "2026-12-18T15:30:00+05:30", "data_type": "close", "source": "Axis Direct Daily Derivatives Report 18 Dec 2026 (NSE bhavcopy data)", "url": "https://investmentguruindia.com/editorial/uploads/news-pdf/27f28897_Daily Derivative Insight - Dec 18 2026_18-12-2026_08.pdf"},
+    {"metric": "Nifty PCR (OI) (single source)", "value": 0.83, "change_pct": null, "change_abs": 0.04, "as_of_ist": "2026-12-18T15:30:00+05:30", "data_type": "close", "source": "Axis Direct Daily Derivatives Report 18 Dec 2026", "url": "https://investmentguruindia.com/editorial/uploads/news-pdf/27f28897_Daily Derivative Insight - Dec 18 2026_18-12-2026_08.pdf"},
+    {"metric": "Bank Nifty PCR (OI) (single source)", "value": 0.84, "change_pct": null, "change_abs": 0.05, "as_of_ist": "2026-12-18T15:30:00+05:30", "data_type": "close", "source": "Axis Direct Daily Derivatives Report 18 Dec 2026", "url": "https://investmentguruindia.com/editorial/uploads/news-pdf/27f28897_Daily Derivative Insight - Dec 18 2026_18-12-2026_08.pdf"},
+    {"metric": "Nifty highest call OI strike, current weekly expiry (single source)", "value": 26000, "change_pct": null, "as_of_ist": "2026-12-18T15:30:00+05:30", "data_type": "close", "source": "Axis Direct Daily Derivatives Report 18 Dec 2026 (chart ~2.0 lakh contracts)", "url": "https://investmentguruindia.com/editorial/uploads/news-pdf/27f28897_Daily Derivative Insight - Dec 18 2026_18-12-2026_08.pdf"},
+    {"metric": "Nifty highest put OI strike, current weekly expiry (single source)", "value": 25000, "change_pct": null, "as_of_ist": "2026-12-18T15:30:00+05:30", "data_type": "close", "source": "Axis Direct Daily Derivatives Report 18 Dec 2026 (text); nearest large put wall in chart is 25,500 at ~1.3 lakh", "url": "https://investmentguruindia.com/editorial/uploads/news-pdf/27f28897_Daily Derivative Insight - Dec 18 2026_18-12-2026_08.pdf"},
+    {"metric": "Nifty OI change at 25,600 Call (largest call addition, contracts) (single source)", "value": 50000, "change_pct": null, "as_of_ist": "2026-12-18T15:30:00+05:30", "data_type": "close", "source": "Axis Direct Daily Derivatives Report 18 Dec 2026 (chart label ~50K)", "url": "https://investmentguruindia.com/editorial/uploads/news-pdf/27f28897_Daily Derivative Insight - Dec 18 2026_18-12-2026_08.pdf"},
+    {"metric": "Nifty OI change at 25,500 Put (largest put addition, contracts) (single source)", "value": 49000, "change_pct": null, "as_of_ist": "2026-12-18T15:30:00+05:30", "data_type": "close", "source": "Axis Direct Daily Derivatives Report 18 Dec 2026 (chart label ~49K)", "url": "https://investmentguruindia.com/editorial/uploads/news-pdf/27f28897_Daily Derivative Insight - Dec 18 2026_18-12-2026_08.pdf"},
+    {"metric": "Nifty OI change at 25,800 Put (put unwinding, contracts) (single source)", "value": -27000, "change_pct": null, "as_of_ist": "2026-12-18T15:30:00+05:30", "data_type": "close", "source": "Axis Direct Daily Derivatives Report 18 Dec 2026 (chart label ~-27K)", "url": "https://investmentguruindia.com/editorial/uploads/news-pdf/27f28897_Daily Derivative Insight - Dec 18 2026_18-12-2026_08.pdf"},
+    {"metric": "Bank Nifty highest call / put OI strikes, monthly expiry (64,000 Call / 63,000 Put) (single source)", "value": 64000, "change_pct": null, "as_of_ist": "2026-12-18T15:30:00+05:30", "data_type": "close", "source": "Axis Direct Daily Derivatives Report 18 Dec 2026 (value is the call strike; put strike 63,000)", "url": "https://investmentguruindia.com/editorial/uploads/news-pdf/27f28897_Daily Derivative Insight - Dec 18 2026_18-12-2026_08.pdf"},
+    {"metric": "Nifty futures premium to spot, points (single source)", "value": 46, "change_pct": null, "change_abs": -20, "as_of_ist": "2026-12-18T15:30:00+05:30", "data_type": "close", "source": "Axis Direct Daily Derivatives Report 18 Dec 2026", "url": "https://investmentguruindia.com/editorial/uploads/news-pdf/27f28897_Daily Derivative Insight - Dec 18 2026_18-12-2026_08.pdf"},
+    {"metric": "Nifty futures settlement (single source)", "value": 25707, "change_pct": -0.1, "as_of_ist": "2026-12-18T15:30:00+05:30", "data_type": "close", "source": "Axis Direct Daily Derivatives Report 18 Dec 2026", "url": "https://investmentguruindia.com/editorial/uploads/news-pdf/27f28897_Daily Derivative Insight - Dec 18 2026_18-12-2026_08.pdf"},
+    {"metric": "Nifty futures OI (contracts); inference: Short Build-Up (single source)", "value": 13904085, "change_pct": 0.1, "as_of_ist": "2026-12-18T15:30:00+05:30", "data_type": "close", "source": "Axis Direct Daily Derivatives Report 18 Dec 2026", "url": "https://investmentguruindia.com/editorial/uploads/news-pdf/27f28897_Daily Derivative Insight - Dec 18 2026_18-12-2026_08.pdf"},
+    {"metric": "Bank Nifty futures inference: Short Covering (OI -3.5%, price +0.46%) (single source)", "value": 63799, "change_pct": 0.46, "as_of_ist": "2026-12-18T15:30:00+05:30", "data_type": "close", "source": "Axis Direct Daily Derivatives Report 18 Dec 2026", "url": "https://investmentguruindia.com/editorial/uploads/news-pdf/27f28897_Daily Derivative Insight - Dec 18 2026_18-12-2026_08.pdf"},
+    {"metric": "Nifty ATM implied volatility % (single source)", "value": 12.48, "change_pct": null, "change_abs": -1.17, "as_of_ist": "2026-12-18T15:30:00+05:30", "data_type": "close", "source": "Axis Direct Daily Derivatives Report 18 Dec 2026", "url": "https://investmentguruindia.com/editorial/uploads/news-pdf/27f28897_Daily Derivative Insight - Dec 18 2026_18-12-2026_08.pdf"},
+    {"metric": "Nifty futures-chart spot reference (single source)", "value": 25660.25, "change_pct": null, "as_of_ist": "2026-12-18T15:30:00+05:30", "data_type": "close", "source": "Axis Direct Daily Derivatives Report 18 Dec 2026 (strike chart header)", "url": "https://investmentguruindia.com/editorial/uploads/news-pdf/27f28897_Daily Derivative Insight - Dec 18 2026_18-12-2026_08.pdf"}
+  ],
+  "india_read_through": "Open interest points to a Nifty range of about 25,500 to 26,000, with 25,500 (put wall, heavy fresh put writing) as first support and 25,600-25,800 as near resistance (fresh call writing at 25,600, large call OI at 25,800) and 26,000 as the major resistance. The Nifty reference level was 25,660 at Friday's close, inside that band. VIX at 14.16 and falling implies an expected daily move of roughly 0.9 percent (14.16/sqrt(252)), and ATM IV of 12.48 is lower, so no stress premium. PCR of 0.83 is mid-range, not extreme. Futures short build-up is mildly cautious, but the 46-point premium and Bank Nifty short covering are mild offsets. Net: balanced, no directional edge from derivatives.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "single source: all figures come from one Axis Direct report based on NSE bhavcopy; nseindia.com returned 503 and was not corroborated",
+    "Data is the Friday 18 Dec close; no fresher intraday or Monday pre-open option data was found, and the weekend gap means global news can shift positioning",
+    "The 25,000 put strike named in the report text is far below spot; the nearest large put wall in the chart is 25,500, so support reads are based on chart labels that are approximate",
+    "Expiry status could not be sourced, so expiry-day effects cannot be assessed; confidence kept low"
+  ],
+  "missing_data": [
+    "nseindia.com option-chain API 503 (tried once; no retry needed as fallbacks found)",
+    "Max pain for current expiry: not found in any source",
+    "Expiry status (nearest weekly and monthly expiry dates, expiry-day flag): not stated in the source and not verified from an exchange page, so left out",
+    "Bank Nifty and Nifty PCR and VIX for Monday 21 Dec pre-open: not yet available",
+    "Exact OI contract counts at key strikes: only chart-label approximations available"
+  ]
+}

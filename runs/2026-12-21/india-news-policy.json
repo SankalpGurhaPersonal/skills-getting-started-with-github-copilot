@@ -1,0 +1,24 @@
+{
+  "agent": "india-news-policy",
+  "generated_at_ist": "2026-12-21T07:55:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No verified index-moving RBI, SEBI, government or Nifty-constituent news found since Friday's close; default neutral.",
+  "evidence": [],
+  "india_read_through": "RBI and SEBI primary listings show only routine items (28-day VRR auction on 21 Dec, T-bill and G-sec auction results, a SEBI advertisement-code circular, MPC minutes and a Central Board meeting dated 18 Dec). None could be timestamped inside the overnight window, and none is a clear sector-level surprise. No sector call.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "RBI listing shows Dec 18 releases (MPC minutes for Dec 2-4, 626th Central Board meeting, 28-day VRR auction on Dec 21) without times, so they may predate the 15:30 IST Dec 18 close and already be priced in.",
+    "SEBI listing shows a Dec 18 circular, Common Advertisement Code for Specified SEBI Regulated Entities, with no time. It is routine.",
+    "Absence of news in search results does not prove there was none: stock-news aggregators and Business Standard were not retrievable for Dec 19-21."
+  ],
+  "missing_data": [
+    "Corporate news for Nifty constituents (deals, filings, rating changes, block deals, management changes): web searches returned no items dated Dec 19-21, 2026",
+    "business-standard.com/markets/news 403",
+    "PIB, NSE and BSE announcement feeds were not checked in this retry",
+    "Publication times (IST) for RBI and SEBI Dec 18 items not shown on listing pages",
+    "Government tax, trade and tariff changes dated Dec 19-21: none found"
+  ]
+}

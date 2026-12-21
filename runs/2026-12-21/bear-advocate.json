@@ -1,0 +1,53 @@
+{
+  "agent": "bear-advocate",
+  "generated_at_ist": "2026-12-21T08:00:00+05:30",
+  "status": "complete",
+  "signal": null,
+  "thesis": "The bullish score rests mostly on one global risk-on theme (Friday's US/Europe rally echoed in Asia), measured by a GIFT Nifty quote the verifier suspects is stale. Under it, FIIs hold a widening index-futures net short, the rupee has fallen three sessions in a row under a strong dollar and high US yields, and the Nifty lost 0.8% on the week with negative breadth. Together these allow an early gap to fade into a close below 25,728.55, but the case is weak.",
+  "best_facts": [
+    {
+      "fact": "FIIs held a net short of 98,193 index-futures contracts (long share 23.7%), and the short has widened by 15,443 contracts since 11 Dec. This contrasts with their cash buying and suggests hedged or bearish positioning. Data is one session stale (17 Dec), and the report notes the short may be a hedge.",
+      "source_file": "runs/2026-12-21/institutional-flows.json",
+      "metric": "FII index futures net position provisional, 17 Dec (net short contracts; long share 23.7%; widened by 15,443 contracts since 11 Dec)",
+      "value": -98193,
+      "as_of_ist": "2026-12-17T20:00:00+05:30"
+    },
+    {
+      "fact": "The rupee closed weaker for a third straight session at 92.38/USD. The same report shows DXY 106.09, a US 10-year yield of 4.98% (verified by data-verifier) and about 85% odds of a January Fed hike, which add up to a restrictive global-rate backdrop for FPI flows. These items share one cause (a strong dollar and Fed tightening), so they count as one fact.",
+      "source_file": "runs/2026-12-21/fx-rates.json",
+      "metric": "USD/INR onshore spot close (Fri 18 Dec; day change +11 paise from 92.27; week -16 paise; high 92.49, low 92.15)",
+      "value": 92.38,
+      "as_of_ist": "2026-12-18T20:45:00+05:30"
+    },
+    {
+      "fact": "The Nifty fell 0.8% in the week to 18 Dec. Even on Friday's +0.27% up day, breadth was negative: 1,358 advances against 1,407 declines, a ratio of 0.97. HDFC Sky also showed more decliners than advancers. The underlying trend into Monday is soft.",
+      "source_file": "runs/2026-12-21/india-technicals.json",
+      "metric": "Nifty weekly change (week to 18 Dec)",
+      "value": -0.8,
+      "as_of_ist": "2026-12-18T15:30:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "An independent source confirms GIFT Nifty at or above about 25,825 before the 09:15 IST open on 21 Dec. That would remove the verifier's stale-quote doubt and confirm a real gap-up of about +0.38%.",
+    "The Nifty holds above the 18 Dec high of 25,819.60 and the calculated R1 of 25,851 after the opening hour (by about 10:15 IST on 21 Dec), and then closes at 15:30 IST above the previous close of 25,728.55.",
+    "The Nifty stays above the calculated pivot of 25,697.15 and the 25,600 fresh-call strike all session. A bear case needs a fade below 25,697 and then below 25,575 (S1) and 25,543.30 (the 18 Dec low).",
+    "NSE participant-wise OI data released after the 21 Dec close (around 20:00 IST) shows FIIs sharply reducing their index-futures net short of 98,193.",
+    "Brent's single-source rise to 90.64 is not confirmed, or Brent trades back near Friday's roughly 89.1 to 89.5 by the 09:15 IST open. That would remove the oil leg of the macro headwind.",
+    "FII provisional cash flows for 21 Dec (released in the evening IST) are strongly positive again, extending the Rs 10,393 crore 5-session inflow."
+  ],
+  "counter_arguments": [
+    "Broad global risk-on: S&P 500 +1.44%, Nasdaq Composite +1.92% (verified), Europe up about 1%, Nikkei and Kospi up about 1% at the open on 21 Dec. This is real. It matters less than the score suggests because it is one theme counted across four agents (combined weight 48), and US futures were only about +0.1% at 04:30 IST, so follow-through is weak.",
+    "GIFT Nifty points to a raw gap-up of about +97 points (+0.38%). This is the strongest bull input (weight 20). It matters less because data-verifier flags the quote as a suspected stale snapshot (change 0.00, previous close equals last price, no contract month), the basis is unmeasured, and the child itself says a basis of 0.2% or more would cut its signal to 0. Even if accurate, a gap-up predicts the open, not the close versus 25,728.55.",
+    "Strong FII cash buying: +Rs 4,126.17 crore on 18 Dec (verified) and +Rs 10,393 crore over 5 sessions. This is the best domestic bull fact and directly weakens the bear case. It matters less only partly: the widening futures net short suggests the cash buying may be hedged, and DIIs sold about Rs 890 crore over the same 5 sessions (the 18 Dec DII figure is unverified).",
+    "Derivatives look calm: India VIX was falling (the verifier corrects the 18 Dec close to 13.42, down 5.65%), ATM IV is 12.48, and PCR of 0.83 is mid-range. Low volatility does not support a stress-driven selloff. The verifier says this data is probably one session old.",
+    "Midcap 100 (+0.57%) and Smallcap 100 (+0.83%) outperformed on 18 Dec, so risk appetite in broader markets is intact.",
+    "No negative India-specific news, policy or earnings catalyst was found for 19 to 21 Dec, so the bear case has no local trigger."
+  ],
+  "double_counting_notes": [
+    "Bull-side grouping (used against the score): GIFT Nifty (+1, weight 20), us-markets (+1, weight 15), asia-markets (+1, weight 10) and europe-markets (+1, weight 3) largely reflect one overnight cause, Friday's broad Western risk-on rally carried into Monday Asia. In the scorer they count as four independent signals worth 24 of the +18 points.",
+    "Bear-side grouping: the rupee's third straight loss, DXY 106.09, the US 10-year at 4.98%, January Fed-hike pricing (fx-rates) and higher Brent (commodities) all reflect the dollar, rates and oil import bill. PTI ties the rupee fall to both the strong greenback and costly crude. They are counted once (best fact 2). The Brent rise itself is single-source and unverified, so it is not used as a separate fact.",
+    "Nifty futures short build-up (derivatives-positioning) and the FII index-futures net short (institutional-flows) describe overlapping futures positioning, so they are counted once (best fact 1). The derivatives-positioning version is also flagged by data-verifier as probably 17 Dec data, not 18 Dec, so it is not cited.",
+    "The weak US-futures follow-through (+0.1%) and the doubtful GIFT Nifty quote are treated as weaknesses in the bull case, not as separate bearish facts."
+  ],
+  "case_strength": "weak"
+}

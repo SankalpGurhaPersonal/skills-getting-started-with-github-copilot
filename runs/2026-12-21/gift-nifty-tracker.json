@@ -1,0 +1,64 @@
+{
+  "agent": "gift-nifty-tracker",
+  "generated_at_ist": "2026-12-21T07:40:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "GIFT Nifty snapshot 25,825.50 implies a raw gap-up of about +97 points (+0.38%) over the 25,728.55 close, but contract month, basis and overnight hold/fade are unverified.",
+  "evidence": [
+    {
+      "metric": "GIFT Nifty last price (single source; change shown as 0.00, contract month not stated)",
+      "value": 25825.5,
+      "change_pct": 0.0,
+      "as_of_ist": "2026-12-21T07:35:00+05:30",
+      "data_type": "delayed",
+      "source": "Niftytrader GIFT Nifty live page (public snapshot)",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    },
+    {
+      "metric": "Nifty 50 previous close, 18 Dec 2026 (single source, cites NSE end-of-day files)",
+      "value": 25728.55,
+      "change_pct": 0.27,
+      "as_of_ist": "2026-12-18T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Oquilia",
+      "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-18-december-2026"
+    },
+    {
+      "metric": "Implied gap, GIFT Nifty minus previous close (computed, unadjusted for basis)",
+      "value": 96.95,
+      "change_pct": 0.377,
+      "as_of_ist": "2026-12-21T07:35:00+05:30",
+      "data_type": "delayed",
+      "source": "Computed from the two items above",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    },
+    {
+      "metric": "Nifty futures, 29 Dec 2026 expiry (single source; NSE contract, not GIFT)",
+      "value": 25802,
+      "change_pct": null,
+      "as_of_ist": "2026-12-21T07:35:00+05:30",
+      "data_type": "delayed",
+      "source": "Niftytrader GIFT Nifty live page",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    }
+  ],
+  "india_read_through": "Raw implied opening gap for the Nifty 50 is about +97 points (+0.38%), pointing to a modest gap-up near 25,825. The basis is not quantified, so the true gap is probably smaller. Whether it holds into the cash session cannot be judged, because the overnight high/low and the US-close level were not found.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "GIFT Nifty change shows 0.00 against a previous close of 25,825.5, so the page may be a stale or reset snapshot rather than a live quote.",
+    "Active GIFT Nifty contract month is not stated.",
+    "Normal futures basis was not measured. Spot Nifty at the time of the Nifty futures quote was not found, so the adjusted gap is unknown. The signal of +1 uses the raw +0.38%, which falls in the +0.15% to +0.5% band. Any basis of 0.2% or more would take it to 0.",
+    "Overnight held/faded status is unknown, so no fade step-down was applied.",
+    "Both price and previous close are single-source, from non-primary sites."
+  ],
+  "missing_data": [
+    "GIFT Nifty active contract month: not stated on the source page",
+    "GIFT Nifty overnight high/low and US-close level: not found",
+    "NSE IX (nseix.com) primary quote: not retrieved",
+    "NSE official close from nseindia.com: not retrieved, secondary source used",
+    "Session status (which GIFT Nifty session is trading at 07:35 IST): not confirmed by a source",
+    "Futures basis: spot Nifty at the quote time not found"
+  ]
+}

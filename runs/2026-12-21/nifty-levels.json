@@ -1,0 +1,58 @@
+{
+  "agent": "nifty-levels",
+  "generated_at_ist": "2026-12-21T07:45:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Pivot map from the 18 Dec close: Nifty pivot 25,697 with 25,820-25,851 resistance; option OI, GIFT Nifty, moving averages and swings were not found.",
+  "evidence": [
+    {"metric": "Nifty 50 previous session H/L/C (18 Dec 2026): H 25819.60, L 25543.30, C 25728.55, +68.30 (+0.27%); single source; open not found", "value": 25728.55, "change_pct": 0.27, "as_of_ist": "2026-12-18T19:03:00+05:30", "data_type": "close", "source": "Oquilia (cites NSE end-of-day files)", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-18-december-2026"},
+    {"metric": "Nifty Bank previous session H/L/C (18 Dec 2026): H 64037.00, L 63229.00, C 63909.60, +329.85 (+0.52%); single source; open not found", "value": 63909.60, "change_pct": 0.52, "as_of_ist": "2026-12-18T19:03:00+05:30", "data_type": "close", "source": "Oquilia (cites NSE end-of-day files)", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-18-december-2026"},
+    {"metric": "Nifty pivots, inputs H 25819.60 L 25543.30 C 25728.55: P=(25819.60+25543.30+25728.55)/3=77091.45/3=25697.15; range=276.30; R1=2*25697.15-25543.30=25851.00; S1=2*25697.15-25819.60=25574.70; R2=25697.15+276.30=25973.45; S2=25697.15-276.30=25420.85; R3=25819.60+2*(25697.15-25543.30)=25819.60+307.70=26127.30; S3=25543.30-2*(25819.60-25697.15)=25543.30-244.90=25298.40; single source OHLC", "value": 25697.15, "change_pct": null, "as_of_ist": "2026-12-21T07:45:00+05:30", "data_type": "close", "source": "calculated", "url": ""},
+    {"metric": "Bank Nifty pivots, inputs H 64037.00 L 63229.00 C 63909.60: P=(64037.00+63229.00+63909.60)/3=191175.60/3=63725.20; range=808.00; R1=2*63725.20-63229.00=64221.40; S1=2*63725.20-64037.00=63413.40; R2=63725.20+808=64533.20; S2=63725.20-808=62917.20; R3=64037.00+2*(63725.20-63229.00)=64037.00+992.40=65029.40; S3=63229.00-2*(64037.00-63725.20)=63229.00-623.60=62605.40; single source OHLC", "value": 63725.20, "change_pct": null, "as_of_ist": "2026-12-21T07:45:00+05:30", "data_type": "close", "source": "calculated", "url": ""}
+  ],
+  "india_read_through": "Nifty closed 25,728.55, just above the pivot 25,697. Nearest levels are 25,697 and 25,575 below, and 25,820 and 25,851 above. A hold above 25,697 keeps a mild upward bias toward 25,820-25,851. A close below 25,575 (S1, near the 25,543 prior low) would turn the day weak. Bank Nifty closed 63,909.60 with pivot 63,725, resistance 64,037 and 64,221, and support 63,413. The ranges use pivots only because OI, GIFT Nifty and swing data were not found. Treat them as indicative.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Strength is not rated strong anywhere. Prior-day high, low and the pivots all come from the same OHLC, so they are not independent methods, and no option OI levels were found to confirm them.",
+    "Expected open is null because no GIFT Nifty value was found. The nearest-level lists are anchored to the previous close instead."
+  ],
+  "missing_data": [
+    "Nifty and Bank Nifty 18 Dec open: not stated on oquilia.com; other pages not retrieved",
+    "Option OI (max put OI, max call OI, max pain) for the nearest expiry, 29 Dec 2026: no dated source found",
+    "GIFT Nifty last price and implied open for 21 Dec 2026: no source found",
+    "5 and 20 session swing high and low: session OHLC history not retrieved",
+    "20, 50 and 200 DMA: no sourced value found",
+    "kotakneo.com closing bell page 403"
+  ],
+  "levels": {
+    "nifty": {
+      "previous_close": 25728.55,
+      "expected_open": null,
+      "supports": [
+        {"level": 25697.15, "strength": "normal", "methods": ["classic pivot P"], "if_broken": "Loses the day's pivot, so the bias turns weak toward 25,575"},
+        {"level": 25574.70, "strength": "normal", "methods": ["classic pivot S1", "prior-day low 25543.30 nearby (same OHLC)"], "if_broken": "Opens a slide toward S2 25,421"}
+      ],
+      "resistances": [
+        {"level": 25819.60, "strength": "normal", "methods": ["prior-day high"], "if_broken": "Momentum opens toward R1 25,851 and R2 25,973"},
+        {"level": 25851.00, "strength": "normal", "methods": ["classic pivot R1"], "if_broken": "Targets R2 25,973"}
+      ],
+      "pivots": {"P": 25697.15, "R1": 25851.00, "R2": 25973.45, "R3": 26127.30, "S1": 25574.70, "S2": 25420.85, "S3": 25298.40},
+      "likely_range": [25574.70, 25851.00]
+    },
+    "banknifty": {
+      "previous_close": 63909.60,
+      "supports": [
+        {"level": 63725.20, "strength": "normal", "methods": ["classic pivot P"], "if_broken": "Loses the pivot, so the bias turns weak toward 63,413"},
+        {"level": 63413.40, "strength": "normal", "methods": ["classic pivot S1", "prior-day low 63229 nearby (same OHLC)"], "if_broken": "Opens a slide toward S2 62,917"}
+      ],
+      "resistances": [
+        {"level": 64037.00, "strength": "normal", "methods": ["prior-day high"], "if_broken": "Momentum opens toward R1 64,221"},
+        {"level": 64221.40, "strength": "normal", "methods": ["classic pivot R1"], "if_broken": "Targets R2 64,533"}
+      ],
+      "pivots": {"P": 63725.20, "R1": 64221.40, "R2": 64533.20, "R3": 65029.40, "S1": 63413.40, "S2": 62917.20, "S3": 62605.40},
+      "likely_range": [63413.40, 64221.40]
+    }
+  }
+}

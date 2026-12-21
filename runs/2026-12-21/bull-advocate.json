@@ -1,0 +1,55 @@
+{
+  "agent": "bull-advocate",
+  "generated_at_ist": "2026-12-21T08:00:00+05:30",
+  "status": "complete",
+  "signal": null,
+  "thesis": "A broad global risk-on move (Wall Street +1.4% on Friday, carried into Monday Asia with Nikkei and Kospi up about 1%), together with heavy verified FII cash buying on 18 Dec, favours a modest gap-up and a Nifty close above 25,728.55. The case is weak because almost all of the bullish score comes from one overnight cause, the GIFT Nifty gap is unconfirmed, and Sunday US futures barely moved.",
+  "best_facts": [
+    {
+      "fact": "Wall Street closed Friday sharply higher, with all 11 S&P sectors up; the close was cross-checked by data-verifier against La Nacion/AP (7,301.33) and marked verified.",
+      "source_file": "runs/2026-12-21/us-markets.json",
+      "metric": "S&P 500 close (Fri 2026-12-18)",
+      "value": 7300.19,
+      "as_of_ist": "2026-12-19T02:30:00+05:30"
+    },
+    {
+      "fact": "FIIs were large net cash buyers on 18 Dec (+Rs 4,126.17 crore, verified by data-verifier against PTI). The 5-session sum for 14-18 Dec was +Rs 10,393.43 crore (institutional-flows.json, same as-of time). This domestic flow is independent of the overnight global move.",
+      "source_file": "runs/2026-12-21/institutional-flows.json",
+      "metric": "FII/FPI net cash provisional, 18 Dec (single source)",
+      "value": 4126.17,
+      "as_of_ist": "2026-12-18T20:00:00+05:30"
+    },
+    {
+      "fact": "The US rally carried into Monday Asia: Nikkei 225 opened +1.04% (verified by data-verifier against Trading Economics at 61,154, 07:50 IST), with Kospi +1.26% at the open in the same report. This is the only fresh in-window Monday market data that data-verifier confirmed. It shares a cause with fact 1 (see double_counting_notes).",
+      "source_file": "runs/2026-12-21/asia-markets.json",
+      "metric": "Nikkei 225 open (single source)",
+      "value": 61112.32,
+      "as_of_ist": "2026-12-21T05:30:00+05:30 (approx; article stamped 00:09 with no timezone, assumed UTC)"
+    }
+  ],
+  "invalidation": [
+    "Pre-open (09:00-09:08 IST, 21 Dec): if the Nifty indicative open is at or below the 18 Dec close of 25,728.55, the gap-up premise fails. GIFT Nifty 25,825.5 was flagged as a possibly stale snapshot, so the real gap may be near zero.",
+    "Cash session (09:15-15:30 IST, 21 Dec): a sustained trade below the calculated pivot 25,697.15, and especially a break of S1 25,574.70 and the 18 Dec low 25,543.30, would show sellers in control (india-technicals.json).",
+    "Cash session: a gap-up that is sold off from the 18 Dec high of 25,819.60 to R1 25,851.00, with heavy call writing still at 25,600-25,800 (derivatives-positioning.json, data possibly one session old), would signal a fade into a close below 25,728.55.",
+    "Bank Nifty below S1 63,413.40 and then the 18 Dec low 63,229.00 during the 21 Dec session would remove financial-sector leadership (india-technicals.json).",
+    "Before or around 09:00 IST: USD/INR opening weaker than the 18 Dec high of 92.49 (fx-rates.json), or Brent rising further above 90.639 (commodities.json, single source, unverified), would strengthen the macro headwind case.",
+    "US equity futures turning negative before the 09:15 IST open (from +0.1% S&P / +0.2% Nasdaq-100 at 04:30 IST, us-markets.json) would remove the remaining overnight support."
+  ],
+  "counter_arguments": [
+    "The global rally may already be priced in and is not following through: S&P 500 futures were only +0.1% at 04:30 IST on 21 Dec (us-markets.json). This matters. My answer is that Friday's +1.44% close and Monday's Asian strength are both after the 18 Dec 15:30 IST Indian close, so India has not traded on them yet.",
+    "GIFT Nifty 25,825.5 is a possibly stale snapshot (change 0.00, no contract month; data-verifier warning) and the implied gap is not adjusted for basis. This is a real weakness, so I have not used GIFT Nifty as a best fact. The page's own Nifty futures line (25,802, 29 Dec expiry) also sits above the 25,728.55 spot close, but it includes basis.",
+    "Oil and rupee headwinds: Brent 90.639 (+0.69%, single source, unverified by data-verifier), USD/INR 92.38 after a third straight loss, DXY 106.09, US 10-year 4.98%, and RBI repo raised to 6.00% with a tightening stance (fx-rates.json, commodities.json). These are slow-moving macro drags already present on 18 Dec, when the Nifty still closed +0.27%. The Monday Brent move is unconfirmed.",
+    "FIIs hold a widening index-futures net short of -98,193 contracts as of 17 Dec (institutional-flows.json), so cash buying may be hedged. This is one session stale and may be a hedge rather than a directional bet, but it is the strongest reason institutional-flows rated flows neutral.",
+    "The domestic setup is neutral to soft: Nifty -0.8% on the week, advance-decline 0.97, DMAs and RSI unavailable, futures short build-up (india-technicals.json, derivatives-positioning.json). Derivatives data may be 17 Dec data (data-verifier warning), so it is a weak counter. Midcap +0.57% and Smallcap +0.83% on 18 Dec partly offset the breadth reading.",
+    "Chip weakness: Micron -6.22% on 18 Dec. This is a narrow, stock-specific move, and Monday Korea and Japan chip names led gains, so the read-through to Indian IT is limited.",
+    "Event risk: US November PCE on Wednesday after a Dec 9 Fed hike, with a January hike priced at about 85%, and a holiday-thinned US week. These fall after the 21 Dec Indian session or are background risks."
+  ],
+  "double_counting_notes": [
+    "Global risk-on cluster, counted once: us-markets (+1, weight 15), europe-markets (+1, weight 3), asia-markets (+1, weight 10) and gift-nifty-tracker (+1, weight 20) all reflect the same 18 Dec US/Europe rally and its Monday Asia follow-through. GIFT Nifty in particular already prices US and Asian moves. Together they add +24.0 to a total score of +18.0, so without them the score is -6.0 (fx-rates -3.5, commodities -2.5). The bull case therefore rests mainly on this one cause.",
+    "Best facts 1 (S&P 500) and 3 (Nikkei open) belong to the same global cluster. Fact 3 is used only to show Monday follow-through, not as a second independent reason. The only independent bullish pillar is FII cash buying (fact 2).",
+    "FII cash +4,126.17 crore appears in both institutional-flows.json and fx-rates.json (PTI). It is one fact, counted once.",
+    "Oil appears in commodities (Brent), fx-rates (Brent near $89, rupee pressure) and europe-markets (energy stocks). The bearish oil/rupee headwind is also one cause and should be counted once on the bear side.",
+    "Data-verifier flagged no critical issues. Warnings that were respected: India VIX 14.16 (date error; the 18 Dec close was 13.42), Nifty PCR 0.83 (probably 17 Dec data), GIFT Nifty (possibly stale), DII cash and Brent (unverified). None of these is used as a best fact."
+  ],
+  "case_strength": "weak"
+}

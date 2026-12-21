@@ -1,0 +1,65 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2026-12-21T07:40:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Light calendar for Mon 21 Dec 2026: China LPR and ECB Lane only; no high-impact event confirmed in Indian hours; Nifty weekly expiry is Tue 22 Dec.",
+  "evidence": [],
+  "events": [
+    {
+      "time_ist": null,
+      "region": "China",
+      "event": "China LPR (Dec). Source gives no time; PBoC normally publishes about 09:00 China time (UTC+8), which would be about 06:30 IST, but this is not confirmed by the source.",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "Newsquawk Weekly Economic Release 21-25 Dec 2026",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026"
+    },
+    {
+      "time_ist": null,
+      "region": "Europe",
+      "event": "ECB's Lane speech (time not given by source)",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "Newsquawk Weekly Economic Release 21-25 Dec 2026",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026"
+    },
+    {
+      "time_ist": "2026-12-22 (time not given)",
+      "region": "Global",
+      "event": "Tue 22 Dec: RBA Minutes, Riksbank Minutes, BoJ Minutes (Oct), US ADP weekly, US Treasury supply. Also NSE Nifty weekly expiry (Tuesday).",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "Newsquawk; Dhan F&O expiry calendar",
+      "url": "https://dhan.co/blog/news/upcoming-f-and-o-expiry-dec-26/"
+    },
+    {
+      "time_ist": "2026-12-23 (time not given)",
+      "region": "US",
+      "event": "Wed 23 Dec (per search summary of Newsquawk week ahead): US PCE (Nov), personal income/spending, durable goods. Not independently verified.",
+      "impact": "medium",
+      "during_indian_hours": false,
+      "source": "Newsquawk Week in Focus",
+      "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+    }
+  ],
+  "high_impact_during_market_hours": false,
+  "india_read_through": "No confirmed high-impact scheduled event falls in 09:15-15:30 IST on Monday. Nifty is more likely to be driven by overnight global cues, FII flows and any geopolitical headlines. Hawkish ECB commentary or a weak China LPR would be a mild negative for risk sentiment. Dovish surprises would be mildly positive. Later in the week, a hot US PCE would push yields up and weigh on Nifty, and a soft print would help. Tue 22 Dec Nifty weekly expiry may raise volatility then. Christmas, Fri 25 Dec, is an NSE holiday per secondary sources.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Source times were not given for most events, so IST conversion could not be completed.",
+    "conflict: Fed policy backdrop unreconciled between sources (one cut forecast for 2026 vs a reference to a Fed hike); treat as unverified.",
+    "Finance Calendar listed no central bank events for 21 Dec 2026, which is consistent with a quiet day.",
+    "No check of Indian data, RBI, geopolitical news or index rebalancing for today was found; unscheduled risk is not assessed.",
+    "Dec 2026 NSE holiday list taken from secondary sources only."
+  ],
+  "missing_data": [
+    "Event times and source time zone for China LPR and ECB Lane",
+    "Indian data releases or RBI events for 2026-12-21: none found",
+    "Index rebalancing or corporate events: not found",
+    "Geopolitical and unscheduled news: not checked",
+    "Bash unavailable, so the current IST was not verified with `date`; the time provided by the caller was used"
+  ]
+}

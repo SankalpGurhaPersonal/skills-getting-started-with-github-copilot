@@ -1,0 +1,34 @@
+{
+  "agent": "europe-markets",
+  "generated_at_ist": "2026-12-21T07:45:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "European equities closed Friday broadly higher (DAX +1.21%, CAC +0.99%, FTSE +0.84%, STOXX 600 +1.13%), led by banks and energy names, but sector indices, futures and a conflicting STOXX 600 print leave confidence low.",
+  "evidence": [
+    {"metric": "STOXX 600 close (single source)", "value": 643.73, "change_pct": 1.13, "as_of_ist": "2026-12-18T21:00:00+05:30", "data_type": "close", "source": "Money Times", "url": "https://moneytimes.com.br/europa-18-12-26-davs"},
+    {"metric": "DAX close", "value": 25479.01, "change_pct": 1.21, "as_of_ist": "2026-12-18T21:00:00+05:30", "data_type": "close", "source": "Money Times; Newsquawk", "url": "https://moneytimes.com.br/europa-18-12-26-davs"},
+    {"metric": "FTSE 100 close", "value": 10685.21, "change_pct": 0.84, "as_of_ist": "2026-12-18T21:00:00+05:30", "data_type": "close", "source": "Money Times; Newsquawk", "url": "https://moneytimes.com.br/europa-18-12-26-davs"},
+    {"metric": "CAC 40 close", "value": 8154.31, "change_pct": 0.99, "as_of_ist": "2026-12-18T21:00:00+05:30", "data_type": "close", "source": "Money Times; Newsquawk", "url": "https://moneytimes.com.br/europa-18-12-26-davs"},
+    {"metric": "Euro Stoxx 50 close", "value": 6119, "change_pct": 1.12, "as_of_ist": "2026-12-18T22:20:00+05:30", "data_type": "close", "source": "Newsquawk", "url": "https://www.newsquawk.com/headlines/european-closes-euro-stoxx-50-112-at-6119-dax-40-121-at-25479-ftse-100-084-at-10685-cac-40-099-at-8154-ftse-mib-108-at-49774-ibex-35-088-at-19004-smi-097-at-14810"},
+    {"metric": "HSBC share price (bank proxy, single source)", "value": null, "change_pct": 1.5, "as_of_ist": "2026-12-18T21:00:00+05:30", "data_type": "close", "source": "Money Times", "url": "https://moneytimes.com.br/europa-18-12-26-davs"},
+    {"metric": "BNP Paribas share price (bank proxy, single source)", "value": null, "change_pct": 1.53, "as_of_ist": "2026-12-18T21:00:00+05:30", "data_type": "close", "source": "Money Times", "url": "https://moneytimes.com.br/europa-18-12-26-davs"},
+    {"metric": "Shell share price (energy proxy, single source)", "value": null, "change_pct": 2.2, "as_of_ist": "2026-12-18T21:00:00+05:30", "data_type": "close", "source": "Money Times", "url": "https://moneytimes.com.br/europa-18-12-26-davs"},
+    {"metric": "BP share price (energy proxy, single source)", "value": null, "change_pct": 1.7, "as_of_ist": "2026-12-18T21:00:00+05:30", "data_type": "close", "source": "Money Times", "url": "https://moneytimes.com.br/europa-18-12-26-davs"}
+  ],
+  "india_read_through": "A firm Friday close in Europe is mildly supportive for Indian sentiment. Bank gains (HSBC, BNP) are a modest positive for Indian private banks and for foreign-flow appetite. Higher oil-and-gas stocks, attributed to Middle East supply risk and a weekly oil rise, help upstream names such as ONGC and Oil India but are a cost headwind for OMCs and the rupee. IT services and other exporters with large European revenue (pharma, auto components, textiles) get a small positive from firmer European risk appetite. Weight is low, and the US close on Friday and any Monday Asia moves should take precedence.",
+  "sectors_positive": ["European banks (proxy)", "European energy (proxy)", "Indian IT and exporters with European revenue", "Indian upstream oil and gas"],
+  "sectors_negative": ["Indian OMCs (higher crude)"],
+  "risks": [
+    "conflict: STOXX 600 close +1.13% at 643.73 (Money Times, 2026-12-18) vs -0.64% at 643.67 (Euronext article, undated; may refer to a different session)",
+    "Sector index percent changes for STOXX 600 banks and oil and gas not confirmed from a primary or dated source; stock-level moves used as proxies only",
+    "Not checked whether the US session on Friday reversed the European move; confidence set to low",
+    "Friday close is stale by roughly one weekend; Monday Asia and Europe pre-open moves are not captured"
+  ],
+  "missing_data": [
+    "STOXX 600 banks index percent change: no dated reputable source found (an unverified secondary mention of +1.34% was not used)",
+    "STOXX 600 oil and gas index percent change: no dated reputable source found (an unverified secondary mention of +1.72% was not used)",
+    "Euro Stoxx 50 futures for 2026-12-21: no timestamped live quote found; December 2026 contract expired 2026-12-18",
+    "Absolute values for HSBC, BNP Paribas, Shell and BP prices not retrieved"
+  ]
+}

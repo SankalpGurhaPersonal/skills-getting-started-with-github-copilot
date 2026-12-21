@@ -1,0 +1,57 @@
+{
+  "agent": "sector-rotation",
+  "generated_at_ist": "2026-12-21T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Only Thursday US close and Friday NSE sector moves found; IT, oil/energy and realty have cues, the rest are neutral/low.",
+  "evidence": [
+    {"metric": "Nasdaq Composite close (Thu 17 Dec US session, single source; Friday 18 Dec US close not found)", "value": 24420.18, "change_pct": 4.1, "as_of_ist": "2026-12-18T05:30:00+05:30 (approx, article date 18 Dec)", "data_type": "close", "source": "CommBank newsroom", "url": "https://www.commbank.com.au/articles/newsroom/2026/12/wall-street-soars-as-ai-stocks-keep-rallying.html"},
+    {"metric": "US 10-year yield (single source)", "value": 4.99, "change_pct": null, "as_of_ist": "2026-12-18 (article date, time not given)", "data_type": "close", "source": "CommBank newsroom", "url": "https://www.commbank.com.au/articles/newsroom/2026/12/wall-street-soars-as-ai-stocks-keep-rallying.html"},
+    {"metric": "Brent crude USD/bbl (single source)", "value": 89.66, "change_pct": 4.0, "as_of_ist": "2026-12-18 (article date, time not given)", "data_type": "close", "source": "CommBank newsroom", "url": "https://www.commbank.com.au/articles/newsroom/2026/12/wall-street-soars-as-ai-stocks-keep-rallying.html"},
+    {"metric": "Nifty IT day change, 18 Dec (single source)", "value": null, "change_pct": 1.35, "as_of_ist": "2026-12-18T15:30:00+05:30", "data_type": "close", "source": "Kotak Neo closing bell", "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session"},
+    {"metric": "Nifty Realty day change, 18 Dec (single source)", "value": null, "change_pct": -1.8, "as_of_ist": "2026-12-18T16:56:00+05:30", "data_type": "close", "source": "HDFC Sky sectoral snapshot", "url": "https://hdfcsky.com/news/sectoral-snapshot-today-december-18-2026-pharma-psu-banks-it-rise"},
+    {"metric": "Nifty PSU Bank day change, 18 Dec", "value": 9575.10, "change_pct": 3.13, "as_of_ist": "2026-12-18T15:30:00+05:30", "data_type": "close", "source": "Oquilia / HDFC Sky", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-18-december-2026/llms.txt"},
+    {"metric": "Nifty 50 close, 18 Dec", "value": 25728.55, "change_pct": 0.27, "as_of_ist": "2026-12-18T15:30:00+05:30", "data_type": "close", "source": "Oquilia", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-18-december-2026/llms.txt"}
+  ],
+  "india_read_through": "IT is the likeliest leader if the Nasdaq/AI rally carried through Friday (not verified). Oil marketing is the likeliest laggard on Brent near 89.66 and a 4.99% US 10-year. Realty fell 1.8% on Friday and rates are a headwind. Banks, financials, auto, pharma, metals, FMCG, energy and defence have no clear fresh cue.",
+  "sectors_positive": [
+    "IT: Nasdaq +4.1% on AI rally (Thu US close), Nifty IT +1.35% on 18 Dec (medium)",
+    "Energy (upstream): Brent +4% to 89.66 (low)"
+  ],
+  "sectors_negative": [
+    "Oil marketing companies: Brent +4% to 89.66 raises input costs (medium)",
+    "Realty: US 10-year at 4.99% (up from 4.90%), Nifty Realty -1.8% on 18 Dec (medium)"
+  ],
+  "risks": [
+    "Neutral/low: banks (US 10-year 4.99% is a mild headwind, but PSU Bank +3.13% on 18 Dec and private banks fell; no bank ADR or index data found)",
+    "Neutral/low: financials (NBFCs, insurers), no cue found",
+    "Neutral/low: auto (Nifty Auto fell on 18 Dec, size not found)",
+    "Neutral/low: pharma (Nifty Pharma +4.9% for the week per HDFC Sky, but a conflicting source weakens this; no ADR or FDA data found)",
+    "Neutral/low: metals (Nifty Metal +0.41% on 18 Dec; no current LME or China data found)",
+    "Neutral/low: FMCG and defence, no data found",
+    "Friday 18 Dec US session close was not found; the US figures above are from the Thursday session and may be stale",
+    "Sources are secondary aggregators, not exchange or Reuters/CNBC data"
+  ],
+  "missing_data": [
+    "US Friday 18 Dec close (Nasdaq, SOX, bank indices)",
+    "Infosys, Wipro, HDFC Bank, ICICI Bank and Dr Reddy's ADR prices",
+    "LME copper and aluminium, China news (search returned only undated Fastmarkets pages)",
+    "Nifty Auto, FMCG, Bank, Financial Services and Pharma exact 18 Dec moves",
+    "Defence sector news",
+    "Other child reports in runs/2026-12-21/ not read"
+  ],
+  "sector_map": [
+    {"sector": "IT", "cue": "Nasdaq +4.1% to 24,420.18 (Thu US close); Nifty IT +1.35% on 18 Dec", "direction": "positive", "confidence": "medium", "evidence_ref": "Nasdaq Composite close; Nifty IT day change"},
+    {"sector": "Banks", "cue": "US 10-year 4.99%; PSU Bank +3.13% but private banks fell on 18 Dec", "direction": "neutral", "confidence": "low", "evidence_ref": "US 10-year yield; Nifty PSU Bank day change"},
+    {"sector": "Financials", "cue": "No sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "Auto", "cue": "Nifty Auto fell on 18 Dec, size not found", "direction": "neutral", "confidence": "low", "evidence_ref": "Kotak Neo closing bell"},
+    {"sector": "Pharma", "cue": "Nifty Pharma +4.9% for the week (conflicting source); no ADR data", "direction": "neutral", "confidence": "low", "evidence_ref": "HDFC Sky sectoral snapshot"},
+    {"sector": "Metals", "cue": "Nifty Metal +0.41% on 18 Dec; no LME data", "direction": "neutral", "confidence": "low", "evidence_ref": "Kotak Neo closing bell"},
+    {"sector": "Energy", "cue": "Brent +4% to 89.66; Nifty Oil & Gas up on 18 Dec", "direction": "positive", "confidence": "low", "evidence_ref": "Brent crude"},
+    {"sector": "Oil marketing companies", "cue": "Brent +4% to 89.66 hurts marketing margins", "direction": "negative", "confidence": "medium", "evidence_ref": "Brent crude"},
+    {"sector": "FMCG", "cue": "No sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": "none"},
+    {"sector": "Realty", "cue": "US 10-year 4.99% (from 4.90%); Nifty Realty -1.8% on 18 Dec", "direction": "negative", "confidence": "medium", "evidence_ref": "US 10-year yield; Nifty Realty day change"},
+    {"sector": "Defence", "cue": "No sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": "none"}
+  ]
+}
