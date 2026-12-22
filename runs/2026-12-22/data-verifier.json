@@ -1,0 +1,34 @@
+{
+  "agent": "data-verifier",
+  "generated_at_ist": "2026-12-22T08:10:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "critical_issues": [
+    {"item": "FII cash", "owner_agent": "institutional-flows", "issue": "date_error", "reported_value": 4126, "check_value": 4126, "check_source": "Wright Research (NSE provisional) and Arthneeti; both are for 18 Dec 2026 only. No 21 Dec figure found.", "check_url": "https://www.wrightresearch.in/stocks/fii-dii-activity/?month=2026-12", "detail": "The value is correct for Fri 18 Dec but the previous Indian session is Mon 21 Dec. Flows are one session old and the 21 Dec figure is missing. The child signal (+1) rests on this data."},
+    {"item": "GIFT Nifty", "owner_agent": "unassigned (no GIFT Nifty report found in runs/2026-12-22)", "issue": "missing", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "detail": "No child report contains a GIFT Nifty value."},
+    {"item": "Previous Nifty 50 close", "owner_agent": "india-technicals", "issue": "missing", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "detail": "india-technicals failed with empty evidence. No 21 Dec Nifty close in any report."}
+  ],
+  "warnings": [
+    {"item": "DII cash", "owner_agent": "institutional-flows", "issue": "date_error", "reported_value": -150.79, "check_value": -150.79, "check_source": "Wright Research (NSE provisional), 18 Dec only", "check_url": "https://www.wrightresearch.in/stocks/fii-dii-activity/?month=2026-12", "detail": "Value matches for 18 Dec but the 21 Dec session is missing."},
+    {"item": "S&P 500", "owner_agent": "us-markets", "issue": "missing", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "detail": "us-markets failed with empty evidence."},
+    {"item": "Nasdaq", "owner_agent": "us-markets", "issue": "missing", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "detail": "us-markets failed with empty evidence."},
+    {"item": "Nikkei 225 or Hang Seng", "owner_agent": "asia-markets", "issue": "missing", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "detail": "asia-markets failed with empty evidence."},
+    {"item": "Brent crude", "owner_agent": "commodities", "issue": "missing", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "detail": "commodities failed. Only undated conflicting oilprice.com quotes (90.26 vs 83.05) were listed under risks."},
+    {"item": "India VIX", "owner_agent": "unassigned (no report found)", "issue": "missing", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "detail": "No India VIX value in any report read."},
+    {"item": "Nifty PCR", "owner_agent": "unassigned (no report found)", "issue": "missing", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "detail": "No Nifty PCR value in any report read."}
+  ],
+  "checked_items": [
+    {"item": "GIFT Nifty", "owner_agent": "unassigned", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "as_of_ist": "", "status": "missing"},
+    {"item": "Previous Nifty 50 close", "owner_agent": "india-technicals", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "as_of_ist": "", "status": "missing"},
+    {"item": "S&P 500", "owner_agent": "us-markets", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "as_of_ist": "", "status": "missing"},
+    {"item": "Nasdaq", "owner_agent": "us-markets", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "as_of_ist": "", "status": "missing"},
+    {"item": "Nikkei 225 or Hang Seng", "owner_agent": "asia-markets", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "as_of_ist": "", "status": "missing"},
+    {"item": "USD/INR", "owner_agent": "fx-rates", "reported_value": 92.3761, "check_value": null, "check_source": "Second source found only the 18 Dec close (92.35, HDFC Sky); no 21 or 22 Dec value, so no like-for-like check.", "check_url": "https://hdfcsky.com/news/rupee-gains-16-paise-to-close-at-92-35-as-fpi-inflows-offset-crude-surge-and-dollar-strength", "as_of_ist": "2026-12-22 (date only)", "status": "unverified"},
+    {"item": "Brent crude", "owner_agent": "commodities", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "as_of_ist": "", "status": "missing"},
+    {"item": "India VIX", "owner_agent": "unassigned", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "as_of_ist": "", "status": "missing"},
+    {"item": "FII cash", "owner_agent": "institutional-flows", "reported_value": 4126, "check_value": 4126, "check_source": "Wright Research (NSE provisional), 18 Dec", "check_url": "https://www.wrightresearch.in/stocks/fii-dii-activity/?month=2026-12", "as_of_ist": "2026-12-18T19:00:00+05:30", "status": "date_error"},
+    {"item": "DII cash", "owner_agent": "institutional-flows", "reported_value": -150.79, "check_value": -150.79, "check_source": "Wright Research (NSE provisional), 18 Dec", "check_url": "https://www.wrightresearch.in/stocks/fii-dii-activity/?month=2026-12", "as_of_ist": "2026-12-18T19:00:00+05:30", "status": "date_error"},
+    {"item": "Nifty PCR", "owner_agent": "unassigned", "reported_value": null, "check_value": null, "check_source": "", "check_url": "", "as_of_ist": "", "status": "missing"},
+    {"item": "US 10-year yield", "owner_agent": "fx-rates", "reported_value": 5.02, "check_value": null, "check_source": "Treasury par yield via Advisor Perspectives gives 4.98 for 18 Dec only; no 21 Dec close found, so no like-for-like check (fx-rates itself cites 4.98 for 18 Dec).", "check_url": "https://www.advisorperspectives.com/dshort/updates/2026/12/18/treasury-yields-snapshot-december-18-2026", "as_of_ist": "2026-12-22 (date only)", "status": "unverified"}
+  ]
+}

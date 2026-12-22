@@ -1,0 +1,37 @@
+{
+  "agent": "institutional-flows",
+  "generated_at_ist": "2026-12-22T07:50:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "FIIs were net buyers of Rs 10,393 cr over the last 5 sessions to 18 Dec (provisional) while DIIs were flat to slightly selling, but FII index futures stay heavily net short, so the read is only mildly bullish.",
+  "evidence": [
+    {"metric": "FII/FPI net cash provisional, 18 Dec (single source aggregator of NSE data)", "value": 4126, "change_pct": null, "as_of_ist": "2026-12-18T19:00:00+05:30", "data_type": "close", "source": "Arthneeti citing NSE provisional; matches compoundingai.in", "url": "https://www.arthneeti.com/news/fiis-bought-a-net-4126-crore-of-shares-on-18-dec-2026-diis-sold-15079-crore"},
+    {"metric": "DII net cash provisional, 18 Dec", "value": -150.79, "change_pct": null, "as_of_ist": "2026-12-18T19:00:00+05:30", "data_type": "close", "source": "Arthneeti citing NSE provisional", "url": "https://www.arthneeti.com/news/fiis-bought-a-net-4126-crore-of-shares-on-18-dec-2026-diis-sold-15079-crore"},
+    {"metric": "FII/FPI net cash provisional, 5 sessions 14-18 Dec (sum of daily rows)", "value": 10393, "change_pct": null, "as_of_ist": "2026-12-18T19:00:00+05:30", "data_type": "close", "source": "Angel One daily table and compoundingai.in (NSE provisional)", "url": "https://www.angelone.in/news/market-updates/fii-and-dii-cash-market-flows-and-derivatives-positioning-in-december-2026"},
+    {"metric": "DII net cash provisional, 5 sessions 14-18 Dec (sum of daily rows)", "value": -890.28, "change_pct": null, "as_of_ist": "2026-12-18T19:00:00+05:30", "data_type": "close", "source": "Angel One daily table and compoundingai.in (NSE provisional)", "url": "https://www.angelone.in/news/market-updates/fii-and-dii-cash-market-flows-and-derivatives-positioning-in-december-2026"},
+    {"metric": "FII/FPI net cash provisional, month to date 1-17 Dec", "value": 5013.92, "change_pct": null, "as_of_ist": "2026-12-17T19:00:00+05:30", "data_type": "close", "source": "Angel One (NSE provisional)", "url": "https://www.angelone.in/news/market-updates/fii-and-dii-cash-market-flows-and-derivatives-positioning-in-december-2026"},
+    {"metric": "DII net cash provisional, month to date 1-17 Dec", "value": 24956.67, "change_pct": null, "as_of_ist": "2026-12-17T19:00:00+05:30", "data_type": "close", "source": "Angel One (NSE provisional)", "url": "https://www.angelone.in/news/market-updates/fii-and-dii-cash-market-flows-and-derivatives-positioning-in-december-2026"},
+    {"metric": "FII net index futures contracts, 17 Dec (single source)", "value": -98193, "change_pct": null, "as_of_ist": "2026-12-17T19:00:00+05:30", "data_type": "close", "source": "Angel One (long about 44,403, short about 1.43 lakh, long share 23.7%)", "url": "https://www.angelone.in/news/market-updates/fii-and-dii-cash-market-flows-and-derivatives-positioning-in-december-2026"},
+    {"metric": "DII net index futures contracts, 17 Dec (single source)", "value": 15996, "change_pct": null, "as_of_ist": "2026-12-17T19:00:00+05:30", "data_type": "close", "source": "Angel One", "url": "https://www.angelone.in/news/market-updates/fii-and-dii-cash-market-flows-and-derivatives-positioning-in-december-2026"}
+  ],
+  "india_read_through": "Foreign buying has returned over the last week (about Rs 10,400 cr over 5 sessions, and about Rs 9,140 cr month to date through 18 Dec by summing daily rows), while DIIs have eased after heavy early-December buying; that mix supports large caps and private banks, which are the main FII-held names, and is mildly supportive for the rupee. The large FII net short in index futures (about 98k contracts) means cash buying may be partly hedged, which caps conviction.",
+  "sectors_positive": ["Private banks", "Large-cap financials"],
+  "sectors_negative": [],
+  "risks": [
+    "NSE figures are provisional and can be revised.",
+    "Cash flow figures come from aggregators (Angel One, compoundingai, Arthneeti) quoting NSE; nseindia.com and NSDL were not read directly.",
+    "conflict: December FII month-to-date net +5,013.92 cr through 17 Dec (Angel One, 17 Dec) vs -290 cr stated total (compoundingai.in, through 18 Dec; its own daily rows sum to about +9,141 cr)",
+    "FII index futures net short about 98k contracts as of 17 Dec, a hedge or bearish positioning against the cash buying.",
+    "One large day (8 Dec: FII -10,230 cr, DII +14,879 cr) distorts month-to-date comparisons.",
+    "Latest data is 18 Dec; Monday 21 Dec flows were not found and may change the 5-session trend."
+  ],
+  "missing_data": [
+    "FII/DII cash flows for 21 Dec 2026: not found in searched sources",
+    "FII index futures and options change vs prior day: only a single-day snapshot found, no prior-day figures",
+    "FII index options net long/short in contracts: only 2.84 lakh net long puts and 1.65 lakh net short calls reported (single source, 17 Dec), no total",
+    "Participant-wise open interest for Pro and Client with change from NSE: not found",
+    "FII/DII figures for 18 Dec index futures positioning: not found",
+    "NSDL FPI data: not retrieved"
+  ]
+}

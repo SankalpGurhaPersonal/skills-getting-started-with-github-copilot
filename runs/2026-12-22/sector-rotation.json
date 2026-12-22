@@ -1,0 +1,57 @@
+{
+  "agent": "sector-rotation",
+  "generated_at_ist": "2026-12-22T07:55:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Sector map built on stale (Dec 17-18) cues; Brent near 90 and US 10Y near 5% favour upstream energy and weigh on OMCs, banks and realty.",
+  "evidence": [
+    {"metric": "Brent settle (Dec 17) - single source", "value": 89.66, "change_pct": 4.0, "as_of_ist": "2026-12-18T02:30:00+05:30 (approx US close)", "data_type": "close", "source": "Ringside post-bell Dec 17 (via web search summary, page not opened)", "url": "https://buttondown.com/Ringside/archive/ringside-post-bell-december-17/"},
+    {"metric": "US 10-year Treasury yield (Dec 17) - single source", "value": 4.99, "change_pct": null, "as_of_ist": "2026-12-18T02:30:00+05:30 (approx US close)", "data_type": "close", "source": "Ringside post-bell Dec 17 (+9bp; via web search summary)", "url": "https://buttondown.com/Ringside/archive/ringside-post-bell-december-17/"},
+    {"metric": "Nasdaq Composite (Dec 17) - single source", "value": 24420.18, "change_pct": 4.14, "as_of_ist": "2026-12-18T02:30:00+05:30 (approx US close)", "data_type": "close", "source": "Ringside post-bell Dec 17 (via web search summary)", "url": "https://buttondown.com/Ringside/archive/ringside-post-bell-december-17/"},
+    {"metric": "Nifty 50 close Dec 18; Nifty Metal, IT, PSU Bank outperformed; Auto and Private Bank fell", "value": 25728.55, "change_pct": 0.27, "as_of_ist": "2026-12-18T15:30:00+05:30", "data_type": "close", "source": "Kotak Neo closing bell / HDFC Sky (via web search summary)", "url": "https://www.kotakneo.com/news/market-news/closing-bell-18-december-2026-bse-sensex-and-nifty-50-end-in-the-positive-territory-after-a-volatile-session"},
+    {"metric": "Nifty 50 close Dec 17; IT and Auto fell, Pharma and PSU Bank rose", "value": 25660.25, "change_pct": -0.03, "as_of_ist": "2026-12-17T15:30:00+05:30", "data_type": "close", "source": "Business Today closing bell (via web search summary)", "url": "https://www.businesstoday.in/markets/stocks/story/closing-bell-sensex-rises-49-points-nifty-ends-at-25660-it-shares-top-losers-574074-2026-12-17"}
+  ],
+  "india_read_through": "Likely leaders: upstream energy (Brent near 90) and, with low confidence, IT (Nasdaq rally) and metals (Nifty Metal outperformed on Dec 18). Likely laggards: OMCs (crude cost), rate-sensitive banks and realty (US 10Y near 5%). Caveat: no Dec 21 Indian close and no Dec 18/21 US close were found, so every cue is stale and low-to-medium confidence.",
+  "sectors_positive": [
+    "energy (upstream): Brent 89.66, +4% on Dec 17 (medium)",
+    "IT: Nasdaq Composite +4.14% on Dec 17, Nifty IT outperformed Dec 18 (low)",
+    "metals: Nifty Metal outperformed on Dec 18; no LME or China data found (low)"
+  ],
+  "sectors_negative": [
+    "oil marketing companies: Brent 89.66, +4% on Dec 17 raises under-recovery risk (medium)",
+    "banks: US 10Y 4.99%, Nifty Private Bank fell Dec 18 (low)",
+    "realty: US 10Y 4.99% rate pressure (low)"
+  ],
+  "risks": [
+    "neutral: financials (NBFCs, insurers) - no sourced cue (low)",
+    "neutral: auto - Nifty Auto fell Dec 17 and Dec 18, no global cue (low)",
+    "neutral: pharma - Nifty Pharma rose Dec 17, no ADR or FDA data found (low)",
+    "neutral: FMCG - no sourced cue (low)",
+    "neutral: defence - no sourced cue (low)",
+    "conflict: US weekly S&P 500 close 7301.33 (pandaforecast, week to Dec 19) vs 7196.60 Dec 17 close (Ringside); different dates, low-quality aggregator",
+    "Figures come from search-result summaries, not opened pages; Dec 19 2026 was a Saturday and Dec 21 closes were not found"
+  ],
+  "missing_data": [
+    "US close Dec 18 and Dec 21 (indices, 10Y, Brent)",
+    "Indian sector index closes for Dec 21",
+    "Infosys, Wipro, Dr Reddy's, HDFC Bank, ICICI Bank ADR prices",
+    "LME copper and aluminium, China market and policy news",
+    "SOX index, European bank index",
+    "US FDA actions",
+    "other agent reports in runs/2026-12-22 not present at run time"
+  ],
+  "sector_map": [
+    {"sector": "IT", "cue": "Nasdaq Composite +4.14% (Dec 17 close)", "direction": "positive", "confidence": "low", "evidence_ref": "Nasdaq Composite (Dec 17)"},
+    {"sector": "banks", "cue": "US 10Y at 4.99%; Nifty Private Bank fell Dec 18", "direction": "negative", "confidence": "low", "evidence_ref": "US 10-year Treasury yield (Dec 17)"},
+    {"sector": "financials", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "auto", "cue": "Nifty Auto fell Dec 17 and Dec 18; no global cue", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty 50 close Dec 18"},
+    {"sector": "pharma", "cue": "Nifty Pharma higher Dec 17; no ADR or FDA data", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty 50 close Dec 17"},
+    {"sector": "metals", "cue": "Nifty Metal outperformed Dec 18; no LME data", "direction": "positive", "confidence": "low", "evidence_ref": "Nifty 50 close Dec 18"},
+    {"sector": "energy", "cue": "Brent 89.66, +4% (Dec 17)", "direction": "positive", "confidence": "medium", "evidence_ref": "Brent settle (Dec 17)"},
+    {"sector": "oil marketing companies", "cue": "Brent 89.66, +4% (Dec 17)", "direction": "negative", "confidence": "medium", "evidence_ref": "Brent settle (Dec 17)"},
+    {"sector": "FMCG", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "realty", "cue": "US 10Y at 4.99%", "direction": "negative", "confidence": "low", "evidence_ref": "US 10-year Treasury yield (Dec 17)"},
+    {"sector": "defence", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": null}
+  ]
+}

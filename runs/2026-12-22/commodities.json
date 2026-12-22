@@ -1,0 +1,26 @@
+{
+  "agent": "commodities",
+  "generated_at_ist": "2026-12-22T07:50:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No timestamped commodity prices could be verified for the overnight window, so no crude signal is given.",
+  "evidence": [],
+  "india_read_through": "Not assessed. Without a verified Brent move, the crude-driven read-through for inflation, rupee, OMCs, paints, aviation, tyres, upstream oil, metals and gold financiers cannot be supported.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Unverified, untimestamped quotes seen (not used): oilprice.com showed Brent 90.26 (-0.39%), WTI 81.31 (-0.44%), natural gas 3.503 (+0.11%) with no date; another oilprice.com page snippet showed Brent 83.05. These conflict and cannot be placed in the overnight window."
+  ],
+  "missing_data": [
+    "Brent: no dated quote found (oilprice.com undated and conflicting)",
+    "WTI: no dated quote found (oilprice.com undated)",
+    "Natural gas: no dated quote found (oilprice.com undated)",
+    "Gold: search snapshots undated and inconsistent",
+    "Silver: search snapshots undated and inconsistent",
+    "Copper: search snapshots undated and inconsistent",
+    "Aluminium: search snapshots undated and inconsistent",
+    "eia.gov spot price page: no price data returned",
+    "stooq.com quote CSV: 404"
+  ]
+}

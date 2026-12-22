@@ -1,0 +1,20 @@
+{
+  "agent": "india-news-policy",
+  "generated_at_ist": "2026-12-22T07:45:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No dated RBI, SEBI, government or Nifty-constituent news from the overnight window could be found, so no signal is supported.",
+  "evidence": [],
+  "india_read_through": "No verified new policy or corporate item in the 15:30 IST 2026-12-21 to 07:45 IST 2026-12-22 window.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": ["Absence of found news is not proof that none exists; primary sites (rbi.org.in, sebi.gov.in, pib.gov.in, nseindia.com, bseindia.com) were not checked directly."],
+  "missing_data": [
+    "RBI announcements: general web search returned only items from Jan-Jun 2026, none in the overnight window",
+    "SEBI orders and circulars: nothing dated in the overnight window found",
+    "Government policy, tax, trade and tariff changes: nothing dated in the overnight window found",
+    "Nifty constituent corporate news and block deals: search returned no 2026-12-22 stocks-to-watch list",
+    "Primary-source pages were not fetched directly"
+  ]
+}

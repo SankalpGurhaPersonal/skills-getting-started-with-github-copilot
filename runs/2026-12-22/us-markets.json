@@ -1,0 +1,25 @@
+{
+  "agent": "us-markets",
+  "generated_at_ist": "2026-12-22T07:45:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No verifiable US close or futures data for 2026-12-21 could be found, so no signal is given.",
+  "evidence": [],
+  "india_read_through": "No US-based read-through can be supported. Rely on GIFT Nifty and other agents.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Web searches returned mostly December 2025 articles, which are a year old and not in the overnight window. They were rejected as stale.",
+    "Search results mentioning 2026 dates (Dec 14 and Dec 18) were from an earlier session and are stale."
+  ],
+  "missing_data": [
+    "S&P 500, Nasdaq 100, Dow, Russell 2000 close and % change for 2026-12-21: no dated source found",
+    "SOX close and change: not found",
+    "VIX close and change: not found",
+    "S&P, Nasdaq 100, Dow futures for 2026-12-22: not found",
+    "US sector moves (tech, financials, energy): not found",
+    "ADRs INFY, WIT, HDB, IBN, RDY close and % change: not found",
+    "stooq.com fetch returned empty content"
+  ]
+}

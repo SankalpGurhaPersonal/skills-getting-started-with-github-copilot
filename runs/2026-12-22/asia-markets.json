@@ -1,0 +1,29 @@
+{
+  "agent": "asia-markets",
+  "generated_at_ist": "2026-12-22T07:45:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No timestamped 2026-12-22 Asian index values could be found, so no signal is supported.",
+  "evidence": [],
+  "india_read_through": "Not assessed: no current Asian market data was available for foreign flows, metals (China) or IT/electronics (Taiwan, Korea).",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Search returned only older articles (latest dated 2026-12-02 and earlier), outside the overnight window, so they were not used."
+  ],
+  "missing_data": [
+    "Nikkei 225: no 2026-12-22 value found in web search results",
+    "TOPIX: no 2026-12-22 value found",
+    "Kospi: no 2026-12-22 value found",
+    "Hang Seng: no 2026-12-22 value found",
+    "Hang Seng Tech: no 2026-12-22 value found",
+    "Shanghai Composite: no 2026-12-22 value found",
+    "CSI 300: no 2026-12-22 value found",
+    "Taiex: no 2026-12-22 value found",
+    "ASX 200: no 2026-12-22 value found",
+    "Straits Times Index: no 2026-12-22 value found",
+    "cnbc.com/world-markets page returned headlines only, with no index levels",
+    "Holiday status of Asian markets for 2026-12-22 not confirmed"
+  ]
+}

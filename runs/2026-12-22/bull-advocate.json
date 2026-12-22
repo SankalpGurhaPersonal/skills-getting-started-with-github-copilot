@@ -1,0 +1,59 @@
+{
+  "agent": "bull-advocate",
+  "generated_at_ist": null,
+  "generated_at_note": "No clock tool available to this agent, so no time was entered. Latest input report used is stamped 2026-12-22T07:55:00+05:30.",
+  "status": "partial",
+  "signal": null,
+  "thesis": "Weak bull case: GIFT Nifty is quoted above the Nifty's 21 Dec close, max pain on expiry day sits just above that close, and Europe closed higher, so a modest rebound above 25,562.55 is plausible after a 0.65% fall.",
+  "best_facts": [
+    {
+      "fact": "GIFT Nifty at 25,627.50 is 64.95 points (about 0.25%, derived) above the Nifty 50 close of 25,562.55 (nifty-levels.json, 2026-12-21T15:30:00+05:30). gift-nifty-tracker did not have that close, so its signal of 0 does not reflect this gap. The gap is raw: the GIFT contract is inferred to be the 29 Dec expiry, and an unknown part of the gap is futures basis.",
+      "source_file": "runs/2026-12-22/gift-nifty-tracker.json",
+      "metric": "GIFT Nifty last (near-month, 29 Dec 2026 expiry implied; contract label not shown on page; single source)",
+      "value": 25627.5,
+      "as_of_ist": "2026-12-22T07:33:00+05:30"
+    },
+    {
+      "fact": "Max pain for today's weekly expiry is 25,600, which is 37.45 points (derived) above the 25,562.55 close. Any expiry-day pinning toward it would give a higher close. The highest put OI strike, 25,500, is just below the close.",
+      "source_file": "runs/2026-12-22/derivatives-positioning.json",
+      "metric": "Nifty max pain, 22 Dec expiry",
+      "value": 25600,
+      "as_of_ist": "2026-12-21T16:45:00+05:30"
+    },
+    {
+      "fact": "Europe closed higher after the Indian close: STOXX 600 at 647, up 0.5%, with the DAX up 1.3%, CAC 40 up 0.8% and FTSE 100 up 0.54% in the same report. All from a single source.",
+      "source_file": "runs/2026-12-22/europe-markets.json",
+      "metric": "STOXX Europe 600 close (single source)",
+      "value": 647,
+      "as_of_ist": "2026-12-21T22:00:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "GIFT Nifty falling to or below 25,562.55 (the previous Nifty close) before the 09:15 IST open would remove the main bullish fact.",
+    "Nifty failing to reclaim the pivot at 25,618.85 after the 09:15 IST open would leave the rebound unconfirmed. A move above R1 at 25,704.85 would be the stronger confirmation.",
+    "A break below 25,500 (highest put OI strike), then S1 at 25,476.55, during 09:15-15:30 IST would break the support argument and open S2 at 25,390.55.",
+    "Bank Nifty breaking below S1 at 62,549.48 during 09:15-15:30 IST would show the bank-led selling is continuing.",
+    "A verified weak US close for 21 Dec or falling US futures before 09:15 IST. us-markets.json failed, so this is unknown.",
+    "A Nifty 50 close at or below 25,562.55 at 15:30 IST proves the bull call wrong."
+  ],
+  "counter_arguments": [
+    "FIIs reportedly net sold Rs 9,430 cr (provisional) in the 21 Dec session. This appears only in the india_read_through text of nifty-levels.json. institutional-flows.json did not find 21 Dec flows, and its +1 signal rests on net buying of Rs 10,393 cr over 14-18 Dec. I cannot rebut this: if confirmed, it offsets most of that buying and undercuts the largest positive contribution (+10.91) in score.json. The earlier FII buying is therefore not used as a bull fact. market-chief should have institutional-flows recheck it before relying on the score.",
+    "GIFT Nifty is down 0.08% from its own previous close of 25,649 and near its session low of 25,622.50. That suggests much of the gap to spot is basis or was already there, not fresh overnight buying. It still points to a flat-to-slightly-higher open, but this is a real limit on the best fact.",
+    "Nifty closed near its session low (25,562.55 against a low of 25,532.85) and Bank Nifty fell 1.57%. A rebound from there is possible, but no run file has breadth, RSI or moving-average evidence that the market is oversold.",
+    "Options positioning leans bearish: PCR is 0.56 and call OI at 26,000 rose 67.7 L against 8.2 L for puts at 25,500. It matters less because expiry-day OI is distorted by position squaring and the 26,000 wall is about 440 points above the close, so it does not block a small gain.",
+    "The dollar index is 106.27 and the US 10-year yield is 5.02%. This is a slow headwind and not a new shock: the yield's day change is about 0.00 pp and USD/INR is flat at 92.3761 (-0.002%).",
+    "The score is -4.55 (Bearish) with 55.0% coverage. The lean is small, but the missing US, Asia, commodities and technicals reports could hide bad news as easily as good news."
+  ],
+  "double_counting_notes": [
+    "GIFT Nifty and Europe are treated as one overnight global-risk cue, not two independent reasons. GIFT at 07:33 IST was quoted after the European close and probably already reflects it.",
+    "Max pain at 25,600 and put OI at 25,500 come from the same expiry option chain and count once.",
+    "On the bearish side, the 21 Dec fall in Nifty, the Bank Nifty fall and the reported FII selling describe the same session and should also count once.",
+    "In effect the bull case has two independent supports: the overnight cue and expiry positioning."
+  ],
+  "data_caveats": [
+    "data-verifier.json does not exist in the run folder, so no figure here has been checked by the verifier.",
+    "score.json is stamped 07:36:32 IST, but the child reports it scored are stamped 07:45 to 07:50 IST. Rerun the scorer to confirm it used the final files.",
+    "Point and percent gaps marked derived were calculated from values in the run files."
+  ],
+  "case_strength": "weak"
+}

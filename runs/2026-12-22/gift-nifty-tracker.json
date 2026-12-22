@@ -1,0 +1,63 @@
+{
+  "agent": "gift-nifty-tracker",
+  "generated_at_ist": "2026-12-22T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "GIFT Nifty 25,627.50 is 0.08% below its own prior close, but the NSE Nifty 50 close for 21 Dec was not found, so no implied gap was computed.",
+  "evidence": [
+    {
+      "metric": "GIFT Nifty last (near-month, 29 Dec 2026 expiry implied; contract label not shown on page; single source)",
+      "value": 25627.5,
+      "change_pct": -0.08,
+      "as_of_ist": "2026-12-22T07:33:00+05:30",
+      "data_type": "delayed",
+      "source": "Nifty Trader public snapshot",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    },
+    {
+      "metric": "GIFT Nifty previous GIFT close (not the NSE Nifty close; single source)",
+      "value": 25649,
+      "change_pct": null,
+      "as_of_ist": "2026-12-22T07:33:00+05:30",
+      "data_type": "close",
+      "source": "Nifty Trader public snapshot",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    },
+    {
+      "metric": "GIFT Nifty session high (single source)",
+      "value": 25688.5,
+      "change_pct": null,
+      "as_of_ist": "2026-12-22T07:33:00+05:30",
+      "data_type": "delayed",
+      "source": "Nifty Trader public snapshot",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    },
+    {
+      "metric": "GIFT Nifty session low (single source)",
+      "value": 25622.5,
+      "change_pct": null,
+      "as_of_ist": "2026-12-22T07:33:00+05:30",
+      "data_type": "delayed",
+      "source": "Nifty Trader public snapshot",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    }
+  ],
+  "india_read_through": "Implied opening gap cannot be stated in points or percent because the 21 Dec NSE close is missing. GIFT is only about 0.08% below its own prior close, in a narrow range of 25,622.5 to 25,688.5. That points to a roughly flat open with no strong gap signal. Whether it holds into the cash session is unknown.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "The page is a public snapshot that may not be live, and its session status labels looked unreliable.",
+    "The GIFT contract month was not labelled. The 29 Dec 2026 expiry is inferred from the page's implied-open reference.",
+    "No basis adjustment was possible without the spot close.",
+    "The overnight hold or fade could not be judged because the US-close level and the full overnight high and low were not found.",
+    "The latest NSE close found was 25,728.55 on 18 Dec 2026. A 21 Dec close would be more recent, so comparing against 18 Dec would be stale."
+  ],
+  "missing_data": [
+    "Nifty 50 NSE official close for 21 Dec 2026: not found in searches (oquilia 404 for the 22 Dec page, no report in search results)",
+    "Implied gap in points and percent: needs the NSE close",
+    "Futures basis adjustment: needs spot close and contract details",
+    "Overnight hold or fade versus the US-close level: not found",
+    "Live session status: the source page labels were contradictory"
+  ]
+}

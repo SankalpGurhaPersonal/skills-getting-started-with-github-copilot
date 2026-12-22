@@ -1,0 +1,55 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2026-12-22T07:45:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No high-impact scheduled event inside Indian hours on 22 Dec 2026; only US Conference Board confidence (evening IST) confirmed, Indian calendar unverified.",
+  "evidence": [],
+  "events": [
+    {
+      "time_ist": "2026-12-22T20:30:00+05:30 (assumed: usual 10:00 ET release, EST UTC-5 converted; source gives no time)",
+      "region": "US",
+      "event": "Conference Board consumer confidence, December",
+      "impact": "medium",
+      "during_indian_hours": false,
+      "source": "Finviz week-ahead (published 2026-12-17; dates tentative)",
+      "url": "https://finviz.com/news/434897/the-week-ahead-inflation-gdp-data-close-out-christmas-week"
+    },
+    {
+      "time_ist": "2026-12-23T19:00:00+05:30 (assumed: BEA 08:30 ET release converted, EST UTC-5; next day, not a target session event)",
+      "region": "US",
+      "event": "Q3 GDP third estimate, durable goods, PCE, personal income/spending, new home sales (23 Dec, context for next session)",
+      "impact": "high",
+      "during_indian_hours": false,
+      "source": "Finviz week-ahead; BEA release schedule (08:30 per search summary)",
+      "url": "https://finviz.com/news/434897/the-week-ahead-inflation-gdp-data-close-out-christmas-week"
+    },
+    {
+      "time_ist": "n/a (already occurred 2026-12-18, Japan time JST UTC+9)",
+      "region": "Japan",
+      "event": "BoJ hiked policy rate by 25bp to about 1.5% (reported); next meeting 21-22 Jan 2027. Context only, not today.",
+      "impact": "medium",
+      "during_indian_hours": false,
+      "source": "Babypips",
+      "url": "https://babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18"
+    }
+  ],
+  "high_impact_during_market_hours": false,
+  "india_read_through": "No confirmed scheduled high-impact event falls in 09:15-15:30 IST. The only confirmed 22 Dec release, US consumer confidence, lands after the Indian close, so it can affect the next session through US futures but not today. A stronger-than-expected print would mildly support risk and Gift Nifty, and a weak print would do the opposite. Thin pre-Christmas liquidity can amplify unscheduled moves. The 18 Dec BoJ hike is already priced in, but yen-carry unwinding is a residual global risk. Indian data, RBI, auction, F&O and index-rebalance calendars for the day could not be verified, so the cap on conviction should rest on that gap.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Finviz notes all dates are tentative and gives no release times; IST times are converted from assumed US Eastern release times",
+    "Indian domestic calendar (RBI, auctions, corporate events, index changes, FPI flow data) not verified for 22 Dec 2026",
+    "Holiday-thinned global liquidity before Christmas; US markets close early 24 Dec and are shut 25 Dec per Trading Economics via search summary",
+    "Geopolitical and election developments not checked beyond calendar search"
+  ],
+  "missing_data": [
+    "India data releases and events for 2026-12-22: no 2026 source found",
+    "Europe and Asia data releases for 2026-12-22: not found",
+    "NSE F&O expiry or index rebalancing for the date: not found",
+    "Exact release time for Conference Board report: source gives none",
+    "Search results for Nifty 22 Dec outlook returned only 2025 pages, excluded as stale"
+  ]
+}

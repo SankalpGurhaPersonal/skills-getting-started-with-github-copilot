@@ -1,0 +1,39 @@
+{
+  "agent": "fx-rates",
+  "generated_at_ist": "2026-12-22T07:45:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "Dollar index near a 1-year high (106.27) with US 10-year at 5.02% and USD/INR flat near 92.38, a mild headwind for FPI flows.",
+  "evidence": [
+    {"metric": "USD/INR spot, change in pct (single source)", "value": 92.3761, "change_pct": -0.002, "as_of_ist": "2026-12-22 (page gives date only, read ~07:40)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/india/currency"},
+    {"metric": "US Dollar Index DXY (single source)", "value": 106.2681, "change_pct": 0.12, "as_of_ist": "2026-12-22 (page gives date only, read ~07:40)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/united-states/currency"},
+    {"metric": "USD/JPY (single source)", "value": 161.72, "change_pct": 0.06, "as_of_ist": "2026-12-22 (page gives date only, read ~07:40)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/japan/currency"},
+    {"metric": "USD/CNY onshore, used as proxy because CNH not found (single source)", "value": 6.7111, "change_pct": 0.03, "as_of_ist": "2026-12-22 (page gives date only, read ~07:40)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/china/currency"},
+    {"metric": "US 10-year Treasury yield, pct; day change about 0.00 pp, up about 4 bp from 4.98 on Fri 18 Dec per same source (single source)", "value": 5.02, "change_pct": null, "as_of_ist": "2026-12-22 (page gives date only, read ~07:40)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/united-states/government-bond-yield"},
+    {"metric": "US 2-year Treasury yield, pct; day change -0.002 pp (single source)", "value": 4.865, "change_pct": null, "as_of_ist": "2026-12-22 (page gives date only, read ~07:40)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/united-states/2-year-note-yield"},
+    {"metric": "India 10-year G-Sec yield, pct; day change -0.02 pp (single source)", "value": 7.22, "change_pct": null, "as_of_ist": "2026-12-21 (previous session)", "data_type": "close", "source": "Trading Economics", "url": "https://tradingeconomics.com/india/government-bond-yield"},
+    {"metric": "RBI repo rate after 2-4 Dec 2026 MPC: raised 50 bp from 5.50% to 6.00%, stance calibrated tightening, vote 5-1; next meeting 3-5 Feb 2027", "value": 6.0, "change_pct": null, "as_of_ist": "2026-12-04", "data_type": "close", "source": "RBI press release (via search result; page body not opened) and Moneylife", "url": "https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html"},
+    {"metric": "Reported RBI FX action: dollar swaps supporting rupee, possible dollar purchases to rebuild reserves (reported 11 Dec)", "value": null, "change_pct": null, "as_of_ist": "2026-12-11", "data_type": "close", "source": "Trading Economics", "url": "https://tradingeconomics.com/india/currency"}
+  ],
+  "india_read_through": "A dollar index near its highest since early 2025, US 10-year back at about 5% and an eighth straight weekly DXY gain keep global funding conditions tight, which tends to cap FPI inflows into Indian equities. The rupee is steady near 92.4 (RBI swaps, US-India interim trade deal and foreign equity inflows cited as support), so there is no fresh rupee-driven outflow signal today. India 10-year at 7.22% after the 50 bp RBI hike and a stance of calibrated tightening keep rate-sensitive sectors (banks via funding costs and bond mark-to-market, NBFCs, realty, autos) under pressure. Exporters (IT, pharma) gain from a weak rupee level and strong dollar.",
+  "sectors_positive": ["IT", "Pharma"],
+  "sectors_negative": ["NBFCs", "Realty", "Autos", "Banks"],
+  "risks": [
+    "Core PCE inflation release due; a hot print would lift US yields and the dollar further",
+    "Crude above $90 and Middle East tensions: oil-driven rupee and inflation pressure",
+    "Fed hike in January priced about 85% (reported 18 Dec)",
+    "USD/JPY near 162 after BOJ hike to 1.5%: yen carry unwind or Japan intervention risk could cause dollar swings",
+    "Thin year-end liquidity and a banking liquidity deficit of INR 3.04 trillion",
+    "conflict: RBI December hike size Goodreturns body text 25 bp to 5.75% (Goodreturns, 2026-12-04) vs 50 bp to 6.00% (RBI press release and Moneylife, 2026-12-04); official release preferred",
+    "Most values come from a single aggregator (Trading Economics) with date-only timestamps; the Treasury.gov table did not load"
+  ],
+  "missing_data": [
+    "USD/INR RBI reference rate / FBIL: not retrieved (not opened); Trading Economics spot used",
+    "USD/INR NDF: not found",
+    "USD/CNH offshore: no current quote found; onshore USD/CNY used as proxy",
+    "home.treasury.gov par yield curve: table showed 'Loading' placeholder, no values",
+    "CCIL India 10-year yield: not retrieved; Trading Economics used (Dec 21 value)",
+    "Exact intraday timestamps not provided by Trading Economics"
+  ]
+}

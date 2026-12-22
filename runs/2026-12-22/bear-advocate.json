@@ -1,0 +1,59 @@
+{
+  "agent": "bear-advocate",
+  "generated_at_ist": null,
+  "status": "partial",
+  "signal": null,
+  "thesis": "FIIs turned heavy provisional net sellers on 21 Dec as banks led the Nifty to a close near its low, and with call writing at 26,000 and a firm dollar, rebounds are likely to be sold. The edge is weak because GIFT Nifty trades above the last cash close.",
+  "best_facts": [
+    {
+      "fact": "FIIs net sold Rs 9,430 cr (provisional) on 21 Dec, the same session in which Bank Nifty fell 1.57% to 62,906.95 and Nifty fell 0.65% to 25,562.55, both near the day's lows. This is newer than the 18 Dec data behind the +1 institutional-flows signal.",
+      "source_file": "runs/2026-12-22/nifty-levels.json",
+      "metric": "FII net cash, provisional, Rs cr (stated in india_read_through, not a separate evidence item)",
+      "value": -9430,
+      "as_of_ist": "not recorded for this figure; the text describes the 2026-12-21 session"
+    },
+    {
+      "fact": "Nifty OI PCR for today's expiry is 0.56. Since 18 Dec, call OI at 26,000 rose 67.7 L against 8.2 L for put OI at 25,500, so upside was written much faster than downside support was built.",
+      "source_file": "runs/2026-12-22/derivatives-positioning.json",
+      "metric": "Nifty OI PCR, 22 Dec expiry",
+      "value": 0.56,
+      "as_of_ist": "2026-12-21T16:45:00+05:30"
+    },
+    {
+      "fact": "The dollar index is 106.2681 (+0.12%), near a 1-year high per the report, with the US 10-year yield at 5.02%. The report reads this as a headwind for FPI inflows.",
+      "source_file": "runs/2026-12-22/fx-rates.json",
+      "metric": "US Dollar Index DXY (single source)",
+      "value": 106.2681,
+      "as_of_ist": "2026-12-22 (page gives date only, read ~07:40)"
+    }
+  ],
+  "invalidation": [
+    "Main test: Nifty reclaims and holds the pivot at 25,618.85 after the 09:15 IST open. nifty-levels says this eases the selling pressure.",
+    "Nifty trades above R1 at 25,704.85 between 09:15 and 15:30 IST. nifty-levels says this turns the day bullish and targets R2 at 25,847.15.",
+    "Bank Nifty reclaims its pivot at 63,233.97 between 09:15 and 15:30 IST, showing that the bank selling was not extended.",
+    "The Rs 9,430 cr FII sale for 21 Dec is corrected or cannot be confirmed before the 09:15 IST open. The thesis loses its strongest fact.",
+    "By definition, the case is wrong if Nifty closes above 25,562.55 at 15:30 IST."
+  ],
+  "counter_arguments": [
+    "GIFT Nifty was 25,627.50 at 07:33 IST, above the 25,562.55 cash close, which is the best bullish argument. It matters somewhat less because it is a futures price with an inferred 29 Dec expiry, so part of the gap may be basis, and it is 0.08% below its own prior close. I cannot dismiss it: it is the only overnight price for the Nifty in the run.",
+    "Max pain is 25,600, above the last close, and expiry-day pinning around 25,500-25,700 is likely per derivatives-positioning. Pinning could produce a small up close. It limits the size of a fall more than it signals buying.",
+    "FIIs bought Rs 10,393 cr over 14-18 Dec. That window ends before the 21 Dec sale, which offsets most of it.",
+    "Europe closed higher on 21 Dec (STOXX 600 +0.5%, DAX +1.3%). This is single-source, low-weight, and came before the US close, which is missing from the run.",
+    "The rupee is flat (USD/INR 92.3761, -0.002%), so there is no fresh currency stress. This weakens the dollar argument, which is a background headwind and not a new overnight shock."
+  ],
+  "double_counting_notes": [
+    "The FII sale, the Bank Nifty fall, the Nifty fall and the close below pivots are one 21 Dec sell-off, counted once in fact 1.",
+    "The call writing and the India VIX rise to 13.62 were recorded after that same session, so fact 2 is only partly independent of fact 1.",
+    "DXY and the US 10-year yield are one global-rates factor, counted once in fact 3. It may also have contributed to the FII selling.",
+    "GIFT Nifty being 0.08% below its own prior close is not used as a bearish fact, because it may already reflect the same global cues."
+  ],
+  "data_caveats": [
+    "generated_at_ist is null because this agent has no clock tool.",
+    "data-verifier.json did not exist when read, so none of these facts has been verified and critical issues could not be checked.",
+    "Conflict for market-chief: institutional-flows (+1) lists 21 Dec flows as not found, while nifty-levels reports FII net selling of Rs 9,430 cr for that session. The +1 signal and score.json do not reflect it. Ask institutional-flows to confirm the figure, then re-score.",
+    "gift-nifty-tracker (0) could not compute a gap because it lacked the 21 Dec close, which nifty-levels and derivatives-positioning both have (25,562.55). Resolving this could move its signal in the bulls' favour.",
+    "score.json is stamped 07:36:32 IST, earlier than the 07:45-07:55 IST stamps on the child reports. Confirm that it scored the final versions.",
+    "The score is -4.55 at 55.0% coverage. US, Asia, commodities, technicals, news and earnings all failed."
+  ],
+  "case_strength": "weak"
+}

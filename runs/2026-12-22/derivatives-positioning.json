@@ -1,0 +1,111 @@
+{
+  "agent": "derivatives-positioning",
+  "generated_at_ist": "2026-12-22T07:50:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "Today is Nifty weekly expiry; call writing at 26,000 outpaces put additions, PCR 0.56 and VIX up to 13.62 lean mildly bearish, but expiry noise keeps confidence low.",
+  "evidence": [
+    {
+      "metric": "India VIX (single source)",
+      "value": 13.62,
+      "change_pct": null,
+      "change_points": 0.23,
+      "as_of_ist": "2026-12-21T16:10:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader PCR page",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    },
+    {
+      "metric": "Nifty OI PCR, 22 Dec expiry",
+      "value": 0.56,
+      "change_pct": null,
+      "as_of_ist": "2026-12-21T16:45:00+05:30",
+      "data_type": "close",
+      "source": "Quantsapp",
+      "url": "https://www.quantsapp.com/open-interest/nifty"
+    },
+    {
+      "metric": "Nifty OI PCR (NiftyTrader, 0.5607; change-in-OI PCR -0.3718)",
+      "value": 0.56,
+      "change_pct": null,
+      "as_of_ist": "2026-12-21T16:10:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    },
+    {
+      "metric": "Highest call OI strike (Nifty, 22 Dec expiry): 26,000, OI 1.99 Cr; change vs 18 Dec +67.7 L",
+      "value": 26000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-21T16:45:00+05:30",
+      "data_type": "close",
+      "source": "Quantsapp",
+      "url": "https://www.quantsapp.com/open-interest/nifty"
+    },
+    {
+      "metric": "Highest put OI strike (Nifty, 22 Dec expiry): 25,500, OI 1.01 Cr; change vs 18 Dec +8.2 L",
+      "value": 25500,
+      "change_pct": null,
+      "as_of_ist": "2026-12-21T16:45:00+05:30",
+      "data_type": "close",
+      "source": "Quantsapp",
+      "url": "https://www.quantsapp.com/open-interest/nifty"
+    },
+    {
+      "metric": "Nifty max pain, 22 Dec expiry",
+      "value": 25600,
+      "change_pct": null,
+      "as_of_ist": "2026-12-21T16:45:00+05:30",
+      "data_type": "close",
+      "source": "Quantsapp (NiftyTrader also shows 25600)",
+      "url": "https://www.quantsapp.com/open-interest/nifty"
+    },
+    {
+      "metric": "Nifty futures price (22 Dec expiry series)",
+      "value": 25576.2,
+      "change_pct": null,
+      "as_of_ist": "2026-12-21T16:45:00+05:30",
+      "data_type": "close",
+      "source": "Quantsapp",
+      "url": "https://www.quantsapp.com/open-interest/nifty"
+    },
+    {
+      "metric": "Nifty spot close",
+      "value": 25562.55,
+      "change_pct": -0.65,
+      "as_of_ist": "2026-12-21T16:10:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    },
+    {
+      "metric": "Bank Nifty PCR (single source)",
+      "value": 0.75,
+      "change_pct": null,
+      "as_of_ist": "2026-12-21T16:45:00+05:30",
+      "data_type": "close",
+      "source": "Univest blog",
+      "url": "https://univest.in/blogs/stock-market-prediction-for-tomorrow-22-december-2026"
+    }
+  ],
+  "india_read_through": "OI range is 25,500 (put support, max put OI) to 26,000 (call resistance); max pain 25,600 is just above the 25,562.55 close, so expiry-day pinning around 25,500-25,700 is likely. VIX 13.62 implies roughly a 0.86% daily move (about 220 points) per Univest's VIX-based estimate of about 220 points on a 13.65 reading. Call OI added far more than put OI (+67.7 L vs +8.2 L) while VIX rose, which leans mildly bearish, but the 26,000 call wall is about 440 points away and a PCR near 0.56 can also reflect crowded calls and expiry-driven writing. Expiry day, so confidence is low.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Today (Tue 2026-12-22) is the Nifty weekly expiry day; expiring-series OI is distorted by position squaring.",
+    "conflict: Nifty OI PCR 0.56 (Quantsapp/NiftyTrader, 2026-12-21 16:10-16:45) vs 0.92 (Quantsapp PCR page, as of 2026-12-18, earlier and stale)",
+    "conflict: India VIX 13.62 (NiftyTrader, 2026-12-21 16:10) vs 13.65 (Univest, 2026-12-21 16:45); the later value is only a few hundredths higher and may be the final close",
+    "Derived, not published: futures premium is about 13.65 points (25,576.20 futures minus 25,562.55 spot), using two sources at slightly different times.",
+    "Univest quotes the highest put OI at 25,500 as about 1.87 lakh lots and the highest call OI at 26,000 as about 3.16 lakh lots; Quantsapp reports OI in crore contracts, so the units differ."
+  ],
+  "missing_data": [
+    "nseindia.com option-chain API 503 (tried once; fallbacks used)",
+    "Bank Nifty highest call and put OI strikes, OI change, max pain: not found",
+    "Nifty futures build-up classification (long build-up, short build-up, short covering, long unwinding) and futures OI change: not found",
+    "Nifty monthly expiry date not confirmed from a source; Univest only gives the Bank Nifty monthly expiry as Tue 2026-12-29",
+    "Next weekly expiry date after today not confirmed; Univest gives only Sensex weekly as Thu 2026-12-24",
+    "No post-close dated F&O article from ET, Moneycontrol, Business Standard or Mint was found",
+    "Overnight window: all data is the 2026-12-21 close; no live pre-open data for 2026-12-22 at 07:40 IST"
+  ]
+}

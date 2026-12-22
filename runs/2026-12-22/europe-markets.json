@@ -1,0 +1,30 @@
+{
+  "agent": "europe-markets",
+  "generated_at_ist": "2026-12-22T07:45:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "Europe closed broadly higher on Dec 21 (STOXX 600 +0.5%, DAX +1.3%, CAC +0.8%, FTSE +0.5%), mildly bullish, but all data is single-source and the US session is not checked.",
+  "evidence": [
+    {"metric": "STOXX Europe 600 close (single source)", "value": 647, "change_pct": 0.5, "as_of_ist": "2026-12-21T22:00:00+05:30", "data_type": "close", "source": "Trading Economics (euro-area stock market page)", "url": "https://tradingeconomics.com/euro-area/stock-market"},
+    {"metric": "Euro STOXX 50 close (single source)", "value": 6161, "change_pct": 0.7, "as_of_ist": "2026-12-21T22:00:00+05:30", "data_type": "close", "source": "Trading Economics (euro-area stock market page)", "url": "https://tradingeconomics.com/euro-area/stock-market"},
+    {"metric": "DAX close (single source, CFD-based per page)", "value": 25785, "change_pct": 1.3, "as_of_ist": "2026-12-21T22:00:00+05:30", "data_type": "close", "source": "Trading Economics (Germany stock market page)", "url": "https://tradingeconomics.com/germany/stock-market"},
+    {"metric": "CAC 40 close (single source)", "value": 8222, "change_pct": 0.8, "as_of_ist": "2026-12-21T22:00:00+05:30", "data_type": "close", "source": "Trading Economics (France stock market page)", "url": "https://tradingeconomics.com/france/stock-market"},
+    {"metric": "FTSE 100 close (single source)", "value": 10742, "change_pct": 0.54, "as_of_ist": "2026-12-21T22:00:00+05:30", "data_type": "close", "source": "Trading Economics (UK stock market page)", "url": "https://tradingeconomics.com/united-kingdom/stock-market"}
+  ],
+  "india_read_through": "Mild positive tone for Indian risk sentiment. Banks were reported among the gainers (Santander, BBVA, ING, Deutsche Bank each up more than 1.5%), which is a small positive for Indian private banks. Shell and BP rose more than 1.5% on firm oil, which supports upstream and energy names but adds to the oil-import cost concern. Exporters with large European revenue (IT services, pharma, auto components, textiles) get modest support from a firmer European equity backdrop. Europe carries low weight, and the US close should be checked first.",
+  "sectors_positive": ["European banks (reported gainers, no sector index % found)", "UK oil majors (Shell, BP)", "industrials and autos (Germany)"],
+  "sectors_negative": [],
+  "risks": [
+    "Europe closed before the US session ended. A US reversal would supersede this signal.",
+    "All index figures come from one source (Trading Economics). Its pages show the DAX at different levels and changes (+1.3% close vs +1.26% and +0.62% elsewhere on the page), and its data is CFD-based, not official exchange values.",
+    "Deutsche Boerse report dated 2026-12-14 is for a different session and was not used."
+  ],
+  "missing_data": [
+    "STOXX 600 banks sector index percent change: no sector index figure found",
+    "STOXX 600 energy sector index percent change: no sector index figure found",
+    "Euro Stoxx 50 futures: no timestamped quote found",
+    "Exact exchange-published closes and a second source for each index: not found",
+    "Newsquawk and Deutsche Boerse reports for Dec 21: not found"
+  ]
+}
