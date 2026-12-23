@@ -1,0 +1,33 @@
+{
+  "agent": "institutional-flows",
+  "generated_at_ist": "2026-12-23T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "FIIs sold a net Rs 2,534 cr (provisional) on Dec 22 after Rs 9,430 cr on Dec 21, but DIIs absorbed it with Rs 3,331 cr and Rs 7,655 cr, so the read is mixed.",
+  "evidence": [
+    {"metric": "FII/FPI net cash provisional, Dec 22 (single source)", "value": -2534.31, "change_pct": null, "as_of_ist": "2026-12-22T23:59:00+05:30", "data_type": "close", "source": "Tapetide (compiles NSE/BSE/MSEI provisional data)", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12.md"},
+    {"metric": "DII net cash provisional, Dec 22 (single source)", "value": 3331.44, "change_pct": null, "as_of_ist": "2026-12-22T23:59:00+05:30", "data_type": "close", "source": "Tapetide (compiles NSE/BSE/MSEI provisional data)", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12.md"},
+    {"metric": "FII/FPI net cash provisional, Dec 16-22 five-session sum (Dec 16 +1984.41, Dec 17 +1472.66, Dec 18 +4126.17, Dec 21 -9429.67, Dec 22 -2534.31; single source)", "value": -4380.74, "change_pct": null, "as_of_ist": "2026-12-22T23:59:00+05:30", "data_type": "close", "source": "Tapetide (sum computed from its daily figures)", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12.md"},
+    {"metric": "DII net cash provisional, Dec 16-22 five-session sum (Dec 16 -426.36, Dec 17 +1350.49, Dec 18 -150.79, Dec 21 +7654.64, Dec 22 +3331.44; single source)", "value": 11759.42, "change_pct": null, "as_of_ist": "2026-12-22T23:59:00+05:30", "data_type": "close", "source": "Tapetide (sum computed from its daily figures)", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12.md"},
+    {"metric": "FII/FPI net cash provisional month-to-date, Dec 1-22 (single source)", "value": -2823.89, "change_pct": null, "as_of_ist": "2026-12-22T23:59:00+05:30", "data_type": "close", "source": "Tapetide", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12.md"},
+    {"metric": "DII net cash provisional month-to-date, Dec 1-22 (single source)", "value": 35791.96, "change_pct": null, "as_of_ist": "2026-12-22T23:59:00+05:30", "data_type": "close", "source": "Tapetide", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12.md"},
+    {"metric": "FII index futures net position close, Dec 17 (long 44,403.5, short about 1.43 lakh; long share 23.7%; stale, single source)", "value": -98193, "change_pct": null, "as_of_ist": "2026-12-17T23:59:00+05:30", "data_type": "close", "source": "Angel One", "url": "https://www.angelone.in/news/market-updates/fii-and-dii-cash-market-flows-and-derivatives-positioning-in-december-2026"},
+    {"metric": "FII index options close, Dec 17: 2.84 lakh net long puts, 1.65 lakh net short calls (stale, single source)", "value": 284000, "change_pct": null, "as_of_ist": "2026-12-17T23:59:00+05:30", "data_type": "close", "source": "Angel One", "url": "https://www.angelone.in/news/market-updates/fii-and-dii-cash-market-flows-and-derivatives-positioning-in-december-2026"}
+  ],
+  "india_read_through": "FIIs turned sellers on Dec 21-22 after a strong Dec 14-18 buying run, but DIIs absorbed all of it, and the month-to-date total is near flat for FIIs (-2,824 cr) against heavy DII buying (+35,792 cr). That cushions large caps, which have domestic support on dips, though FII selling caps any rally. Private banks carry the largest FII weight, so they are the most exposed if the selling continues. For the rupee, renewed FII equity outflow is mildly negative. The last available FII index futures position (Dec 17) was a heavy net short, with a 23.7% long share.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "NSE figures are provisional and may be revised.",
+    "single source for Dec 22 cash flows (Tapetide aggregator, not NSE or NSDL directly); NSE and NSDL pages were not checked.",
+    "FII index futures and options data is from Dec 17, which is stale. Positioning after the Dec 21-22 selling is unknown, so any rise in shorts is not visible.",
+    "A rounding mismatch exists in the Angel One FII futures short count (about 1.43 lakh against a stated net short of 98,193).",
+    "One large FII selling day (Dec 21, -9,430 cr) fell against a month of net buying, so it deserves less weight, but two consecutive selling days suggest a possible shift."
+  ],
+  "missing_data": [
+    "FII index futures and options positioning for Dec 18-22: not found in search results; the latest found is Dec 17.",
+    "Participant-wise open interest (FII, DII, Pro, Client) from NSE for Dec 22: NSE site not checked directly; only partial Dec 17 data from Angel One, with no Pro breakdown.",
+    "NSDL FPI data and the NSE primary page for Dec 22 not verified."
+  ]
+}

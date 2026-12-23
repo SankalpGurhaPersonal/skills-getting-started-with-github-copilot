@@ -1,0 +1,33 @@
+{
+  "agent": "commodities",
+  "generated_at_ist": "2026-12-23T08:15:00+05:30",
+  "status": "partial",
+  "signal": -2,
+  "signal_confidence": "medium",
+  "headline": "Brent settled +3.6% at 93.90 on Gulf tanker attacks, a strongly bearish crude shock for India; gold and silver slipped.",
+  "evidence": [
+    {"metric": "Brent futures settlement USD/bbl, 2026-12-22", "value": 93.90, "change_pct": 3.6, "as_of_ist": "2026-12-23T03:30:00+05:30", "data_type": "close", "source": "The Nation (Thailand); corroborated by Trading Economics 93.86 (+3.59%)", "url": "https://www.nationthailand.com/news/world/40074950"},
+    {"metric": "Brent Trading Economics, 2026-12-22 (corroboration)", "value": 93.86, "change_pct": 3.59, "as_of_ist": "2026-12-23T03:30:00+05:30", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/brent-crude-oil"},
+    {"metric": "WTI futures settlement USD/bbl, 2026-12-22 (single source; conflicts with Investing.com 81.80)", "value": 84.34, "change_pct": 3.3, "as_of_ist": "2026-12-23T03:30:00+05:30", "data_type": "close", "source": "The Nation (Thailand)", "url": "https://www.nationthailand.com/news/world/40074950"},
+    {"metric": "Natural gas USD/MMBtu, Trading Economics (single source; no time of day, as of Dec 23 update, not a Dec 22 settle)", "value": 3.52, "change_pct": -1.79, "as_of_ist": "2026-12-23T08:00:00+05:30", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/natural-gas"},
+    {"metric": "Gold USD/oz close, 2026-12-22 (single source)", "value": 3599.78, "change_pct": -0.53, "as_of_ist": "2026-12-23T03:30:00+05:30", "data_type": "close", "source": "MetalCharts", "url": "https://metalcharts.org/market-report/2026-12-22"},
+    {"metric": "Silver USD/oz close, 2026-12-22 (single source)", "value": 41.58, "change_pct": -1.23, "as_of_ist": "2026-12-23T03:30:00+05:30", "data_type": "close", "source": "MetalCharts", "url": "https://metalcharts.org/market-report/2026-12-22"},
+    {"metric": "COMEX copper USD/lb close, 2026-12-22 (single source)", "value": 5.4146, "change_pct": -0.31, "as_of_ist": "2026-12-23T03:30:00+05:30", "data_type": "close", "source": "MetalCharts", "url": "https://metalcharts.org/market-report/2026-12-22"}
+  ],
+  "india_read_through": "Brent up 3.6% (rule: +2% or more is -2) widens the trade deficit, pressures the rupee and adds to inflation; the rise is driven by Gulf supply risk, so it may persist. OMCs (BPCL, HPCL, IOC) face margin squeeze and under-recovery risk. Paints, aviation and tyres face higher crude-linked input and fuel costs. Upstream ONGC and Oil India gain. Copper -0.3% is neutral for metals. Gold -0.5% is mildly negative for gold financiers (Muthoot, Manappuram) on collateral value, while a weaker rupee cushions domestic gold prices. Natural gas is soft, a small plus for gas-intensive users.",
+  "sectors_positive": ["upstream oil (ONGC, Oil India)"],
+  "sectors_negative": ["OMCs (BPCL, HPCL, IOC)", "paints", "aviation", "tyres"],
+  "risks": [
+    "conflict: WTI settle 84.34 (The Nation, 2026-12-22 close) vs 81.80 (Investing.com/Macrotrends, 2026-12-22, likely different contract or data), WTI not used for signal",
+    "Gulf escalation could push crude higher, or de-escalation could reverse the rally quickly",
+    "Brent is up more than 11 dollars from the Dec 15 four-month low, so the move is sharp and reversal-prone",
+    "Gold, silver and copper come from a single secondary source; copper is COMEX, not LME"
+  ],
+  "missing_data": [
+    "LME aluminium: search summary gave cash ~2,898 USD/t for 2026-12-22 but no verifiable page or change, so left out",
+    "Natural gas Dec 22 NYMEX settlement: not found; Trading Economics value is as of Dec 23 update with no time",
+    "Overnight Asian-session Brent move after the 02:30 IST settle: not checked",
+    "MCX gold/silver Indian prices: not checked",
+    "Date check used system context, no TZ date command available"
+  ]
+}

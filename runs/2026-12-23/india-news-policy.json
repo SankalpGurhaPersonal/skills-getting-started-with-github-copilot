@@ -1,0 +1,22 @@
+{
+  "agent": "india-news-policy",
+  "generated_at_ist": "2026-12-23T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No verifiable new RBI, SEBI, government or Nifty-constituent news found in the overnight window; default neutral.",
+  "evidence": [],
+  "india_read_through": "No new, unpriced policy or corporate information was verified for the window since 15:30 IST on 2026-12-22, so no sector or stock effect is assigned. The newest SEBI circulars seen (Dec 18: Common Advertisement Code; Dec 16: electronic gold receipts framework) predate the window and are not scored.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Absence of evidence: web search returned mostly 2025 or stale pages, so an unseen overnight announcement is possible.",
+    "SEBI circular listing shows dates only, with no times, and none dated Dec 22 or 23."
+  ],
+  "missing_data": [
+    "RBI circulars and press releases for 2026-12-22 15:30 IST to 2026-12-23 07:45 IST: no dated results found; rbi.org.in not checked directly",
+    "SEBI orders and press releases: the circular listing has no Dec 22 or 23 items; press releases not shown",
+    "PIB, government tax, trade and tariff changes: no dated results found in the window",
+    "Nifty constituent filings, large deals, rating changes and block deals (nseindia.com, bseindia.com): not retrieved, search returned only 2025 pages"
+  ]
+}

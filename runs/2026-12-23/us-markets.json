@@ -1,0 +1,35 @@
+{
+  "agent": "us-markets",
+  "generated_at_ist": "2026-12-23T07:45:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "Wall Street fell on Dec 22 as new China AI-chip export curbs hit semis (Nasdaq -1.08%, S&P -0.42%, VIX 17.35), with no futures or Indian ADR data found.",
+  "evidence": [
+    {"metric": "S&P 500 close (single source)", "value": 7318.07, "change_pct": -0.42, "as_of_ist": "2026-12-23T02:30:00+05:30", "data_type": "close", "source": "Stockmarketwatch nightly digest (matches AP wrap and Motley Fool header ticker)", "url": "https://stockmarketwatch.com/digest/2026-12-22"},
+    {"metric": "Dow Jones Industrial Average close (single source)", "value": 49781.23, "change_pct": -0.04, "as_of_ist": "2026-12-23T02:30:00+05:30", "data_type": "close", "source": "Stockmarketwatch nightly digest", "url": "https://stockmarketwatch.com/digest/2026-12-22"},
+    {"metric": "Nasdaq Composite close (not Nasdaq 100; single source)", "value": 24745.98, "change_pct": -1.08, "as_of_ist": "2026-12-23T02:30:00+05:30", "data_type": "close", "source": "Stockmarketwatch nightly digest", "url": "https://stockmarketwatch.com/digest/2026-12-22"},
+    {"metric": "Russell 2000 close (single source)", "value": 2676.87, "change_pct": -0.38, "as_of_ist": "2026-12-23T02:30:00+05:30", "data_type": "close", "source": "Stockmarketwatch nightly digest", "url": "https://stockmarketwatch.com/digest/2026-12-22"},
+    {"metric": "CBOE VIX close (single source; change is percent)", "value": 17.35, "change_pct": -0.23, "as_of_ist": "2026-12-23T02:30:00+05:30", "data_type": "close", "source": "Stockmarketwatch nightly digest", "url": "https://stockmarketwatch.com/digest/2026-12-22"},
+    {"metric": "Semiconductors and related devices sector (single source; digest also lists -4.74%)", "value": null, "change_pct": -4.84, "as_of_ist": "2026-12-23T02:30:00+05:30", "data_type": "close", "source": "Stockmarketwatch nightly digest", "url": "https://stockmarketwatch.com/digest/2026-12-22"},
+    {"metric": "Crude petroleum and natural gas sector (single source)", "value": null, "change_pct": 1.97, "as_of_ist": "2026-12-23T02:30:00+05:30", "data_type": "close", "source": "Stockmarketwatch nightly digest", "url": "https://stockmarketwatch.com/digest/2026-12-22"}
+  ],
+  "india_read_through": "Nifty IT: negative bias. The Nasdaq fell over 1% on chip-export-curb and AI selling, which usually weighs on IT sentiment, but no IT ADR data (INFY, WIT) was found, so the read rests on the Nasdaq alone. Private banks: no HDB or IBN data found, so no direct read. S&P and Dow were roughly flat to -0.4%, VIX is steady near 17 and energy rose, so risk appetite is only mildly weaker and the damage is concentrated in semis and AI. Futures were not found, so any reversal is unknown. GIFT Nifty may already reflect this move.",
+  "sectors_positive": ["Energy (crude petroleum and natural gas +1.97%)", "Metal mining +4.22%"],
+  "sectors_negative": ["Semiconductors -4.84%", "AI-related stocks -4.07%", "Technology (Nasdaq -1.08%; Nvidia -4.4%, Marvell -9.5% intraday per Motley Fool/AP)"],
+  "risks": [
+    "Signal rests on one aggregator for index closes (AP wrap per search summary agrees on S&P, Dow, Nasdaq); US futures and Indian ADRs unseen, so a futures reversal could change the signal.",
+    "unconfirmed: Trading Economics page updated 2026-12-23 shows an unnamed 'United States' index at 7305.30, -0.17%, which may be the S&P 500 or its futures; not used as evidence.",
+    "Cause per media: Congress approval of the Export Controls Modernization Act of 2026 restricting AI chip exports to China; not independently verified.",
+    "Stockmarketwatch is automated and may contain errors; it reported two different semiconductor sector figures (-4.84% and -4.74%).",
+    "10-year Treasury yield reported at 4.98% intraday (Motley Fool), a possible equity headwind."
+  ],
+  "missing_data": [
+    "Nasdaq 100 close: only Nasdaq Composite found",
+    "SOX close and change: not found on any page fetched",
+    "S&P 500, Nasdaq 100 and Dow futures current price and change: no Dec 23 2026 report found",
+    "Indian ADRs INFY, WIT, HDB, IBN, RDY close and change for Dec 22 2026: not found (only Dec 18 figures available, which are stale)",
+    "Technology and financials sector percent moves: not found",
+    "beaumontenterprise.com AP wrap: redirect to tollbit not fetched; AP figures taken from search summary only"
+  ]
+}

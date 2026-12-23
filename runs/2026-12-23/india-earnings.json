@@ -1,0 +1,32 @@
+{
+  "agent": "india-earnings",
+  "generated_at_ist": "2026-12-23T07:42:00+05:30",
+  "status": "complete",
+  "signal": 0,
+  "signal_confidence": "medium",
+  "headline": "No material results found for the overnight window or today; late December is outside the Q3 season (starts mid-January).",
+  "evidence": [
+    {
+      "metric": "Upcoming results announcement dates scheduled (today / week / month counters), single source",
+      "value": 0,
+      "change_pct": null,
+      "as_of_ist": "2026-12-23T07:40:00+05:30",
+      "data_type": "live",
+      "source": "The Core earnings calendar (built from NSE/BSE board-meeting intimations); page itself carries no date stamp",
+      "url": "https://earnings.thecore.in/upcoming"
+    }
+  ],
+  "india_read_through": "No earnings catalyst for Nifty heavyweights today. Q3 FY27 season for large caps (IT first) begins around mid-January. Session driven by global cues and flows.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Calendar page is undated and a single aggregator; small-cap results may exist that were not captured.",
+    "Search returned only prior-year (Dec 2025) stock-watch pages, treated as stale and excluded."
+  ],
+  "missing_data": [
+    "nseindia.com board meetings: not fetched (automated access typically blocked)",
+    "bseindia.com results calendar: not fetched",
+    "business-standard.com/companies/results 403",
+    "No dated Dec 22-23 2026 stocks-to-watch page found in search"
+  ]
+}

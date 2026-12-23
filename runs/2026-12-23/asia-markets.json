@@ -1,0 +1,35 @@
+{
+  "agent": "asia-markets",
+  "generated_at_ist": "2026-12-23T07:40:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Asia mixed in early Wednesday trade (Kospi +1.9%, ASX +0.95%, Nikkei -0.45%), with no mainland China or Taiwan data found, so the read is low confidence.",
+  "evidence": [
+    {"metric": "Nikkei 225 intraday move, single source", "value": null, "change_pct": -0.45, "as_of_ist": "2026-12-23T05:09:00+05:30 (page snapshot; item labelled '2 hours ago', exact time unknown)", "data_type": "delayed", "source": "CNBC live updates", "url": "https://cnbc.com/2026/12/22/stock-market-today-live-updates.html"},
+    {"metric": "Kospi intraday move, single source", "value": null, "change_pct": 1.9, "as_of_ist": "2026-12-23T05:09:00+05:30 (page snapshot; item labelled '2 hours ago', exact time unknown)", "data_type": "delayed", "source": "CNBC live updates", "url": "https://cnbc.com/2026/12/22/stock-market-today-live-updates.html"},
+    {"metric": "Topix intraday move (about flat), single source", "value": null, "change_pct": 0.0, "as_of_ist": "2026-12-23T05:09:00+05:30 (page snapshot; exact time unknown)", "data_type": "delayed", "source": "CNBC live updates", "url": "https://cnbc.com/2026/12/22/stock-market-today-live-updates.html"},
+    {"metric": "ASX 200 intraday move, single source", "value": null, "change_pct": 0.95, "as_of_ist": "2026-12-23T05:09:00+05:30 (page snapshot; exact time unknown)", "data_type": "delayed", "source": "CNBC live updates", "url": "https://cnbc.com/2026/12/22/stock-market-today-live-updates.html"},
+    {"metric": "Nikkei 225 previous close (Dec 22)", "value": 61013.6, "change_pct": -0.7, "as_of_ist": "2026-12-22T11:30:00+05:30 (approximate close time)", "data_type": "close", "source": "France24 (AFP) / CNBC", "url": "https://www.france24.com/en/live-news/20261222-asian-stocks-take-a-pause-as-global-rebound-runs-out-of-steam"},
+    {"metric": "Kospi previous close (Dec 22)", "value": 5173.41, "change_pct": -2.2, "as_of_ist": "2026-12-22T12:00:00+05:30 (approximate close time)", "data_type": "close", "source": "France24 (AFP)", "url": "https://www.france24.com/en/live-news/20261222-asian-stocks-take-a-pause-as-global-rebound-runs-out-of-steam"},
+    {"metric": "Hang Seng previous close (Dec 22)", "value": 22230.68, "change_pct": null, "as_of_ist": "2026-12-22T13:30:00+05:30 (approximate close time)", "data_type": "close", "source": "CNBC live updates", "url": "https://cnbc.com/2026/12/22/stock-market-today-live-updates.html"}
+  ],
+  "india_read_through": "Asian sentiment is mixed with no region-wide direction, so it adds little to foreign flows into emerging markets today. Kospi's rebound (+1.9% after a -2.2% day) points to some relief in Korean chip and electronics names, which is mildly supportive for Indian IT and electronics, but Nikkei weakness and the Dec 22 chip-export-control worries limit that. No Shanghai, CSI 300 or Taiex data was found, so the read for Indian metals (via China) and for Taiwan tech cannot be assessed.",
+  "sectors_positive": ["IT (tentative, via Kospi rebound)"],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: Hang Seng prior close 22,230.68 (CNBC, Dec 22 session) vs 22,253.21 (France24, Dec 22 session); another report cites 22,214.80, so the exact close is uncertain",
+    "Early-session percentages come from one page snapshot with relative timestamps ('2 hours ago'), so the exact as-of times are unverified.",
+    "Investing.com major-indices table had no date or timezone, so it was not used.",
+    "Chip export-control news (US-China) could pressure Asian tech."
+  ],
+  "missing_data": [
+    "Shanghai Composite and CSI 300: no dated value found",
+    "Hang Seng and Hang Seng Tech live values: not found (only prior close and futures)",
+    "Taiex: no dated value found",
+    "Straits Times Index: no dated value found",
+    "Index levels for Nikkei, Topix, Kospi and ASX 200 on Dec 23: only % moves found",
+    "CNBC asia-markets page returned empty data",
+    "Holiday status: not confirmed for any market"
+  ]
+}

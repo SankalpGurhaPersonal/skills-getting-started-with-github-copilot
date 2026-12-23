@@ -1,0 +1,224 @@
+{
+  "agent": "stocks-in-focus",
+  "generated_at_ist": "2026-12-23T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Nifty fell 0.38% to 25,465 on Dec 22 on crude, US yields and FII selling; banks/NBFCs and Asian Paints lagged, pharma held up; overnight global and filings data not found.",
+  "evidence": [
+    {
+      "metric": "Nifty 50 close 2026-12-22",
+      "value": 25465.2,
+      "change_pct": -0.38,
+      "as_of_ist": "2026-12-22T17:09:00+05:30",
+      "data_type": "close",
+      "source": "Business Today closing bell (Upstox wrap gives the same level)",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-extend-losses-but-pare-sharp-intraday-declines-what-experts-say-575063-2026-12-22"
+    },
+    {
+      "metric": "Nifty Bank change on 2026-12-22",
+      "value": null,
+      "change_pct": -2.1,
+      "as_of_ist": "2026-12-22T16:41:00+05:30",
+      "data_type": "close",
+      "source": "Upstox market wrap (single source)",
+      "url": "https://upstox.com/news/market-news/stocks/nifty-50-loses-1-2-sensex-tumbles-over-1-100-points-on-dec-22-5-key-reasons-behind-the-market-wide-selloff/article-205455/"
+    },
+    {
+      "metric": "Brent crude, 4:13 pm IST Dec 22",
+      "value": 89.6,
+      "change_pct": 1.12,
+      "as_of_ist": "2026-12-22T16:13:00+05:30",
+      "data_type": "delayed",
+      "source": "Upstox market wrap",
+      "url": "https://upstox.com/news/market-news/stocks/nifty-50-loses-1-2-sensex-tumbles-over-1-100-points-on-dec-22-5-key-reasons-behind-the-market-wide-selloff/article-205455/"
+    }
+  ],
+  "india_read_through": "Banks, NBFCs, FMCG/consumer (Asian Paints, Tata Consumer), media and realty were the weak spots on Dec 22 and may stay under pressure while crude, US yields above 5% and FII selling persist; pharma, and selectively metals (JSW Steel), IT large cap (TCS) and Titan held up. The single most index-relevant item is the financial/bank-heavy selloff (Bajaj Finance -1.6%, Shriram Finance -1.9%, SBI Life -2.4%, Nifty Bank -2.1% per Upstox), because of its Nifty weight. US PCE inflation due Wednesday is the scheduled macro risk. Overnight global cues and post-close filings could not be confirmed, so this view rests on the previous session only.",
+  "sectors_positive": ["Nifty Pharma (+0.8% on Dec 22)"],
+  "sectors_negative": ["Nifty Bank (-2.1% on Dec 22 per Upstox)", "Nifty Media (-2.4%)", "Nifty Chemicals (-1.8%)", "Nifty Capital Markets (-1.4%)", "FMCG and Realty (declined per Business Today)"],
+  "stocks": [
+    {
+      "rank": 1,
+      "symbol": "BAJFINANCE",
+      "name": "Bajaj Finance",
+      "index": "Nifty 50",
+      "catalyst": "Bajaj Finance fell 1.6% on Dec 22 in a broad financials selloff; Nifty Bank fell 2.1%.",
+      "catalyst_type": "previous-day move",
+      "source": "Upstox market wrap",
+      "url": "https://upstox.com/news/market-news/stocks/nifty-50-loses-1-2-sensex-tumbles-over-1-100-points-on-dec-22-5-key-reasons-behind-the-market-wide-selloff/article-205455/",
+      "as_of_ist": "2026-12-22T16:41:00+05:30",
+      "bias": "negative",
+      "confidence": "low"
+    },
+    {
+      "rank": 2,
+      "symbol": "ASIANPAINT",
+      "name": "Asian Paints",
+      "index": "Nifty 50",
+      "catalyst": "Asian Paints was the top Nifty 50 loser on Dec 22 at -2.5%, with crude up 9.5% on the week (a raw-material cost cue).",
+      "catalyst_type": "previous-day move",
+      "source": "Upstox market wrap",
+      "url": "https://upstox.com/news/market-news/stocks/nifty-50-loses-1-2-sensex-tumbles-over-1-100-points-on-dec-22-5-key-reasons-behind-the-market-wide-selloff/article-205455/",
+      "as_of_ist": "2026-12-22T16:41:00+05:30",
+      "bias": "negative",
+      "confidence": "low"
+    },
+    {
+      "rank": 3,
+      "symbol": "SBILIFE",
+      "name": "SBI Life Insurance",
+      "index": "Nifty 50",
+      "catalyst": "SBI Life fell 2.4% on Dec 22, second-worst Nifty 50 stock.",
+      "catalyst_type": "previous-day move",
+      "source": "Upstox market wrap",
+      "url": "https://upstox.com/news/market-news/stocks/nifty-50-loses-1-2-sensex-tumbles-over-1-100-points-on-dec-22-5-key-reasons-behind-the-market-wide-selloff/article-205455/",
+      "as_of_ist": "2026-12-22T16:41:00+05:30",
+      "bias": "negative",
+      "confidence": "low"
+    },
+    {
+      "rank": 4,
+      "symbol": "SHRIRAMFIN",
+      "name": "Shriram Finance",
+      "index": "Nifty 50",
+      "catalyst": "Shriram Finance fell 1.9% on Dec 22, third-worst Nifty 50 stock.",
+      "catalyst_type": "previous-day move",
+      "source": "Upstox market wrap",
+      "url": "https://upstox.com/news/market-news/stocks/nifty-50-loses-1-2-sensex-tumbles-over-1-100-points-on-dec-22-5-key-reasons-behind-the-market-wide-selloff/article-205455/",
+      "as_of_ist": "2026-12-22T16:41:00+05:30",
+      "bias": "negative",
+      "confidence": "low"
+    },
+    {
+      "rank": 5,
+      "symbol": "TITAN",
+      "name": "Titan Company",
+      "index": "Nifty 50",
+      "catalyst": "Titan was the top Nifty 50 gainer on Dec 22 at +1.2% in a falling market.",
+      "catalyst_type": "previous-day move",
+      "source": "Upstox market wrap",
+      "url": "https://upstox.com/news/market-news/stocks/nifty-50-loses-1-2-sensex-tumbles-over-1-100-points-on-dec-22-5-key-reasons-behind-the-market-wide-selloff/article-205455/",
+      "as_of_ist": "2026-12-22T16:41:00+05:30",
+      "bias": "positive",
+      "confidence": "low"
+    },
+    {
+      "rank": 6,
+      "symbol": "JSWSTEEL",
+      "name": "JSW Steel",
+      "index": "Nifty 50",
+      "catalyst": "JSW Steel rose 1.1% on Dec 22, second-best Nifty 50 stock.",
+      "catalyst_type": "previous-day move",
+      "source": "Upstox market wrap",
+      "url": "https://upstox.com/news/market-news/stocks/nifty-50-loses-1-2-sensex-tumbles-over-1-100-points-on-dec-22-5-key-reasons-behind-the-market-wide-selloff/article-205455/",
+      "as_of_ist": "2026-12-22T16:41:00+05:30",
+      "bias": "positive",
+      "confidence": "low"
+    },
+    {
+      "rank": 7,
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services",
+      "index": "Nifty 50",
+      "catalyst": "TCS rose 0.7% on Dec 22 while Mphasis, HCL Tech, Tech Mahindra and Coforge led IT losers; Nifty IT is down 3.7% over the week.",
+      "catalyst_type": "previous-day move",
+      "source": "Upstox market wrap",
+      "url": "https://upstox.com/news/market-news/stocks/nifty-50-loses-1-2-sensex-tumbles-over-1-100-points-on-dec-22-5-key-reasons-behind-the-market-wide-selloff/article-205455/",
+      "as_of_ist": "2026-12-22T16:41:00+05:30",
+      "bias": "mixed",
+      "confidence": "low"
+    },
+    {
+      "rank": 8,
+      "symbol": "WAAREEENER",
+      "name": "Waaree Energies",
+      "index": "Midcap",
+      "catalyst": "Waaree Energies slipped nearly 3% on Dec 22 after PM Surya Ghar paused fresh applications.",
+      "catalyst_type": "regulatory",
+      "source": "Upstox market wrap",
+      "url": "https://upstox.com/news/market-news/stocks/nifty-50-loses-1-2-sensex-tumbles-over-1-100-points-on-dec-22-5-key-reasons-behind-the-market-wide-selloff/article-205455/",
+      "as_of_ist": "2026-12-22T16:41:00+05:30",
+      "bias": "negative",
+      "confidence": "medium"
+    },
+    {
+      "rank": 9,
+      "symbol": "WELSPUNLIV",
+      "name": "Welspun Living",
+      "index": "Midcap",
+      "catalyst": "Welspun Living closed down 4.68% at Rs 262.50 on Dec 22 with a Business Today headline citing a cybersecurity incident (detail and filing not verified).",
+      "catalyst_type": "other",
+      "source": "Business Today closing bell",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-extend-losses-but-pare-sharp-intraday-declines-what-experts-say-575063-2026-12-22",
+      "as_of_ist": "2026-12-22T17:09:00+05:30",
+      "bias": "negative",
+      "confidence": "low"
+    },
+    {
+      "rank": 10,
+      "symbol": "ATLANTAELE",
+      "name": "Atlanta Electricals",
+      "index": "Other",
+      "catalyst": "Atlanta Electricals rose about 4% on Dec 22 after winning a Rs 296 crore order from Transmission Corporation of Andhra Pradesh.",
+      "catalyst_type": "order",
+      "source": "Upstox market wrap",
+      "url": "https://upstox.com/news/market-news/stocks/nifty-50-loses-1-2-sensex-tumbles-over-1-100-points-on-dec-22-5-key-reasons-behind-the-market-wide-selloff/article-205455/",
+      "as_of_ist": "2026-12-22T16:41:00+05:30",
+      "bias": "positive",
+      "confidence": "low"
+    }
+  ],
+  "india_headlines": [
+    {
+      "headline": "Sensex drops 446 points, Nifty falls below 25,500 as oil prices and bond yields climb",
+      "affects": "Nifty 50, banks, NBFCs, oil-sensitive sectors",
+      "bias": "negative",
+      "source": "Kotak Neo closing bell",
+      "url": "https://www.kotakneo.com/news/market-news/closing-bell-sensex-drops-446-points-nifty-falls-below-25500-as-oil-prices-and-bond-yields-climb/",
+      "published_ist": "2026-12-22 (evening, exact time not retrieved)"
+    },
+    {
+      "headline": "Nifty Midcap 100 -0.63%, Smallcap 100 -1.15%; FIIs sold Rs 9,429.67 crore on Dec 21",
+      "affects": "broader market, flows",
+      "bias": "negative",
+      "source": "Business Today; Upstox",
+      "url": "https://upstox.com/news/market-news/stocks/nifty-50-loses-1-2-sensex-tumbles-over-1-100-points-on-dec-22-5-key-reasons-behind-the-market-wide-selloff/article-205455/",
+      "published_ist": "2026-12-22T16:41:00+05:30"
+    },
+    {
+      "headline": "PM Surya Ghar pauses fresh applications",
+      "affects": "WAAREEENER, solar module and rooftop solar names",
+      "bias": "negative",
+      "source": "Upstox market wrap",
+      "url": "https://upstox.com/news/market-news/stocks/nifty-50-loses-1-2-sensex-tumbles-over-1-100-points-on-dec-22-5-key-reasons-behind-the-market-wide-selloff/article-205455/",
+      "published_ist": "2026-12-22T16:41:00+05:30"
+    },
+    {
+      "headline": "Atlanta Electricals wins Rs 296 crore Andhra transmission order",
+      "affects": "ATLANTAELE",
+      "bias": "positive",
+      "source": "Upstox market wrap",
+      "url": "https://upstox.com/news/market-news/stocks/nifty-50-loses-1-2-sensex-tumbles-over-1-100-points-on-dec-22-5-key-reasons-behind-the-market-wide-selloff/article-205455/",
+      "published_ist": "2026-12-22T16:41:00+05:30"
+    }
+  ],
+  "risks": [
+    "Brent up 9.5% on the week to $89.60 (Upstox, 16:13 IST Dec 22) on Iran/US naval blockade and a reported IRGC attack on Kuwait; the attack report is unconfirmed here.",
+    "US 10-year yield back above 5% ahead of Wednesday US PCE inflation data (Upstox, Dec 22).",
+    "conflict: Brent price $89.60 (Upstox, 16:13 IST Dec 22) vs about $91.70 (Religare quote via search summary, time not given); not a firm conflict as as-of times differ.",
+    "conflict: Nifty Bank -2.1% (Upstox, Dec 22) vs Upstox's own -3% over five days; these are different periods, not a true conflict.",
+    "SJVN +20% (Business Today headline on Dec 22) is unverified; no catalyst found.",
+    "YES Bank AT1 review petition update appeared in a Dec 22 headline, but detail was not retrieved; older filings (Nov 2026) are not overnight news."
+  ],
+  "missing_data": [
+    "GIFT Nifty and Dec 23 pre-market reports not found",
+    "Wall Street Dec 22 close, Indian ADRs (INFY, WIT, HDB, IBN, RDY) not found",
+    "NSE/BSE filings, results after 15:30 IST Dec 22 and results scheduled Dec 23 not found",
+    "Bulk/block deals, F&O build-up, 52-week highs and lows, delivery data not found",
+    "Broker rating and target changes in the overnight window not found",
+    "Business Standard and Kotak Neo detail pages not fully readable (403); economictimes and moneycontrol not accessible to search tool",
+    "Welspun Living cyber incident filing not located; SJVN catalyst not found",
+    "Sector index percentages for Auto, Metal, IT, FMCG, Realty on Dec 22 not found"
+  ]
+}

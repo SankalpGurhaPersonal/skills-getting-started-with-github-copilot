@@ -1,0 +1,62 @@
+{
+  "agent": "sector-rotation",
+  "generated_at_ist": "2026-12-23T07:45:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Chip rout (SOX -4.6%), Brent 93.90 and US 10y at 5.01% point to IT, banks, financials, realty weak and upstream energy firm; OMCs hit.",
+  "evidence": [
+    {"metric": "PHLX Semiconductor index (SOX) change, US session 2026-12-22 (single source)", "value": null, "change_pct": -4.6, "as_of_ist": "2026-12-23T02:30:00+05:30", "data_type": "close", "source": "Eurasia Business News", "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"},
+    {"metric": "Nasdaq Composite close (US session 2026-12-22)", "value": 24745.98, "change_pct": -1.08, "as_of_ist": "2026-12-23T02:30:00+05:30", "data_type": "close", "source": "Eurasia Business News", "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"},
+    {"metric": "S&P 500 close (US session 2026-12-22)", "value": 7318.07, "change_pct": -0.42, "as_of_ist": "2026-12-23T02:30:00+05:30", "data_type": "close", "source": "Eurasia Business News", "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"},
+    {"metric": "Feb Brent settlement USD/bbl", "value": 93.90, "change_pct": 3.7, "as_of_ist": "2026-12-23T02:30:00+05:30", "data_type": "close", "source": "Eurasia Business News (via search summary of CBNC-style recaps)", "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"},
+    {"metric": "US 10-year Treasury yield % (approx, no timestamp in source)", "value": 5.01, "change_pct": null, "as_of_ist": "2026-12-23T02:30:00+05:30", "data_type": "close", "source": "Eurasia Business News", "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"},
+    {"metric": "Nifty 50 close 2026-12-22", "value": 25465.20, "change_pct": -0.38, "as_of_ist": "2026-12-22T15:30:00+05:30", "data_type": "close", "source": "HDFC Sky market close report", "url": "https://hdfcsky.com/news/market-close-report-today-december-22-2026-sensex-nifty-decline-for-second-day-as-oil-remains-on-boil"},
+    {"metric": "Nifty Bank/Financial Services/PSU Bank change range 2026-12-22", "value": null, "change_pct": -0.8, "as_of_ist": "2026-12-22T17:21:00+05:30", "data_type": "close", "source": "HDFC Sky sectoral snapshot (article gives range -0.5% to -1.1%; midpoint shown)", "url": "https://hdfcsky.com/news/sectoral-snapshot-today-december-22-2026-banking-financial-stocks-lead-losses-pharma-bucks-trend"},
+    {"metric": "Nifty Auto, Energy, FMCG, Realty each about -0.5%; Nifty Pharma positive (no figure); Nifty Media -2.4%", "value": null, "change_pct": -0.5, "as_of_ist": "2026-12-22T17:21:00+05:30", "data_type": "close", "source": "HDFC Sky sectoral snapshot", "url": "https://hdfcsky.com/news/sectoral-snapshot-today-december-22-2026-banking-financial-stocks-lead-losses-pharma-bucks-trend"}
+  ],
+  "india_read_through": "Likely laggards: IT (SOX -4.6%, Nasdaq -1.08%), banks and financials (US 10y about 5.01% plus a weak prior session led by financials), realty (yields), and OMCs (Brent 93.90, +3.7%). Likely relative leaders: upstream energy (ONGC, Oil India) on Brent, and pharma (only positive Nifty sector on 12-22, defensive). Metals, auto, FMCG, defence have no overnight cue found: neutral, low confidence. Facts above are sourced; direction calls are interpretation.",
+  "sectors_positive": [
+    "pharma: Nifty Pharma only positive sector on 2026-12-22, defensive with weak tech (low)",
+    "energy (upstream): Feb Brent 93.90, +3.7% (medium)"
+  ],
+  "sectors_negative": [
+    "IT: SOX -4.6%, Nasdaq -1.08% on chip export curbs (high)",
+    "banks: US 10y about 5.01% and Nifty Bank down 0.5-1.1% prior session (medium)",
+    "financials (NBFCs/insurers): Nifty Fin Services down 0.5-1.1%, SBI Life, Bajaj Finance, Shriram Finance among top Nifty losers (medium)",
+    "oil marketing companies: Brent 93.90 raises under-recovery risk (medium)",
+    "realty: US 10y about 5.01%, Nifty Realty about -0.5% prior session (low)"
+  ],
+  "risks": [
+    "neutral: metals - no LME copper/aluminium or China data found for the overnight window (low)",
+    "neutral: auto - Nifty Auto about -0.5% prior session, no other cue (low)",
+    "neutral: FMCG - Nifty FMCG about -0.5% prior session, defensive but no overnight cue (low)",
+    "neutral: defence - no cue found (low)",
+    "conflict: Nifty close 25,465.20 (HDFC Sky/Business Standard, 2026-12-22 close) vs 25,446.30 (Univest, 2026-12-22 close), likely closing-auction timing",
+    "conflict: Dow direction (one outlet said +200 pts, Eurasia -18.6 pts); Dow not used for any call",
+    "Many US figures come from a single secondary outlet, not Reuters or CNBC; treat as single source",
+    "Index levels in some search results mixed dates; Nasdaq 25,017.28 belongs to 12-21"
+  ],
+  "missing_data": [
+    "LME copper and aluminium overnight prices: not found",
+    "China market/policy news: not searched successfully",
+    "Infosys, Wipro, HDFC Bank, ICICI Bank, Dr Reddy's ADR moves: not found",
+    "US and European bank index moves: not found",
+    "Nifty IT, Metal, Oil and Gas, defence index moves for 2026-12-22: not reported",
+    "Other child reports in runs/2026-12-23/: could not check (no shell tool available)",
+    "Date check used system context (2026-12-23); no TZ date command was possible"
+  ],
+  "sector_map": [
+    {"sector": "IT", "cue": "SOX -4.6%, Nasdaq -1.08%", "direction": "negative", "confidence": "high", "evidence_ref": "SOX and Nasdaq evidence items"},
+    {"sector": "banks", "cue": "US 10y about 5.01%; Nifty Bank down 0.5-1.1%", "direction": "negative", "confidence": "medium", "evidence_ref": "US 10y and Nifty Bank evidence items"},
+    {"sector": "financials", "cue": "Nifty Fin Services down 0.5-1.1%; Bajaj Finance, Shriram Finance, SBI Life top losers", "direction": "negative", "confidence": "medium", "evidence_ref": "Nifty Bank/Financial Services evidence item"},
+    {"sector": "auto", "cue": "Nifty Auto about -0.5% prior session", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty Auto/Energy/FMCG/Realty evidence item"},
+    {"sector": "pharma", "cue": "Nifty Pharma only positive sector 12-22", "direction": "positive", "confidence": "low", "evidence_ref": "Nifty Auto/Energy/FMCG/Realty evidence item"},
+    {"sector": "metals", "cue": "no LME or China data found", "direction": "neutral", "confidence": "low", "evidence_ref": "missing_data"},
+    {"sector": "energy", "cue": "Brent 93.90, +3.7% (upstream benefit)", "direction": "positive", "confidence": "medium", "evidence_ref": "Brent evidence item"},
+    {"sector": "oil marketing companies", "cue": "Brent 93.90, +3.7% (margin pressure)", "direction": "negative", "confidence": "medium", "evidence_ref": "Brent evidence item"},
+    {"sector": "FMCG", "cue": "Nifty FMCG about -0.5% prior session, no overnight cue", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty Auto/Energy/FMCG/Realty evidence item"},
+    {"sector": "realty", "cue": "US 10y about 5.01%; Nifty Realty about -0.5%", "direction": "negative", "confidence": "low", "evidence_ref": "US 10y evidence item"},
+    {"sector": "defence", "cue": "no cue found", "direction": "neutral", "confidence": "low", "evidence_ref": "missing_data"}
+  ]
+}

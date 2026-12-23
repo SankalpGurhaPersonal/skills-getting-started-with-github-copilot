@@ -1,0 +1,33 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2026-12-23T07:45:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No high-impact event inside Indian hours; US PCE, Q3 GDP final and durable goods land at 19:00 IST after the close.",
+  "events": [
+    {"time_ist": "2026-12-23T19:00:00+05:30", "region": "US", "event": "Core PCE and PCE price index (Nov); source time 08:30 ET (EST, UTC-5)", "impact": "high", "during_indian_hours": false, "source": "Investrade weekly calendar", "url": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"},
+    {"time_ist": "2026-12-23T19:00:00+05:30", "region": "US", "event": "Q3 GDP third estimate (consensus about 4.3% annualised, per search summary); source time 08:30 ET", "impact": "medium", "during_indian_hours": false, "source": "Investrade weekly calendar; BEA schedule", "url": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"},
+    {"time_ist": "2026-12-23T19:00:00+05:30", "region": "US", "event": "Durable goods orders Nov (consensus -0.5%, prior +0.2%, per search summary); source time 08:30 ET", "impact": "medium", "during_indian_hours": false, "source": "Investrade weekly calendar", "url": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"},
+    {"time_ist": "2026-12-23T20:30:00+05:30", "region": "US", "event": "New home sales Nov (consensus about 655K, per search summary); source time 10:00 ET", "impact": "low", "during_indian_hours": false, "source": "Investrade weekly calendar", "url": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"},
+    {"time_ist": "2026-12-24T00:00:00+05:30", "region": "US", "event": "US markets close early on Dec 24 (13:00 ET) and are closed Dec 25; thin holiday liquidity", "impact": "low", "during_indian_hours": false, "source": "Investrade weekly calendar", "url": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"}
+  ],
+  "high_impact_during_market_hours": false,
+  "evidence": [],
+  "india_read_through": "Nothing scheduled that is high impact falls inside 09:15-15:30 IST, so macro should not cap conviction on the day itself. The US PCE and GDP prints at 19:00 IST are after the Indian close and affect Thursday's open. A hot core PCE would push US yields and the dollar up, which is negative for FPI flows and the Nifty. A soft PCE would be the reverse. Holiday-thin global volumes raise the risk of gaps. No Indian data release, RBI event, central bank decision or Indian auction was found for today.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "unverified: NSE trading status for 2026-12-23 not confirmed from the NSE holiday list; assumed open",
+    "unverified: Nifty weekly expiry is normally Tuesday, so none is expected today; not confirmed from a 2026 source",
+    "Dec 2026 monthly F&O expiry is 29 Dec 2026 per a Business Standard/Capital Market report dated 23 Nov 2026 (reported by search summary, not opened)",
+    "Consensus figures come from preview calendars and may have changed",
+    "Dec 25 (Fri) US holiday; Indian markets may see low participation in holiday week"
+  ],
+  "missing_data": [
+    "Indian data/RBI/auction calendar for 2026-12-23: not found",
+    "Europe and Asia data calendar for 2026-12-23: not found",
+    "Geopolitical and index rebalancing events: not searched in depth",
+    "NSE holiday list for 2026: not confirmed"
+  ]
+}

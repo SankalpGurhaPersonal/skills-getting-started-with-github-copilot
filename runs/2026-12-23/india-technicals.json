@@ -1,0 +1,148 @@
+{
+  "agent": "india-technicals",
+  "generated_at_ist": "2026-12-23T07:45:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "Nifty closed 25,465 after a second straight fall with weak breadth and smallcaps lagging, but DMAs, RSI and OHLC pivots could not be sourced, so the lean is mildly bearish on low confidence.",
+  "evidence": [
+    {
+      "metric": "Nifty 50 close (single source on Bank Nifty-level detail; close confirmed by HDFC Sky, Upstox, Liquide)",
+      "value": 25465.20,
+      "change_pct": -0.38,
+      "as_of_ist": "2026-12-22T15:30:00+05:30",
+      "data_type": "close",
+      "source": "HDFC Sky market close report",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-22-2026-sensex-nifty-decline-for-second-day-as-oil-remains-on-boil"
+    },
+    {
+      "metric": "Nifty 50 intraday low (approx., as stated, down 1.2%)",
+      "value": 25247,
+      "change_pct": -1.2,
+      "as_of_ist": "2026-12-22T16:41:00+05:30",
+      "data_type": "close",
+      "source": "Upstox market wrap",
+      "url": "https://upstox.com/news/market-news/stocks/nifty-50-loses-1-2-sensex-tumbles-over-1-100-points-on-dec-22-5-key-reasons-behind-the-market-wide-selloff/article-205455/"
+    },
+    {
+      "metric": "Sensex close",
+      "value": 82831.56,
+      "change_pct": -0.54,
+      "as_of_ist": "2026-12-22T15:30:00+05:30",
+      "data_type": "close",
+      "source": "HDFC Sky market close report",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-22-2026-sensex-nifty-decline-for-second-day-as-oil-remains-on-boil"
+    },
+    {
+      "metric": "Sensex intraday low",
+      "value": 82152,
+      "change_pct": -1.3,
+      "as_of_ist": "2026-12-22T16:41:00+05:30",
+      "data_type": "close",
+      "source": "Upstox market wrap",
+      "url": "https://upstox.com/news/market-news/stocks/nifty-50-loses-1-2-sensex-tumbles-over-1-100-points-on-dec-22-5-key-reasons-behind-the-market-wide-selloff/article-205455/"
+    },
+    {
+      "metric": "Bank Nifty close (single source)",
+      "value": 62739.00,
+      "change_pct": -0.27,
+      "as_of_ist": "2026-12-22T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Liquide share market today (no exact timestamp on page; close assumed per page date)",
+      "url": "https://blog.liquide.life/share-market-today-nifty-falls-97-points-sensex-drops-446-points-as-financial-services-fmcg-and-realty-stocks-drag-markets/"
+    },
+    {
+      "metric": "Nifty 50 support zone (single source)",
+      "value": "25,400-25,450",
+      "change_pct": null,
+      "as_of_ist": "2026-12-22T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Liquide share market today",
+      "url": "https://blog.liquide.life/share-market-today-nifty-falls-97-points-sensex-drops-446-points-as-financial-services-fmcg-and-realty-stocks-drag-markets/"
+    },
+    {
+      "metric": "Nifty 50 resistance (single source)",
+      "value": 25700,
+      "change_pct": null,
+      "as_of_ist": "2026-12-22T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Liquide share market today",
+      "url": "https://blog.liquide.life/share-market-today-nifty-falls-97-points-sensex-drops-446-points-as-financial-services-fmcg-and-realty-stocks-drag-markets/"
+    },
+    {
+      "metric": "Bank Nifty support (single source)",
+      "value": 62500,
+      "change_pct": null,
+      "as_of_ist": "2026-12-22T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Liquide share market today",
+      "url": "https://blog.liquide.life/share-market-today-nifty-falls-97-points-sensex-drops-446-points-as-financial-services-fmcg-and-realty-stocks-drag-markets/"
+    },
+    {
+      "metric": "Bank Nifty resistance (single source)",
+      "value": 63000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-22T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Liquide share market today",
+      "url": "https://blog.liquide.life/share-market-today-nifty-falls-97-points-sensex-drops-446-points-as-financial-services-fmcg-and-realty-stocks-drag-markets/"
+    },
+    {
+      "metric": "BSE advance-decline (1,387 advancing / 2,850 declining / 153 unchanged; ratio 0.49 calculated as 1387/2850)",
+      "value": 0.49,
+      "change_pct": null,
+      "as_of_ist": "2026-12-22T16:22:00+05:30",
+      "data_type": "close",
+      "source": "HDFC Sky market close report (ratio calculated here). Note: this is BSE breadth, not NSE",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-22-2026-sensex-nifty-decline-for-second-day-as-oil-remains-on-boil"
+    },
+    {
+      "metric": "Nifty 50 constituents advancing/declining (15 / 35)",
+      "value": "15/35",
+      "change_pct": null,
+      "as_of_ist": "2026-12-22T16:41:00+05:30",
+      "data_type": "close",
+      "source": "Upstox market wrap",
+      "url": "https://upstox.com/news/market-news/stocks/nifty-50-loses-1-2-sensex-tumbles-over-1-100-points-on-dec-22-5-key-reasons-behind-the-market-wide-selloff/article-205455/"
+    },
+    {
+      "metric": "Nifty Midcap index",
+      "value": null,
+      "change_pct": -0.6,
+      "as_of_ist": "2026-12-22T16:22:00+05:30",
+      "data_type": "close",
+      "source": "HDFC Sky market close report (level not given)",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-22-2026-sensex-nifty-decline-for-second-day-as-oil-remains-on-boil"
+    },
+    {
+      "metric": "Nifty Smallcap index",
+      "value": null,
+      "change_pct": -1.1,
+      "as_of_ist": "2026-12-22T16:22:00+05:30",
+      "data_type": "close",
+      "source": "HDFC Sky market close report (level not given)",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-22-2026-sensex-nifty-decline-for-second-day-as-oil-remains-on-boil"
+    }
+  ],
+  "india_read_through": "Nifty closed at 25,465, just under the 25,500 psychological level, after a second straight decline and a 25,247 intraday low. Key levels for the session: Nifty support 25,400-25,450, with 25,247 (Dec 22 intraday low) as the next marker, and resistance 25,700 (25,500 is the first hurdle). A break below 25,400, and especially below 25,247, would extend the downtrend. A move above 25,700 would be needed to reverse the weak structure. Bank Nifty: support 62,500 and resistance 63,000. A close below 62,500 would add pressure on the index, and a move above 63,000 would be constructive. Breadth was weak and smallcaps fell more than midcaps, which points to risk-off. Pivots, DMAs and RSI are not available, so this is a low-confidence read.",
+  "sectors_positive": ["Pharma"],
+  "sectors_negative": ["Media", "Private banks", "Financial services", "FMCG", "Realty"],
+  "risks": [
+    "conflict: Bank Nifty change -0.27% (Liquide, Dec 22 close) vs Nifty Bank -2.1% (Upstox, 16:41 IST Dec 22); not reconciled, so the Bank Nifty close is single source and the -2.1% may refer to a different measure",
+    "conflict: Sensex close 82,831.56 (HDFC Sky, 16:22 IST) vs 82,806.55 (Industrywired, Dec 22); the more widely reported figure is used",
+    "Brent held above $90 and US yields were high per press reports, which are macro risks to the technical read",
+    "Breadth is BSE-wide, not NSE advance-decline, so it is a proxy only",
+    "No DMA, RSI or MACD values were found, so the signal rests on breadth, index trend and levels only"
+  ],
+  "missing_data": [
+    "Nifty 50 previous session open, high (close and approximate low found only); classic pivots P, R1, R2, S1, S2 not calculated because high and exact low are unavailable",
+    "Sensex open, high; exact low only approximate",
+    "Bank Nifty open, high, low; pivots not calculated",
+    "20, 50 and 200 DMA for Nifty, Sensex, Bank Nifty: not found on any fetched page",
+    "RSI(14) and MACD: not found",
+    "NSE advance-decline ratio: only BSE and Nifty 50 constituent breadth found",
+    "Nifty Midcap and Smallcap index levels and trend (only one-day change found)",
+    "thehawk.in 403 Forbidden",
+    "Support and resistance levels for Sensex not stated"
+  ]
+}

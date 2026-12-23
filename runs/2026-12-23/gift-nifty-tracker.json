@@ -1,0 +1,90 @@
+{
+  "agent": "gift-nifty-tracker",
+  "generated_at_ist": "2026-12-23T08:40:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "GIFT Nifty 25,477.5 is +12.3 pts (+0.05%) over the Nifty 50 close of 25,465.20, within the normal futures basis, so the implied open is flat.",
+  "evidence": [
+    {
+      "metric": "GIFT Nifty last price (single source; contract month not labelled on page)",
+      "value": 25477.5,
+      "change_pct": -0.33,
+      "as_of_ist": "2026-12-23T07:34:00+05:30",
+      "data_type": "delayed",
+      "source": "NiftyTrader GIFT Nifty Live (public snapshot)",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    },
+    {
+      "metric": "Nifty 50 NSE close 2026-12-22 (per india-technicals, verified by Upstox and HDFC Sky as relayed by the caller; not re-fetched from NSE)",
+      "value": 25465.2,
+      "change_pct": null,
+      "as_of_ist": "2026-12-22T15:30:00+05:30",
+      "data_type": "close",
+      "source": "india-technicals (relayed by data-verifier via market-chief)",
+      "url": null
+    },
+    {
+      "metric": "Implied gap: GIFT 25,477.5 minus Nifty close 25,465.20 (points; arithmetic)",
+      "value": 12.3,
+      "change_pct": 0.048,
+      "as_of_ist": "2026-12-23T07:34:00+05:30",
+      "data_type": "delayed",
+      "source": "Computed from the two items above",
+      "url": null
+    },
+    {
+      "metric": "GIFT Nifty last (single source; contract month not stated; earlier in the overnight window)",
+      "value": 25464.5,
+      "change_pct": -0.09,
+      "as_of_ist": "2026-12-22T17:45:00+05:30",
+      "data_type": "delayed",
+      "source": "Upstox GIFT Nifty page",
+      "url": "https://upstox.com/gift-nifty/"
+    },
+    {
+      "metric": "GIFT Nifty previous close (-84.50 pts; single source)",
+      "value": 25562,
+      "change_pct": null,
+      "as_of_ist": "2026-12-23T07:34:00+05:30",
+      "data_type": "close",
+      "source": "NiftyTrader GIFT Nifty Live",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    },
+    {
+      "metric": "GIFT Nifty day low (single source)",
+      "value": 25471,
+      "change_pct": null,
+      "as_of_ist": "2026-12-23T07:34:00+05:30",
+      "data_type": "delayed",
+      "source": "NiftyTrader GIFT Nifty Live",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    },
+    {
+      "metric": "Nifty near-month futures (expiry 29 Dec 2026), 7.2 pts above GIFT (single source)",
+      "value": 25484.7,
+      "change_pct": null,
+      "as_of_ist": "2026-12-23T07:34:00+05:30",
+      "data_type": "delayed",
+      "source": "NiftyTrader GIFT Nifty Live",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    }
+  ],
+  "india_read_through": "Implied opening gap for the Nifty 50 is about +12 pts (+0.05%) over 25,465.20, which is a flat open. Nifty near-month futures at 25,484.7 sit about 19.5 pts (0.08%) above the 25,465.20 close, so the gap is roughly -7 pts (-0.03%) once that premium is treated as normal basis. Both are inside +/-0.15%. A gap this small is unlikely to matter by itself, and the cash session will probably be driven by other factors.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Signal 0 (adjusted gap within +/-0.15%) with low confidence: the GIFT level is a single delayed source, the contract month is unlabelled, and the 25,465.20 close was relayed, not fetched from NSE.",
+    "Second source for the GIFT level: Upstox shows 25,464.50 at 2026-12-22 17:45 IST, which is a different time, so it does not confirm the 07:34 level. It does show GIFT near the Nifty close the evening before.",
+    "conflict: GIFT previous close 25,562 (NiftyTrader, 2026-12-23 07:34) vs GIFT 25,464.50 at -23.50 pts, which implies a prior level near 25,488 (Upstox, 2026-12-22 17:45). NiftyTrader's 25,562 may be the GIFT close for an earlier session. This is why its -0.33% change is not used for the signal.",
+    "Fade or hold is unclear: no US-close level or overnight high was found. GIFT moved from 25,464.5 (17:45) to 25,477.5 (07:34), a small range, and it is 6.5 pts above the day low of 25,471. The signal was not stepped for fade.",
+    "Search aggregators mixed 2025 and 2026 pages, so dated figures need care."
+  ],
+  "missing_data": [
+    "Active GIFT contract month: not labelled on NiftyTrader or Upstox",
+    "Overnight high and level at US close: not provided by the sources",
+    "Session status (which session is live): not stated on the source pages",
+    "Primary-source GIFT quote: nseix.com was not queried successfully",
+    "Nifty 50 close 25,465.20: taken from the caller's message, not independently fetched from nseindia.com"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "agent": "bull-advocate",
+  "generated_at_ist": null,
+  "status": "complete",
+  "signal": null,
+  "thesis": "Nifty can close above 25,465.20 if the dip-buying seen on Dec 22 continues: the index closed well off its intraday low, DIIs bought more than FIIs sold, and GIFT Nifty is roughly flat after the overnight US and crude shocks.",
+  "best_facts": [
+    {
+      "fact": "DIIs bought a net Rs 3,331.44 cr on Dec 22, more than the Rs 2,534.31 cr FIIs sold. FII selling was also smaller than the Rs 9,429.67 cr of Dec 21. Provisional, single source, and marked unverified by data-verifier.",
+      "source_file": "institutional-flows.json",
+      "metric": "DII net cash provisional, Dec 22 (single source)",
+      "value": 3331.44,
+      "as_of_ist": "2026-12-22T23:59:00+05:30"
+    },
+    {
+      "fact": "Nifty fell to about 25,247 intraday on Dec 22 but closed at 25,465.20 (as of 2026-12-22T15:30:00+05:30), a recovery of about 218 points (computed here). The close is verified; the low is approximate.",
+      "source_file": "india-technicals.json",
+      "metric": "Nifty 50 intraday low (approx., as stated, down 1.2%)",
+      "value": 25247,
+      "as_of_ist": "2026-12-22T16:41:00+05:30"
+    },
+    {
+      "fact": "GIFT Nifty at 25,477.5 is 12.3 points above the Nifty close, so it signals no gap-down after the US close and the Brent settlement. This shows resilience, not a bullish gap: adjusted for the futures premium the gap is about -7 points. DISCLOSURE: data-verifier raised a critical issue on this item. The wrong-base -0.33% change is not used here, and the level itself remains single source and unverified.",
+      "source_file": "gift-nifty-tracker.json",
+      "metric": "GIFT Nifty last price (single source; contract month not labelled on page)",
+      "value": 25477.5,
+      "as_of_ist": "2026-12-23T07:34:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "Before the 09:15 IST open: GIFT Nifty falls clearly below 25,465.20, and especially below its 25,471 day low and then the 25,400 support, which would remove the flat-open argument.",
+    "During the session (09:15 to 15:30 IST): Nifty breaks the 25,400-25,450 support zone. A break of the Dec 22 low near 25,247 would fully negate the dip-buying thesis.",
+    "During the session: Nifty repeatedly fails at 25,500, the first hurdle, or Bank Nifty breaks 62,500 support.",
+    "Brent moves back above its 93.90 settlement on further Gulf escalation, or the rupee weakens beyond the 92.78 Dec 22 close cited by data-verifier.",
+    "At 15:30 IST: Nifty closes at or below 25,465.20, which proves the bull call wrong."
+  ],
+  "counter_arguments": [
+    "Brent settled +3.6% at 93.90, a real negative for India and the strongest bear point. It matters somewhat less because GIFT was roughly flat after that settlement, and data-verifier shows Brent easing to 93.37 on Dec 23. It is still far above 90, so this only softens the point.",
+    "Nasdaq fell 1.08% and the S&P 500 fell 0.42%. The damage was concentrated in semiconductors (-4.84%), while the Dow slipped only 0.04% and the VIX was steady at 17.35. IT sentiment could still suffer, and no Indian ADR or US futures data was found.",
+    "Breadth was weak on Dec 22 (BSE advance-decline 0.49, 15 of 50 Nifty stocks up) and it was a second straight fall. This describes a session already in the price, but it means the rebound from the low was narrow, and I have no strong rebuttal.",
+    "FIIs sold on both Dec 21 and Dec 22, and their last known index futures position was heavily net short. DIIs absorbed the cash selling, and the futures data is stale (Dec 17), so current positioning is unknown.",
+    "The US 10-year yield is near 5.01% and the rupee closed at 92.78 per data-verifier. These are ongoing headwinds, and no run-file fact offsets them.",
+    "The scorer is Bearish at -19.5 with a 44.15% uncalibrated probability of an up close. Its only positive contributor is Europe (+1.5). The inputs are mostly low confidence, so the lean is modest, but the balance of evidence is against the bull case."
+  ],
+  "double_counting_notes": [
+    "GIFT Nifty already reflects the US close and the Brent settlement, so its flat level is counted once as the net overnight read. Europe (STOXX 600 +0.5%) and early Asia (Kospi +1.9%, ASX 200 +0.95%) are not argued as extra bullish reasons.",
+    "DII buying and the recovery from the 25,247 low probably share one cause, domestic dip-buying on Dec 22. They are listed separately as flow and price evidence but should count as about one independent reason, which leaves roughly two independent reasons in total.",
+    "On the bear side, the Nasdaq fall, the semiconductor fall and ASML -3.2% share one cause (US chip export curbs). Brent, rupee weakness and part of the FII selling are also linked. Each group should be counted once."
+  ],
+  "case_strength": "weak",
+  "notes": [
+    "generated_at_ist is null because this agent has no clock tool and the time was not guessed.",
+    "score.json is stamped 07:40:34 IST, earlier than several of the reports it scores (for example gift-nifty-tracker at 08:40 IST). Its GIFT signal of 0 matches the corrected report."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "agent": "fx-rates",
+  "generated_at_ist": "2026-12-23T08:10:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "US 10y near 5.01% (two-week high) and a firm dollar with a weak rupee on 12-22 lean mildly bearish, but no in-window USD/INR or DXY print was found.",
+  "evidence": [
+    {
+      "metric": "US 10-year Treasury yield % (single source; level only, no timestamp beyond the 2026-12-22 US session; described as near two-week high)",
+      "value": 5.01,
+      "change_pct": null,
+      "as_of_ist": "2026-12-23T02:30:00+05:30",
+      "data_type": "close",
+      "source": "Eurasia Business News",
+      "url": "https://eurasiabusinessnews.com/2026/12/23/stock-market-today-december-22-2026-chip-export-curbs-and-nvidia-downgrade-end-wall-streets-winning-streak/"
+    }
+  ],
+  "india_read_through": "Interpretation: a US 10y near 5.01% and a dollar index reported near 106 (21-month high) during the Indian session of 12-22 raise the hurdle for FPI inflows. FPIs sold about Rs 9,430 crore of equities on 12-21 and the rupee was weak (about 92.4-92.5) with Brent near 90-94, which adds to outflow pressure. Rate-sensitive sectors (banks, NBFCs, realty, autos) are vulnerable to higher global yields and a weak rupee. IT and pharma exporters gain some cushion from a weaker rupee, but the chip rout limits that for IT. Confidence is low because no overnight USD/INR, DXY, USD/JPY, USD/CNH, US 2y or India 10y print was found.",
+  "sectors_positive": ["IT exporters (weaker rupee, offset by chip rout)", "pharma exporters (weaker rupee)"],
+  "sectors_negative": ["banks", "NBFCs", "realty", "autos (higher yields, weak rupee, crude)"],
+  "risks": [
+    "single source: US 10y 5.01% comes from one secondary outlet with no change figure or exact time",
+    "stale reference, not scored as evidence: USD/INR early trade 92.54 (down 14 paise, open 92.42, prior close 92.40) and DXY 106.27 (+0.11%) at 10:08 IST on 2026-12-22 per Free Press Journal, https://www.freepressjournal.in/business/rupee-under-pressure-at-9254-against-us-dollar-surging-dollar-foreign-fund-outflows-take-their-toll; this is before the 15:30 IST 12-22 window start",
+    "conflict: USD/INR 12-22 close 92.42 (one unnamed search-summary report, time unknown) vs 92.54 early trade (Free Press Journal, 10:08 IST); prior close 92.40 vs 92.37 across outlets",
+    "Nearest US yield reference found was 10y 4.851% on 2026-12-14 (BabyPips), so 5.01% implies a rise since then, but the daily move is unknown"
+  ],
+  "missing_data": [
+    "USD/INR 2026-12-22 close or 12-23 open: not found in a dated, in-window report (RBI/FBIL pages not retrieved; search returned only intraday 12-22 items)",
+    "NDF USD/INR: not found",
+    "DXY in-window value: not found (only 12-22 morning IST value 106.27)",
+    "USD/JPY: not found",
+    "USD/CNH: not found",
+    "US 2-year Treasury yield: not found",
+    "US 10-year daily change: not found",
+    "India 10-year government bond yield: not searched successfully, no value found",
+    "Recent RBI policy decision, rate, stance and FX intervention: not found in this retry",
+    "babypips.com daily recap 2026-12-22: 403 Forbidden"
+  ]
+}

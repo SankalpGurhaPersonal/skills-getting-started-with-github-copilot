@@ -1,0 +1,58 @@
+{
+  "agent": "nifty-levels",
+  "generated_at_ist": "2026-12-23T07:45:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Nifty closed 25,465.20 (-0.38%) on 22 Dec; pivot P 25,440.87, key band 25,248-25,272 below and 25,610-25,634 above; OI, GIFT Nifty and moving averages not found.",
+  "evidence": [
+    {"metric": "Nifty 50 previous session OHLC (22 Dec 2026): O 25,570.90, H 25,609.55, L 25,247.85, C 25,465.20; single source", "value": 25465.20, "change_pct": -0.38, "as_of_ist": "2026-12-22T15:30:00+05:30", "data_type": "close", "source": "Oquilia (OHLC); close cross-checked on Arthneeti (25,465.20, -97.35 pts)", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-22-december-2026/llms.txt"},
+    {"metric": "Bank Nifty previous session H 63,053.55, L 61,822.90, C 62,739.00; open not published on source; single source", "value": 62739.00, "change_pct": -0.27, "as_of_ist": "2026-12-22T15:30:00+05:30", "data_type": "close", "source": "Oquilia (H/L); close cross-checked on Arthneeti (62,739.00, -167.95 pts)", "url": "https://arthneeti.com/news/nifty-bank-falls-027-to-6273900-on-22-dec-2026"},
+    {"metric": "Nifty classic pivots, inputs H 25,609.55 L 25,247.85 C 25,465.20: P=(25609.55+25247.85+25465.20)/3=25440.87; R1=2P-L=25633.88; S1=2P-H=25272.18; R2=P+(H-L)=25440.87+361.70=25802.57; S2=P-361.70=25079.17; R3=H+2(P-L)=25609.55+384.03=25993.58; S3=L-2(H-P)=25247.85-337.37=24910.48; single source", "value": 25440.87, "change_pct": null, "as_of_ist": "2026-12-23T07:45:00+05:30", "data_type": "close", "source": "calculated", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-22-december-2026/llms.txt"},
+    {"metric": "Bank Nifty classic pivots, inputs H 63,053.55 L 61,822.90 C 62,739.00: P=(63053.55+61822.90+62739.00)/3=62538.48; R1=2P-L=63254.07; S1=2P-H=62023.42; R2=P+(H-L)=62538.48+1230.65=63769.13; S2=P-1230.65=61307.83; R3=H+2(P-L)=63053.55+1431.17=64484.72; S3=L-2(H-P)=61822.90-1030.13=60792.77; single source", "value": 62538.48, "change_pct": null, "as_of_ist": "2026-12-23T07:45:00+05:30", "data_type": "close", "source": "calculated", "url": "https://arthneeti.com/news/nifty-bank-falls-027-to-6273900-on-22-dec-2026"}
+  ],
+  "india_read_through": "Nifty ended near the lower half of a 362-point range after a wide-range down day, and Bank Nifty fell after a 1.57% drop on 21 Dec. Expected open is unknown (no GIFT Nifty), so levels are ranked against the previous close. Likely range Nifty 25,272-25,634 and Bank Nifty 62,023-63,254. The break that would most change the day is Nifty below 25,247.85 (prior low, with S1 25,272), which would open S2 25,079; a move above 25,634 would shift bias up.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "OHLC is from a single aggregator not on the preferred list; only the close was cross-checked (Arthneeti). Bank Nifty open not found.",
+    "No GIFT Nifty, so no implied open; levels are ranked against the previous close."
+  ],
+  "missing_data": [
+    "GIFT Nifty last price and implied open: not found",
+    "Option OI (max put OI, max call OI, max pain) for Nifty and Bank Nifty: only stale (Nov 2026 / earlier) items found, not used",
+    "5 and 20 session swing high/low: not sourced beyond 22 Dec range",
+    "20/50/200 DMA: not found",
+    "Bank Nifty 22 Dec open: not found",
+    "niftyindices.com daily reports: timeout"
+  ],
+  "levels": {
+    "nifty": {
+      "previous_close": 25465.20,
+      "expected_open": null,
+      "supports": [
+        {"level": 25440.87, "strength": "normal", "methods": ["floor pivot P"], "if_broken": "sellers in control, opens path to 25,272"},
+        {"level": 25272.18, "strength": "strong", "methods": ["pivot S1", "previous day low 25,247.85"], "if_broken": "bearish, targets S2 25,079"}
+      ],
+      "resistances": [
+        {"level": 25609.55, "strength": "strong", "methods": ["previous day high", "pivot R1 25,633.88"], "if_broken": "short covering toward R2 25,803"},
+        {"level": 25802.57, "strength": "normal", "methods": ["pivot R2"], "if_broken": "strong upside, R3 25,994 next"}
+      ],
+      "pivots": {"P": 25440.87, "R1": 25633.88, "R2": 25802.57, "R3": 25993.58, "S1": 25272.18, "S2": 25079.17, "S3": 24910.48},
+      "likely_range": [25272.18, 25633.88]
+    },
+    "banknifty": {
+      "previous_close": 62739.00,
+      "supports": [
+        {"level": 62538.48, "strength": "normal", "methods": ["floor pivot P"], "if_broken": "weakness toward S1 62,023"},
+        {"level": 62023.42, "strength": "normal", "methods": ["pivot S1"], "if_broken": "tests prior low 61,823, bearish"}
+      ],
+      "resistances": [
+        {"level": 63053.55, "strength": "strong", "methods": ["previous day high", "pivot R1 63,254.07 (about 0.3% apart)"], "if_broken": "bullish, R2 63,769 next"},
+        {"level": 63769.13, "strength": "normal", "methods": ["pivot R2"], "if_broken": "strong rally, R3 64,485 next"}
+      ],
+      "pivots": {"P": 62538.48, "R1": 63254.07, "R2": 63769.13, "R3": 64484.72, "S1": 62023.42, "S2": 61307.83, "S3": 60792.77},
+      "likely_range": [62023.42, 63254.07]
+    }
+  }
+}
