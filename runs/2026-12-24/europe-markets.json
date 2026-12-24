@@ -1,0 +1,34 @@
+{
+  "agent": "europe-markets",
+  "generated_at_ist": "2026-12-24T07:45:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "Europe closed broadly higher on 23 Dec (STOXX 600 +1.01%, DAX +1.41%) to a five-week high on bank strength while energy lagged on a ~3.4% oil drop; single-source CFD data, so mildly bullish at low confidence.",
+  "evidence": [
+    {"metric": "STOXX 600 (EU600) close, single source", "value": 657.08, "change_pct": 1.01, "as_of_ist": "2026-12-23T22:00:00+05:30 (session close, page gives date only)", "data_type": "close", "source": "Trading Economics (CFD-based)", "url": "https://tradingeconomics.com/euro-area/stock-market"},
+    {"metric": "DAX (DE40) close, single source", "value": 26305.62, "change_pct": 1.41, "as_of_ist": "2026-12-23T22:00:00+05:30 (session close, page gives date only)", "data_type": "close", "source": "Trading Economics (CFD-based)", "url": "https://tradingeconomics.com/euro-area/stock-market"},
+    {"metric": "CAC 40 (FR40) close, single source", "value": 8355.68, "change_pct": 1.07, "as_of_ist": "2026-12-23T22:00:00+05:30 (session close, page gives date only)", "data_type": "close", "source": "Trading Economics (CFD-based)", "url": "https://tradingeconomics.com/euro-area/stock-market"},
+    {"metric": "FTSE 100 close, single source", "value": 10907.42, "change_pct": 0.97, "as_of_ist": "2026-12-23T22:00:00+05:30 (session close, page gives date only)", "data_type": "close", "source": "Trading Economics (CFD-based)", "url": "https://tradingeconomics.com/united-kingdom/stock-market"},
+    {"metric": "Euro Stoxx 50 (EU50) level on 23 Dec, CFD-based, not futures, single source", "value": 6243.15, "change_pct": 1.14, "as_of_ist": "2026-12-23T22:00:00+05:30 (page gives date only)", "data_type": "close", "source": "Trading Economics (CFD-based)", "url": "https://tradingeconomics.com/euro-area/stock-market"},
+    {"metric": "Brent crude, related energy driver (time not stated on page), single source", "value": 90.745, "change_pct": -3.36, "as_of_ist": "2026-12-23 (time not stated)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/euro-area/stock-market"}
+  ],
+  "india_read_through": "A firm, bank-led European close is a mild positive for global risk appetite and for Indian private and PSU banks via sentiment, but the weight is low and the US close should take precedence. Falling oil (Brent about -3.4%) and weak European energy shares are a net positive for India as an oil importer (OMCs, paints, aviation, tyres) but a mild negative for upstream names such as ONGC and Oil India, and for Reliance's O2C earnings sentiment. A broad European rally helps exporters with large European revenue (IT services, pharma, auto components, specialty chemicals, textiles), though thin pre-Christmas volumes limit conviction. European markets are closed or on a half-day on 24 Dec, so little fresh Europe-led direction is expected.",
+  "sectors_positive": ["European banks", "industrials", "defence (Rheinmetall +3%)", "autos (Mercedes-Benz about +2%)"],
+  "sectors_negative": ["European energy (oil-driven)"],
+  "risks": [
+    "conflict: STOXX 600 +1.01% (Trading Economics index table, 2026-12-23 close) vs +0.5% (Trading Economics news item 612107, intraday, 2026-12-23); Euro Stoxx 50 +1.14% vs +0.7% in the same items; later close value used",
+    "conflict: FTSE 100 10907.42 +0.97% (Trading Economics index table) vs 10905 +0.95% (Trading Economics news item), same day",
+    "STOXX 600 at +1.01% is borderline between the +1 and +2 bands and the data is CFD-based, so +1 was chosen over +2",
+    "all index figures come from a single source (Trading Economics) and are CFD-based, not official exchange values",
+    "thin pre-Christmas trading, with European markets shut or on a half-day on 24 Dec",
+    "US session on 23 Dec could supersede this signal"
+  ],
+  "missing_data": [
+    "STOXX 600 banks sector percent change: no sector index percent found; only stock-level moves (HSBC +1.7%, UniCredit +1.5%, Intesa +1.5%, Santander +1.4%, BBVA +1.4%) and a qualitative banks-led note",
+    "STOXX 600 energy sector percent change: only a qualitative laggard note and stock moves (TotalEnergies -0.3%, Eni -0.5%)",
+    "Euro Stoxx 50 futures: no futures quote found; only the CFD-based EU50 index level is recorded",
+    "hl.co.uk Europe close report 404",
+    "Reuters, Bloomberg and Newsquawk Dec 23 2026 close reports not found; search results returned 2025 items"
+  ]
+}

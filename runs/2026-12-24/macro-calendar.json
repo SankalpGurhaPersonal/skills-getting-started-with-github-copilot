@@ -1,0 +1,93 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2026-12-24T07:45:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Quiet pre-Christmas session: no high-impact scheduled event in Indian hours; US claims (19:00 IST) and early US close fall after the NSE close; NSE shut on 25 Dec.",
+  "events": [
+    {
+      "time_ist": "05:00 (approx, source gives no time; 08:30 JST usual release time converted from JST, UTC+9, not confirmed on source page)",
+      "region": "Japan",
+      "event": "Japan Tokyo CPI (Dec) and Unemployment Rate (Nov)",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "Newsquawk weekly economic release 21-25 Dec 2026",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026"
+    },
+    {
+      "time_ist": "time not stated by source",
+      "region": "Japan",
+      "event": "BoJ Governor Ueda speaks; Japan supply (no rate decision)",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "Newsquawk weekly economic release 21-25 Dec 2026",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026"
+    },
+    {
+      "time_ist": "18:00 (Christmas Eve UK early close 12:30 GMT = 18:00 IST; converted from GMT, UTC+0)",
+      "region": "Europe",
+      "event": "UK markets close early; German, Swiss, Italian markets closed for Christmas Eve (thin liquidity)",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "Newsquawk weekly economic release 21-25 Dec 2026",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026"
+    },
+    {
+      "time_ist": "19:00 (assumes usual 08:30 ET release = 13:30 GMT; source lists the release but no time)",
+      "region": "US",
+      "event": "US weekly initial jobless claims (week ending 19 Dec); previous reported 181k for week to 12 Dec",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "Newsquawk weekly economic release 21-25 Dec 2026",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026"
+    },
+    {
+      "time_ist": "23:30 (US equities close 1:00 pm ET = 18:00 GMT; converted from GMT; Treasuries 19:00 GMT = 00:30 IST on 25 Dec)",
+      "region": "US",
+      "event": "NYSE/Nasdaq early close on Christmas Eve; US closed 25 Dec",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "Newsquawk weekly economic release 21-25 Dec 2026",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026"
+    },
+    {
+      "time_ist": "all day 2026-12-25 (next day)",
+      "region": "India",
+      "event": "NSE/BSE closed for Christmas on Fri 25 Dec; 24 Dec is the last session before a long weekend (Sat/Sun follow), so position-squaring risk",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "Zerodha holiday calendar (per search summary; NSE circular not directly verified)",
+      "url": "https://zerodha.com/marketintel/HolidayCalendar"
+    }
+  ],
+  "high_impact_during_market_hours": false,
+  "evidence": [
+    {
+      "metric": "US PCE Price Index (Nov) and final Q3 GDP released 23 Dec 13:30 GMT (19:00 IST 23 Dec); values not retrieved",
+      "value": null,
+      "change_pct": null,
+      "as_of_ist": "2026-12-24T07:45:00+05:30",
+      "data_type": "close",
+      "source": "Newsquawk weekly economic release 21-25 Dec 2026",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026"
+    }
+  ],
+  "india_read_through": "No scheduled high-impact event falls inside 09:15-15:30 IST. Overnight US PCE/GDP numbers (23 Dec) are already known and feed through global cues, not new surprises. Thin holiday liquidity (Europe partly shut, US half day) and the NSE holiday on 25 Dec suggest low volume and range-bound trade. A hot US inflation or Fed 2027 hike narrative (reported by one outlook) would be the main downside tail; the late US claims print (19:00 IST) cannot move the Nifty until the next session. Unscheduled geopolitical or FII-flow headlines are the residual risk. Context only, not a directional signal.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Thin holiday liquidity can exaggerate moves; pre-long-weekend position squaring",
+    "Fed rate-hike concern for 2027 reported by one outlook (secondary source, unverified)",
+    "Release times for Japan and US data are conventional times, not confirmed on the source page",
+    "Single source (Newsquawk) for the global calendar; search summaries conflicted on claims timing, treated as 24 Dec per Newsquawk"
+  ],
+  "missing_data": [
+    "Indian-specific events for 24 Dec 2026 (RBI, auctions, index rebalancing, corporate events): no source found, not confirmed",
+    "NSE official holiday circular not directly fetched for 25 Dec; relied on search summaries",
+    "Exact release times for US jobless claims and Japan data not stated by source",
+    "Prior-day US PCE and Q3 GDP values not retrieved",
+    "Geopolitical/election developments not searched in depth",
+    "TZ=Asia/Kolkata date command not available (no shell); time taken from task message"
+  ]
+}

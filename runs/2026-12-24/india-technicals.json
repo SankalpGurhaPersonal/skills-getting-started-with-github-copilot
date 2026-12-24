@@ -1,0 +1,100 @@
+{
+  "agent": "india-technicals",
+  "generated_at_ist": "2026-12-24T08:10:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Nifty recovered from a 25,390.50 low to close 25,526 with small-caps +1.2% and positive BSE breadth, but no DMA, RSI or full OHLC could be sourced, so the read is neutral.",
+  "evidence": [
+    {
+      "metric": "Nifty 50 close 23 Dec 2026 (single source)",
+      "value": 25526,
+      "change_pct": 0.24,
+      "as_of_ist": "2026-12-23T15:30:00+05:30",
+      "data_type": "close",
+      "source": "HDFC Sky market close report (also headline at Business Standard, Nifty at 25,526)",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains"
+    },
+    {
+      "metric": "Nifty 50 morning low 23 Dec 2026 (single source)",
+      "value": 25390.5,
+      "change_pct": null,
+      "as_of_ist": "2026-12-23T15:30:00+05:30",
+      "data_type": "close",
+      "source": "HDFC Sky market close report (described as morning low, not confirmed as full-day low)",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains"
+    },
+    {
+      "metric": "Sensex close 23 Dec 2026 (single source)",
+      "value": 82965.33,
+      "change_pct": 0.16,
+      "as_of_ist": "2026-12-23T15:30:00+05:30",
+      "data_type": "close",
+      "source": "HDFC Sky market close report",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains"
+    },
+    {
+      "metric": "Sensex intraday low 23 Dec 2026 (single source)",
+      "value": 82630.11,
+      "change_pct": null,
+      "as_of_ist": "2026-12-23T15:30:00+05:30",
+      "data_type": "close",
+      "source": "HDFC Sky market close report",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains"
+    },
+    {
+      "metric": "Nifty Bank change 23 Dec 2026 (level not found, single source: search summary of closing reports)",
+      "value": null,
+      "change_pct": 0.4,
+      "as_of_ist": "2026-12-23T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Closing-report summary via web search; not verified on page",
+      "url": "https://www.kotakneo.com/news/market-news/closing-bell-23-december-2026-sensex-snaps-two-day-losing-streak-gains-134-points-nifty-above-25500/"
+    },
+    {
+      "metric": "BSE advances/declines/unchanged 23 Dec 2026: 2,167 / 1,977 / 192 (ratio 1.10, calculated 2167/1977; BSE not NSE, single source)",
+      "value": 1.1,
+      "change_pct": null,
+      "as_of_ist": "2026-12-23T15:30:00+05:30",
+      "data_type": "close",
+      "source": "HDFC Sky market close report; ratio calculated from 2167 / 1977",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains"
+    },
+    {
+      "metric": "Nifty Midcap change 23 Dec 2026 (single source)",
+      "value": null,
+      "change_pct": 0.3,
+      "as_of_ist": "2026-12-23T15:30:00+05:30",
+      "data_type": "close",
+      "source": "HDFC Sky market close report",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains"
+    },
+    {
+      "metric": "Nifty Smallcap change 23 Dec 2026 (single source)",
+      "value": null,
+      "change_pct": 1.2,
+      "as_of_ist": "2026-12-23T15:30:00+05:30",
+      "data_type": "close",
+      "source": "HDFC Sky market close report",
+      "url": "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains"
+    }
+  ],
+  "india_read_through": "Nifty held above 25,500 after recovering from the 25,390.50 morning low. Treat 25,500 as the nearest pivot-like level and 25,390 as the nearest support seen in the data. A close below 25,390 would end the recovery and suggest the Dec decline (about -2.8% month to date per a search summary) is resuming. Holding above 25,500 with continued small-cap and bank strength keeps a range-bound to mildly positive tone. No sourced upper resistance or Bank Nifty levels were found, so no break-above level is stated. Classic pivots could not be calculated because the day's high and the Bank Nifty OHLC are missing.",
+  "sectors_positive": ["Nifty Bank", "Smallcap", "Midcap"],
+  "sectors_negative": ["Nifty IT", "Nifty Consumer Durables"],
+  "risks": [
+    "All figures are single source (HDFC Sky); Business Standard and Kotak Neo returned 403 on fetch.",
+    "Breadth is BSE, not NSE.",
+    "Brent near 90 USD and US inflation data are cited as watch items; crude reversal drove the session.",
+    "Prior close levels from search summaries: Nifty 25,562.55 on 21 Dec 2026 (Business Today) implies a two-day loss before the 23 Dec bounce; not verified on page."
+  ],
+  "missing_data": [
+    "Nifty 50, Sensex, Bank Nifty full-session open and high (and Bank Nifty low/close): not published in any page fetched",
+    "Classic pivots P/R1/R2/S1/S2: not calculated, high missing (scripts/pivots.py needs H, L, C)",
+    "20/50/200 DMA: not found on any source",
+    "RSI(14) and MACD: not found",
+    "NSE advance-decline ratio: NSE count not found, only BSE shown",
+    "Formal support/resistance levels: none published",
+    "business-standard.com 403, kotakneo.com 403, deccanherald.com 403, stooq.com empty response"
+  ]
+}

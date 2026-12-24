@@ -1,0 +1,80 @@
+{
+  "agent": "commodities",
+  "generated_at_ist": "2026-12-24T08:25:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "Brent slid about 3.6% from the Dec 22 settle to about 90.5 after a sharp Dec 23 drop and is flat today, a mild positive for India; natural gas and aluminium are still missing.",
+  "evidence": [
+    {
+      "metric": "Brent crude USD/bbl, latest quote (single source; CFD-based, page gives no time of day)",
+      "value": 90.51,
+      "change_pct": -0.16,
+      "as_of_ist": "2026-12-24T08:20:00+05:30",
+      "data_type": "delayed",
+      "source": "Trading Economics Brent page (change vs previous 90.65; as-of time is fetch time, page shows date only)",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    },
+    {
+      "metric": "Brent crude USD/bbl, Dec 23 session close vs Dec 22 settle 93.90 (single source; 'Previous' on Trading Economics, not an official settle)",
+      "value": 90.65,
+      "change_pct": -3.46,
+      "as_of_ist": "2026-12-24T03:30:00+05:30",
+      "data_type": "close",
+      "source": "Trading Economics Brent page (previous close); Dec 22 settle 93.90 from Reuters via investing.com. Change is computed from these two values.",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    },
+    {
+      "metric": "WTI crude USD/bbl, latest quote (single source; CFD/OTC-based, page gives no time of day)",
+      "value": 81.32,
+      "change_pct": 0.03,
+      "as_of_ist": "2026-12-24T08:20:00+05:30",
+      "data_type": "delayed",
+      "source": "Trading Economics WTI crude page (as-of time is fetch time, page shows date only)",
+      "url": "https://tradingeconomics.com/commodity/crude-oil"
+    },
+    {
+      "metric": "Gold spot USD/oz (single source)",
+      "value": 3625.64,
+      "change_pct": 0.72,
+      "as_of_ist": "2026-12-24T04:00:00+05:30",
+      "data_type": "close",
+      "source": "metalcharts.org market report 2026-12-23 (published 22:30 UTC; move vs previous 5pm NY close)",
+      "url": "https://metalcharts.org/market-report/2026-12-23"
+    },
+    {
+      "metric": "Silver spot USD/oz (single source)",
+      "value": 42.10,
+      "change_pct": 1.25,
+      "as_of_ist": "2026-12-24T04:00:00+05:30",
+      "data_type": "close",
+      "source": "metalcharts.org market report 2026-12-23",
+      "url": "https://metalcharts.org/market-report/2026-12-23"
+    },
+    {
+      "metric": "Copper COMEX futures USD/lb (single source)",
+      "value": 5.4435,
+      "change_pct": 0.53,
+      "as_of_ist": "2026-12-24T04:00:00+05:30",
+      "data_type": "close",
+      "source": "metalcharts.org market report 2026-12-23",
+      "url": "https://metalcharts.org/market-report/2026-12-23"
+    }
+  ],
+  "india_read_through": "Crude is the main driver and is lower. Brent at about 90.5 is roughly 3.6% below the Dec 22 settle of 93.90, and most of that fall came on Dec 23, with today's quote nearly flat (-0.16%). The signal is +1 and not +2 because today's move alone is inside the +/-0.5% band (0 on the guide) and the overnight-window portion of the fall cannot be pinned down: the only earlier datapoint is Brent 92.29 at 13:00 IST on Dec 23, before the window, so the move since then is about -1.9%. Lower crude eases the trade deficit and rupee pressure and cuts imported inflation risk. It supports OMCs (BPCL, HPCL, IOC) through better marketing margins, and paints, tyres and aviation through lower input and fuel costs. It is a mild negative for upstream oil (ONGC, Oil India) through lower realisations. Firmer gold helps gold financiers (Muthoot, Manappuram) but raises India's import bill. Slightly firmer copper is a small positive for metal stocks (Hindalco, Vedanta, Hindustan Copper). Natural gas and aluminium were not found.",
+  "sectors_positive": ["OMCs (BPCL, HPCL, IOC)", "Paints", "Aviation", "Tyres", "Gold financiers", "Metals (copper-linked)"],
+  "sectors_negative": ["Upstream oil (ONGC, Oil India)"],
+  "risks": [
+    "conflict: Brent 88.45 (us-markets, reported earlier, unverified) vs 90.51 (Trading Economics, 2026-12-24 ~08:20 IST). Used the Trading Economics value, which fits the Dec 22 settle and the Dec 23 drop, and left the 88.45 figure out of evidence.",
+    "conflict: WTI 81.32, +0.03% (Trading Economics headline quote) vs 81.23, -0.07% (same page, stats section). Both are on the same page and come from different snapshots. The headline quote was used.",
+    "Brent and WTI come from one source (Trading Economics), which uses CFD/OTC prices and not official settlements and shows no time of day. The as-of time is the fetch time, so treat the crude evidence as low confidence.",
+    "Earlier reference points: Reuters via investing.com had Brent 92.29 and WTI 83.15 at 07:30 GMT on Dec 23 (before the window), and Dec 22 settles of Brent 93.90 and WTI 84.31. The Dec 23 official settle is unconfirmed.",
+    "Gulf tanker attacks and Iran headlines could reverse crude moves quickly.",
+    "Metals data comes from one secondary source (metalcharts.org)."
+  ],
+  "missing_data": [
+    "Natural gas: no Dec 23 or Dec 24 value found",
+    "Aluminium: not covered by metalcharts.org page and no other source found",
+    "Official Dec 23 Brent and WTI settlements and a second source to confirm Trading Economics: not found"
+  ]
+}

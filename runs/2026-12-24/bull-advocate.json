@@ -1,0 +1,55 @@
+{
+  "agent": "bull-advocate",
+  "generated_at_ist": null,
+  "generated_at_note": "No clock tool available to this agent, so no run time is claimed.",
+  "status": "complete",
+  "signal": null,
+  "thesis": "A small gap-down (GIFT Nifty implies about -59 points) can be recovered for a close above 25,526, because global equities rose, Brent fell sharply and 23 Dec option activity leaned to put additions, but this is only a low-conviction lean.",
+  "best_facts": [
+    {
+      "fact": "The S&P 500 closed up 0.82% on 23 Dec. The verifier marked the level verified, against a CFD proxy (7,379.63) and not an official exchange value. The report itself is single source.",
+      "source_file": "runs/2026-12-24/us-markets.json",
+      "metric": "S&P 500 close (single source)",
+      "value": 7378.44,
+      "as_of_ist": "2026-12-24T02:30:00+05:30"
+    },
+    {
+      "fact": "Brent's 23 Dec session close was 3.46% below the 22 Dec settle of 93.90, which eases India's import bill. DISCLOSURE: data-verifier.json still lists Brent as a critical issue (missing from commodities.json). The current commodities.json now carries this value, but the verifier file has not been updated to clear it. The value is from Trading Economics (CFD-based), not an official settle. The us-markets figure of 88.45 is flagged as a mismatch and is not used here.",
+      "source_file": "runs/2026-12-24/commodities.json",
+      "metric": "Brent crude USD/bbl, Dec 23 session close vs Dec 22 settle 93.90 (single source; 'Previous' on Trading Economics, not an official settle)",
+      "value": 90.65,
+      "as_of_ist": "2026-12-24T03:30:00+05:30"
+    },
+    {
+      "fact": "The change-in-OI put-call ratio was above 1, so put OI additions exceeded call additions on 23 Dec. The report reads this as fresh put writing, but OI alone does not show whether puts were written or bought. The same report has India VIX down 0.31 to 13.07. Single source, and not independently verified.",
+      "source_file": "runs/2026-12-24/derivatives-positioning.json",
+      "metric": "Nifty change-in-OI PCR (single source)",
+      "value": 1.1701,
+      "as_of_ist": "2026-12-23T16:10:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "Final test: a Nifty 50 close at or below 25,526 at 15:30 IST on 24 Dec proves the call wrong.",
+    "Early warning: Nifty loses 25,454.80 (pivot P) after the 09:15 IST open and does not regain it. nifty-levels says this loses the 25,500 pin and opens a move toward 25,383.60.",
+    "Thesis broken: Nifty trades below 25,383.60 (S1), which exposes the 22 Dec low of 25,247.85.",
+    "GIFT Nifty breaks its session low of 25,464.5 before the 09:15 IST open, so the implied gap widens beyond about -59 points.",
+    "Brent recovers toward the 22 Dec settle of 93.90 during 09:15-15:30 IST, for example on Gulf tanker or Iran headlines, which removes the crude argument.",
+    "Confirmation needed, not yet present: nifty-levels requires a close above 25,597-25,600 (R1 and 5-day SMA) to turn the short-term bias up."
+  ],
+  "counter_arguments": [
+    "STRONGEST: GIFT Nifty was 25,467 at 07:35 IST, about 59 points below the close, near its session low of 25,464.5 after opening at 25,583. It fell despite the US gains, so the market may already have seen and rejected the bullish cues. Why it may matter less: the gap is only -0.23%, and gift-nifty-tracker says cash-session action, not the open, is likely to decide direction. I cannot fully rebut this point.",
+    "The 23 Dec close may flatter the market. stocks-in-focus records 25,455.90 at 15:30 IST against the 25,526 close, attributed to the closing auction. The 'closed at day's high' reading may therefore be an auction effect, and the bull case needs a close above that raised base. Partial offset: GIFT Nifty at 25,467 is above 25,455.90, so the implied gap may partly be an unwind of the auction jump and not new selling. That is interpretation, not a verified fact.",
+    "Option support at 25,500 is doubtful. derivatives-positioning puts the highest call OI at 26,000, but nifty-levels (Sahi) puts both highest call OI (1.29Cr) and highest put OI (1.19Cr) at 25,500. GIFT Nifty is already below that strike. The bull case therefore does not claim a put wall. The strike and max pain at 25,500 could pull price up from the implied open, but 25,500 is still below the 25,526 needed.",
+    "Trend is weak: Nifty is below its 5, 10 and 20-day SMAs (25,588.51, 25,708.26, 25,772.77). Why it may matter less: it is above the 50, 100 and 200-day SMAs (24,740.45, 24,213.92, 24,015.26).",
+    "FII flow does not help: a 5-session net of -6,350.82 crore, and only +14.33 crore on 23 Dec. Why it may matter less: DIIs bought 12,346.28 crore over the same 5 sessions. This is a cushion, not a driver, since DII buying on 23 Dec was only 160.5 crore.",
+    "Global support is uneven: Hang Seng futures were -0.92%, no mainland China data was found, and the US 10-year yield is about 5.03%. Nifty IT fell 1.28% on 23 Dec, so US tech gains may not carry over. Why it may matter less: the yield rose only 1 bp, and Japan, Korea and Australia were higher early.",
+    "Thin trading before the 25 Dec NSE holiday and long weekend raises position-squaring risk. This could move the market either way, and no high-impact event was found for 09:15-15:30 IST."
+  ],
+  "double_counting_notes": [
+    "US (+1), Asia (+1) and Europe (+1) are counted once, as one global risk-on move, using the S&P 500 as the fact. asia-markets itself credits Wall Street gains. In score.json these three add 14.0 points (7.5 + 5.0 + 1.5), more than the total score of 13.0, so the bullish sign rests on this cluster.",
+    "GIFT Nifty at 07:35 IST was quoted after the US close and after the Brent fall, so it probably already reflects both. Facts 1 and 2 are arguments for an intraday recovery from the implied open, not extra gains on top of GIFT Nifty.",
+    "Brent is counted once although it appears in the commodities, us-markets, europe-markets and sector-rotation reports. Part of the fall was already in the 23 Dec Indian session: commodities.json shows 92.29 at 13:00 IST on 23 Dec, making the later move about -1.9%, not -3.46%.",
+    "Change-in-OI PCR, PCR, VIX and max pain come from the same 23 Dec session and, in derivatives-positioning, one aggregator. They are counted as one fact, and they overlap with the 23 Dec price recovery."
+  ],
+  "case_strength": "weak"
+}

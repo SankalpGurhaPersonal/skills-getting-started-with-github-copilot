@@ -1,0 +1,24 @@
+{
+  "agent": "india-earnings",
+  "generated_at_ist": "2026-12-24T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No dated results calendar could be opened for 24 Dec 2026, and late December is outside the results seasons, so no material Nifty results are expected; signal neutral.",
+  "evidence": [],
+  "india_read_through": "No confirmed results for the window. Late December falls between the Q2 (Oct-Nov) and Q3 (mid-Jan onward) seasons, so few or no Nifty 50 results are expected. No earnings-driven read-through for heavyweights or sectors. This is an inference from the calendar, not a verified calendar listing.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Calendar not verified for 23-24 Dec 2026: an unannounced or off-cycle result from a heavyweight cannot be ruled out.",
+    "Web search returned only results roundups from earlier seasons (Oct-Nov 2024 and 2025), none dated 24 Dec 2026."
+  ],
+  "missing_data": [
+    "nseindia.com board meetings page: 503 (not retried)",
+    "trendlyne.com results calendar: 405",
+    "moneycontrol.com results calendar: fetch blocked",
+    "bseindia.com, Economic Times, Business Standard dated calendar for 24 Dec 2026: not found via search",
+    "Results released after the 23 Dec close: not found",
+    "Results scheduled for 24 Dec 2026: not found"
+  ]
+}

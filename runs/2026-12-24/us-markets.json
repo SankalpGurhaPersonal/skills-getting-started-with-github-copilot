@@ -1,0 +1,102 @@
+{
+  "agent": "us-markets",
+  "generated_at_ist": "2026-12-24T07:50:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "Wall Street closed broadly higher on Dec 23 led by chips (Nasdaq Composite +1.14%), but futures, VIX, SOX and Indian ADRs could not be found, so the read is low confidence.",
+  "evidence": [
+    {
+      "metric": "S&P 500 close (single source)",
+      "value": 7378.44,
+      "change_pct": 0.82,
+      "as_of_ist": "2026-12-24T02:30:00+05:30",
+      "data_type": "close",
+      "source": "GSM Global News market close report",
+      "url": "https://gsmglobalnews.com/article/d20261223-mktclose1.html"
+    },
+    {
+      "metric": "Dow Jones Industrial Average close (single source)",
+      "value": 50106.46,
+      "change_pct": 0.65,
+      "as_of_ist": "2026-12-24T02:30:00+05:30",
+      "data_type": "close",
+      "source": "GSM Global News market close report",
+      "url": "https://gsmglobalnews.com/article/d20261223-mktclose1.html"
+    },
+    {
+      "metric": "Nasdaq Composite close (single source; Nasdaq 100 not found)",
+      "value": 25028.96,
+      "change_pct": 1.14,
+      "as_of_ist": "2026-12-24T02:30:00+05:30",
+      "data_type": "close",
+      "source": "GSM Global News market close report",
+      "url": "https://gsmglobalnews.com/article/d20261223-mktclose1.html"
+    },
+    {
+      "metric": "Russell 2000 close (single source; article gave +11.91 points, percent not stated)",
+      "value": 2688.78,
+      "change_pct": null,
+      "as_of_ist": "2026-12-24T02:30:00+05:30",
+      "data_type": "close",
+      "source": "GSM Global News market close report",
+      "url": "https://gsmglobalnews.com/article/d20261223-mktclose1.html"
+    },
+    {
+      "metric": "Nvidia close (single source)",
+      "value": null,
+      "change_pct": 4.4,
+      "as_of_ist": "2026-12-24T02:30:00+05:30",
+      "data_type": "close",
+      "source": "GSM Global News market close report",
+      "url": "https://gsmglobalnews.com/article/d20261223-mktclose1.html"
+    },
+    {
+      "metric": "Broadcom close (single source)",
+      "value": null,
+      "change_pct": 2.8,
+      "as_of_ist": "2026-12-24T02:30:00+05:30",
+      "data_type": "close",
+      "source": "GSM Global News market close report",
+      "url": "https://gsmglobalnews.com/article/d20261223-mktclose1.html"
+    },
+    {
+      "metric": "Brent crude, USD/bbl (single source)",
+      "value": 88.45,
+      "change_pct": -3.2,
+      "as_of_ist": "2026-12-24T02:30:00+05:30",
+      "data_type": "close",
+      "source": "GSM Global News market close report",
+      "url": "https://gsmglobalnews.com/article/d20261223-mktclose1.html"
+    },
+    {
+      "metric": "US 10-year Treasury yield, % (single source)",
+      "value": 5.02,
+      "change_pct": null,
+      "as_of_ist": "2026-12-24T02:30:00+05:30",
+      "data_type": "close",
+      "source": "GSM Global News market close report",
+      "url": "https://gsmglobalnews.com/article/d20261223-mktclose1.html"
+    }
+  ],
+  "india_read_through": "Chip-led US gains and a Nasdaq Composite up 1.14% are mildly supportive for Nifty IT, but the IT ADRs (INFY, WIT) were not found, so the direct read is unconfirmed. Private bank and pharma reads (HDB, IBN, RDY) are also unavailable. Brent down 3.2% to 88.45 helps India's import bill and OMCs. The US 10-year at 5.02% is a headwind for FPI flows. Overall risk appetite looks mildly positive, with global equities mostly up, though Tokyo and Shanghai fell. US cash closes at 1 pm ET today and is shut on Dec 25, so thin trading is likely. GIFT Nifty may already price this move, and it was not checked.",
+  "sectors_positive": ["Semiconductors", "Technology (megacap)", "Airlines"],
+  "sectors_negative": [],
+  "risks": [
+    "single source: all closing figures come from one little-known site (gsmglobalnews.com), not corroborated by a primary source",
+    "Live US index futures not found, so a reversal of the close cannot be ruled out",
+    "VIX level and direction not found, so the +1 signal could not be tested against a volatility spike",
+    "Holiday-shortened Dec 24 session (1 pm ET close) and Dec 25 closure mean thin liquidity",
+    "US 10-year yield at 5.02% is elevated, and earlier December had sharp swings (for example a SOX drop of 6.4% on Dec 5)"
+  ],
+  "missing_data": [
+    "Nasdaq 100 close: not found in any source",
+    "SOX close and percent change for Dec 23: only older dates found",
+    "CBOE VIX close and change for Dec 23: not found",
+    "S&P 500, Nasdaq 100 and Dow futures current price and change: no Dec 24 2026 report found",
+    "Russell 2000 percent change: not stated by the source, not computed",
+    "Sector moves for financials and technology (index level) and energy: not found beyond the stock and Brent moves above",
+    "INFY, WIT, HDB, IBN, RDY ADR closes for Dec 23: not found (Equitymaster ADR page was stale, as of Dec 14)",
+    "Futures and ADR primary sources: finance.yahoo.com and stooq.com returned empty or blocked data, advisorperspectives.com 403"
+  ]
+}

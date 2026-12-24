@@ -1,0 +1,32 @@
+{
+  "agent": "india-news-policy",
+  "generated_at_ist": "2026-12-24T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No index-moving RBI, SEBI or policy news found; RBI releases for 23 Dec were routine auction and liquidity operations.",
+  "evidence": [
+    {
+      "metric": "RBI press releases dated 23 Dec 2026: T-bill auction results, overnight and 14-day VRR results, G-sec underwriting auction notice for Rs 33,000 crore on 24 Dec, money market operations (routine; no policy action; single source)",
+      "value": 33000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-24T07:45:00+05:30",
+      "data_type": "close",
+      "source": "RBI press release listing (publication times not shown on page)",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx"
+    }
+  ],
+  "india_read_through": "Nothing found that is new and unpriced. The 24 Dec G-sec underwriting auction (Rs 33,000 crore) is a scheduled supply event with a mild bond-yield and bank-treasury angle only. Neutral for the Nifty.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Coverage is thin: search tools returned mostly stale or year-old pages, so absence of news is not proof that none exists.",
+    "Late filings or corporate announcements on NSE/BSE after the last check are not captured."
+  ],
+  "missing_data": [
+    "SEBI circulars and orders for 23-24 Dec 2026: sebi.gov.in listing page returned only old Acts, no recent items",
+    "PIB government policy, tax and tariff announcements: not retrieved",
+    "Nifty 50 constituent corporate filings, block deals and rating changes (nseindia.com, bseindia.com): not retrieved; web search found no 24 Dec 2026 stocks-to-watch list",
+    "Publication times (IST) for RBI releases: not shown on the page"
+  ]
+}

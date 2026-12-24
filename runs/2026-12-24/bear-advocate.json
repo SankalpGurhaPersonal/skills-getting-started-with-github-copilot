@@ -1,0 +1,73 @@
+{
+  "agent": "bear-advocate",
+  "generated_at_ist": null,
+  "status": "partial",
+  "signal": null,
+  "thesis": "GIFT Nifty is about 59 points below the Nifty close and near its session low even after a strong US close, so the Nifty starts below the 25,526 it must beat. It is also under its 5, 10 and 20-day averages, with net FII selling over five sessions and no scheduled catalyst in market hours to force a recovery.",
+  "best_facts": [
+    {
+      "fact": "GIFT Nifty at 25,467 implies a gap of -59 points (-0.23%) versus the 25,526 close. It opened at 25,583 and sits just above its 25,464.5 session low, so the weakness has not faded. The verifier marked both the GIFT price and the previous close as verified, though not against NSE IX or NSE.",
+      "source_file": "runs/2026-12-24/gift-nifty-tracker.json",
+      "metric": "Implied gap, GIFT Nifty 25,467 minus Nifty close 25,526 (raw, before basis adjustment)",
+      "value": -59,
+      "as_of_ist": "2026-12-24T07:35:00+05:30"
+    },
+    {
+      "fact": "The Nifty close of 25,526 is below the 5-day (25,588.51), 10-day (25,708.26) and 20-day (25,772.77) averages, so the 23 Dec bounce has not repaired the short-term downtrend. Single source (Dhan).",
+      "source_file": "runs/2026-12-24/nifty-levels.json",
+      "metric": "Nifty SMA 5/10/20/50/100/200 (single source); 20-day value shown",
+      "value": 25772.77,
+      "as_of_ist": "2026-12-24T07:21:00+05:30"
+    },
+    {
+      "fact": "FIIs were net sellers of Rs 6,350.82 crore over 17-23 Dec, driven by -9,429.67 on 21 Dec and -2,534.31 on 22 Dec. The 23 Dec bounce drew only +14.33 crore of FII buying. Provisional and single source; the verifier could not confirm the 23 Dec figure.",
+      "source_file": "runs/2026-12-24/institutional-flows.json",
+      "metric": "FII net cash provisional, 5-session sum 17-23 Dec (INR crore)",
+      "value": -6350.82,
+      "as_of_ist": "2026-12-23 (session close; publish time not stated)"
+    }
+  ],
+  "invalidation": [
+    "GIFT Nifty recovers above 25,526 before the 09:15 IST open, which removes the implied gap-down.",
+    "Nifty regains 25,526 after the 09:15 IST open and holds it: the gap has been bought and the main bear fact is spent.",
+    "Nifty trades above 25,597.20 (pivot R1, near the 5-day average of 25,588.51); nifty-levels says a break turns the short-term bias up.",
+    "Nifty holds 25,454.80 (pivot P) on the opening dip. The bear case needs a break there, then of 25,383.60 (S1), to gain force.",
+    "Final test: a Nifty close above 25,526 at 15:30 IST proves the bear case wrong."
+  ],
+  "counter_arguments": [
+    {
+      "bull_point": "US and European equities rose on 23 Dec (S&P 500 +0.82%, Nasdaq Composite +1.14%, STOXX 600 +1.01%).",
+      "why_it_matters_less": "The GIFT quote at 07:35 IST came after the US close and is still lower, so India-linked futures did not follow the rally. The S&P level passed the verifier's proxy check; the Nasdaq level was not verified."
+    },
+    {
+      "bull_point": "Asia opened higher (Nikkei +1.05%, Kospi +0.84%).",
+      "why_it_matters_less": "Moves are early-session, single source and without exact timestamps, while Hang Seng futures were -0.92%."
+    },
+    {
+      "bull_point": "Brent fell about 3.5% on 23 Dec to 90.65, which helps India as an oil importer. This is a real positive.",
+      "why_it_matters_less": "HDFC Sky's 23 Dec report credits the crude reversal for that session's recovery, so part is priced in. Brent is nearly flat on 24 Dec (-0.16%)."
+    },
+    {
+      "bull_point": "DIIs bought Rs 12,346.28 crore over five sessions, more than offsetting FII selling. This is the strongest answer to the flow argument.",
+      "why_it_matters_less": "DII buying slowed to Rs 160.50 crore on 23 Dec. It is better evidence of a cushion on falls than of a close above 25,526."
+    },
+    {
+      "bull_point": "India VIX fell to 13.07, change-in-OI PCR is 1.17, and the largest put OI is at 25,500.",
+      "why_it_matters_less": "Sahi data puts the largest call OI at 25,500 too, so the strike acts as a magnet, not a floor. A pin at 25,500 is still a close below 25,526. Niftytrader instead shows the largest call OI at 26,000, so the sources conflict."
+    }
+  ],
+  "double_counting_notes": [
+    "GIFT Nifty, the US close, Europe and early Asia are treated as one overnight block. Only the GIFT gap is used as a bear fact.",
+    "Hang Seng futures weakness is used only to qualify the Asia counter-argument, not as a separate bear reason.",
+    "The Nifty's position below its short-term averages and the 21-22 Dec FII selling partly describe the same decline, so together they are about one and a half reasons, not two.",
+    "The same caution applies to the bull side: us-markets, asia-markets and europe-markets each score +1 for largely one global risk-on move and together add 14 points, more than the whole +13.0 score."
+  ],
+  "case_strength": "weak",
+  "strength_rationale": "Only one of 11 scored agents is bearish, the implied gap is only 0.23%, and its own report says cash trading is likely to decide the direction. The FII and moving-average facts are backward-looking and single source. The Nifty also remains above its 50, 100 and 200-day averages.",
+  "data_notes": [
+    "generated_at_ist is null because this agent had no clock tool. The latest input timestamp read was 2026-12-24T08:25:00+05:30 (commodities.json).",
+    "Critical verifier issue (Brent missing from commodities.json): the current commodities.json now has a sourced Brent value and signal +1, but data-verifier.json (08:10 IST) still lists the issue as open. Brent is used here only in a counter-argument. The disputed 88.45 value is not used.",
+    "score.json is stamped 07:40:26 IST, earlier than several child reports it scores, including commodities.json (08:25 IST). Its signals match the current files, but the timestamps are inconsistent and worth checking.",
+    "Not used as a best fact: FII index futures net short of 98,193 contracts, because it dates from 17 Dec."
+  ]
+}

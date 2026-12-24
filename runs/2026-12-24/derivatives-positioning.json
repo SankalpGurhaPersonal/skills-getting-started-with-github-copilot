@@ -1,0 +1,112 @@
+{
+  "agent": "derivatives-positioning",
+  "generated_at_ist": "2026-12-24T07:50:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "Mildly bullish lean: VIX fell to 13.07, Nifty PCR 0.83-0.89, put OI wall at 25,500 and call wall at 26,000, but data is the 23 Dec close from a single aggregator.",
+  "evidence": [
+    {
+      "metric": "India VIX (single source)",
+      "value": 13.07,
+      "change_pct": null,
+      "change_abs": -0.31,
+      "as_of_ist": "2026-12-23T16:08:00+05:30",
+      "data_type": "close",
+      "source": "Niftytrader live Nifty open interest",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Nifty PCR by OI, 29 Dec expiry (single source; 0.89 on OI page, 0.83 on PCR page, PCR ALL 0.8389)",
+      "value": 0.89,
+      "change_pct": null,
+      "as_of_ist": "2026-12-23T16:08:00+05:30",
+      "data_type": "close",
+      "source": "Niftytrader live Nifty open interest",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Nifty PCR by OI (alt reading, single source)",
+      "value": 0.83,
+      "change_pct": null,
+      "as_of_ist": "2026-12-23T16:10:00+05:30",
+      "data_type": "close",
+      "source": "Niftytrader Nifty PCR",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    },
+    {
+      "metric": "Nifty change-in-OI PCR (single source)",
+      "value": 1.1701,
+      "change_pct": null,
+      "as_of_ist": "2026-12-23T16:10:00+05:30",
+      "data_type": "close",
+      "source": "Niftytrader Nifty PCR",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    },
+    {
+      "metric": "Highest call OI strike (single source)",
+      "value": 26000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-23T16:08:00+05:30",
+      "data_type": "close",
+      "source": "Niftytrader live Nifty open interest",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Highest put OI strike (single source)",
+      "value": 25500,
+      "change_pct": null,
+      "as_of_ist": "2026-12-23T16:08:00+05:30",
+      "data_type": "close",
+      "source": "Niftytrader live Nifty open interest",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Nifty max pain, 29 Dec expiry (single source)",
+      "value": 25500,
+      "change_pct": null,
+      "as_of_ist": "2026-12-23T16:08:00+05:30",
+      "data_type": "close",
+      "source": "Niftytrader live Nifty open interest",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Nifty spot (single source)",
+      "value": 25526.0,
+      "change_pct": 0.24,
+      "as_of_ist": "2026-12-23T16:08:00+05:30",
+      "data_type": "close",
+      "source": "Niftytrader live Nifty open interest",
+      "url": "https://www.niftytrader.in/live-nifty-open-interest"
+    },
+    {
+      "metric": "Nearest weekly expiry date (Tuesday weekly series, single source); today 24 Dec is not an expiry day",
+      "value": "2026-12-29",
+      "change_pct": null,
+      "as_of_ist": "2026-12-23T16:10:00+05:30",
+      "data_type": "close",
+      "source": "Niftytrader Nifty PCR",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    }
+  ],
+  "india_read_through": "OI-implied range is roughly 25,500 (highest put OI, also max pain) to 26,000 (highest call OI), with spot at 25,526 sitting on the put wall. VIX at 13.07 and falling implies a calm market; an annualised 13% is about 0.8% daily, or about 200 points on Nifty (arithmetic, not a sourced figure). PCR of 0.83-0.89 is balanced to slightly call-heavy, not extreme. Change-in-OI PCR of 1.17 suggests fresh put writing outweighed call additions. Together with falling VIX this is a mild bullish lean, but strike-level OI changes, futures basis and build-up were not available, so confidence is low. Today is not an expiry day.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Data is the 23 Dec close; no fresh overnight derivatives data found. Pre-open SGX/GIFT moves may shift the picture.",
+    "conflict: Nifty PCR 0.89 (Niftytrader OI page, 2026-12-23 16:08) vs 0.83 (Niftytrader PCR page, 2026-12-23 16:10); likely different calculation bases, same source",
+    "Spot sits at the highest-put-OI strike 25,500, so a break below could trigger put unwinding and a quick drop.",
+    "Weekly Tuesday expiry on 29 Dec is close, and holiday-thin trading can distort OI.",
+    "Monthly expiry date not confirmed from a source."
+  ],
+  "missing_data": [
+    "nseindia.com 503 (two attempts, allIndices and option-chain-indices); NSE primary data unavailable",
+    "Bank Nifty PCR, call and put OI strikes: not found",
+    "OI change at key strikes: not shown on the page fetched",
+    "OI quantities at highest call and put strikes: not shown",
+    "Nifty futures premium or discount to spot: not found",
+    "Futures build-up classification (long build-up, short build-up, short covering, long unwinding): not found",
+    "Monthly expiry date: not confirmed from a source",
+    "India VIX percentage change: only absolute change (-0.31) reported"
+  ]
+}

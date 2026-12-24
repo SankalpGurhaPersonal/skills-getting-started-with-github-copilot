@@ -1,0 +1,73 @@
+{
+  "agent": "nifty-levels",
+  "generated_at_ist": "2026-12-24T07:55:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Nifty pinned around the 25,500 OI/max-pain strike with pivot P 25,454.80; Bank Nifty hinges on 63,000 call OI/max pain and 62,485 S1; GIFT Nifty not found so expected open is null.",
+  "evidence": [
+    {"metric": "Nifty 50 prev session (23 Dec) close; single source for official close confirmed by several media", "value": 25526.00, "change_pct": 0.24, "as_of_ist": "2026-12-23T15:30:00+05:30", "data_type": "close", "source": "Upstox market wrap (prev close 25,465.20 per NSE)", "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-23-nifty-50-ends-at-25-526-sensex-closes-130-points-higher-cipla-eternal-lead-top-gainers/article-205548/"},
+    {"metric": "Nifty 50 23 Dec O/H/L used: O 25409.60, H 25526.00 (closed at day's high), L 25312.40; single source (web search summary of newsdrum report; newsdrum page 403 on fetch); Investing.com shows O 25397.25 / L 25314.45 (its close/high are stale intraday)", "value": {"open": 25409.60, "high": 25526.00, "low": 25312.40, "close": 25526.00}, "change_pct": 0.24, "as_of_ist": "2026-12-23T15:30:00+05:30", "data_type": "close", "source": "newsdrum.in via search; cross-check Investing.com", "url": "https://www.newsdrum.in/business/stock-market-closing-december-23-sensex-nifty-recover-banking-it-stocks-12940212"},
+    {"metric": "Nifty classic pivots, calculated from H 25526.00, L 25312.40, C 25526.00: P=(25526.00+25312.40+25526.00)/3=76364.40/3=25454.80; R1=2P-L=50909.60-25312.40=25597.20; S1=2P-H=50909.60-25526.00=25383.60; H-L=213.60; R2=P+213.60=25668.40; S2=P-213.60=25241.20; R3=H+2(P-L)=25526.00+2(142.40)=25810.80; S3=L-2(H-P)=25312.40-2(71.20)=25170.00", "value": {"P": 25454.80, "R1": 25597.20, "R2": 25668.40, "R3": 25810.80, "S1": 25383.60, "S2": 25241.20, "S3": 25170.00}, "change_pct": null, "as_of_ist": "2026-12-24T07:55:00+05:30", "data_type": "close", "source": "calculated", "url": ""},
+    {"metric": "Nifty option OI, expiry 29 Dec 2026: highest put OI 25,500 (1.19Cr), highest call OI 25,500 (1.29Cr), max pain 25,500; max pain 25,500 also on niftytrader", "value": {"max_put_oi": 25500, "max_call_oi": 25500, "max_pain": 25500}, "change_pct": null, "as_of_ist": "2026-12-23T15:45:00+05:30", "data_type": "close", "source": "Sahi OI analysis (max pain cross-checked niftytrader.in)", "url": "https://www.sahi.com/products/options/oi-analysis/nifty50/"},
+    {"metric": "Nifty SMA 5/10/20/50/100/200 (single source)", "value": {"5": 25588.51, "10": 25708.26, "20": 25772.77, "50": 24740.45, "100": 24213.92, "200": 24015.26}, "change_pct": null, "as_of_ist": "2026-12-24T07:21:00+05:30", "data_type": "delayed", "source": "Dhan", "url": "https://dhan.co/indices/nifty-50-share-price/"},
+    {"metric": "Nifty swing last 5 sessions (17-23 Dec): high 25819.60 (18 Dec), low 25247.85 (22 Dec); last 20 sessions (26 Nov-23 Dec): high 26150.55 (30 Nov), low 25247.85 (22 Dec); single source, intraday highs/lows from daily rows", "value": {"5d_high": 25819.60, "5d_low": 25247.85, "20d_high": 26150.55, "20d_low": 25247.85}, "change_pct": null, "as_of_ist": "2026-12-23T15:30:00+05:30", "data_type": "close", "source": "Investing.com Nifty historical data", "url": "https://www.investing.com/indices/s-p-cnx-nifty-historical-data"},
+    {"metric": "Bank Nifty 23 Dec close; single source", "value": 62990.50, "change_pct": 0.40, "as_of_ist": "2026-12-23T15:30:00+05:30", "data_type": "close", "source": "Dhan (prev close 62,739.00) and Liquide wrap", "url": "https://dhan.co/indices/nifty-bank-share-price/"},
+    {"metric": "Bank Nifty 23 Dec O/H/L used: O 62534.25 (Investing.com), H 63028.00, L 62251.20 (Dhan session range per search); Investing.com shows H 63022.20 / L 62257.55 (its close 62854.40 is stale); single source each", "value": {"open": 62534.25, "high": 63028.00, "low": 62251.20, "close": 62990.50}, "change_pct": 0.40, "as_of_ist": "2026-12-23T15:30:00+05:30", "data_type": "close", "source": "Dhan / Investing.com", "url": "https://www.investing.com/indices/bank-nifty-historical-data"},
+    {"metric": "Bank Nifty classic pivots, calculated from H 63028.00, L 62251.20, C 62990.50: P=(63028.00+62251.20+62990.50)/3=188269.70/3=62756.57; 2P=125513.13; R1=2P-L=63261.93; S1=2P-H=62485.13; H-L=776.80; R2=P+776.80=63533.37; S2=P-776.80=61979.77; R3=H+2(P-L)=63028.00+2(505.37)=64038.73; S3=L-2(H-P)=62251.20-2(271.43)=61708.33", "value": {"P": 62756.57, "R1": 63261.93, "R2": 63533.37, "R3": 64038.73, "S1": 62485.13, "S2": 61979.77, "S3": 61708.33}, "change_pct": null, "as_of_ist": "2026-12-24T07:55:00+05:30", "data_type": "close", "source": "calculated", "url": ""},
+    {"metric": "Bank Nifty option OI, expiry 29 Dec 2026: highest put OI 62,000, highest call OI 63,000 (8.70L), max pain 63,000; single source", "value": {"max_put_oi": 62000, "max_call_oi": 63000, "max_pain": 63000}, "change_pct": null, "as_of_ist": "2026-12-23T15:45:00+05:30", "data_type": "close", "source": "Sahi OI analysis", "url": "https://www.sahi.com/products/options/oi-analysis/banknifty/"},
+    {"metric": "Bank Nifty SMA 5/10/20/50/100/200 (single source)", "value": {"5": 63225.16, "10": 63627.26, "20": 63785.06, "50": 60303.27, "100": 58481.22, "200": 57094.33}, "change_pct": null, "as_of_ist": "2026-12-24T07:21:00+05:30", "data_type": "delayed", "source": "Dhan", "url": "https://dhan.co/indices/nifty-bank-share-price/"},
+    {"metric": "Bank Nifty swing last 5 sessions (17-23 Dec): high 64037.00 (18 Dec), low 61822.90 (22 Dec); window 1-23 Dec (17 sessions, 20 not retrieved): high 64843.45 (15 Dec), low 61822.90 (22 Dec); single source", "value": {"5d_high": 64037.00, "5d_low": 61822.90, "17d_high": 64843.45, "17d_low": 61822.90}, "change_pct": null, "as_of_ist": "2026-12-23T15:30:00+05:30", "data_type": "close", "source": "Investing.com Bank Nifty historical data", "url": "https://www.investing.com/indices/bank-nifty-historical-data"},
+    {"metric": "Third-party support/resistance used as a cross-check: Nifty support 25,400-25,450, resistance 25,600-25,800; Bank Nifty support 62,500-62,550, resistance 63,100-63,500", "value": null, "change_pct": null, "as_of_ist": "2026-12-23T16:00:00+05:30", "data_type": "close", "source": "Liquide market wrap (single source)", "url": "https://blog.liquide.life/share-market-today-nifty-rises-61-points-sensex-gains-134-points-as-realty-auto-and-financial-services-stocks-lift-markets/"},
+    {"metric": "GIFT Nifty last price for 24 Dec 2026", "value": null, "change_pct": null, "as_of_ist": "", "data_type": "live", "source": "not found; latest found was 25,818 on 21 Dec, which is stale", "url": ""}
+  ],
+  "india_read_through": "Nifty closed at day's high 25,526 after a recovery from 25,312, sitting on the 25,500 strike that is simultaneously the highest put OI, highest call OI and max pain (29 Dec expiry), so 25,500 is a pin/magnet, not a clean wall. Nifty is above its 50/100/200 DMA but below the 10 and 20 DMA (25,708/25,773). Likely Nifty range 25,384-25,668. Bank Nifty is capped by 63,000 call OI/max pain and the 63,100-63,260 zone, with support at S1 62,485 and the 62,000 put OI strike. Likely Bank Nifty range 62,485-63,262. The break that most changes direction is Nifty below 25,383.60 (S1, near the 25,312 day low), which would expose 25,248 and open the way to 25,170; a Nifty close above 25,597-25,600 (R1 plus 5-day SMA) would flip the short-term bias up. Levels are measured from the previous close because no GIFT Nifty value was found. Crude near $90 and Middle East headlines are the macro risk.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: Nifty 23 Dec low 25312.40 (newsdrum via search, 23 Dec close) vs 25314.45 (Investing.com) vs 25390.50 (other media summary); pivot effect under 3 points",
+    "conflict: Nifty 23 Dec open 25409.60 (newsdrum via search) vs 25397.25 (Investing.com)",
+    "conflict: Bank Nifty 23 Dec close 62990.50 (Dhan, Liquide) vs 62854.40 (Investing.com, stale intraday snapshot)",
+    "conflict: Bank Nifty 23 Dec high/low 63028.00/62251.20 (Dhan) vs 63022.20/62257.55 (Investing.com)",
+    "Sahi page shows Nifty spot 25,459.95, which differs from the 25,526 close; OI strikes are from a 15:45 snapshot and may be slightly stale",
+    "Nifty highest call OI and put OI both at 25,500, so OI gives no directional wall",
+    "OHLC values are not from NSE/niftyindices directly (single source each); NSE site not fetched",
+    "No expected open: GIFT Nifty for 24 Dec not found; supports/resistances are ranked around the previous close"
+  ],
+  "missing_data": [
+    "GIFT Nifty last price and implied open for 24 Dec 2026 (no report found)",
+    "newsdrum.in 403, thehawk.in 403, kotakneo.com 403",
+    "Official NSE OHLC for 23 Dec (not fetched)",
+    "Bank Nifty 20-session swing (only 17 sessions retrieved)",
+    "Bank Nifty OI levels from a second source"
+  ],
+  "levels": {
+    "nifty": {
+      "previous_close": 25526.00,
+      "expected_open": null,
+      "supports": [
+        {"level": 25454.80, "strength": "strong", "methods": ["pivot P 25454.80", "put OI/max pain strike 25500 within 0.2%", "Liquide support 25400-25450"], "if_broken": "Loses the OI pin; opens a move toward 25,384"},
+        {"level": 25383.60, "strength": "strong", "methods": ["pivot S1 25383.60", "23 Dec low 25312.40 within 0.3%", "Liquide support 25400"], "if_broken": "Bearish shift; targets 25,248 (5-day low) then S3 25,170"}
+      ],
+      "resistances": [
+        {"level": 25597.20, "strength": "strong", "methods": ["pivot R1 25597.20", "5-day SMA 25588.51", "Liquide resistance 25600"], "if_broken": "Short-term bias turns up; targets R2 25,668"},
+        {"level": 25668.40, "strength": "strong", "methods": ["pivot R2 25668.40", "10-day SMA 25708.26 within 0.2%"], "if_broken": "Opens a retest of 25,773 (20-day SMA) and 25,820 (5-day high)"}
+      ],
+      "pivots": {"P": 25454.80, "R1": 25597.20, "R2": 25668.40, "R3": 25810.80, "S1": 25383.60, "S2": 25241.20, "S3": 25170.00},
+      "likely_range": [25383.60, 25668.40]
+    },
+    "banknifty": {
+      "previous_close": 62990.50,
+      "supports": [
+        {"level": 62756.57, "strength": "normal", "methods": ["pivot P 62756.57"], "if_broken": "Weakness toward S1 62,485"},
+        {"level": 62485.13, "strength": "strong", "methods": ["pivot S1 62485.13", "Liquide support 62500-62550"], "if_broken": "Bearish; targets 62,251 day low and the 62,000 put OI strike"}
+      ],
+      "resistances": [
+        {"level": 63000.00, "strength": "strong", "methods": ["highest call OI 63000", "max pain 63000", "23 Dec high 63028 within 0.1%"], "if_broken": "Pin released; targets R1 63,262"},
+        {"level": 63261.93, "strength": "strong", "methods": ["pivot R1 63261.93", "Liquide resistance 63100-63500"], "if_broken": "Bullish; targets R2 63,533 and the 20-day SMA 63,785"}
+      ],
+      "pivots": {"P": 62756.57, "R1": 63261.93, "R2": 63533.37, "R3": 64038.73, "S1": 62485.13, "S2": 61979.77, "S3": 61708.33},
+      "likely_range": [62485.13, 63261.93]
+    }
+  }
+}

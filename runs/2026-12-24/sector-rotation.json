@@ -1,0 +1,64 @@
+{
+  "agent": "sector-rotation",
+  "generated_at_ist": "2026-12-24T08:05:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Chip-led US and bank-led Europe closes plus Brent down about 3.3% favour IT, OMCs, banks and defence; upstream energy lags; no NSE sector closes for 23 Dec found, so most calls are low confidence.",
+  "evidence": [
+    {"metric": "Nasdaq Composite close (single source)", "value": 25028.96, "change_pct": 1.14, "as_of_ist": "2026-12-24T02:30:00+05:30", "data_type": "close", "source": "GSM Global News market close report (via runs/2026-12-24/us-markets.json)", "url": "https://gsmglobalnews.com/article/d20261223-mktclose1.html"},
+    {"metric": "Nvidia close change (single source)", "value": null, "change_pct": 4.4, "as_of_ist": "2026-12-24T02:30:00+05:30", "data_type": "close", "source": "GSM Global News market close report (via runs/2026-12-24/us-markets.json)", "url": "https://gsmglobalnews.com/article/d20261223-mktclose1.html"},
+    {"metric": "Broadcom close change (single source)", "value": null, "change_pct": 2.8, "as_of_ist": "2026-12-24T02:30:00+05:30", "data_type": "close", "source": "GSM Global News market close report (via runs/2026-12-24/us-markets.json)", "url": "https://gsmglobalnews.com/article/d20261223-mktclose1.html"},
+    {"metric": "US 10-year Treasury yield, % (single source)", "value": 5.02, "change_pct": null, "as_of_ist": "2026-12-24T02:30:00+05:30", "data_type": "close", "source": "GSM Global News market close report (via runs/2026-12-24/us-markets.json)", "url": "https://gsmglobalnews.com/article/d20261223-mktclose1.html"},
+    {"metric": "Brent crude USD/bbl (GSM)", "value": 88.45, "change_pct": -3.2, "as_of_ist": "2026-12-24T02:30:00+05:30", "data_type": "close", "source": "GSM Global News market close report (via runs/2026-12-24/us-markets.json)", "url": "https://gsmglobalnews.com/article/d20261223-mktclose1.html"},
+    {"metric": "Brent crude USD/bbl (Trading Economics)", "value": 90.745, "change_pct": -3.36, "as_of_ist": "2026-12-23 (time not stated)", "data_type": "delayed", "source": "Trading Economics (via runs/2026-12-24/europe-markets.json)", "url": "https://tradingeconomics.com/euro-area/stock-market"},
+    {"metric": "STOXX 600 close (single source, CFD-based)", "value": 657.08, "change_pct": 1.01, "as_of_ist": "2026-12-23T22:00:00+05:30", "data_type": "close", "source": "Trading Economics (via runs/2026-12-24/europe-markets.json)", "url": "https://tradingeconomics.com/euro-area/stock-market"},
+    {"metric": "European bank stocks: HSBC +1.7%, UniCredit +1.5%, Intesa +1.5% (stock level, no bank index %)", "value": null, "change_pct": 1.7, "as_of_ist": "2026-12-23T22:00:00+05:30", "data_type": "close", "source": "Trading Economics (via runs/2026-12-24/europe-markets.json)", "url": "https://tradingeconomics.com/euro-area/stock-market"},
+    {"metric": "Rheinmetall (European defence proxy), single source", "value": null, "change_pct": 3.0, "as_of_ist": "2026-12-23T22:00:00+05:30", "data_type": "close", "source": "Trading Economics (via runs/2026-12-24/europe-markets.json)", "url": "https://tradingeconomics.com/euro-area/stock-market"},
+    {"metric": "Copper COMEX USD/lb (single source)", "value": 5.4435, "change_pct": 0.53, "as_of_ist": "2026-12-24T04:00:00+05:30", "data_type": "close", "source": "metalcharts.org market report 2026-12-23 (via runs/2026-12-24/commodities.json)", "url": "https://metalcharts.org/market-report/2026-12-23"},
+    {"metric": "Gold spot USD/oz (single source)", "value": 3625.64, "change_pct": 0.72, "as_of_ist": "2026-12-24T04:00:00+05:30", "data_type": "close", "source": "metalcharts.org market report 2026-12-23 (via runs/2026-12-24/commodities.json)", "url": "https://metalcharts.org/market-report/2026-12-23"}
+  ],
+  "india_read_through": "Likely leaders: IT (Nasdaq +1.14%, Nvidia +4.4%, Broadcom +2.8%; ADRs unconfirmed), oil marketing companies (Brent down about 3.2-3.4% in two sources) and banks (European banks strong, but US 10-year at 5.02% caps conviction). Defence and metals have small positive cues. Likely laggards relative to the Nifty: upstream energy (ONGC, Oil India) on lower crude, and rate-sensitive realty, which has no supportive cue with the US 10-year at 5.02%. Auto, FMCG, pharma and NBFCs/insurers have no clear overnight cue and are neutral. Thin holiday trading (US half-day on 24 Dec, closed 25 Dec) limits conviction. NSE sector index closes for 23 Dec 2026 could not be found.",
+  "sectors_positive": [
+    "IT: Nasdaq Composite +1.14%, Nvidia +4.4%, Broadcom +2.8% (low; ADRs not found)",
+    "oil marketing companies: Brent about -3.2% to -3.4% in two sources (medium)",
+    "banks: European banks strong (HSBC +1.7%, UniCredit +1.5%), offset by US 10-year at 5.02% (low)",
+    "metals: COMEX copper +0.53%, single source, no LME or China data (low)",
+    "defence: Rheinmetall about +3% in Europe, no Indian cue (low)"
+  ],
+  "sectors_negative": [
+    "energy (upstream, ONGC/Oil India): Brent about -3.3% (medium)"
+  ],
+  "risks": [
+    "neutral/low: financials (NBFCs and insurers) - no direct cue; gold +0.72% mildly helps gold financiers only",
+    "neutral/low: auto - Mercedes about +2% in Europe and cheaper oil are small positives, but no NSE auto index close found",
+    "neutral/low: pharma - no Dr Reddy's ADR or FDA cue found",
+    "neutral/low: FMCG - no cue found; lower crude is a mild input-cost positive",
+    "neutral/low: realty - US 10-year at 5.02% is a headwind, no Nifty Realty close found",
+    "conflict: Brent 88.45 (GSM Global News, 2026-12-24T02:30 IST, close) vs 90.745 (Trading Economics, 2026-12-23, time not stated); both show a fall of about 3.2-3.4%, so direction is not in doubt",
+    "single source: US closes come only from gsmglobalnews.com, Europe only from Trading Economics CFD data, metals only from metalcharts.org",
+    "Indian sector read is a global-cue inference; no NSE sector index close for 23 Dec 2026 was found",
+    "thin holiday liquidity: US half-day on 24 Dec, closed 25 Dec"
+  ],
+  "missing_data": [
+    "NSE sector index closes for 23 Dec 2026: web search returned only 2025 reports and 2026 items up to 21 Dec (hdfcsky.com, businesstoday.in); niftyindices.com not retrieved",
+    "Infosys, Wipro, HDFC Bank, ICICI Bank, Dr Reddy's ADR moves: not found by other agents",
+    "SOX and Nasdaq 100: not found",
+    "LME copper, aluminium and China market/policy news: not found",
+    "European bank and energy sector index percent changes: not found",
+    "US FDA actions: not checked"
+  ],
+  "sector_map": [
+    {"sector": "IT", "cue": "Nasdaq Composite +1.14%, Nvidia +4.4%, Broadcom +2.8%; ADRs not found", "direction": "positive", "confidence": "low", "evidence_ref": "Nasdaq Composite close (GSM Global News, https://gsmglobalnews.com/article/d20261223-mktclose1.html, 2026-12-24T02:30 IST)"},
+    {"sector": "banks", "cue": "European banks strong (HSBC +1.7%, UniCredit +1.5%); US 10-year 5.02% is a headwind", "direction": "positive", "confidence": "low", "evidence_ref": "European bank stocks (Trading Economics, https://tradingeconomics.com/euro-area/stock-market, 2026-12-23T22:00 IST); US 10-year (GSM Global News)"},
+    {"sector": "financials", "cue": "No direct cue; gold +0.72% only helps gold financiers", "direction": "neutral", "confidence": "low", "evidence_ref": "Gold spot (metalcharts.org, https://metalcharts.org/market-report/2026-12-23, 2026-12-24T04:00 IST)"},
+    {"sector": "auto", "cue": "Mercedes about +2% in Europe and lower Brent; no NSE auto close found", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "pharma", "cue": "No Dr Reddy's ADR or FDA cue found", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "metals", "cue": "COMEX copper +0.53%; no LME or China data", "direction": "positive", "confidence": "low", "evidence_ref": "Copper COMEX (metalcharts.org, https://metalcharts.org/market-report/2026-12-23, 2026-12-24T04:00 IST)"},
+    {"sector": "energy", "cue": "Brent about -3.2% to -3.4%; European energy shares lagged (upstream negative)", "direction": "negative", "confidence": "medium", "evidence_ref": "Brent (GSM Global News, https://gsmglobalnews.com/article/d20261223-mktclose1.html, 2026-12-24T02:30 IST); Brent (Trading Economics, https://tradingeconomics.com/euro-area/stock-market, 2026-12-23)"},
+    {"sector": "oil marketing companies", "cue": "Brent about -3.2% to -3.4% lowers under-recoveries and input costs", "direction": "positive", "confidence": "medium", "evidence_ref": "Brent (GSM Global News, https://gsmglobalnews.com/article/d20261223-mktclose1.html, 2026-12-24T02:30 IST); Brent (Trading Economics, https://tradingeconomics.com/euro-area/stock-market, 2026-12-23)"},
+    {"sector": "FMCG", "cue": "No clear cue; lower crude is a mild input-cost positive", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "realty", "cue": "US 10-year at 5.02% is a headwind; no sector index close found", "direction": "neutral", "confidence": "low", "evidence_ref": "US 10-year yield (GSM Global News, https://gsmglobalnews.com/article/d20261223-mktclose1.html, 2026-12-24T02:30 IST)"},
+    {"sector": "defence", "cue": "Rheinmetall about +3% in Europe; no Indian defence cue", "direction": "positive", "confidence": "low", "evidence_ref": "Rheinmetall (Trading Economics, https://tradingeconomics.com/euro-area/stock-market, 2026-12-23T22:00 IST)"}
+  ]
+}

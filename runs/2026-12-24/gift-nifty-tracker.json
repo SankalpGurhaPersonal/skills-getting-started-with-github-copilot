@@ -1,0 +1,64 @@
+{
+  "agent": "gift-nifty-tracker",
+  "generated_at_ist": "2026-12-24T07:40:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "GIFT Nifty at 25,467 implies a gap-down of about 59 points (-0.23%) versus the Nifty 50 close of 25,526, trading near its session low so the weakness has held, not faded; contract month is not named on the sources.",
+  "evidence": [
+    {
+      "metric": "GIFT Nifty last price (session low 25,464.5, high 25,599, open 25,583, GIFT prev close 25,522; near-month contract believed Dec 2026, expiry 29 Dec 2026 per page, not explicitly labelled)",
+      "value": 25467.0,
+      "change_pct": -0.22,
+      "as_of_ist": "2026-12-24T07:35:00+05:30",
+      "data_type": "delayed",
+      "source": "Niftytrader GIFT Nifty live (public snapshot)",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    },
+    {
+      "metric": "GIFT Nifty last price (cross-check, change -50.5 pts)",
+      "value": 25471.5,
+      "change_pct": -0.20,
+      "as_of_ist": "2026-12-24T07:30:00+05:30",
+      "data_type": "delayed",
+      "source": "Angel One GIFT Nifty page",
+      "url": "https://www.angelone.in/gift-nifty"
+    },
+    {
+      "metric": "Nifty 50 previous close, 23 Dec 2026 (reported rounded; +60.80 pts from 25,465.20) - single source for exact figure, not checked against NSE directly",
+      "value": 25526,
+      "change_pct": 0.24,
+      "as_of_ist": "2026-12-23T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Upstox market wrap, Dec 23 (Business Standard and Kotak Neo closing reports also give 25,526)",
+      "url": "https://upstox.com/news/market-news/stocks/market-wrap-dec-23-nifty-50-ends-at-25-526-sensex-closes-130-points-higher-cipla-eternal-lead-top-gainers/article-205548/"
+    },
+    {
+      "metric": "Implied gap, GIFT Nifty 25,467 minus Nifty close 25,526 (raw, before basis adjustment): -59 points",
+      "value": -59,
+      "change_pct": -0.23,
+      "as_of_ist": "2026-12-24T07:35:00+05:30",
+      "data_type": "delayed",
+      "source": "Computed from Niftytrader GIFT Nifty and Upstox Nifty close",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    }
+  ],
+  "india_read_through": "Implied opening gap for the Nifty 50 is roughly -55 to -60 points (about -0.2%), a mild gap-down or flat-to-lower open. GIFT Nifty is sitting at the bottom of its day range (low 25,464.5) after opening at 25,583, so the move has held, not faded. The gap is small enough that cash-session price action, not the open, is likely to decide the direction. The normal futures basis is not available from the sources, so no basis was subtracted; if the contract carries a premium, the true discount to spot is larger than shown. Rated -1 (adjusted gap between -0.15% and -0.5%), with no fade adjustment.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Basis not adjusted: no source gave the fair-value basis. The GIFT previous close of 25,522 versus the Nifty close of 25,526 hints at a small basis but they were not measured at the same time, so it was not used.",
+    "Contract month is not explicitly labelled on either page (Niftytrader implies the 29 Dec 2026 expiry), hence low confidence.",
+    "Both quotes are public snapshots that say live streaming needs login, so they may lag; time-stamped 07:30 and 07:35 IST.",
+    "Level at the US close was not found; hold/fade was judged against the GIFT session range only.",
+    "Pre-market 23 Dec close of 25,526 is rounded in the sources; the exact NSE decimal was not confirmed.",
+    "conflict: GIFT Nifty 25,467 (Niftytrader, 07:35) vs 25,471.5 (Angel One, 07:30), a small difference of 4.5 points from timing."
+  ],
+  "missing_data": [
+    "GIFT Nifty contract month explicitly labelled: not stated on Niftytrader or Angel One pages",
+    "Futures basis / fair value: no source found",
+    "GIFT Nifty level at US close and overnight high/low across both sessions: not found, only the current day range",
+    "NSE official close with decimals: not retrieved (nseindia.com not queried)",
+    "NSE IX primary quote: not retrieved, third-party snapshots used"
+  ]
+}

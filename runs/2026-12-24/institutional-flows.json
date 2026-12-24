@@ -1,0 +1,100 @@
+{
+  "agent": "institutional-flows",
+  "generated_at_ist": "2026-12-24T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "FII cash flow was flat on 23 Dec (+14 cr) after heavy selling on 21-22 Dec that DIIs absorbed, so flows are mixed; FII index futures stay net short (data as of 17 Dec).",
+  "evidence": [
+    {
+      "metric": "FII/FPI net cash provisional, 23 Dec (single source)",
+      "value": 14.33,
+      "change_pct": null,
+      "as_of_ist": "2026-12-23 (session close; publish time not stated)",
+      "data_type": "close",
+      "source": "Tapetide FII/DII flows Dec 2026 (NSE provisional data, INR crore)",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
+    },
+    {
+      "metric": "DII net cash provisional, 23 Dec (single source)",
+      "value": 160.5,
+      "change_pct": null,
+      "as_of_ist": "2026-12-23 (session close; publish time not stated)",
+      "data_type": "close",
+      "source": "Tapetide FII/DII flows Dec 2026 (NSE provisional data, INR crore)",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
+    },
+    {
+      "metric": "FII net cash provisional, 5-session sum 17-23 Dec (+1472.66, +4126.17, -9429.67, -2534.31, +14.33; single source)",
+      "value": -6350.82,
+      "change_pct": null,
+      "as_of_ist": "2026-12-23 (session close; publish time not stated)",
+      "data_type": "close",
+      "source": "Tapetide FII/DII flows Dec 2026 (sum computed from its daily rows)",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
+    },
+    {
+      "metric": "DII net cash provisional, 5-session sum 17-23 Dec (+1350.49, -150.79, +7654.64, +3331.44, +160.50; single source)",
+      "value": 12346.28,
+      "change_pct": null,
+      "as_of_ist": "2026-12-23 (session close; publish time not stated)",
+      "data_type": "close",
+      "source": "Tapetide FII/DII flows Dec 2026 (sum computed from its daily rows)",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
+    },
+    {
+      "metric": "FII net cash provisional, month-to-date 1-23 Dec (single source)",
+      "value": -2809.56,
+      "change_pct": null,
+      "as_of_ist": "2026-12-23 (session close; publish time not stated)",
+      "data_type": "close",
+      "source": "Tapetide FII/DII flows Dec 2026 (NSE provisional data, INR crore)",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
+    },
+    {
+      "metric": "DII net cash provisional, month-to-date 1-23 Dec (single source)",
+      "value": 35952.46,
+      "change_pct": null,
+      "as_of_ist": "2026-12-23 (session close; publish time not stated)",
+      "data_type": "close",
+      "source": "Tapetide FII/DII flows Dec 2026 (NSE provisional data, INR crore)",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
+    },
+    {
+      "metric": "FII index futures net position, contracts (net short; 44,403.5 long vs about 1.43 lakh short; long share 23.7%) (single source, stale)",
+      "value": -98193,
+      "change_pct": null,
+      "as_of_ist": "2026-12-17 (close; end-of-day time not stated)",
+      "data_type": "close",
+      "source": "Angel One FII and DII cash market flows and derivatives positioning in December 2026",
+      "url": "https://www.angelone.in/news/market-updates/fii-and-dii-cash-market-flows-and-derivatives-positioning-in-december-2026"
+    },
+    {
+      "metric": "FII index options, net long puts contracts (2.84 lakh; calls net short 1.65 lakh) (single source, stale)",
+      "value": 284000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-17 (close; end-of-day time not stated)",
+      "data_type": "close",
+      "source": "Angel One FII and DII cash market flows and derivatives positioning in December 2026",
+      "url": "https://www.angelone.in/news/market-updates/fii-and-dii-cash-market-flows-and-derivatives-positioning-in-december-2026"
+    }
+  ],
+  "india_read_through": "FIIs were buyers through 18 Dec, then sold about Rs 12,000 crore on 21-22 Dec, and the 23 Dec flow was flat. DIIs absorbed that selling in full, with about Rs 35,952 crore of buying month to date, which softens a bearish read. Large caps: DII support is a cushion, but FII month-to-date flows have turned slightly negative, so there is little fresh foreign money to drive gains. Private banks: they are the heaviest FII-held names, so they are most exposed if the 21-22 Dec selling resumes. DII buying should limit the downside. Rupee: flat FII cash flow gives no support, and the FII index futures short position (as of 17 Dec) points to a hedged or cautious stance. Overall flows are mixed, which supports a neutral read.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "NSE cash figures are provisional and may be revised.",
+    "single source: 18-23 Dec cash flows come only from Tapetide. They match Angel One for 15-17 Dec and the Arthneeti report for 18 Dec (FII +4,126 cr, DII -150.79 cr).",
+    "conflict: FII month-to-date net buying +5,013.92 cr to 17 Dec (Angel One, exchange cash) vs FPI December equity inflows of about Rs 22,000-30,684 crore reported by press for the first half of December (newsonair, FPJ, NSDL-based, includes primary market and other routes). The measures differ, so the NSDL month-to-date total is not comparable with the exchange-cash figure.",
+    "FII derivatives positioning is 7 sessions old (17 Dec). Any change since the 21-22 Dec selling is unknown.",
+    "Trading before the Christmas holiday is thin, so flows can swing the market more than usual.",
+    "An FII futures net short of this size can reflect hedging against long cash positions. It does not necessarily mean outright bearishness."
+  ],
+  "missing_data": [
+    "NSE participant-wise open interest (FII, DII, Pro, Client) for 23 Dec: not found. The only values found were as of 17 Dec and only for FII, DII and Client in index futures. No Pro figures.",
+    "Day-over-day change in FII index futures and options positioning: the source gives no prior-day figures.",
+    "FII index futures and options positions for 18-23 Dec: not found.",
+    "NSDL daily FPI figures and month-to-date total for 23 Dec: not found.",
+    "nseindia.com was not queried directly. Only secondary aggregators were reached."
+  ]
+}

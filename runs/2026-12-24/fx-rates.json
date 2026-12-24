@@ -1,0 +1,102 @@
+{
+  "agent": "fx-rates",
+  "generated_at_ist": "2026-12-24T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Rupee near 92.91 with DXY slightly softer, US yields flat near 5.0% and yuan firmer, so a neutral FX and rates read with low confidence.",
+  "evidence": [
+    {
+      "metric": "USD/INR RBI reference rate (FBIL), single source; prior-day change not retrieved",
+      "value": 92.9061,
+      "change_pct": null,
+      "as_of_ist": "2026-12-23T13:00:00+05:30",
+      "data_type": "close",
+      "source": "RBI (FBIL reference rate)",
+      "url": "https://www.rbi.org.in/"
+    },
+    {
+      "metric": "US Dollar Index (DXY), change -0.12 pts; page timestamp 21:00:57 with no date or time zone stated",
+      "value": 106.21,
+      "change_pct": -0.11,
+      "as_of_ist": "unknown (page stamp 21:00:57, zone and date not stated)",
+      "data_type": "delayed",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/indices/usdollar"
+    },
+    {
+      "metric": "USD/JPY, change +0.05; page timestamp 21:03:26 with no date or time zone stated",
+      "value": 161.75,
+      "change_pct": 0.03,
+      "as_of_ist": "unknown (page stamp 21:03:26, zone and date not stated)",
+      "data_type": "delayed",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/currencies/usd-jpy"
+    },
+    {
+      "metric": "USD/CNH, change -0.0143 vs prior close 6.7080; page timestamp 21:05:44 with no date or time zone stated",
+      "value": 6.6937,
+      "change_pct": -0.21,
+      "as_of_ist": "unknown (page stamp 21:05:44, zone and date not stated)",
+      "data_type": "delayed",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/currencies/usd-cnh"
+    },
+    {
+      "metric": "US 10-year Treasury par yield (%), +1 bp vs 5.02 on 2026-12-22",
+      "value": 5.03,
+      "change_pct": 0.2,
+      "as_of_ist": "2026-12-23T23:59:00+05:30",
+      "data_type": "close",
+      "source": "US Treasury daily par yield curve (2026-12-23 row)",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+    },
+    {
+      "metric": "US 2-year Treasury par yield (%), +1 bp vs 4.85 on 2026-12-22",
+      "value": 4.86,
+      "change_pct": 0.21,
+      "as_of_ist": "2026-12-23T23:59:00+05:30",
+      "data_type": "close",
+      "source": "US Treasury daily par yield curve (2026-12-23 row)",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv"
+    },
+    {
+      "metric": "India 10-year government bond yield (%), change -0.049 pts; market shown Closed at 07:26:11, date and zone not stated, single source",
+      "value": 7.238,
+      "change_pct": -0.67,
+      "as_of_ist": "unknown (page stamp 07:26:11, date not stated)",
+      "data_type": "close",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/rates-bonds/india-10-year-bond-yield"
+    },
+    {
+      "metric": "RBI repo rate (%), per MPC meeting 2026-12-02 to 12-04; stance not stated on page, single source",
+      "value": 6.00,
+      "change_pct": null,
+      "as_of_ist": "2026-12-04T00:00:00+05:30",
+      "data_type": "close",
+      "source": "RBI",
+      "url": "https://www.rbi.org.in/"
+    }
+  ],
+  "india_read_through": "FPI flows: the rupee reference rate of 92.91 is weak by level, the dollar index is little changed to slightly lower and the US 10-year is at 5.03%, which keeps pressure on foreign flows without adding a fresh shock today. A softer yuan-dollar rate (USD/CNH down 0.21%) is a mild positive for Asian risk appetite. Rate-sensitive sectors (banks, NBFCs, realty, autos): the India 10-year at about 7.24% and slightly lower is mildly supportive, but the high US yield limits room for foreign debt and equity inflows, so the net effect is neutral. Exporters: the weak rupee helps IT and pharma earnings, while importers and oil marketing companies face cost pressure.",
+  "sectors_positive": ["IT", "Pharma"],
+  "sectors_negative": ["Oil marketing companies", "Importers"],
+  "risks": [
+    "USD/INR day-over-day change was not retrieved, so the rupee direction is not scored",
+    "Investing.com page stamps (DXY, USD/JPY, USD/CNH, India 10-year) lack a date and time zone; they may not belong to the overnight window",
+    "USD/JPY near 161.75 carries Japan intervention risk, which could move the dollar suddenly",
+    "US 10-year at 5.03% is high and could pressure FPI flows if it rises further",
+    "Thin year-end holiday liquidity can exaggerate FX moves",
+    "Repo rate and stance from the RBI home page summary only; the Monetary Policy Statement was not opened"
+  ],
+  "missing_data": [
+    "USD/INR NDF: not retrieved",
+    "USD/INR change versus the previous RBI reference rate: not retrieved",
+    "RBI policy stance: not stated on rbi.org.in home page",
+    "Reported RBI FX intervention: no reputable report found",
+    "Exact as-of times for Investing.com quotes: pages gave no date or zone",
+    "Onshore USD/INR spot for 2026-12-24: market not yet open, prior reference rate used (shown as close)",
+    "CCIL India 10-year yield: not fetched, Investing.com used instead"
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "agent": "asia-markets",
+  "generated_at_ist": "2026-12-24T08:00:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "Japan, Korea and Australia opened about 0.5-1% higher on the US-China truce extension and Wall Street gains, but Hang Seng futures pointed lower and no mainland China data was found.",
+  "evidence": [
+    {
+      "metric": "Nikkei 225 early-session change (single source; prior close 60,196.63)",
+      "value": null,
+      "change_pct": 1.05,
+      "as_of_ist": "unknown, early Asia session 2026-12-24 (page gave only a relative time)",
+      "data_type": "live",
+      "source": "CNBC stock market live updates",
+      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "Topix early-session change (single source)",
+      "value": null,
+      "change_pct": 0.58,
+      "as_of_ist": "unknown, early Asia session 2026-12-24",
+      "data_type": "live",
+      "source": "CNBC stock market live updates",
+      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "Kospi early-session change (single source)",
+      "value": null,
+      "change_pct": 0.84,
+      "as_of_ist": "unknown, early Asia session 2026-12-24",
+      "data_type": "live",
+      "source": "CNBC stock market live updates",
+      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "Kosdaq early-session change (single source)",
+      "value": null,
+      "change_pct": 0.55,
+      "as_of_ist": "unknown, early Asia session 2026-12-24",
+      "data_type": "live",
+      "source": "CNBC stock market live updates",
+      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "S&P/ASX 200 early-session change (single source)",
+      "value": null,
+      "change_pct": 0.57,
+      "as_of_ist": "unknown, early Asia session 2026-12-24",
+      "data_type": "live",
+      "source": "CNBC stock market live updates",
+      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "Hang Seng futures last (single source; prior index close 22,593.49)",
+      "value": 22386,
+      "change_pct": -0.92,
+      "as_of_ist": "unknown, pre-open 2026-12-24",
+      "data_type": "live",
+      "source": "CNBC stock market live updates",
+      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+    }
+  ],
+  "india_read_through": "Broad but modest gains in Japan, Korea and Australia, helped by a US-China truce extension and Wall Street gains (S&P 500 +0.8%, Nasdaq +1.1% on Dec 23), are mildly supportive for emerging-market risk appetite and FII flows. Korea's gain is a small positive for Indian IT and electronics, but no Taiwan data was found. China-linked metals cannot be read because no mainland data was found. Thin holiday trading and early closes in Hong Kong, Australia and Singapore reduce the weight of this read.",
+  "sectors_positive": ["IT", "electronics"],
+  "sectors_negative": [],
+  "risks": [
+    "Moves are early-session percentages from one source with no exact timestamp, and absolute levels were not published for most indices",
+    "Hang Seng futures indicate a lower open, which weakens the region-wide read",
+    "Christmas Eve: thin volumes, with Hong Kong, Australia and Singapore reportedly closing early",
+    "The Nikkei and Kospi are partly driven by Japan-specific and Korea-specific factors, so their moves are less relevant to India than a region-wide move"
+  ],
+  "missing_data": [
+    "Shanghai Composite and CSI 300: no timestamped value found",
+    "Hang Seng and Hang Seng Tech cash index: not yet open or not found; only futures found",
+    "Taiex: not found",
+    "Straits Times Index: not found",
+    "Absolute levels for Nikkei, Topix, Kospi and ASX 200: not found in a timestamped source",
+    "tradingeconomics.com: quotes not rendered",
+    "stooq.com: no data returned",
+    "investing.com: 404",
+    "cnbc.com/markets/asia-markets: no data"
+  ]
+}
