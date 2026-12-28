@@ -1,0 +1,65 @@
+{
+  "agent": "stocks-in-focus",
+  "generated_at_ist": "2026-12-28T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Only previous-session (24 Dec 2026) moves could be sourced; IT and FMCG led a 0.96% Nifty fall, no overnight company filings or global cues found.",
+  "evidence": [
+    {
+      "metric": "Nifty 50 close (24 Dec 2026, last NSE session; 25 Dec holiday)",
+      "value": 25280.40,
+      "change_pct": -0.96,
+      "as_of_ist": "2026-12-24T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Angel One",
+      "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-24-2026-adani-enterprises-and-grasim-gain-while-tech-mahindra-drops-over-3"
+    },
+    {
+      "metric": "Nifty IT close (24 Dec 2026)",
+      "value": 31582.50,
+      "change_pct": -2.38,
+      "as_of_ist": "2026-12-24T21:18:00+05:30",
+      "data_type": "close",
+      "source": "Angel One",
+      "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-24-2026-adani-enterprises-and-grasim-gain-while-tech-mahindra-drops-over-3"
+    },
+    {
+      "metric": "Nifty FMCG close (24 Dec 2026)",
+      "value": 47574.65,
+      "change_pct": -2.09,
+      "as_of_ist": "2026-12-24T21:18:00+05:30",
+      "data_type": "close",
+      "source": "Angel One",
+      "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-24-2026-adani-enterprises-and-grasim-gain-while-tech-mahindra-drops-over-3"
+    }
+  ],
+  "india_read_through": "IT and FMCG were the weakest sectors on 24 Dec and may stay under pressure or see a bounce; this is based only on the prior-day move, with no overnight catalyst found. Defensive heavyweights HINDUNILVR, ITC and BHARTIARTL, plus TECHM, matter most for the index after falling 2.4 to 3.6 percent each.",
+  "sectors_positive": [],
+  "sectors_negative": ["Nifty IT (-2.38%, 24 Dec)", "Nifty FMCG (-2.09%, 24 Dec)", "Nifty Midsmall IT & Telecom (-2.72%, 24 Dec)"],
+  "stocks": [
+    {"rank": 1, "symbol": "HINDUNILVR", "name": "Hindustan Unilever", "index": "Nifty 50", "catalyst": "Fell 2.92% on 24 Dec as Nifty FMCG dropped 2.09%.", "catalyst_type": "previous-day move", "source": "Angel One", "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-24-2026-adani-enterprises-and-grasim-gain-while-tech-mahindra-drops-over-3", "as_of_ist": "2026-12-24T21:18:00+05:30", "bias": "mixed", "confidence": "low"},
+    {"rank": 2, "symbol": "TECHM", "name": "Tech Mahindra", "index": "Nifty 50", "catalyst": "Worst Nifty 50 performer on 24 Dec at -3.61% as Nifty IT fell 2.38%.", "catalyst_type": "previous-day move", "source": "Angel One", "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-24-2026-adani-enterprises-and-grasim-gain-while-tech-mahindra-drops-over-3", "as_of_ist": "2026-12-24T21:18:00+05:30", "bias": "mixed", "confidence": "low"},
+    {"rank": 3, "symbol": "BHARTIARTL", "name": "Bharti Airtel", "index": "Nifty 50", "catalyst": "Fell 2.51% on 24 Dec.", "catalyst_type": "previous-day move", "source": "Angel One", "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-24-2026-adani-enterprises-and-grasim-gain-while-tech-mahindra-drops-over-3", "as_of_ist": "2026-12-24T21:18:00+05:30", "bias": "mixed", "confidence": "low"},
+    {"rank": 4, "symbol": "ITC", "name": "ITC", "index": "Nifty 50", "catalyst": "Fell 2.44% on 24 Dec with FMCG.", "catalyst_type": "previous-day move", "source": "Angel One", "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-24-2026-adani-enterprises-and-grasim-gain-while-tech-mahindra-drops-over-3", "as_of_ist": "2026-12-24T21:18:00+05:30", "bias": "mixed", "confidence": "low"},
+    {"rank": 5, "symbol": "BEL", "name": "Bharat Electronics", "index": "Nifty 50", "catalyst": "Fell 2.72% on 24 Dec despite a Rs 1,035 crore order win reported the same day (news from 24 Dec, before the overnight window).", "catalyst_type": "previous-day move", "source": "Angel One; NiftyTrader", "url": "https://www.niftytrader.in/markets/stocks-to-watch-today-dec-24-bel-eicher/", "as_of_ist": "2026-12-24T21:18:00+05:30", "bias": "mixed", "confidence": "low"},
+    {"rank": 6, "symbol": "ADANIENT", "name": "Adani Enterprises", "index": "Nifty 50", "catalyst": "Top Nifty 50 gainer on 24 Dec at +1.19%.", "catalyst_type": "previous-day move", "source": "Angel One", "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-24-2026-adani-enterprises-and-grasim-gain-while-tech-mahindra-drops-over-3", "as_of_ist": "2026-12-24T21:18:00+05:30", "bias": "positive", "confidence": "low"},
+    {"rank": 7, "symbol": "GRASIM", "name": "Grasim Industries", "index": "Nifty 50", "catalyst": "Second-best Nifty 50 gainer on 24 Dec at +0.66%.", "catalyst_type": "previous-day move", "source": "Angel One", "url": "https://www.angelone.in/news/market-updates/top-gainers-and-losers-on-december-24-2026-adani-enterprises-and-grasim-gain-while-tech-mahindra-drops-over-3", "as_of_ist": "2026-12-24T21:18:00+05:30", "bias": "positive", "confidence": "low"}
+  ],
+  "india_headlines": [
+    {"headline": "Sensex, Nifty tumble nearly 1% as Santa rally hopes fade", "affects": "Nifty 50, IT, FMCG", "bias": "negative", "source": "Business Today", "url": "https://businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-tumble-nearly-1-as-santa-rally-hopes-fade-whats-weighing-on-d-street-575575-2026-12-24", "published_ist": "2026-12-24 (time not retrieved; before the overnight window)"}
+  ],
+  "risks": [
+    "No overnight (post 15:30 IST 24 Dec) company filings, results, rating changes or regulatory news were found, so no hard catalysts are listed; every listed stock is a soft previous-day-move item.",
+    "Search results mixed 2025 and 2026 pages; only items explicitly dated 24 Dec 2026 were used."
+  ],
+  "missing_data": [
+    "Nifty 50 percent moves for later sessions: none, NSE closed 25 Dec (Christmas); 26-27 Dec were the weekend",
+    "NSE/BSE filings, bulk/block deals, F&O build-up, 52-week highs/lows: not retrieved",
+    "Indian ADR closes (INFY, WIT, HDB, IBN, RDY), US peers, Brent, LME metals: no dated 2026 source found",
+    "Results scheduled for 28 Dec 2026: not found",
+    "Broker rating and target changes: not found",
+    "Pre-market stocks-to-watch for 28 Dec 2026 from ET/BS/Moneycontrol: not found",
+    "Exact publish time of the Business Today 24 Dec closing bell article: not retrieved"
+  ]
+}

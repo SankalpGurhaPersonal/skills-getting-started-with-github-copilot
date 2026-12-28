@@ -1,0 +1,73 @@
+{
+  "agent": "bull-advocate",
+  "generated_at_ist": null,
+  "generated_at_note": "No clock tool available to this agent, so the time is not recorded. Written after data-verifier.json (2026-12-28T07:58:00+05:30).",
+  "status": "partial",
+  "signal": null,
+  "thesis": "GIFT Nifty points to a gap-up of up to 147 points over the 25,280.40 close, and with DII buying exceeding FII selling and banks flat in the last fall, the Nifty can give back part of that gap and still close higher.",
+  "best_facts": [
+    {
+      "fact": "GIFT Nifty at 25,427.5 is 147.1 points (+0.58%) above the previous Nifty close, near the top of its 25,365 to 25,439 range. It was quoted after the US futures (07:26) and Asia (about 07:20) weakness was recorded. Caveats: single source, unverified by data-verifier, contract month not stated, basis not removed.",
+      "source_file": "runs/2026-12-28/gift-nifty-tracker.json",
+      "metric": "Implied gap vs previous Nifty close, unadjusted (computed: 25427.5 - 25280.4)",
+      "value": 147.1,
+      "as_of_ist": "2026-12-28T07:34:00+05:30"
+    },
+    {
+      "fact": "DIIs bought a net 2,211.20 crore on 24 Dec, more than the 1,855.15 crore FIIs sold. Data-verifier marked both figures verified. Over 18-24 Dec, DIIs bought 13,206.99 crore against FII selling of 9,678.63 crore (single source).",
+      "source_file": "runs/2026-12-28/institutional-flows.json",
+      "metric": "DII net cash, 24 Dec provisional (single source)",
+      "value": 2211.20,
+      "as_of_ist": "2026-12-24T18:00:00+05:30"
+    },
+    {
+      "fact": "Nifty Bank closed at 62,977.10, down only 0.02%, while the Nifty fell 0.96%. The selling was heavier in IT (-2.38%) and FMCG (-2.09%), so the bank group did not break down.",
+      "source_file": "runs/2026-12-28/sector-rotation.json",
+      "metric": "Nifty Bank close (Dec 24) single source",
+      "value": 62977.10,
+      "as_of_ist": "2026-12-24T19:03:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "Before the open (up to 09:15 IST): GIFT Nifty falls below its session low of 25,365, or a sourced futures basis explains most of the 147.1-point premium.",
+    "At or after 09:15 IST: the Nifty opens at or below the 25,280.40 previous close, meaning the implied gap did not appear.",
+    "During 09:15-15:30 IST: the Nifty loses the 25,343.22 pivot and then 25,280.40. A break of the 24 Dec low of 25,253.00 or S1 at 25,190.18 would end the bull case.",
+    "During 09:15-15:30 IST: Bank Nifty breaks 62,683.58 (S1) and the 24 Dec low of 62,666.00, removing the bank support.",
+    "During 09:15-15:30 IST: S&P 500 futures (-0.37%) or Nasdaq 100 futures (-0.86%) extend the losses recorded at 07:26 IST, or crude spikes on unscheduled news.",
+    "At 15:30 IST: a close below 25,280.40 proves the bull forecast wrong."
+  ],
+  "counter_arguments": [
+    {
+      "argument": "The desk score is -10.0 (Bearish), with an uncalibrated probability of an up close of 47.0%.",
+      "response": "The lean is small, and commodities is excluded. However, no verified fact in the run files would justify reversing it, so this only argues for low conviction."
+    },
+    {
+      "argument": "GIFT Nifty is up only 27 points (+0.11%) on its own previous close of 25,400.5. Most of the 147.1-point premium was therefore already there at that close and may be basis or a contract-month effect.",
+      "response": "This is the most serious weakness and it is not resolved. The tracker thinks basis may be small if the contract is the near month, but that is unverified. The stale derivatives report showed near-month Nifty futures at a 24-point discount, which does not settle it."
+    },
+    {
+      "argument": "Nasdaq 100 futures were -0.86% and S&P 500 futures -0.37% at 07:26 IST. Kospi was -1.18%, Hang Seng -0.69% and Nikkei -0.47% at about 07:20 IST.",
+      "response": "GIFT Nifty was still up at 07:34 IST, so it may already reflect this. Trading was also holiday-thinned. A further fall after the open would still hurt."
+    },
+    {
+      "argument": "FIIs were net short 111,257 index futures contracts on 24 Dec and sold 9,678.63 crore of cash equities over five sessions.",
+      "response": "DII buying exceeded FII cash selling over the same period, and the shorts may be hedges. They could add to a rally if covered, but no run file shows covering; the net short grew by 4,671 contracts on 24 Dec."
+    },
+    {
+      "argument": "The Nifty fell 0.96% on 24 Dec with weak breadth and closed below its 25,343.22 pivot. Upside looks capped by R1 at 25,433.43 and resistance at 25,500.",
+      "response": "A bullish result needs only a close above 25,280.40, not a break of resistance. But GIFT is already close to R1, so upside after the open may be limited and a fade is a real risk."
+    },
+    {
+      "argument": "The rupee is near 92.8 per dollar after a three-week low, and Brent was elevated at 90.67 in the 24 Dec session.",
+      "response": "These are not fresh overnight shocks: Brent was nearly flat (+0.02%) and the rupee data dates from 23-24 Dec. No verified crude or rupee quote exists for 28 Dec, so this is an open gap rather than a bullish point."
+    }
+  ],
+  "double_counting_notes": [
+    "GIFT Nifty, the 24 Dec US gains (S&P 500 +0.7%, Nasdaq +0.6%), US futures and Asian markets are grouped as one global cue and counted once, through GIFT Nifty. The US close is not claimed as a separate bullish reason.",
+    "The implied gap, the GIFT price and its position in the range are one fact, not three.",
+    "DII buying and FII selling are one flow fact. It describes 24 Dec or earlier and is not an overnight development.",
+    "Flat banks and DII buying both describe the same 24 Dec session and may be related, so they are only partly independent.",
+    "Possible IT and FMCG rebounds are not counted, because they rest on the same 24 Dec fall and have no catalyst."
+  ],
+  "case_strength": "weak"
+}

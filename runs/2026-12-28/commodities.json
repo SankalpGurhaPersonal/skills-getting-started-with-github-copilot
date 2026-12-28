@@ -1,0 +1,26 @@
+{
+  "agent": "commodities",
+  "generated_at_ist": "2026-12-28T07:45:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No dated overnight commodity quotes could be verified, so no crude signal is given.",
+  "evidence": [],
+  "india_read_through": "Not assessed. Without a verified Brent move for the overnight window, the crude read-through for inflation, the rupee, OMCs, paints, aviation, tyres, upstream oil, metals and gold financiers cannot be supported.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: Brent 90.66 (oilprice.com, no timestamp, 10-min delayed) vs 88.08 (investing.com, time 20:49 with no date or timezone); the two cannot be compared and neither is dated to the overnight window",
+    "investing.com gold 3,625.67 and silver 42.358 are undated and look inconsistent with other 2026 context, so they are treated as stale or cached"
+  ],
+  "missing_data": [
+    "Brent: oilprice.com and investing.com quotes have no verifiable as-of date; web search returned only a 2026-06-23 settlement (stale)",
+    "WTI: same as Brent",
+    "Natural gas: oilprice.com 3.246 vs investing.com 2.979, both undated; excluded",
+    "Gold: only an undated investing.com quote and undated AP tables; excluded",
+    "Silver: same as gold",
+    "Copper: only an undated investing.com quote; excluded",
+    "Aluminium: no source found",
+    "Shell tools unavailable, so the IST time was not checked with TZ=Asia/Kolkata date; time taken from the task message"
+  ]
+}

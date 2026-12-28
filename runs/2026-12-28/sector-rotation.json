@@ -1,0 +1,65 @@
+{
+  "agent": "sector-rotation",
+  "generated_at_ist": "2026-12-28T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Mild IT rebound setup on Nasdaq +0.63%; OMC/realty pressured by Brent ~$90.7 and 10Y ~5.0%; other sectors lack clear cues.",
+  "evidence": [
+    {"metric": "Nasdaq Composite close (Thu 24 Dec, shortened session; single source)", "value": 25187.15, "change_pct": 0.63, "as_of_ist": "2026-12-25T01:30:00+05:30 (approx, article undated by time)", "data_type": "close", "source": "Anadolu Agency", "url": "https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535"},
+    {"metric": "Brent crude USD/bbl (single source)", "value": 90.67, "change_pct": 0.02, "as_of_ist": "2026-12-25T00:00:00+05:30 (1830 GMT Dec 24)", "data_type": "close", "source": "Anadolu Agency", "url": "https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535"},
+    {"metric": "Stoxx 600 close (Dec 24)", "value": null, "change_pct": 0.23, "as_of_ist": "2026-12-25T00:00:00+05:30 (approx)", "data_type": "close", "source": "Anadolu Agency", "url": "https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535"},
+    {"metric": "US 10-year Treasury yield % (Dec 23, stale, single source)", "value": 5.02, "change_pct": null, "as_of_ist": "2026-12-23 (US session, time not given)", "data_type": "delayed", "source": "Web search summary of AP market report (not opened)", "url": "https://gvwire.com/2026/12/11/us-stocks-end-mostly-higher-and-bonds-gain-as-oil-drops/"},
+    {"metric": "Nifty 50 close (Dec 24) single source", "value": 25280.40, "change_pct": -0.96, "as_of_ist": "2026-12-24T19:03:00+05:30", "data_type": "close", "source": "Oquilia", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-24-december-2026/llms.txt"},
+    {"metric": "Nifty IT close (Dec 24) single source", "value": 31582.50, "change_pct": -2.38, "as_of_ist": "2026-12-24T19:03:00+05:30", "data_type": "close", "source": "Oquilia", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-24-december-2026/llms.txt"},
+    {"metric": "Nifty FMCG close (Dec 24) single source", "value": 47574.65, "change_pct": -2.09, "as_of_ist": "2026-12-24T19:03:00+05:30", "data_type": "close", "source": "Oquilia", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-24-december-2026/llms.txt"},
+    {"metric": "Nifty Realty close (Dec 24) single source", "value": 915.75, "change_pct": -1.94, "as_of_ist": "2026-12-24T19:03:00+05:30", "data_type": "close", "source": "Oquilia", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-24-december-2026/llms.txt"},
+    {"metric": "Nifty Bank close (Dec 24) single source", "value": 62977.10, "change_pct": -0.02, "as_of_ist": "2026-12-24T19:03:00+05:30", "data_type": "close", "source": "Oquilia", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-24-december-2026/llms.txt"},
+    {"metric": "Nifty Metal (Dec 24) single source", "value": null, "change_pct": -0.20, "as_of_ist": "2026-12-24T19:03:00+05:30", "data_type": "close", "source": "Oquilia", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-24-december-2026/llms.txt"},
+    {"metric": "Nifty Auto (Dec 24) single source, from search summary only", "value": null, "change_pct": -1.63, "as_of_ist": "2026-12-24 (close)", "data_type": "close", "source": "Web search summary (Oquilia/Arthneeti listings)", "url": "https://www.oquilia.com/markets/today/2026-12-24"}
+  ],
+  "india_read_through": "Likely leaders: IT (oversold after -2.38% with Nasdaq and mega-cap tech up) and FMCG/auto (mean-reversion after -2.09% and -1.63%, low confidence). Likely laggards: oil marketing companies (Brent ~$90.7 is elevated, margin squeeze) and realty (US 10Y ~5.0% stale, realty already -1.94%). Banks are the Nifty anchor and neutral. India was closed Dec 25, so Monday digests two sessions of global cues. Most sector cues rest on single sources and no data was found for pharma, financials, defence, LME metals or ADRs.",
+  "sectors_positive": [
+    "IT: Nasdaq +0.63% (Dec 24 close) vs Nifty IT -2.38%, rebound setup (low)"
+  ],
+  "sectors_negative": [
+    "Oil marketing companies: Brent $90.67 elevated (medium)",
+    "Realty: US 10Y ~5.02% (stale Dec 23) and Nifty Realty -1.94% (low)"
+  ],
+  "risks": [
+    "neutral: Banks - Nifty Bank -0.02%, Stoxx 600 +0.23%, no ADR or fresh US yield found (low)",
+    "neutral: Financials (NBFC/insurers) - no cue found (low)",
+    "neutral: Auto - Nifty Auto -1.63% only, no global cue (low)",
+    "neutral: Pharma - no Dr Reddy's ADR or FDA data found (low)",
+    "neutral: Metals - Nifty Metal -0.20%, gold +0.32% to $3,636.14, no LME copper or China data found (low)",
+    "neutral: Energy/upstream - Brent flat at $90.67 (+0.02%), WTI $80.85 -0.54% (low)",
+    "neutral: FMCG - Nifty FMCG -2.09%, no global cue; possible bounce (low)",
+    "neutral: Defence - no cue found (low)",
+    "Holiday-thinned global volumes (Dec 24 shortened US session) reduce signal quality",
+    "Most data is single source from low-profile sites (Oquilia, Anadolu); not cross-checked against NSE or Reuters"
+  ],
+  "sector_map": [
+    {"sector": "IT", "cue": "Nasdaq Composite +0.63% (Dec 24); Nifty IT -2.38% prior session", "direction": "positive", "confidence": "low", "evidence_ref": "Nasdaq Composite close; Nifty IT close"},
+    {"sector": "Banks", "cue": "Nifty Bank -0.02%; Stoxx 600 +0.23%", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty Bank close; Stoxx 600 close"},
+    {"sector": "Financials", "cue": "No cue found", "direction": "neutral", "confidence": "low", "evidence_ref": "missing_data"},
+    {"sector": "Auto", "cue": "Nifty Auto -1.63% prior session, no global cue", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty Auto (Dec 24)"},
+    {"sector": "Pharma", "cue": "No cue found", "direction": "neutral", "confidence": "low", "evidence_ref": "missing_data"},
+    {"sector": "Metals", "cue": "Nifty Metal -0.20%; gold +0.32%; LME/China not found", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty Metal (Dec 24)"},
+    {"sector": "Energy", "cue": "Brent $90.67 flat", "direction": "neutral", "confidence": "low", "evidence_ref": "Brent crude"},
+    {"sector": "Oil marketing companies", "cue": "Brent $90.67, elevated input cost", "direction": "negative", "confidence": "medium", "evidence_ref": "Brent crude"},
+    {"sector": "FMCG", "cue": "Nifty FMCG -2.09% prior session, no global cue", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty FMCG close"},
+    {"sector": "Realty", "cue": "US 10Y ~5.02% (stale); Nifty Realty -1.94%", "direction": "negative", "confidence": "low", "evidence_ref": "US 10-year yield; Nifty Realty close"},
+    {"sector": "Defence", "cue": "No cue found", "direction": "neutral", "confidence": "low", "evidence_ref": "missing_data"}
+  ],
+  "missing_data": [
+    "Infosys/Wipro ADR closes: not found",
+    "Philadelphia Semiconductor Index: not found (only stock-level semis: Nvidia +0.7%, Micron -1.4%)",
+    "HDFC Bank/ICICI Bank ADRs: not found",
+    "US 10-year yield for Dec 24: not found; Dec 23 figure only, via search summary, page not opened",
+    "LME copper/aluminium and China policy news: not found",
+    "Dr Reddy's ADR and US FDA actions: not found",
+    "Nifty Auto, Pharma, Financial Services, Energy, Oil & Gas, Defence index moves: not confirmed on opened page",
+    "Reuters, CNBC, Moneycontrol, Economic Times, niftyindices.com: not accessed",
+    "Other child reports in runs/2026-12-28/: not checked (no shell tool available)"
+  ]
+}

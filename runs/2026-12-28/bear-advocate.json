@@ -1,0 +1,56 @@
+{
+  "agent": "bear-advocate",
+  "generated_at_ist": null,
+  "generated_at_note": "No clock tool was available to this agent, so no run time was typed. The latest input timestamp read was data-verifier at 2026-12-28T07:58:00+05:30.",
+  "status": "complete",
+  "signal": null,
+  "thesis": "The indicated gap-up is vulnerable to fading below the 25,280.40 previous close, because foreign investors hold a large and growing index futures short, US tech futures and Asia are lower this morning, and Nifty closed near its low on 24 Dec. The case is weak because GIFT Nifty still trades above that close.",
+  "best_facts": [
+    {
+      "fact": "FIIs were net short 1,11,257 index futures contracts (long share 23.4%), and the net short widened by 4,671 contracts from 23 Dec. They also sold 1,855.15 cr in cash on 24 Dec. The cash figure is verified by data-verifier; the futures figures are single source and were not checked by it.",
+      "source_file": "runs/2026-12-28/institutional-flows.json",
+      "metric": "FII index futures net position, contracts, 24 Dec (long 49,073, short 1,60,330, long share 23.4%; single source)",
+      "value": -111257,
+      "as_of_ist": "2026-12-24T18:00:00+05:30"
+    },
+    {
+      "fact": "Nasdaq 100 futures were down 0.86%, which offsets the 24 Dec US cash gain as a cue. Asia agrees: Kospi -1.18%, Hang Seng -0.69%, Nikkei -0.47% (asia-markets.json, approximate as-of 2026-12-28T07:20:00+05:30). This is counted as one global risk-off cue. The quote is delayed, single source, and was not checked by data-verifier.",
+      "source_file": "runs/2026-12-28/us-markets.json",
+      "metric": "Nasdaq 100 futures (NQ Mar 27) overnight, change_pct",
+      "value": -0.86,
+      "as_of_ist": "2026-12-28T07:26:00+05:30"
+    },
+    {
+      "fact": "Nifty fell 0.96% to 25,280.40 on 24 Dec, only 27.40 points above the session low of 25,253.00 and below the calculated pivot of 25,343.22 (nifty-levels.json). The close is verified by data-verifier; the high and low are single source.",
+      "source_file": "runs/2026-12-28/india-technicals.json",
+      "metric": "Nifty 50 close (single source)",
+      "value": 25280.40,
+      "as_of_ist": "2026-12-24T15:30:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "Primary: Nifty closes above 25,280.40 at 15:30 IST on 2026-12-28. The bear forecast is then wrong.",
+    "Early warning: after the 09:15 IST open, Nifty holds the gap above the pivot at 25,343.22 instead of falling back through it.",
+    "Stronger: Nifty sustains above R1 at 25,433.43, and then above 25,496.25 to 25,500 (24 Dec high and HDFC Securities resistance). india-technicals says a sustained move above 25,500 would negate the weak close.",
+    "Before the 09:15 IST open: GIFT Nifty breaks above its session high of 25,439 while Nasdaq 100 futures recover the 0.86% loss seen at 07:26 IST.",
+    "Bear confirmation, for contrast: a break of 25,253.00, then S1 at 25,190.18, which opens S2 at 25,099.97."
+  ],
+  "counter_arguments": [
+    "GIFT Nifty at 25,427.5 (2026-12-28T07:34:00+05:30) is 147.1 points, or 0.58%, above the previous Nifty close. This is the best bullish argument, and a fall from the implied open to a lower close would need the whole gap to fade. It matters somewhat less because GIFT was up only 27 points (+0.11%) on its own previous close of 25,400.5, the contract month and basis are unverified, and the quote is single source and unverified.",
+    "The basis objection is itself limited: the only sourced futures basis is a 24-point discount to spot in a report dated 24 Dec that likely reflects 23 Dec data. It gives no evidence that a positive basis explains the GIFT premium.",
+    "DIIs bought 2,211.20 cr on 24 Dec and 13,206.99 cr over five sessions, more than FIIs sold. This cushions declines, but it did not stop the 0.96% fall on 24 Dec.",
+    "FII index shorts are often hedges, and a large short can fuel a covering rally. This is a real risk to the bear case. The short was still widening on 24 Dec, so covering had not shown up in the latest data.",
+    "US cash closed higher on 24 Dec (S&P 500 +0.7%) and CBOE VIX fell to 14.82. That was a thin half-day session, and futures have since turned lower.",
+    "India VIX does not show stress. data-verifier puts the 24 Dec close at 12.57, lower than the 13.07 in derivatives-positioning, which belongs to the prior session. This argues against a sharp fall, not against a small down close.",
+    "Bank Nifty was almost flat on 24 Dec (-0.02%), so the weakness was not broad across heavyweights. The fall was concentrated in sectors such as IT (-2.38%) and FMCG (-2.09%), which could rebound."
+  ],
+  "double_counting_notes": [
+    "US futures weakness and Asian declines are treated as one global risk-off cue and counted once. IT ADR and SOX weakness is not argued as a separate reason.",
+    "GIFT Nifty at 07:34 IST was quoted after the 07:26 IST US futures and approximate 07:20 IST Asia readings, so it probably already reflects them. The global cue only helps the bear case if weakness deepens or the gap fades.",
+    "FII cash selling and the FII futures short are grouped as one foreign-positioning fact.",
+    "FII selling on 24 Dec and the 0.96% Nifty fall that day overlap, since selling may have contributed to the fall. They are not fully independent.",
+    "Rupee softness (RBI reference rate 92.8311 on 24 Dec) is linked to foreign outflows, so it is not listed as a separate best fact.",
+    "score.json gives -10.0 with a 47.0% heuristic, uncalibrated probability of an up close. It is built from these same reports and is not independent evidence."
+  ],
+  "case_strength": "weak"
+}

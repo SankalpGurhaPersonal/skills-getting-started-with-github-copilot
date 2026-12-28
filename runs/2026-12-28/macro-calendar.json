@@ -1,0 +1,82 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2026-12-28T07:45:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Quiet holiday-thinned Monday: no high-impact scheduled events found; UK/CA/AU/NZ closed, F&O monthly expiry Dec 29 (disputed vs Dec 31) and FOMC minutes Dec 30 ahead.",
+  "evidence": [
+    {
+      "metric": "Newsquawk weekly calendar 28 Dec - 1 Jan (Mon: UK/CA/AU/NZ Boxing Day substitute holiday, US supply; no times listed)",
+      "value": null,
+      "change_pct": null,
+      "as_of_ist": "2026-12-28T07:40:00+05:30",
+      "data_type": "close",
+      "source": "Newsquawk (single source)",
+      "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+    }
+  ],
+  "events": [
+    {
+      "time_ist": "all day 2026-12-28",
+      "region": "UK/Canada/Australia/NZ",
+      "event": "Boxing Day (substitute) holiday, thin global liquidity",
+      "impact": "low",
+      "during_indian_hours": true,
+      "source": "Newsquawk (time zone n/a)",
+      "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+    },
+    {
+      "time_ist": "time not listed 2026-12-28",
+      "region": "US",
+      "event": "US Treasury supply (auctions); no time listed in source",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "Newsquawk",
+      "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+    },
+    {
+      "time_ist": "2026-12-29 (session)",
+      "region": "India",
+      "event": "NSE monthly index/stock F&O expiry per Ventura (last Tuesday); Dhan lists Dec 31 - unconfirmed vs NSE circular. Not today.",
+      "impact": "medium",
+      "during_indian_hours": false,
+      "source": "Ventura Securities / Dhan",
+      "url": "https://www.venturasecurities.com/blog/fo-expiry-dates-in-december-2026-nse-bse-and-mcx-calendar/"
+    },
+    {
+      "time_ist": "2026-12-29 (US session; time not listed)",
+      "region": "US",
+      "event": "US House Price Index, Dallas Fed Services Index",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "Newsquawk",
+      "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+    },
+    {
+      "time_ist": "2026-12-31 00:30 (from 19:00 GMT / 14:00 EST Dec 30)",
+      "region": "US",
+      "event": "FOMC Minutes",
+      "impact": "medium",
+      "during_indian_hours": false,
+      "source": "Newsquawk",
+      "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+    }
+  ],
+  "high_impact_during_market_hours": false,
+  "india_read_through": "No high-impact scheduled event found for Indian hours today. Thin global holiday liquidity means flows (FII/DII) and GIFT Nifty drive direction; surprises would come from unscheduled geopolitical or crude-oil headlines (negative if crude spikes). Expiry positioning ahead of Dec 29/31 and FOMC minutes (Dec 31 00:30 IST; hawkish tone negative for Nifty, dovish positive) are later-week risks.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: NSE monthly expiry date Dec 29 (Ventura, 2026-12-28) vs Dec 31 (Dhan, 2026-12-28); confirm against NSE circular",
+    "single source for global calendar (Newsquawk); no times listed for Monday",
+    "unscheduled geopolitical or crude headlines not checked"
+  ],
+  "missing_data": [
+    "Indian domestic data/event calendar for 2026-12-28 not found (no RBI policy evidence)",
+    "Asian and European data releases for today not found",
+    "Index rebalancing/corporate events (MSCI/Nifty) not checked",
+    "NSE trading-day status for 2026-12-28 not independently confirmed (Ventura says Dec 25 is only December weekday holiday)",
+    "FII/DII flows and geopolitics not covered"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "agent": "europe-markets",
+  "generated_at_ist": "2026-12-28T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Europe's last close (24 Dec, thin half-day) was marginally higher, with STOXX 600 up about 0.2% and FTSE and CAC up about 0.3%, so the signal is neutral and carries low weight.",
+  "evidence": [
+    {
+      "metric": "STOXX 600 close (24 Dec half-day session, single source)",
+      "value": 658.38,
+      "change_pct": 0.2,
+      "as_of_ist": "2026-12-24 (European close; exact time not stated by source)",
+      "data_type": "close",
+      "source": "Times Brasil (CNBC licensed)",
+      "url": "https://timesbrasil.com.br/investimentos/bolsa/bolsas-da-europa-fecham-em-alta-com-bancos-e-tecnologia-na-vespera-de-natal/"
+    },
+    {
+      "metric": "FTSE 100 close (24 Dec, single source)",
+      "value": 10946.32,
+      "change_pct": 0.36,
+      "as_of_ist": "2026-12-24 (European close; exact time not stated by source)",
+      "data_type": "close",
+      "source": "O Povo",
+      "url": "https://www.opovo.com.br/noticias/economia/2026/12/24/europa-bolsas-fecham-em-alta-com-bancos-e-tech-em-sessao-de-baixa-liquidez-na-vespera-de-natal.html"
+    },
+    {
+      "metric": "CAC 40 close (24 Dec, single source)",
+      "value": 8382.20,
+      "change_pct": 0.32,
+      "as_of_ist": "2026-12-24 (European close; exact time not stated by source)",
+      "data_type": "close",
+      "source": "O Povo",
+      "url": "https://www.opovo.com.br/noticias/economia/2026/12/24/europa-bolsas-fecham-em-alta-com-bancos-e-tech-em-sessao-de-baixa-liquidez-na-vespera-de-natal.html"
+    }
+  ],
+  "india_read_through": "Little read-through. The move was small and came in thin holiday trade, and the US session since then carries more weight. Banks rose in individual names (HSBC and Credit Agricole), which is mildly supportive for Indian banks with European or HSBC-linked sentiment. Energy majors were flat while oil fell, which is neutral to mildly helpful for India as an oil importer. Exporters with large European revenue (IT services, pharma, auto components) get no clear push from a 0.2% index move.",
+  "sectors_positive": ["European banks (HSBC, Credit Agricole, stock-level only)", "technology"],
+  "sectors_negative": [],
+  "risks": [
+    "Thin, half-day holiday liquidity makes the 24 Dec close a weak signal.",
+    "DAX did not trade on 24 Dec, so Germany is missing and the breadth read is incomplete.",
+    "conflict: STOXX 600 +0.2% at 658.38 (Times Brasil, close 24 Dec) vs 658.69 +1.3% (RTTNews, page date unclear, treated as unreliable)",
+    "Monday 28 Dec is a UK bank holiday (Boxing Day substitute), so London will likely be closed. Continental markets may open later than this run.",
+    "Europe closed before the US session, which may have reversed or extended the move."
+  ],
+  "missing_data": [
+    "DAX close and percent change: did not trade on 24 Dec per O Povo; no later close found",
+    "STOXX 600 banks sector index percent change: only stock-level moves found",
+    "STOXX 600 energy sector index percent change: only stock-level moves found (Shell and TotalEnergies roughly flat, no figures)",
+    "Euro Stoxx 50 futures: no 28 Dec reading found in searches"
+  ]
+}

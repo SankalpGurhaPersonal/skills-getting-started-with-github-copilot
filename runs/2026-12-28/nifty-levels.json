@@ -1,0 +1,58 @@
+{
+  "agent": "nifty-levels",
+  "generated_at_ist": "2026-12-28T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Nifty pivots P 25343.22, S1 25190.18, R1 25433.43 from the 24 Dec session (25 Dec was an NSE holiday); option OI, GIFT Nifty, swings and moving averages not found.",
+  "evidence": [
+    {"metric": "Nifty 50 previous session OHLC (24 Dec 2026): O 25490.45, H 25496.25, L 25253.00, C 25280.40; single source", "value": 25280.40, "change_pct": -0.96, "as_of_ist": "2026-12-24T15:30:00+05:30", "data_type": "close", "source": "Oquilia", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-24-december-2026"},
+    {"metric": "Bank Nifty previous session H 63235.45, L 62666.00, C 62977.10 (open not stated); single source", "value": 62977.10, "change_pct": -0.02, "as_of_ist": "2026-12-24T15:30:00+05:30", "data_type": "close", "source": "Oquilia", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-24-december-2026"},
+    {"metric": "Nifty classic pivots, calculated from H 25496.25, L 25253.00, C 25280.40. P=(25496.25+25253.00+25280.40)/3=25343.22; R1=2P-L=25433.43; S1=2P-H=25190.18; R2=P+(H-L)=25343.22+243.25=25586.47; S2=25099.97; R3=H+2(P-L)=25496.25+2*90.22=25676.68; S3=L-2(H-P)=25253.00-2*152.93=24947.13", "value": 25343.22, "change_pct": null, "as_of_ist": "2026-12-28T07:50:00+05:30", "data_type": "close", "source": "calculated", "url": ""},
+    {"metric": "Bank Nifty classic pivots, calculated from H 63235.45, L 62666.00, C 62977.10. P=188878.55/3=62959.52; R1=2P-L=63253.03; S1=2P-H=62683.58; R2=P+(H-L)=62959.52+569.45=63528.97; S2=62390.07; R3=H+2(P-L)=63235.45+2*293.52=63822.48; S3=L-2(H-P)=62666.00-2*275.93=62114.13", "value": 62959.52, "change_pct": null, "as_of_ist": "2026-12-28T07:50:00+05:30", "data_type": "close", "source": "calculated", "url": ""}
+  ],
+  "india_read_through": "No expected open is available, so levels are mapped from the 25280.40 close. Nifty closed below its pivot (25343), which leans the day cautious. A hold above S1 25190 keeps a 25190-25433 range. A break below 25190 opens 25100. Bank Nifty closed near flat at 62977 and sits between S1 62684 and R1 63253. The level whose break matters most is Nifty 25190 (S1, near the 24 Dec low of 25253).",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "single source for previous OHLC (Oquilia); not cross-checked with NSE",
+    "no option OI or max pain, so no level is marked strong",
+    "expected open unknown: GIFT Nifty not found; supports and resistances are ranked against the previous close"
+  ],
+  "missing_data": [
+    "GIFT Nifty last price and implied open",
+    "Nifty and Bank Nifty option OI (max put OI, max call OI) and max pain for nearest expiry",
+    "5 and 20 session swing high and low",
+    "20, 50, 200 DMA",
+    "Bank Nifty previous open"
+  ],
+  "levels": {
+    "nifty": {
+      "previous_close": 25280.40,
+      "expected_open": null,
+      "supports": [
+        {"level": 25253.00, "strength": "normal", "methods": ["24 Dec session low"], "if_broken": "targets S1 25190"},
+        {"level": 25190.18, "strength": "normal", "methods": ["pivot S1"], "if_broken": "weakness extends to S2 25100"}
+      ],
+      "resistances": [
+        {"level": 25343.22, "strength": "normal", "methods": ["pivot P"], "if_broken": "opens R1 25433"},
+        {"level": 25433.43, "strength": "normal", "methods": ["pivot R1"], "if_broken": "opens R2 25586 and 24 Dec high 25496"}
+      ],
+      "pivots": {"P": 25343.22, "R1": 25433.43, "R2": 25586.47, "R3": 25676.68, "S1": 25190.18, "S2": 25099.97, "S3": 24947.13},
+      "likely_range": [25190, 25433]
+    },
+    "banknifty": {
+      "previous_close": 62977.10,
+      "supports": [
+        {"level": 62959.52, "strength": "normal", "methods": ["pivot P"], "if_broken": "targets S1 62684"},
+        {"level": 62683.58, "strength": "normal", "methods": ["pivot S1", "near 24 Dec low 62666"], "if_broken": "weakness extends to S2 62390"}
+      ],
+      "resistances": [
+        {"level": 63235.45, "strength": "normal", "methods": ["24 Dec session high"], "if_broken": "opens R1 63253 and R2 63529"},
+        {"level": 63253.03, "strength": "normal", "methods": ["pivot R1"], "if_broken": "opens R2 63529"}
+      ],
+      "pivots": {"P": 62959.52, "R1": 63253.03, "R2": 63528.97, "R3": 63822.48, "S1": 62683.58, "S2": 62390.07, "S3": 62114.13},
+      "likely_range": [62684, 63253]
+    }
+  }
+}

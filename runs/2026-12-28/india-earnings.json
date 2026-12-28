@@ -1,0 +1,31 @@
+{
+  "agent": "india-earnings",
+  "generated_at_ist": "2026-12-28T07:50:00+05:30",
+  "status": "complete",
+  "signal": 0,
+  "signal_confidence": "medium",
+  "headline": "Off-season quiet day: no material Nifty 50 results found for 2026-12-28 or since the last close; Q3 season starts mid-January.",
+  "evidence": [
+    {
+      "metric": "Results/board-meeting calendar, 24-29 Dec 2026: companies scheduled (earnings.thecore.in upcoming; page shows 0 today/this week/this month, single source, page has no as-of date)",
+      "value": 0,
+      "change_pct": null,
+      "as_of_ist": "2026-12-28T07:45:00+05:30",
+      "data_type": "live",
+      "source": "earnings.thecore.in upcoming calendar",
+      "url": "https://earnings.thecore.in/upcoming"
+    }
+  ],
+  "india_read_through": "No earnings catalyst from results today. Nifty heavyweights are not reporting; the next catalysts are Q3 FY27 results from mid-January (IT majors first). Session direction will come from other factors.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Calendar was checked on a single source (earnings.thecore.in). The page showed no as-of date.",
+    "Small-cap or unscheduled filings could exist that were not captured by this calendar."
+  ],
+  "missing_data": [
+    "moneycontrol.com results calendar: fetch blocked/unavailable",
+    "business-standard.com results page: HTTP 403",
+    "nseindia.com and bseindia.com board meeting pages: not retrieved in this run"
+  ]
+}

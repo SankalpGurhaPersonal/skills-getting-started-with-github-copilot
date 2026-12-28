@@ -1,0 +1,66 @@
+{
+  "agent": "india-technicals",
+  "generated_at_ist": "2026-12-28T07:45:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "Nifty closed 25,280.40 (-0.96%) on Dec 24 with breadth skewed to decliners; analysts flag 25,000-24,900 support and 25,500 resistance, but DMAs, RSI, pivots and Bank Nifty are unavailable.",
+  "evidence": [
+    {
+      "metric": "Nifty 50 close (single source)",
+      "value": 25280.40,
+      "change_pct": -0.96,
+      "as_of_ist": "2026-12-24T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Business Today closing bell (Dec 24, 2026, updated 17:13 IST); 25 Dec was an NSE holiday so Dec 24 is the previous session",
+      "url": "https://businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-tumble-nearly-1-as-santa-rally-hopes-fade-whats-weighing-on-d-street-575575-2026-12-24"
+    },
+    {
+      "metric": "Sensex close (single source)",
+      "value": 82179.20,
+      "change_pct": -0.95,
+      "as_of_ist": "2026-12-24T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Business Today closing bell (Dec 24, 2026)",
+      "url": "https://businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-tumble-nearly-1-as-santa-rally-hopes-fade-whats-weighing-on-d-street-575575-2026-12-24"
+    },
+    {
+      "metric": "Nifty support zone per HDFC Securities (Nagaraj Shetti), single source",
+      "value": "25,000-24,900",
+      "change_pct": null,
+      "as_of_ist": "2026-12-24T17:13:00+05:30",
+      "data_type": "close",
+      "source": "Business Today quoting HDFC Securities",
+      "url": "https://businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-tumble-nearly-1-as-santa-rally-hopes-fade-whats-weighing-on-d-street-575575-2026-12-24"
+    },
+    {
+      "metric": "Nifty resistance per HDFC Securities (Nagaraj Shetti), single source",
+      "value": 25500,
+      "change_pct": null,
+      "as_of_ist": "2026-12-24T17:13:00+05:30",
+      "data_type": "close",
+      "source": "Business Today quoting HDFC Securities",
+      "url": "https://businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-tumble-nearly-1-as-santa-rally-hopes-fade-whats-weighing-on-d-street-575575-2026-12-24"
+    }
+  ],
+  "india_read_through": "Nifty ended the last session near 25,280 after a near 1% fall with breadth firmly negative (no counts given). Key levels per the cited analyst: 25,500 resistance, 25,000-24,900 support. A sustained move above 25,500 would negate the weak close and suggest recovery; a break below 25,000 would open 24,900 and point to deeper correction. No Bank Nifty levels could be sourced; the article only says banks cushioned the fall. Pivots could not be calculated because the Dec 24 high and low were not found. The -1 signal rests only on the down close, weak breadth and the analyst's downside call, not on moving averages or RSI.",
+  "sectors_positive": ["Banking (cushioned the fall, per Business Today)"],
+  "sectors_negative": ["IT", "FMCG", "Realty"],
+  "risks": [
+    "Signal rests on one reputable source and no DMA or RSI data; confidence low.",
+    "Possible stale data: a TradeBrains page showed Bank Nifty close 62,990.50 (+0.40%) but its date is unclear, so it was excluded.",
+    "Monday follows a holiday-shortened week with thin year-end volumes; gaps can be larger than usual."
+  ],
+  "missing_data": [
+    "Nifty open, high, low for 2026-12-24: not on the sourced page",
+    "Sensex open, high, low for 2026-12-24: not found",
+    "Bank Nifty open, high, low, close for 2026-12-24: not found in a dated source",
+    "Classic pivots (P, R1, R2, S1, S2) for Nifty, Sensex, Bank Nifty: not calculated, high and low unavailable",
+    "20, 50, 200 DMA: not found",
+    "RSI(14) and MACD: not found",
+    "NSE advance-decline ratio: qualitative only (decliners dominated), no counts found",
+    "Nifty Midcap and Smallcap index trend: not found",
+    "Bank Nifty support and resistance levels: not found",
+    "nseindia.com and other primary sources were not queried with data; only web search and one article fetch were available"
+  ]
+}

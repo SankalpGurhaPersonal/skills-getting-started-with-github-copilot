@@ -1,0 +1,22 @@
+{
+  "agent": "india-news-policy",
+  "generated_at_ist": "2026-12-28T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No market-moving RBI, SEBI or policy news found in the window; only routine releases, and corporate and PIB coverage could not be checked.",
+  "evidence": [],
+  "india_read_through": "No new regulatory or policy catalyst found on the RBI and SEBI pages. RBI's latest items (Dec 24-25) were routine: T-bill and G-sec auctions, the December Bulletin, and the Weekly Statistical Supplement. SEBI's latest listed item was a Chairman speech on SME IPOs on Dec 24. Neutral for the Nifty.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Web search returned no dated Dec 26-28 2026 news. Weekend or early-morning items from PIB, NSE or BSE and Nifty-constituent corporate filings may have been missed.",
+    "The SEBI and RBI page snapshots may predate the latest postings."
+  ],
+  "missing_data": [
+    "PIB government policy, tax and trade announcements for Dec 26-28: no dated results found",
+    "NSE and BSE corporate announcements (large deals, block deals, rating changes, management changes) for Nifty constituents: not retrieved",
+    "Pre-market stocks-to-watch lists for Dec 28 2026: not found in search",
+    "No evidence items recorded: RBI and SEBI pages showed only routine releases, with no numeric market-moving data"
+  ]
+}

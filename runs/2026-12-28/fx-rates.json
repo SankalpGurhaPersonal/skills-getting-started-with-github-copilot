@@ -1,0 +1,84 @@
+{
+  "agent": "fx-rates",
+  "generated_at_ist": "2026-12-28T07:45:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "Rupee near 92.8 per dollar after a three-week low, dollar firm and US 10-year yields edging up, mildly bearish for FPI flows (low confidence, key levels missing).",
+  "evidence": [
+    {
+      "metric": "USD/INR RBI reference rate (FBIL), single source",
+      "value": 92.8311,
+      "change_pct": null,
+      "as_of_ist": "2026-12-24T13:00:00+05:30",
+      "data_type": "close",
+      "source": "RBI homepage (FBIL reference rate)",
+      "url": "https://www.rbi.org.in/"
+    },
+    {
+      "metric": "USD/INR onshore close 23 Dec (rupee weakened 0.06% from 92.78), single source",
+      "value": 92.83,
+      "change_pct": 0.06,
+      "as_of_ist": "2026-12-23T15:30:00+05:30",
+      "data_type": "close",
+      "source": "India Macro-Finance Tracker (Buttondown)",
+      "url": "https://buttondown.com/indiamacrofinance/archive/rupee-weakened-006-to-u20b9-9283/"
+    },
+    {
+      "metric": "USD/INR spot intraday 24 Dec (briefly above 93, three-week low), single source",
+      "value": 92.75,
+      "change_pct": null,
+      "as_of_ist": "2026-12-24",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/india/currency/news/586351"
+    },
+    {
+      "metric": "Dollar vs major currencies on 23 Dec (level not given), single source",
+      "value": null,
+      "change_pct": 0.13,
+      "as_of_ist": "2026-12-23",
+      "data_type": "close",
+      "source": "India Macro-Finance Tracker (Buttondown)",
+      "url": "https://buttondown.com/indiamacrofinance/archive/rupee-weakened-006-to-u20b9-9283/"
+    },
+    {
+      "metric": "US 10-year yield change on 23 Dec in bp (level not given), single source",
+      "value": null,
+      "change_pct": null,
+      "as_of_ist": "2026-12-23",
+      "data_type": "close",
+      "source": "India Macro-Finance Tracker (Buttondown), reported +2 bp",
+      "url": "https://buttondown.com/indiamacrofinance/archive/rupee-weakened-006-to-u20b9-9283/"
+    },
+    {
+      "metric": "RBI repo rate (MPC meeting 2-4 Dec 2026; stance not shown on page), single source",
+      "value": 6.00,
+      "change_pct": null,
+      "as_of_ist": "2026-12-28T07:40:00+05:30",
+      "data_type": "close",
+      "source": "RBI homepage",
+      "url": "https://www.rbi.org.in/"
+    }
+  ],
+  "india_read_through": "A rupee near 92.8-93 with a firm dollar and slightly higher US yields points to soft FPI flows. Year-end corporate dollar demand and softer foreign equity inflows were cited. Banks and NBFCs are pressured if domestic yields follow US yields up. Rate-sensitive realty and autos gain only if yields ease. IT and pharma exporters benefit from the weaker rupee, but the Nifty effect is mildly negative.",
+  "sectors_positive": ["IT", "Pharma"],
+  "sectors_negative": ["Banks", "NBFCs", "Realty", "Autos"],
+  "risks": [
+    "conflict: USD/INR close 93.00 (Deccan Herald headline snippet, date unverified, page returned 403) vs 92.83 (Buttondown, 23 Dec close) vs 92.8311 (RBI/FBIL, 24 Dec 13:00 IST)",
+    "Trading Economics reports likely RBI intervention via state-run bank dollar sales, which is speculation and not an RBI statement. Reserves of $702.0bn on 11 Dec fell $3.3bn over four weeks, which the tracker calls consistent with dollar selling.",
+    "Trading Economics said futures implied about an 82.7% chance of a January Fed hike and Brent was near $90.50 on 24 Dec. A hawkish Fed or an oil spike would pressure the rupee further.",
+    "The signal rests on directional changes only, because DXY and US 10-year levels were not verified."
+  ],
+  "missing_data": [
+    "DXY level: CNBC quote page returned no data; a search snippet gave 106.27 for 22 Dec but without a verifiable source page, so it was left out",
+    "US 2-year and 10-year yield levels: home.treasury.gov page showed no data and the CSV URL returned 404; CNBC quote page returned no data",
+    "USD/JPY: not retrieved",
+    "USD/CNH: not retrieved",
+    "India 10-year government bond yield: not retrieved (CCIL not tried; Buttondown gave only the India-US spread)",
+    "USD/INR NDF: not retrieved",
+    "RBI policy stance: not shown on RBI homepage",
+    "deccanherald.com 403",
+    "Onshore market not yet open on 28 Dec, so latest values are the 24 Dec RBI reference rate and 23 Dec close"
+  ]
+}

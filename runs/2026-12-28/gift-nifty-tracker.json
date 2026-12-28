@@ -1,0 +1,65 @@
+{
+  "agent": "gift-nifty-tracker",
+  "generated_at_ist": "2026-12-28T07:45:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "GIFT Nifty 25,427.5 is about +147 pts (+0.58%) over the 25,280.40 Nifty close, but the contract month and basis are unverified, so the signal is held at +1 with low confidence.",
+  "evidence": [
+    {
+      "metric": "GIFT Nifty last price (single source; contract month not stated)",
+      "value": 25427.5,
+      "change_pct": 0.11,
+      "as_of_ist": "2026-12-28T07:34:00+05:30",
+      "data_type": "delayed",
+      "source": "Niftytrader GIFT Nifty snapshot (change +27.00 vs GIFT previous close 25,400.5)",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    },
+    {
+      "metric": "GIFT Nifty session range so far: high 25,439 / low 25,365 / open 25,400 (single source)",
+      "value": 25427.5,
+      "change_pct": 0.11,
+      "as_of_ist": "2026-12-28T07:34:00+05:30",
+      "data_type": "delayed",
+      "source": "Niftytrader GIFT Nifty snapshot",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    },
+    {
+      "metric": "Nifty 50 previous close, 24 Dec 2026 (secondary media, not NSE directly)",
+      "value": 25280.4,
+      "change_pct": -0.96,
+      "as_of_ist": "2026-12-24T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Oquilia market close report (search summary said 3 sources agree)",
+      "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-24-december-2026"
+    },
+    {
+      "metric": "Implied gap vs previous Nifty close, unadjusted (computed: 25427.5 - 25280.4)",
+      "value": 147.1,
+      "change_pct": 0.58,
+      "as_of_ist": "2026-12-28T07:34:00+05:30",
+      "data_type": "delayed",
+      "source": "Computed from the two items above",
+      "url": "https://www.niftytrader.in/sgx-nifty-live"
+    }
+  ],
+  "india_read_through": "Unadjusted implied gap is about +147 pts (+0.58%), pointing to a gap-up open for the Nifty 50 after the 0.96% fall on 24 Dec. The price sits near the top of its range (high 25,439), so the move has held so far. Part of the premium may be futures basis, so the real gap could be smaller. Markets were shut on 25 Dec, which adds uncertainty. The gap looks reasonably likely to hold at the open, but follow-through into the cash session is unproven.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Contract month not stated; near-month futures expire 29 Dec 2026, so the basis may be small, but this is unverified and was not quantified.",
+    "The raw gap of +0.58% would score +2. I did not subtract a basis number because none was sourced, so I set +1 to be cautious.",
+    "Single source for GIFT Nifty; the page is a public snapshot, not a streaming quote.",
+    "The previous Nifty close comes from secondary media. NSE official close not verified.",
+    "The 'overnight high and low' figures are the page's day range, and the US-close level was not found, so the held-or-faded check is partial.",
+    "A search result for a Dec 24 close of 26,142 belonged to 2025 and was ignored."
+  ],
+  "missing_data": [
+    "GIFT Nifty active contract month: not stated on the source",
+    "Normal futures basis: no sourced figure",
+    "NSE official Nifty 50 close: nseindia.com not checked, secondary source used",
+    "GIFT Nifty level at US close: not found",
+    "Session status (which session is trading): not stated on the source; the 07:34 snapshot time falls in the first session (about 06:30 to 15:40 IST) per a search summary, which is unconfirmed",
+    "NSE IX primary quote: not retrieved"
+  ]
+}

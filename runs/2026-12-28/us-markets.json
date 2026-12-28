@@ -1,0 +1,44 @@
+{
+  "agent": "us-markets",
+  "generated_at_ist": "2026-12-28T07:40:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "US closed higher on the Dec 24 half day (S&P +0.7%, VIX ~14.8) but Sunday-night futures reversed lower (Nasdaq 100 -0.9%, S&P -0.4%), ADRs mixed and SOX -0.9%, so the net read is neutral.",
+  "evidence": [
+    {"metric": "S&P 500 close (Thu Dec 24, half day; last US cash session, Dec 25 closed)", "value": 7430.93, "change_pct": 0.7, "as_of_ist": "2026-12-24T23:30:00+05:30", "data_type": "close", "source": "AP via La Nacion", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/"},
+    {"metric": "Dow Jones Industrial Average close", "value": 50539.15, "change_pct": 0.9, "as_of_ist": "2026-12-24T23:30:00+05:30", "data_type": "close", "source": "AP via La Nacion", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/"},
+    {"metric": "Nasdaq Composite close", "value": 25187.15, "change_pct": 0.6, "as_of_ist": "2026-12-24T23:30:00+05:30", "data_type": "close", "source": "AP via La Nacion", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/"},
+    {"metric": "Russell 2000 close", "value": 2701.40, "change_pct": 0.5, "as_of_ist": "2026-12-24T23:30:00+05:30", "data_type": "close", "source": "AP via La Nacion", "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/"},
+    {"metric": "Nasdaq 100 close (change computed from Dec 23 close 27,865.04 on same page)", "value": 28003.51, "change_pct": 0.50, "as_of_ist": "2026-12-24T23:30:00+05:30", "data_type": "close", "source": "Yahoo Finance ^NDX history", "url": "https://finance.yahoo.com/quote/%5ENDX/history/"},
+    {"metric": "Philadelphia Semiconductor Index (SOX) close (change computed from Dec 23 close 9,831.27); SOX -4.4% for the week", "value": 9743.25, "change_pct": -0.90, "as_of_ist": "2026-12-24T23:30:00+05:30", "data_type": "close", "source": "Yahoo Finance ^SOX history", "url": "https://finance.yahoo.com/quote/%5ESOX/history/"},
+    {"metric": "CBOE VIX close (change in index points vs 15.68 on Dec 23; single source, Yahoo timestamp ambiguous)", "value": 14.82, "change_pct": -0.86, "as_of_ist": "2026-12-24T23:30:00+05:30", "data_type": "close", "source": "Yahoo Finance ^VIX history", "url": "https://finance.yahoo.com/quote/%5EVIX/history/"},
+    {"metric": "S&P 500 futures (ES Mar 27) overnight", "value": 7466.25, "change_pct": -0.37, "as_of_ist": "2026-12-28T07:26:00+05:30", "data_type": "delayed", "source": "Yahoo Finance ES=F (CME delayed)", "url": "https://finance.yahoo.com/quote/ES%3DF/"},
+    {"metric": "Nasdaq 100 futures (NQ Mar 27) overnight", "value": 28028.25, "change_pct": -0.86, "as_of_ist": "2026-12-28T07:26:00+05:30", "data_type": "delayed", "source": "Yahoo Finance NQ=F (CME delayed)", "url": "https://finance.yahoo.com/quote/NQ%3DF/"},
+    {"metric": "Dow futures (YM Mar 27) overnight", "value": 50815.00, "change_pct": -0.13, "as_of_ist": "2026-12-28T07:26:00+05:30", "data_type": "delayed", "source": "Yahoo Finance YM=F (CME delayed)", "url": "https://finance.yahoo.com/quote/YM%3DF/"},
+    {"metric": "SPY ETF close (sector proxy: all 11 sector funds up; XLC +1.2%, financials +1.0%, health care +1.0%, XLK +0.4% smallest gain)", "value": 740.23, "change_pct": 0.8, "as_of_ist": "2026-12-24T23:30:00+05:30", "data_type": "close", "source": "Unusual Whales", "url": "https://unusualwhales.com/news/stock-market-close-christmas-eve-trade-truce-2026-12-24"},
+    {"metric": "Infosys ADR (INFY) close (change computed from Dec 23 close 11.97)", "value": 11.93, "change_pct": -0.33, "as_of_ist": "2026-12-24T23:30:00+05:30", "data_type": "close", "source": "Yahoo Finance INFY history", "url": "https://finance.yahoo.com/quote/INFY/history/"},
+    {"metric": "Wipro ADR (WIT) close", "value": 2.05, "change_pct": -1.44, "as_of_ist": "2026-12-24T23:30:00+05:30", "data_type": "close", "source": "Yahoo Finance WIT history", "url": "https://finance.yahoo.com/quote/WIT/history/"},
+    {"metric": "HDFC Bank ADR (HDB) close", "value": 28.16, "change_pct": -0.25, "as_of_ist": "2026-12-24T23:30:00+05:30", "data_type": "close", "source": "Yahoo Finance HDB history", "url": "https://finance.yahoo.com/quote/HDB/history/"},
+    {"metric": "ICICI Bank ADR (IBN) close", "value": 37.10, "change_pct": 0.76, "as_of_ist": "2026-12-24T23:30:00+05:30", "data_type": "close", "source": "Yahoo Finance IBN history", "url": "https://finance.yahoo.com/quote/IBN/history/"},
+    {"metric": "Dr Reddy's ADR (RDY) close", "value": 14.64, "change_pct": -0.68, "as_of_ist": "2026-12-24T23:30:00+05:30", "data_type": "close", "source": "Yahoo Finance RDY history", "url": "https://finance.yahoo.com/quote/RDY/history/"}
+  ],
+  "india_read_through": "Cash close was a thin, low-volume half-day gain, but futures have reversed lower, which carries more weight. Nifty IT: Nasdaq 100 futures -0.9%, SOX -0.9% and weak IT ADRs (INFY -0.3%, WIT -1.4%) point to a soft start for IT. Private banks: HDB -0.25% and IBN +0.76% net to a roughly flat read, with IBN mildly supportive. Pharma: RDY -0.7%, a mild negative. Risk appetite is steady (VIX near 14.8, lowest since late September), but futures weakness tempers it. Dec 24 ADR closes are already about 2 sessions old, so GIFT Nifty may have priced part of this; compare it before acting.",
+  "sectors_positive": ["Communication services", "Financials", "Health care", "Real estate"],
+  "sectors_negative": ["Semiconductors (SOX -0.9%, -4.4% for the week)", "Indian IT ADRs (INFY, WIT)"],
+  "risks": [
+    "Futures at 07:26 IST are from a thin Sunday-evening session after a holiday and can fade or reverse by the US open; the cause of the Nasdaq futures drop was not found.",
+    "Yahoo futures pages show internal inconsistencies (market-open vs closed banner, stale last-price fields); headline quote and change used.",
+    "conflict: VIX close 14.82 (Yahoo Finance, Dec 24 12:15 CST stamp) vs 14.83 (secondary report, Dec 24); immaterial difference.",
+    "conflict: S&P 500 close 7430.93 (AP via La Nacion) vs 7431.08 (investinglive, 18:10 GMT Dec 24); immaterial difference.",
+    "Brent crude rose 3.6% to $93.90 on Dec 22 on Hormuz tanker attacks (MarketCalls, Dec 24 report); an oil spike is a risk for India.",
+    "Sector figures are ETF-based from one source; sources disagree slightly on exact sector percentages.",
+    "Chip volatility is high: SOX has moved 5% or more in a day 33 times in 2026."
+  ],
+  "missing_data": [
+    "Dow, S&P and Nasdaq 100 futures are delayed Yahoo/CME quotes only; no second source found",
+    "Nasdaq 100 and SOX percent changes were computed from two closes on the same Yahoo page; no published percent change found",
+    "Sector index moves for energy and technology from an official sector index: only ETF-based data from one source (energy figure not isolated)",
+    "stooq.com 503; techflowpost.com 403; businesstoday.com.my 403; marketcalls 28 Dec report 404 (not yet published)"
+  ]
+}

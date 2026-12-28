@@ -1,0 +1,94 @@
+{
+  "agent": "asia-markets",
+  "generated_at_ist": "2026-12-28T07:40:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "Asia mostly lower in early trade (Kospi about -1.2%, Hang Seng about -0.7%, Nikkei about -0.4%), mainland flat, ASX closed; thin single-source data.",
+  "evidence": [
+    {
+      "metric": "Nikkei 225 change at open (level not available; single source)",
+      "value": null,
+      "change_pct": -0.47,
+      "as_of_ist": "2026-12-28T07:20:00+05:30",
+      "data_type": "live",
+      "source": "CNBC live blog (page last updated Dec 27 8:50 PM EST; item times only 'hours ago', so as-of is approximate)",
+      "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "Nikkei 225 previous close (Friday)",
+      "value": 60245.04,
+      "change_pct": null,
+      "as_of_ist": "2026-12-25T15:30:00+05:30",
+      "data_type": "close",
+      "source": "CNBC live blog (single source; close time approximate)",
+      "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "Kospi change at open (level not available; single source)",
+      "value": null,
+      "change_pct": -1.18,
+      "as_of_ist": "2026-12-28T07:20:00+05:30",
+      "data_type": "live",
+      "source": "CNBC live blog (item time approximate; an earlier item showed -1.32% at open)",
+      "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "Hang Seng change (level not available; single source)",
+      "value": null,
+      "change_pct": -0.69,
+      "as_of_ist": "2026-12-28T07:20:00+05:30",
+      "data_type": "live",
+      "source": "CNBC live blog (item time approximate)",
+      "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "Hang Seng previous close",
+      "value": 22697.41,
+      "change_pct": null,
+      "as_of_ist": "2026-12-25T13:30:00+05:30",
+      "data_type": "close",
+      "source": "CNBC live blog (single source; close time approximate)",
+      "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "Kosdaq change at open (single source)",
+      "value": null,
+      "change_pct": -0.89,
+      "as_of_ist": "2026-12-28T07:20:00+05:30",
+      "data_type": "live",
+      "source": "CNBC live blog (item time approximate)",
+      "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+    },
+    {
+      "metric": "CSI 300 described as little changed (no figure; single source)",
+      "value": null,
+      "change_pct": null,
+      "as_of_ist": "2026-12-28T07:20:00+05:30",
+      "data_type": "live",
+      "source": "CNBC live blog (item time approximate)",
+      "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+    }
+  ],
+  "india_read_through": "Region-wide mild risk-off led by Korea tech (Kospi) and Hong Kong, with Japan modestly lower and mainland flat. This is a mild negative for EM foreign flows and for Indian IT and electronics via Korea and Taiwan sentiment. China is flat, so there is no clear metals signal. Holiday-thinned trading (ASX closed) lowers the weight of the move.",
+  "sectors_positive": [],
+  "sectors_negative": ["IT", "Electronics"],
+  "risks": [
+    "Data is from one source (CNBC blog) with approximate item times and no index levels for most markets.",
+    "conflict: Kospi change -1.32% (CNBC, at open) vs -1.18% (CNBC, later item); Nikkei -0.36% vs -0.47%. Not material to the signal.",
+    "Unverified: investing.com major-indices page showed Nikkei 60,032.50 (-0.35%), Kospi 5,180.03 (-1.27%), Hang Seng 22,456.00 (-1.06%), Shanghai 3,551.34 (-0.18%), Taiex 37,522.32 (-1.36%). Its timestamps (21:03, 20:43) had no date or timezone and the page says it is not necessarily real-time, so it was left out of evidence. Direction broadly agrees with CNBC.",
+    "Holiday-thinned session around Christmas week; moves may be exaggerated or unrepresentative."
+  ],
+  "missing_data": [
+    "TOPIX: only described as little changed, no figure",
+    "Hang Seng Tech: not found",
+    "Shanghai Composite: no verified figure for Dec 28",
+    "CSI 300: no figure",
+    "Taiex: no verified figure (only an undated investing.com snapshot)",
+    "Straits Times Index: not found",
+    "ASX 200: market closed for holiday (CNBC)",
+    "Index levels for Nikkei, Kospi and Hang Seng live values: not found",
+    "Exchange sites (jpx, hkex, krx, sse, twse) were not queried; only CNBC and investing.com via web fetch",
+    "cnbc.com/world-markets page returned only stale headlines (May-June 2026)"
+  ]
+}
