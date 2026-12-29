@@ -1,0 +1,37 @@
+{
+  "agent": "fx-rates",
+  "generated_at_ist": "2026-12-29T07:55:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "Rupee near a 4-week low around 93.5 per dollar with US 10-year at 5.06% and rising, while DXY is flat near 106.4; mildly bearish for FPI flows.",
+  "evidence": [
+    {"metric": "USD/INR spot (single source)", "value": 93.4926, "change_pct": 0.01, "as_of_ist": "2026-12-29 (time not stated; fetched ~07:50 IST)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/india/currency"},
+    {"metric": "US Dollar Index DXY (single source)", "value": 106.364, "change_pct": -0.05, "as_of_ist": "2026-12-29 (time not stated; fetched ~07:50 IST)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/united-states/currency"},
+    {"metric": "USD/JPY (single source)", "value": 162.671, "change_pct": -0.03, "as_of_ist": "2026-12-29 (time not stated; fetched ~07:50 IST)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/japan/currency"},
+    {"metric": "US 10-year Treasury yield (single source; change is +0.027 pp, about 2.7 bp)", "value": 5.056, "change_pct": null, "as_of_ist": "2026-12-29 (time not stated; fetched ~07:50 IST)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/united-states/government-bond-yield"},
+    {"metric": "US 2-year Treasury yield (single source; change is about +2 bp)", "value": 4.88, "change_pct": null, "as_of_ist": "2026-12-29 (time not stated; fetched ~07:50 IST)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/united-states/2-year-note-yield"},
+    {"metric": "India 10-year G-sec yield (single source; change is about +2 bp)", "value": 7.27, "change_pct": null, "as_of_ist": "2026-12-28 (close, time not stated)", "data_type": "close", "source": "Trading Economics", "url": "https://tradingeconomics.com/india/government-bond-yield"},
+    {"metric": "RBI repo rate after 2026-12-04 decision, a 50 bp hike from 5.50% (single source; stance not stated)", "value": 6.0, "change_pct": null, "as_of_ist": "2026-12-04 (decision date)", "data_type": "close", "source": "Trading Economics", "url": "https://tradingeconomics.com/india/interest-rate"}
+  ],
+  "india_read_through": "FPI flows: a rupee at a 4-week low with US 10-year above 5% and a firm dollar raises hedging costs and the pull of US assets, which supports outflows. Rate-sensitive sectors (banks, NBFCs, realty, autos): India 10-year at 7.27% and a 6.00% repo after a 50 bp hike are headwinds for funding costs and credit demand, though day-on-day moves are small. Exporters: a weaker rupee helps IT and pharma earnings. Net effect on the Nifty is mildly negative. Day-on-day moves are small (USD/INR +0.01%, US 10-year +2.7 bp), so the call is low confidence.",
+  "sectors_positive": ["IT", "Pharma"],
+  "sectors_negative": ["Banks", "NBFCs", "Realty", "Autos", "Oil marketing and import-heavy sectors"],
+  "risks": [
+    "Trading Economics narrative says rupee was near 93.2 on Dec 28 and the table shows 93.4926 on Dec 29; likely timing difference, not a true conflict.",
+    "Fed policy decision due Wednesday could move the dollar and yields.",
+    "Geopolitical risk (US strike on Cuba, US-China trade tensions) is driving safe-haven dollar demand.",
+    "Possible RBI intervention was suggested by dollar sales from state-run banks on Dec 24 (Trading Economics, unconfirmed by a primary source).",
+    "All values come from one aggregator (Trading Economics), with no explicit timestamps."
+  ],
+  "missing_data": [
+    "USD/CNH: not found in any source tried",
+    "USD/INR NDF: not found",
+    "RBI reference rate (rbi.org.in) and FBIL: not fetched; Trading Economics used instead",
+    "US Treasury par yield curve (home.treasury.gov): table did not load, no values",
+    "India 10-year from CCIL: not fetched",
+    "nasdaq.com article fetch returned 503",
+    "RBI policy stance for the December 2026 decision: not stated on the source page",
+    "Reputable reported RBI FX intervention: none confirmed"
+  ]
+}

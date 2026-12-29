@@ -1,0 +1,52 @@
+{
+  "agent": "gift-nifty-tracker",
+  "generated_at_ist": "2026-12-29T07:40:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "GIFT Nifty 25,392.50 is about flat (+1.85 pts, +0.01%) versus the Nifty 50 close of 25,390.65, so it points to a flat open, from single-source data.",
+  "evidence": [
+    {
+      "metric": "GIFT Nifty last price (near-month, expiry 29 Dec 2026; single source)",
+      "value": 25392.5,
+      "change_pct": -0.16,
+      "as_of_ist": "2026-12-29T07:35:00+05:30",
+      "data_type": "delayed",
+      "source": "Nifty Trader (latest public snapshot)",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    },
+    {
+      "metric": "Nifty 50 previous close, 28 Dec 2026 (single source, not NSE direct)",
+      "value": 25390.65,
+      "change_pct": 0.44,
+      "as_of_ist": "2026-12-28T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Oquilia",
+      "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-28-december-2026"
+    },
+    {
+      "metric": "Implied gap: GIFT Nifty minus previous Nifty close (points)",
+      "value": 1.85,
+      "change_pct": 0.007,
+      "as_of_ist": "2026-12-29T07:35:00+05:30",
+      "data_type": "delayed",
+      "source": "Computed from the two items above",
+      "url": "https://www.niftytrader.in/gift-nifty-live"
+    }
+  ],
+  "india_read_through": "The implied Nifty 50 opening gap is flat, about +2 points (+0.01%). The contract expires on 29 Dec, so the basis should be near zero and no adjustment is applied. The adjusted gap is within +/-0.15%, which scores 0. A flat open is likely to be set by cash-market flows, not by the GIFT Nifty signal. Whether the gap holds into the cash session cannot be judged, because there is no overnight range to compare against.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: previous close 25,432 (Nifty Trader, GIFT page, 2026-12-29 07:35) vs 25,390.65 (Oquilia, 2026-12-28 close). The Nifty Trader figure is probably the GIFT Nifty previous settlement, not the Nifty 50 close, and I used the Oquilia close for the gap. It was not verified against NSE.",
+    "The snapshot is labelled public and possibly not live, and its session status reads 'Closed'. The price may be stale or delayed.",
+    "The contract expires on 29 Dec 2026. A roll to the next month would change the premium, so the contract is unclear.",
+    "The overnight high/low and the level at the US close were not found, so held-or-faded could not be assessed and no fade adjustment was made."
+  ],
+  "missing_data": [
+    "GIFT Nifty overnight high/low and US-close level: not available from the sources reached",
+    "NSE official Nifty 50 close for 28 Dec 2026: nseindia.com not reached, so a secondary source was used",
+    "NSE IX official GIFT Nifty quote: not reached, so the price is from a single aggregator",
+    "Session status: unconfirmed, because the page shows 'Closed' while its stated schedule has Session 1 running 06:30 to 15:40 IST"
+  ]
+}

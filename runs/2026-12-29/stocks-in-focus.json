@@ -1,0 +1,24 @@
+{
+  "agent": "stocks-in-focus",
+  "generated_at_ist": "2026-12-29T08:00:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No dated, sourced catalysts for 29 Dec 2026 could be found, so no stocks or sectors are listed.",
+  "evidence": [],
+  "india_read_through": "No stock-level or sector-level read-through can be given. No sourced 28 Dec 2026 close data or overnight catalysts were found.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [],
+  "missing_data": [
+    "Previous session (28 Dec 2026) Nifty 50 gainers and losers: web search returned only mid-December 2026 closing reports and unrelated years",
+    "28 Dec 2026 sector index performance, F&O build-up, 52-week highs and lows, bulk and block deals: not found",
+    "Overnight global cues (Indian ADRs, US tech, Brent, LME metals) for 28-29 Dec 2026: not searched successfully",
+    "Indian company filings and announcements since 15:30 IST on 28 Dec 2026, and results due 29 Dec 2026: not found",
+    "'Stocks to watch' pages for 29 Dec 2026: search returned only US lists, and economictimes.indiatimes.com, livemint.com and moneycontrol.com are blocked for search",
+    "kotakneo.com market-news 403, business-standard.com topic page 403",
+    "nseindia.com and bseindia.com filings not attempted through search; no usable results to fetch"
+  ],
+  "stocks": [],
+  "india_headlines": []
+}

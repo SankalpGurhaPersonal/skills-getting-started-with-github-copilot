@@ -1,0 +1,126 @@
+{
+  "agent": "institutional-flows",
+  "generated_at_ist": "2026-12-29T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "FIIs sold about Rs 12,507 cr over the last 5 sessions and DIIs absorbed all of it (+Rs 12,916 cr), but FII index futures net short widened to 1.16 lakh contracts, so the read is mixed.",
+  "evidence": [
+    {
+      "metric": "FII/FPI net cash provisional, 28 Dec (single source)",
+      "value": 1297.94,
+      "change_pct": null,
+      "as_of_ist": "2026-12-28T18:00:00+05:30",
+      "data_type": "close",
+      "source": "Tapetide FII/DII flows report (aggregator of exchange provisional data)",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12.md"
+    },
+    {
+      "metric": "DII net cash provisional, 28 Dec (single source)",
+      "value": -441.85,
+      "change_pct": null,
+      "as_of_ist": "2026-12-28T18:00:00+05:30",
+      "data_type": "close",
+      "source": "Tapetide FII/DII flows report (aggregator of exchange provisional data)",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12.md"
+    },
+    {
+      "metric": "FII/FPI net cash provisional, last 5 sessions 21-28 Dec, sum of daily values (single source)",
+      "value": -12506.86,
+      "change_pct": null,
+      "as_of_ist": "2026-12-28T18:00:00+05:30",
+      "data_type": "close",
+      "source": "Tapetide FII/DII flows report (aggregator of exchange provisional data)",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12.md"
+    },
+    {
+      "metric": "DII net cash provisional, last 5 sessions 21-28 Dec, sum of daily values (single source)",
+      "value": 12915.93,
+      "change_pct": null,
+      "as_of_ist": "2026-12-28T18:00:00+05:30",
+      "data_type": "close",
+      "source": "Tapetide FII/DII flows report (aggregator of exchange provisional data)",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12.md"
+    },
+    {
+      "metric": "FII/FPI net cash provisional, December month-to-date, 19 sessions (single source)",
+      "value": -3366.77,
+      "change_pct": null,
+      "as_of_ist": "2026-12-28T18:00:00+05:30",
+      "data_type": "close",
+      "source": "Tapetide FII/DII flows report (aggregator of exchange provisional data)",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12.md"
+    },
+    {
+      "metric": "DII net cash provisional, December month-to-date, 19 sessions (single source)",
+      "value": 37721.81,
+      "change_pct": null,
+      "as_of_ist": "2026-12-28T18:00:00+05:30",
+      "data_type": "close",
+      "source": "Tapetide FII/DII flows report (aggregator of exchange provisional data)",
+      "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12.md"
+    },
+    {
+      "metric": "FII index futures net position, contracts (long 52,097, short 1,68,100) (single source)",
+      "value": -116003,
+      "change_pct": null,
+      "as_of_ist": "2026-12-28T18:00:00+05:30",
+      "data_type": "close",
+      "source": "Tapetide participant-wise open interest (NSE participant-wise OI); change vs 24 Dec is -4,746 contracts (long +3,024, short +7,770)",
+      "url": "https://tapetide.com/insight/participant-wise-open-interest.md"
+    },
+    {
+      "metric": "DII index futures net position, contracts (long 41,666, short 27,557) (single source)",
+      "value": 14109,
+      "change_pct": null,
+      "as_of_ist": "2026-12-28T18:00:00+05:30",
+      "data_type": "close",
+      "source": "Tapetide participant-wise open interest (NSE participant-wise OI); change vs 24 Dec is +567 contracts",
+      "url": "https://tapetide.com/insight/participant-wise-open-interest.md"
+    },
+    {
+      "metric": "Pro index futures net position, contracts (long 42,290, short 60,780) (single source)",
+      "value": -18490,
+      "change_pct": null,
+      "as_of_ist": "2026-12-28T18:00:00+05:30",
+      "data_type": "close",
+      "source": "Tapetide participant-wise open interest (NSE participant-wise OI); change vs 24 Dec is +5,676 contracts",
+      "url": "https://tapetide.com/insight/participant-wise-open-interest.md"
+    },
+    {
+      "metric": "Client index futures net position, contracts (long 1,86,956, short 66,572) (single source)",
+      "value": 120384,
+      "change_pct": null,
+      "as_of_ist": "2026-12-28T18:00:00+05:30",
+      "data_type": "close",
+      "source": "Tapetide participant-wise open interest (NSE participant-wise OI); change vs 24 Dec is -1,497 contracts",
+      "url": "https://tapetide.com/insight/participant-wise-open-interest.md"
+    },
+    {
+      "metric": "FII index options net contracts: calls long 7,34,802 / short 9,08,317 (net -1,73,515); puts long 9,88,027 / short 7,53,159 (net +2,34,868) (single source)",
+      "value": -173515,
+      "change_pct": null,
+      "as_of_ist": "2026-12-28T18:00:00+05:30",
+      "data_type": "close",
+      "source": "Tapetide participant-wise open interest (NSE participant-wise OI); value shown is net calls",
+      "url": "https://tapetide.com/insight/participant-wise-open-interest.md"
+    }
+  ],
+  "india_read_through": "Large caps: FIIs have been net sellers in the last week, including two big sell days (21 Dec -9,430 cr, 22 Dec -2,534 cr), but DIIs have taken the other side, so index heavyweights are supported rather than under pressure. December FII selling is only -3,367 cr month to date, so it is not heavy. Private banks: they are FII-heavy, so they are the most exposed to the widening FII index futures net short (-1.16 lakh contracts, shorts up 7,770 in one session). FII net long in puts and net short in calls suggests hedging or a cautious tilt. DII support limits downside. Rupee: FII cash flows were mixed (+1,298 cr on 28 Dec) with no sustained outflow, so there is no strong cash-flow pressure on INR. The growing futures short is a risk to the rupee if it turns into cash selling.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "NSE provisional data is provisional and can be revised in the final figures.",
+    "Single source: all flow and OI figures come from Tapetide, a secondary aggregator. NSE and NSDL pages were not fetched directly, so figures were not cross-checked.",
+    "Latest cash figures are for 28 Dec. The 29 Dec provisional data is published after the close, so it is not available yet. Futures OI is also as of 28 Dec close.",
+    "The 5-session total is my sum of the daily values from the Tapetide table. One session (21 Dec, -9,430 cr) drives most of the FII selling.",
+    "conflict: FII Dec MTD -3,367 cr (Tapetide, through 28 Dec) vs -2,824 cr (Craytheon via search summary, no date given); the dates differ, so this may not be a real conflict.",
+    "FII index futures net short of 1.16 lakh and rising could add pressure on a rally failure, or lead to a short-covering squeeze if the market rises."
+  ],
+  "missing_data": [
+    "NSE provisional cash page (nseindia.com) and NSDL FPI data not fetched directly: only the Tapetide aggregator was used",
+    "Change in FII index futures positioning over multiple sessions and previous-day long/short for DII, Pro and Client futures: source gives only the change vs 24 Dec for futures net",
+    "Previous-day change in index options open interest: source does not provide it",
+    "29 Dec provisional cash flows: not yet published at run time"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "agent": "india-technicals",
+  "generated_at_ist": "2026-12-29T07:55:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Nifty closed at its day high 25,390.65 (+0.44%) but breadth was weak (A/D 0.58) and smallcaps fell; no DMA or RSI data found, so the read is neutral.",
+  "evidence": [
+    {"metric": "Nifty 50 previous session open (single source)", "value": 25280.80, "change_pct": null, "as_of_ist": "2026-12-28T15:30:00+05:30", "data_type": "close", "source": "Oquilia closing report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-28-december-2026"},
+    {"metric": "Nifty 50 previous session high (single source)", "value": 25390.65, "change_pct": null, "as_of_ist": "2026-12-28T15:30:00+05:30", "data_type": "close", "source": "Oquilia closing report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-28-december-2026"},
+    {"metric": "Nifty 50 previous session low (single source)", "value": 25163.55, "change_pct": null, "as_of_ist": "2026-12-28T15:30:00+05:30", "data_type": "close", "source": "Oquilia closing report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-28-december-2026"},
+    {"metric": "Nifty 50 previous session close (single source)", "value": 25390.65, "change_pct": 0.44, "as_of_ist": "2026-12-28T15:30:00+05:30", "data_type": "close", "source": "Oquilia closing report (matches gift-nifty-tracker close)", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-28-december-2026"},
+    {"metric": "Nifty Bank previous session high (single source; open not published)", "value": 63404.55, "change_pct": null, "as_of_ist": "2026-12-28T15:30:00+05:30", "data_type": "close", "source": "Oquilia closing report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-28-december-2026"},
+    {"metric": "Nifty Bank previous session low (single source)", "value": 62438.30, "change_pct": null, "as_of_ist": "2026-12-28T15:30:00+05:30", "data_type": "close", "source": "Oquilia closing report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-28-december-2026"},
+    {"metric": "Nifty Bank previous session close (single source)", "value": 63391.75, "change_pct": 0.66, "as_of_ist": "2026-12-28T15:30:00+05:30", "data_type": "close", "source": "Oquilia closing report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-28-december-2026"},
+    {"metric": "Nifty Midcap 100 close (single source; H 61084.40, L 60444.80)", "value": 61081.35, "change_pct": 0.35, "as_of_ist": "2026-12-28T15:30:00+05:30", "data_type": "close", "source": "Oquilia closing report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-28-december-2026"},
+    {"metric": "Nifty Smallcap 100 close (single source; H 19742.75, L 19496.85)", "value": 19667.70, "change_pct": -0.38, "as_of_ist": "2026-12-28T15:30:00+05:30", "data_type": "close", "source": "Oquilia closing report", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-28-december-2026"},
+    {"metric": "NSE EQ advance-decline: 1030 advanced / 1762 declined / 42 unchanged; ratio 0.58 (ratio calculated as 1030/1762; single source)", "value": 0.58, "change_pct": null, "as_of_ist": "2026-12-28T15:30:00+05:30", "data_type": "close", "source": "Oquilia closing report; ratio calculated", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-28-december-2026"},
+    {"metric": "Nifty classic pivot P (calculated from H 25390.65, L 25163.55, C 25390.65)", "value": 25314.95, "change_pct": null, "as_of_ist": "2026-12-28T15:30:00+05:30", "data_type": "close", "source": "Calculated: P=(H+L+C)/3 from Oquilia OHLC", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-28-december-2026"},
+    {"metric": "Nifty R1 (calculated: 2P-L)", "value": 25466.35, "change_pct": null, "as_of_ist": "2026-12-28T15:30:00+05:30", "data_type": "close", "source": "Calculated from Oquilia OHLC", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-28-december-2026"},
+    {"metric": "Nifty R2 (calculated: P+(H-L), range 227.10)", "value": 25542.05, "change_pct": null, "as_of_ist": "2026-12-28T15:30:00+05:30", "data_type": "close", "source": "Calculated from Oquilia OHLC", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-28-december-2026"},
+    {"metric": "Nifty S1 (calculated: 2P-H)", "value": 25239.25, "change_pct": null, "as_of_ist": "2026-12-28T15:30:00+05:30", "data_type": "close", "source": "Calculated from Oquilia OHLC", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-28-december-2026"},
+    {"metric": "Nifty S2 (calculated: P-(H-L))", "value": 25087.85, "change_pct": null, "as_of_ist": "2026-12-28T15:30:00+05:30", "data_type": "close", "source": "Calculated from Oquilia OHLC", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-28-december-2026"},
+    {"metric": "Bank Nifty classic pivot P (calculated from H 63404.55, L 62438.30, C 63391.75)", "value": 63078.20, "change_pct": null, "as_of_ist": "2026-12-28T15:30:00+05:30", "data_type": "close", "source": "Calculated from Oquilia OHLC", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-28-december-2026"},
+    {"metric": "Bank Nifty R1 (calculated)", "value": 63718.10, "change_pct": null, "as_of_ist": "2026-12-28T15:30:00+05:30", "data_type": "close", "source": "Calculated from Oquilia OHLC", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-28-december-2026"},
+    {"metric": "Bank Nifty R2 (calculated, range 966.25)", "value": 64044.45, "change_pct": null, "as_of_ist": "2026-12-28T15:30:00+05:30", "data_type": "close", "source": "Calculated from Oquilia OHLC", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-28-december-2026"},
+    {"metric": "Bank Nifty S1 (calculated)", "value": 62751.85, "change_pct": null, "as_of_ist": "2026-12-28T15:30:00+05:30", "data_type": "close", "source": "Calculated from Oquilia OHLC", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-28-december-2026"},
+    {"metric": "Bank Nifty S2 (calculated)", "value": 62111.95, "change_pct": null, "as_of_ist": "2026-12-28T15:30:00+05:30", "data_type": "close", "source": "Calculated from Oquilia OHLC", "url": "https://www.oquilia.com/news/stock-market-today-nifty-50-closing-28-december-2026"}
+  ],
+  "india_read_through": "Nifty: pivot 25,315 and S1 25,239 are the first supports; the 25,163.55 session low is the key floor and a close below it would open S2 25,088 and the 25,200 to 25,250 zone seen as support earlier in the month. Above, the 25,390.65 prior high/close is the first hurdle, with R1 25,466 and R2 25,542; a break above R1 would signal a recovery toward the 25,526 to 25,562 area of 21-23 Dec. Bank Nifty: pivot 63,078, S1 62,752, S2 62,112; R1 63,718, R2 64,044. Holding above 63,405 (prior high) would show banks leading; a slide below 62,752 would erase the last session's gains. Closing at the day high is constructive, but breadth (0.58) and smallcap weakness limit conviction. Without 20/50/200 DMA and RSI values, the trend read cannot be scored above neutral.",
+  "sectors_positive": ["Banks (Nifty Bank +0.66%)"],
+  "sectors_negative": ["Smallcaps (Nifty Smallcap 100 -0.38%)"],
+  "risks": [
+    "single source: all OHLC, breadth and index data come from Oquilia; Nifty close corroborated only by gift-nifty-tracker (25,390.65)",
+    "Sensex OHLC not found; DMAs, RSI and MACD not found, so trend scoring rules could not be applied",
+    "Nifty closed on its session high, so there is no upper wick; next-day gap and profit-booking risk is unquantified",
+    "Weak breadth (1,030 advances vs 1,762 declines) against an index gain suggests narrow, large-cap-led participation",
+    "Year-end thin volumes"
+  ],
+  "missing_data": [
+    "Sensex previous session OHLC: not in Oquilia report; searches returned only earlier-date values (e.g. 24 Dec close 82,179.20 from a StockGro post, not the 28 Dec session)",
+    "Bank Nifty, Midcap 100, Smallcap 100 open: not published in the source",
+    "20, 50 and 200 day moving averages for Nifty, Sensex, Bank Nifty: not found in any source",
+    "RSI(14) and MACD: not found in any source",
+    "Published support and resistance levels for 28 Dec session: only calculated pivots available",
+    "Midcap and Smallcap trend beyond one-day change: no multi-day series found",
+    "Not attempted directly: nseindia.com, investing.com, moneycontrol, economictimes, Google Finance, Yahoo (no fetch of those pages made; web search surfaced no 28 Dec 2026 results)"
+  ]
+}

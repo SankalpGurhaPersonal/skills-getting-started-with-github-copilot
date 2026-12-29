@@ -1,0 +1,87 @@
+{
+  "agent": "sector-rotation",
+  "generated_at_ist": "2026-12-29T07:55:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Sector map is low-confidence: no Dec 28 India or US closes found; elevated US 10y (~5%) and Brent (~$88-90) lean against rate-sensitives and OMCs, Nasdaq strength mildly supports IT.",
+  "evidence": [
+    {
+      "metric": "Nasdaq Composite close (Dec 24 US session, latest found; single source via search summary)",
+      "value": 25187.15,
+      "change_pct": 0.63,
+      "as_of_ist": "2026-12-25T01:30:00+05:30",
+      "data_type": "close",
+      "source": "Anadolu / Global News via web search summary (stale: not Dec 28)",
+      "url": "https://aa.com.tr/en/economy/us-stocks-close-higher-in-shortened-pre-christmas-session/4170535"
+    },
+    {
+      "metric": "Brent crude (Dec 24, single source; Anadolu intraday showed 90.67)",
+      "value": 87.87,
+      "change_pct": -0.7,
+      "as_of_ist": "2026-12-25T00:00:00+05:30",
+      "data_type": "close",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/12206125/stock-markets-wall-street-christmas/"
+    },
+    {
+      "metric": "US 10-year Treasury yield % (Dec 21 US session; stale)",
+      "value": 5.01,
+      "change_pct": null,
+      "as_of_ist": "2026-12-22T02:00:00+05:30",
+      "data_type": "close",
+      "source": "CommBank newsroom (AAP wrap)",
+      "url": "https://www.commbank.com.au/articles/newsroom/2026/12/wall-street-longest-winning-streak-since-october.html"
+    },
+    {
+      "metric": "Nifty 50 close (Dec 24; IT, FMCG, realty laggards; banks cushioned) - stale",
+      "value": 25280.40,
+      "change_pct": -0.96,
+      "as_of_ist": "2026-12-24T17:13:00+05:30",
+      "data_type": "close",
+      "source": "Business Today",
+      "url": "https://businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-tumble-nearly-1-as-santa-rally-hopes-fade-whats-weighing-on-d-street-575575-2026-12-24"
+    }
+  ],
+  "india_read_through": "Likely relative leaders: IT (Nasdaq up, oversold after Dec 24 lag) and upstream energy (Brent near $88-90). Likely laggards: oil marketing companies (margin pressure from Brent near $90) and rate-sensitives realty and NBFCs (US 10y near 5%). Other sectors lack a fresh sourced cue and are neutral. All cues are stale by 1-3 sessions, so treat as context only.",
+  "sectors_positive": [
+    "IT: Nasdaq Composite +0.63% to 25,187.15 on Dec 24 and IT lagged in India on Dec 24, mean-reversion possible (low)",
+    "energy (upstream): Brent ~$87.87-90.61 supports realisations (low)"
+  ],
+  "sectors_negative": [
+    "oil marketing companies: Brent ~$88-90 elevated, margin and rupee concern (medium)",
+    "realty: US 10y at 5.01% and realty a Dec 24 laggard (low)",
+    "banks: US 10y at 5.01%, though banks cushioned the Dec 24 fall (low)"
+  ],
+  "risks": [
+    "neutral: financials (NBFCs/insurers) - no direct cue, rate pressure offsets (low)",
+    "neutral: auto - no sourced cue (low)",
+    "neutral: pharma - no ADR or FDA cue found (low)",
+    "neutral: metals - copper $5.48 on Dec 21 only, stale, no China cue found (low)",
+    "neutral: FMCG - Dec 24 laggard, no fresh cue (low)",
+    "neutral: defence - no cue found (low)",
+    "conflict: Brent 87.87 (Global News, Dec 24 close) vs 90.67 (Anadolu, 1830 GMT intraday Dec 24); timing difference",
+    "All numbers are stale: no Dec 28 US or Indian close found; search results mixed 2025 and 2026 dates",
+    "Other agent reports not read (run concurrently)"
+  ],
+  "missing_data": [
+    "Dec 28 NSE sector index closes: not found",
+    "Dec 28 US close, SOX, Infosys/Wipro/HDFC Bank/ICICI Bank/Dr Reddy's ADRs: not found",
+    "LME copper/aluminium current, China policy news: not found",
+    "US bank indices, European banks: not found",
+    "Direct fetches of investing.com, reuters, niftyindices not attempted (time)"
+  ],
+  "sector_map": [
+    {"sector": "IT", "cue": "Nasdaq +0.63% (Dec 24); IT lagged Dec 24", "direction": "positive", "confidence": "low", "evidence_ref": "Nasdaq Composite close"},
+    {"sector": "banks", "cue": "US 10y 5.01%", "direction": "negative", "confidence": "low", "evidence_ref": "US 10-year Treasury yield"},
+    {"sector": "financials", "cue": "rate pressure, no direct cue", "direction": "neutral", "confidence": "low", "evidence_ref": "US 10-year Treasury yield"},
+    {"sector": "auto", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "pharma", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "metals", "cue": "copper $5.48 Dec 21, stale", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "energy", "cue": "Brent ~$87.87", "direction": "positive", "confidence": "low", "evidence_ref": "Brent crude"},
+    {"sector": "oil marketing companies", "cue": "Brent ~$88-90", "direction": "negative", "confidence": "medium", "evidence_ref": "Brent crude"},
+    {"sector": "FMCG", "cue": "Dec 24 laggard, no fresh cue", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty 50 close"},
+    {"sector": "realty", "cue": "US 10y 5.01%; Dec 24 laggard", "direction": "negative", "confidence": "low", "evidence_ref": "US 10-year Treasury yield"},
+    {"sector": "defence", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": null}
+  ]
+}

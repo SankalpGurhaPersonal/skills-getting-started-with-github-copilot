@@ -1,0 +1,74 @@
+{
+  "agent": "asia-markets",
+  "generated_at_ist": "2026-12-29T07:50:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "Asia mildly positive: Nikkei +0.78% and Hang Seng +0.89% higher, Shanghai and ASX slightly lower, all from a single CFD-based source without exact timestamps.",
+  "evidence": [
+    {
+      "metric": "Nikkei 225 (CFD-based, single source, time of day not stated)",
+      "value": 60417.00,
+      "change_pct": 0.78,
+      "as_of_ist": "2026-12-29 (time not stated on page; fetched ~07:50)",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/japan/stock-market"
+    },
+    {
+      "metric": "Hang Seng (HK50 CFD-based, single source, time of day not stated)",
+      "value": 22583,
+      "change_pct": 0.89,
+      "as_of_ist": "2026-12-29 (time not stated on page; fetched ~07:50)",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/hong-kong/stock-market"
+    },
+    {
+      "metric": "Kospi previous close 28 Dec (single source)",
+      "value": 5139.09,
+      "change_pct": -2.05,
+      "as_of_ist": "2026-12-28 (close)",
+      "data_type": "close",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/south-korea/stock-market"
+    },
+    {
+      "metric": "Shanghai Composite (single source, time of day not stated)",
+      "value": 3548.10,
+      "change_pct": -0.16,
+      "as_of_ist": "2026-12-29 (time not stated on page; fetched ~07:50)",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/china/stock-market"
+    },
+    {
+      "metric": "ASX 200 (CFD-based, single source, time of day not stated)",
+      "value": 9080.70,
+      "change_pct": -0.13,
+      "as_of_ist": "2026-12-29 (time not stated on page; fetched ~07:50)",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/australia/stock-market"
+    }
+  ],
+  "india_read_through": "Region is modestly positive rather than broad: Japan and Hong Kong up under 1%, China and Australia marginally down, Korea reportedly rebounding after a 2% fall. This is mildly supportive for EM risk appetite and foreign flows but not decisive. Metals get no support from China (Shanghai slightly lower). IT and electronics may get mild support from a Korea rebound (unverified), but Taiwan data is missing.",
+  "sectors_positive": ["IT", "Electronics"],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: Kospi 5,139.09 -2.05% (Trading Economics quote box, 2026-12-28 close) vs ~5,202 +1.31% (Trading Economics news item, 2026-12-29, no time); live value not confirmed",
+    "conflict: Nikkei 60,417 +0.78% (TE header) vs 60,341 +0.66% (TE stats, same page); Hang Seng 22,583 +0.89% vs 22,550 +0.74%; Shanghai 3,548.10 -0.16% vs 3,551 -0.07%",
+    "All values are CFD/OTC-based reference prices from one aggregator, not exchange values; page shows date only, no time of day.",
+    "Nikkei, Hang Seng and ASX moves may be Japan-specific or yen-driven and less relevant to India."
+  ],
+  "missing_data": [
+    "TOPIX: not found",
+    "Hang Seng Tech: not found",
+    "CSI 300: not found",
+    "Taiex: not found",
+    "Straits Times Index: not found",
+    "Kospi live 29 Dec value: only an untimed news-item mention (+1.31% to ~5,202), not used in evidence",
+    "Exact time-of-day stamps for all values; exchange sites not tried; no second source",
+    "Web search returned no same-day 29 Dec wire reports"
+  ]
+}

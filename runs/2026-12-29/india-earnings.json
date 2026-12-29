@@ -1,0 +1,23 @@
+{
+  "agent": "india-earnings",
+  "generated_at_ist": "2026-12-29T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No material results found for the 28-29 Dec window; it is outside the Q3 season (mid-Jan start), but no dated results calendar could be opened to confirm.",
+  "evidence": [],
+  "india_read_through": "No results-driven catalyst identified for Nifty heavyweights today. Q3 FY27 reporting normally starts in mid-January, so earnings are unlikely to move the index on 29 Dec. This is an absence of evidence, not a confirmed empty calendar.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Calendar not verified: a web search returned only older Q3 coverage (Jan-Feb 2026), with nothing dated 28-29 Dec 2026. A small off-cycle Nifty 50 board meeting or filing cannot be ruled out.",
+    "Pre-Q3 business updates or guidance commentary from companies (for example banks' quarterly updates in early January) are not covered here."
+  ],
+  "missing_data": [
+    "moneycontrol.com results calendar: fetch blocked",
+    "business-standard.com/companies/results: HTTP 403",
+    "trendlyne.com results calendar: HTTP 405",
+    "nseindia.com and bseindia.com board meetings and announcements: not attempted, because the fetch tool had no usable path to them (other sites were blocked)",
+    "Results announced after the 27 Dec close and results scheduled for 29 Dec: no dated source found"
+  ]
+}

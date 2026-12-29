@@ -1,0 +1,55 @@
+{
+  "agent": "bull-advocate",
+  "generated_at_ist": null,
+  "generated_at_note": "No clock tool was available to this agent, so no run time is recorded. Inputs read include data-verifier.json, generated 2026-12-29T08:10:00+05:30.",
+  "status": "complete",
+  "signal": null,
+  "thesis": "The Nifty closed at its 28 Dec session high, above its pivot, with banks leading and FIIs provisionally net buyers in cash; with Japan and Hong Kong higher, it can close above 25,390.65 if it holds 25,314.95, but the edge is slim.",
+  "best_facts": [
+    {
+      "fact": "The Nifty 50 rose 0.44% and closed at its session high (high and close both 25,390.65), above the classic pivot of 25,314.95. Bank Nifty gained 0.66% to 63,391.75, near its high of 63,404.55. The verifier confirmed the Nifty close with a second source; the high and the Bank Nifty figures are single source.",
+      "source_file": "runs/2026-12-29/india-technicals.json",
+      "metric": "Nifty 50 previous session close (single source)",
+      "value": 25390.65,
+      "as_of_ist": "2026-12-28T15:30:00+05:30"
+    },
+    {
+      "fact": "FIIs were provisional net cash buyers of Rs 1,297.94 cr on 28 Dec. Over the last 5 sessions DIIs bought Rs 12,915.93 cr against FII selling of Rs 12,506.86 cr. Single source, and the verifier marked the 28 Dec FII and DII figures unverified.",
+      "source_file": "runs/2026-12-29/institutional-flows.json",
+      "metric": "FII/FPI net cash provisional, 28 Dec (single source)",
+      "value": 1297.94,
+      "as_of_ist": "2026-12-28T18:00:00+05:30"
+    },
+    {
+      "fact": "The Hang Seng was up 0.89% at 22,583 and the Nikkei 225 up 0.78% at 60,417. Both are CFD-based quotes from one source with no time of day, and the verifier marked them unverified.",
+      "source_file": "runs/2026-12-29/asia-markets.json",
+      "metric": "Hang Seng (HK50 CFD-based, single source, time of day not stated)",
+      "value": 22583,
+      "as_of_ist": "2026-12-29 (time not stated on page; fetched ~07:50)"
+    }
+  ],
+  "invalidation": [
+    "Final test: a Nifty 50 close at or below 25,390.65 at 15:30 IST on 29 Dec proves the bull case wrong.",
+    "Early warning, 09:15 to 15:30 IST: a sustained break below 25,314.95 (pivot, next to the 23 Dec low of 25,312.40) turns the bias weak and exposes 25,239.25 (S1), then the 28 Dec low of 25,163.55.",
+    "Bank Nifty below its pivot of 63,078.20 during 09:15 to 15:30 IST would undercut bank leadership; below 62,751.85 it would erase most of the case for banks.",
+    "Before the 09:15 IST open: a GIFT Nifty move clearly below 25,390.65, or Asian gains reversing, would remove the overnight support.",
+    "A sharp rise in Brent from about 90.80, or in USD/INR from about 93.49, during the session. The reports flag Gulf tanker and Iran headlines as a crude risk.",
+    "Expiry-hour selling into the 15:30 IST close that pulls the index towards max pain at 25,350, which is below the previous close."
+  ],
+  "counter_arguments": [
+    "GIFT Nifty at 25,392.50 (2026-12-29T07:35:00+05:30) implies a gap of only +1.85 points, so overnight gains elsewhere have not lifted it. This is the strongest objection. It limits the case to a flat open rather than contradicting it, and the quote is unverified and may be stale.",
+    "Breadth was weak on 28 Dec: 1,030 advances against 1,762 declines (ratio 0.58), and the Smallcap 100 fell 0.38%. The forecast is for the large-cap Nifty 50, where banks led, but narrow rallies are more fragile, so this is only partly answered.",
+    "FII index futures were net short 116,003 contracts at 2026-12-28T18:00:00+05:30, 4,746 more than on 24 Dec, and FIIs sold a net Rs 12,506.86 cr of cash equities over 5 sessions. DIIs absorbed the cash selling, and the shorts could fuel a squeeze if the index rises, but the squeeze is a possibility and not evidence of buying.",
+    "The rupee is near a 4-week low at 93.4926, the US 10-year yield is 5.056% and Brent is about 90.80, up 0.72%. These are real headwinds, but the latest changes are small (USD/INR +0.01%, 10-year about +2.7 bp).",
+    "US indices slipped (S&P 500 -0.16%, Nasdaq 100 -0.28%) and the CBOE VIX rose 4.12% to 15.43. The falls were small, SOX gained 0.84% and futures were near flat, so us-markets scored it 0.",
+    "Today is an expiry day, max pain is 25,350 and the 28 Dec close is only about 41 points above it, so pinning could produce a small down close. Expiry has no built-in direction, but this is a genuine risk when the forecast is close to a coin toss.",
+    "The desk score is 0.5 with an uncalibrated probability of 50.15, and every scored agent reported low confidence. The model gives almost no support for either direction."
+  ],
+  "double_counting_notes": [
+    "US, Europe, Asia and GIFT Nifty are treated as one global-risk factor and counted once, through the Asia fact. Europe's gain (STOXX 600 +0.44%) is not claimed as a separate reason, and the flat GIFT Nifty suggests the net overnight effect is already priced at about zero.",
+    "The Nifty close at its high, the close above the pivot, and the Bank Nifty gain all describe the same 28 Dec session and are counted once.",
+    "The 28 Dec FII buying probably contributed to that same day's rally, so facts 1 and 2 are not fully independent.",
+    "On the bearish side, Brent, the rupee and India's yields overlap as one external-cost and rates factor, although the score counts fx-rates and commodities separately."
+  ],
+  "case_strength": "weak"
+}

@@ -1,0 +1,64 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2026-12-29T07:45:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Light calendar: Nifty/stock monthly F&O expiry today is the main in-hours event; US Case-Shiller after close and FOMC minutes land after midnight IST.",
+  "events": [
+    {
+      "time_ist": "2026-12-29 09:15-15:30 (index contracts stop at 15:30; stock derivatives to 15:45)",
+      "region": "India",
+      "event": "NSE monthly F&O expiry (Nifty, Bank Nifty, FinNifty, Midcap Nifty, Nifty Next 50, stock derivatives; last Tuesday of month). Date per third-party sources, official NSE circular not confirmed. Dhan table conflicts (31 Dec).",
+      "impact": "medium",
+      "during_indian_hours": true,
+      "source": "Ventura Securities; Dhan; InCred Money",
+      "url": "https://www.venturasecurities.com/blog/fo-expiry-dates-in-december-2026-nse-bse-and-mcx-calendar/"
+    },
+    {
+      "time_ist": "2026-12-29 19:30 (09:00 US Eastern, converted from ET/EST, UTC-5)",
+      "region": "US",
+      "event": "S&P CoreLogic Case-Shiller 20-City HPI (Oct) y/y, consensus 2.4% vs prior 2.6%; also FHFA House Price Index",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "TD Economics calendar; Newsquawk",
+      "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-24/upcoming.htm"
+    },
+    {
+      "time_ist": "Time not given in source (Dallas Fed Services Index, typically US morning)",
+      "region": "US",
+      "event": "Dallas Fed Services Index; US Treasury supply item (details not given)",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "Newsquawk weekly calendar (no times listed)",
+      "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+    },
+    {
+      "time_ist": "2026-12-31 00:30 (19:00 GMT on 30 Dec, converted from GMT; 14:00 EST)",
+      "region": "US",
+      "event": "FOMC minutes (Dec meeting). Not today; next Indian session after today is affected.",
+      "impact": "medium",
+      "during_indian_hours": false,
+      "source": "Newsquawk weekly calendar",
+      "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+    }
+  ],
+  "high_impact_during_market_hours": false,
+  "evidence": [],
+  "india_read_through": "No high-impact scheduled macro release falls in 09:15-15:30 IST. The monthly F&O expiry is the main in-hours factor: expect elevated intraday volatility, pinning around heavy open-interest strikes and a sharp move in the last hour, with direction not set by data. A large positive surprise in US housing data is unlikely to matter for the Nifty. Tomorrow's FOMC minutes (00:30 IST on 31 Dec) are a hawkish-surprise risk (bearish for FPI flows, INR) or dovish (bullish) for the following session, so desks may reduce risk into the close. Unscheduled geopolitical or oil shocks were not checked in depth.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: Nifty monthly expiry date 29 Dec (Ventura, InCred, Dhan text, checked 2026-12-29) vs 31 Dec (Dhan table, checked 2026-12-29); official NSE circular not found",
+    "Expiry-day volatility may amplify any overnight gap",
+    "FOMC minutes after midnight IST on 31 Dec"
+  ],
+  "missing_data": [
+    "India data releases for 29 Dec (RBI, auctions, index rebalancing) not found in searches",
+    "Asian and European data (Japan, China, Eurozone) for 29 Dec not found",
+    "Geopolitical or election developments not searched in depth",
+    "Dallas Fed Services release time not given by source",
+    "Official NSE F&O circular for expiry date not confirmed",
+    "TZ=Asia/Kolkata date could not be run (no shell); time taken from the task message (~07:40 IST)"
+  ]
+}

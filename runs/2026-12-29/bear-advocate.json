@@ -1,0 +1,57 @@
+{
+  "agent": "bear-advocate",
+  "generated_at_ist": null,
+  "status": "partial",
+  "signal": null,
+  "thesis": "Monday's Nifty gain was narrow and FIIs added index-futures shorts into it, so with a flat GIFT Nifty offering no cushion and Brent and US yields rising, a slip below the 25,390.65 previous close is plausible. The edge is small, because most inputs are neutral and low confidence.",
+  "best_facts": [
+    {
+      "fact": "The Nifty's +0.44% gain on 28 Dec was not broad: 1,030 NSE stocks advanced and 1,762 declined, and the Smallcap 100 fell 0.38%. Single source (Oquilia).",
+      "source_file": "runs/2026-12-29/india-technicals.json",
+      "metric": "NSE EQ advance-decline ratio",
+      "value": 0.58,
+      "as_of_ist": "2026-12-28T15:30:00+05:30"
+    },
+    {
+      "fact": "FIIs were net short 1,16,003 index futures contracts, 4,746 more than on 24 Dec, with 7,770 shorts added against 3,024 longs. Single source (Tapetide); not among the items data-verifier checked.",
+      "source_file": "runs/2026-12-29/institutional-flows.json",
+      "metric": "FII index futures net position, contracts",
+      "value": -116003,
+      "as_of_ist": "2026-12-28T18:00:00+05:30"
+    },
+    {
+      "fact": "Brent is up 0.72% at about $90.80, a headwind for India's import bill, the rupee and inflation. Data-verifier marked it verified against OilPrice.com (90.86), the same cross-check the commodities agent used.",
+      "source_file": "runs/2026-12-29/commodities.json",
+      "metric": "Brent crude (USD/bbl)",
+      "value": 90.80,
+      "as_of_ist": "2026-12-29 (intraday; time not stated by page, fetched ~07:50 IST)"
+    }
+  ],
+  "invalidation": [
+    "Level: the Nifty holds above R1 25,466.35 during 09:15-15:30 IST on 29 Dec. A move through R2 25,542.05 would clearly break the bear case.",
+    "Level: the Nifty never breaks the 25,314.95 pivot (near the 23 Dec low of 25,312.40) during 09:15-15:30 IST. Without that break there is no path to S1 25,239.25, and the case is only a marginal drift below the close.",
+    "Breadth: advances outnumber declines during the 09:15-15:30 IST session, reversing the 28 Dec reading of 0.58.",
+    "Bank Nifty: it holds above its 28 Dec high of 63,404.55, showing banks still leading, during 09:15-15:30 IST.",
+    "Outcome: a Nifty close above 25,390.65 at 15:30 IST on 29 Dec proves the bearish direction wrong."
+  ],
+  "counter_arguments": [
+    "The Nifty closed at its day high of 25,390.65 and Bank Nifty rose 0.66%. This is a real positive, but the weak breadth shows that few stocks carried it.",
+    "FIIs bought Rs 1,297.94 cr in cash on 28 Dec, and DIIs bought Rs 12,915.93 cr over five sessions against FII selling of Rs 12,506.86 cr. This is the strongest rebuttal and limits the downside. However, DIIs were net sellers of Rs 441.85 cr on 28 Dec, and data-verifier could not verify either 28 Dec cash figure.",
+    "FII futures shorts may be hedges, and could be covered or rolled at today's reported monthly expiry, which could lift the index. I cannot rule this out, and it materially weakens the second fact.",
+    "The Nikkei (+0.78%) and Hang Seng (+0.89%) are higher. These are untimed, unverified CFD quotes, and a flat GIFT Nifty suggests they add little for India.",
+    "Options are balanced: PCR 0.9339, India VIX 12.95 and max pain 25,350. This favours pinning over a sell-off, though max pain is slightly below the previous close.",
+    "The desk score is +0.5 (Bullish, 50.15% heuristic probability). That is close to a coin flip, so it is not strong evidence against either side."
+  ],
+  "double_counting_notes": [
+    "The small US declines (S&P 500 -0.16%, Nasdaq 100 -0.28%), Infosys ADR -0.92% and the GIFT Nifty level are treated as one overnight cue. GIFT Nifty is flat (+1.85 points implied), so it is not counted as a bearish fact.",
+    "Brent, the rupee (93.4926 per dollar) and the US 10-year yield (5.056%) are grouped as one external-cost headwind and counted once, through Brent. They feed the same import-bill and foreign-flow argument.",
+    "FII futures shorts, the FII net short in calls and net long in puts, and the five-session FII cash selling are grouped as one foreign-positioning argument and counted once, through futures.",
+    "The weak advance-decline ratio and the Smallcap 100 fall describe the same narrow session and are counted once."
+  ],
+  "case_strength": "weak",
+  "missing_data": [
+    "generated_at_ist: no shell tool was available to read the clock, so the time was left null rather than typed",
+    "stocks-in-focus.json: the agent failed, so no stock-level catalysts were available",
+    "Moving averages and RSI: not found by india-technicals, so no trend argument is made"
+  ]
+}

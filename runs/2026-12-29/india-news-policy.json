@@ -1,0 +1,44 @@
+{
+  "agent": "india-news-policy",
+  "generated_at_ist": "2026-12-29T07:55:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No market-moving RBI, SEBI or policy item found since the 28 Dec close; RBI's 28 Dec releases were routine and SEBI's latest release is 24 Dec or earlier.",
+  "evidence": [
+    {
+      "metric": "RBI press releases dated 28 Dec 2026: 15 routine items (G-sec auction notice, 5 co-operative bank/NBFC penalties, banking trend and progress report 2025-26, ODI data for Nov 2026, money market operations). No rate, liquidity or regulatory change. single source",
+      "value": 15,
+      "change_pct": null,
+      "as_of_ist": "2026-12-29T07:50:00+05:30 (page snapshot; release times not shown, date 2026-12-28)",
+      "data_type": "delayed",
+      "source": "RBI press releases page (rbi.org.in)",
+      "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx"
+    },
+    {
+      "metric": "SEBI press releases newest entry date (no 28-29 Dec items listed; Board meeting decisions were 22 Dec, so already priced). single source",
+      "value": "2026-12-24",
+      "change_pct": null,
+      "as_of_ist": "2026-12-29T07:50:00+05:30 (page snapshot)",
+      "data_type": "delayed",
+      "source": "SEBI press releases listing (sebi.gov.in)",
+      "url": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=6&ssid=0&smid=0"
+    }
+  ],
+  "india_read_through": "No new regulator or policy item with an index-level or sector-level effect was found. The RBI releases are routine (cooperative bank penalties, auction notice, ODI data). The SEBI board decisions of 22 Dec predate the window and are assumed priced in. Signal stays at the 0 default.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Coverage gap: pib.gov.in, nseindia.com and bseindia.com corporate filings were not checked, and no Nifty 50 corporate news, block deals or rating changes were verified.",
+    "Web searches returned only 2025 or undated stock-watch lists, so a missed company or government item is possible.",
+    "RBI and SEBI pages showed dates but no release times, so exact IST publication times are unknown."
+  ],
+  "missing_data": [
+    "moneycontrol.com: fetch blocked by the tool",
+    "economictimes.com, livemint.com, business-standard.com: no 29 Dec 2026 content found via search (only 2025 pages)",
+    "pib.gov.in, nseindia.com, bseindia.com: not fetched",
+    "Nifty 50 corporate developments (deals, filings, rating changes, block deals, management changes): none found",
+    "Government tax, trade and tariff changes since 28 Dec 15:30 IST: none found",
+    "Release times in IST for RBI 28 Dec items: not shown on source page"
+  ]
+}

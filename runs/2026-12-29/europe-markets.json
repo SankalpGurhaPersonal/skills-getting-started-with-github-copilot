@@ -1,0 +1,75 @@
+{
+  "agent": "europe-markets",
+  "generated_at_ist": "2026-12-29T07:40:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "Europe closed modestly higher in thin post-Christmas trade (STOXX 600 +0.44%, DAX +0.57%, CAC +0.23%, FTSE closed), a mild positive with low weight.",
+  "evidence": [
+    {
+      "metric": "STOXX 600 close, percent change (single source; level not confirmed)",
+      "value": null,
+      "change_pct": 0.44,
+      "as_of_ist": "2026-12-29T00:48:00+05:30",
+      "data_type": "close",
+      "source": "Yahoo Finance (Reuters wrap), European stocks close higher again in thin trade, published 28 Dec 2026 1:18 PM CST",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-higher-again-191828424.html"
+    },
+    {
+      "metric": "DAX close, percent change (single source; level not given)",
+      "value": null,
+      "change_pct": 0.57,
+      "as_of_ist": "2026-12-29T00:48:00+05:30",
+      "data_type": "close",
+      "source": "Yahoo Finance (Reuters wrap), published 28 Dec 2026 1:18 PM CST",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-higher-again-191828424.html"
+    },
+    {
+      "metric": "CAC 40 close, percent change (single source; level not given)",
+      "value": null,
+      "change_pct": 0.23,
+      "as_of_ist": "2026-12-29T00:48:00+05:30",
+      "data_type": "close",
+      "source": "Yahoo Finance (Reuters wrap), published 28 Dec 2026 1:18 PM CST",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-higher-again-191828424.html"
+    },
+    {
+      "metric": "European banks (single source): BNP Paribas, Societe Generale, Credit Agricole +0.5% to +1.2%; Commerzbank about +2.3%; Deutsche Bank +1% to +1.5% (stock-level, not a sector index figure)",
+      "value": null,
+      "change_pct": null,
+      "as_of_ist": "2026-12-29T00:48:00+05:30",
+      "data_type": "close",
+      "source": "Yahoo Finance (Reuters wrap), published 28 Dec 2026 1:18 PM CST",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-higher-again-191828424.html"
+    },
+    {
+      "metric": "European energy (single source): TotalEnergies +0.5% to +1.2% (stock-level, not a sector index figure)",
+      "value": null,
+      "change_pct": null,
+      "as_of_ist": "2026-12-29T00:48:00+05:30",
+      "data_type": "close",
+      "source": "Yahoo Finance (Reuters wrap), published 28 Dec 2026 1:18 PM CST",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-higher-again-191828424.html"
+    }
+  ],
+  "india_read_through": "A small, low-conviction positive. Gains were led by banks (French and German lenders up), which is mildly supportive for Indian private banks, but volumes were thin around the holidays and the US session should dominate. Energy firmness (TotalEnergies up) is a minor positive for upstream/energy names. Little signal for European-revenue exporters (IT services, pharma, autos); the move is too small and the FTSE was shut.",
+  "sectors_positive": ["European banks", "European energy"],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: STOXX 600 close level 661.52 (Yahoo Finance history page, 28 Dec 2026 row with 0.00 open/high/low) vs about 659.7 reported in a search summary; 661.52 vs 657.07 prior close implies +0.68%, inconsistent with the +0.44% in the Reuters wrap, so the level was left out",
+    "conflict: STOXX 600 +1.2% to 658 (Trading Economics summary, session unclear, refers to Thursday) vs +0.44% (Yahoo/Reuters, 28 Dec 2026); treated as unreliable",
+    "Thin holiday trading, so moves are less informative",
+    "FTSE 100 closed for the Boxing Day holiday, so it gave no signal",
+    "Single source for all percent changes",
+    "Signal may be superseded by the US session; the US close was not checked, so confidence is low"
+  ],
+  "missing_data": [
+    "STOXX 600 close level: sources conflict, left out",
+    "DAX close level: not found in a dated source",
+    "CAC 40 close level: not found in a dated source",
+    "FTSE 100 close and percent change: market closed on 28 Dec 2026 (Boxing Day holiday)",
+    "STOXX Europe 600 Banks and Oil & Gas sector index percent changes: not found; only stock-level moves available",
+    "Euro Stoxx 50 futures: not found for the overnight window",
+    "tradingeconomics.com index table (DAX 26,571 +0.44%, CAC 8,401 +0.23%) not used: page was updated 29 Dec and the session is unclear"
+  ]
+}
