@@ -1,0 +1,28 @@
+{
+  "agent": "derivatives-positioning",
+  "generated_at_ist": "2026-12-30T07:55:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No dated, in-window options or VIX data found for the 29 Dec close, so no positioning signal is supported.",
+  "evidence": [],
+  "india_read_through": "No read-through is given. Nifty range, support and resistance strikes and the VIX-implied move cannot be set without dated 29 Dec close data.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Dated reading found but stale: India VIX 12.57, down 3.83%, for the 24 Dec 2026 close (hdfcsky.com, https://hdfcsky.com/news/india-vix-falls-3-83percent-to-12-57-despite-domestic-equity-weakness-ahead-of-christmas-dec-24-2026). It predates the overnight window, and the 28 and 29 Dec sessions are not covered. It is excluded from evidence under data rule 4.",
+    "Undated snapshots found but not used: indiainfoline.com showed Nifty PCR(OI) 0.67 and Bank Nifty PCR(OI) 0.71, both for the 29-12-2026 expiry. topstockresearch.com showed highest call OI at 26,000 and highest put OI at 25,000 for the 29-12-2026 expiry, with spot 25,390.7. Neither page gives an as-of time, so neither can be placed in the overnight window.",
+    "Expiry status: the pages above list a 29-12-2026 expiry, so 30 Dec is probably not an expiry day. The nearest weekly and monthly expiry dates are not confirmed from a dated source.",
+    "Options positioning built on the 29 Dec expiry may have rolled or unwound at expiry, so older strike data may not reflect current positioning."
+  ],
+  "missing_data": [
+    "nseindia.com option-chain API 503 (one attempt; second attempt not made because the fallbacks were reachable but undated)",
+    "India VIX last value and change for the 29 Dec 2026 close: not found, latest dated value is 24 Dec 2026",
+    "Nifty PCR and Bank Nifty PCR by OI: only undated snapshots found",
+    "Highest call and put OI strikes and OI change at key strikes: only an undated snapshot found, no OI change data",
+    "Max pain for the current expiry: not found for the current expiry",
+    "Nifty futures premium or discount to spot: not found",
+    "Nifty futures build-up classification (long build-up, short build-up, short covering, long unwinding): not found",
+    "Confirmed dates of nearest weekly and monthly expiry: not found from a dated source"
+  ]
+}

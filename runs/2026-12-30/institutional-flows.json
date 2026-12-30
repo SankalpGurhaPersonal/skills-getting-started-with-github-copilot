@@ -1,0 +1,34 @@
+{
+  "agent": "institutional-flows",
+  "generated_at_ist": "2026-12-30T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "FIIs bought a net Rs 4,731 crore on 29 Dec (provisional) and are marginally positive month to date, but FII index futures stay net short as of 17 Dec, so the read is mixed.",
+  "evidence": [
+    {"metric": "FII/FPI net cash provisional, 29 Dec 2026 (single source)", "value": 4731.02, "change_pct": null, "as_of_ist": "2026-12-29T18:00:00+05:30", "data_type": "close", "source": "Tapetide (exchange provisional data)", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"},
+    {"metric": "DII net cash provisional, 29 Dec 2026 (single source)", "value": -2094.09, "change_pct": null, "as_of_ist": "2026-12-29T18:00:00+05:30", "data_type": "close", "source": "Tapetide (exchange provisional data)", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"},
+    {"metric": "FII net cash provisional, 5 sessions 22-29 Dec (derived sum of daily values; single source)", "value": 1653.83, "change_pct": null, "as_of_ist": "2026-12-29T18:00:00+05:30", "data_type": "close", "source": "Tapetide (exchange provisional data)", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"},
+    {"metric": "DII net cash provisional, 5 sessions 22-29 Dec (derived sum of daily values; single source)", "value": 3167.20, "change_pct": null, "as_of_ist": "2026-12-29T18:00:00+05:30", "data_type": "close", "source": "Tapetide (exchange provisional data)", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"},
+    {"metric": "FII net cash provisional, month to date 1-29 Dec (single source)", "value": 1364.25, "change_pct": null, "as_of_ist": "2026-12-29T18:00:00+05:30", "data_type": "close", "source": "Tapetide (exchange provisional data)", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"},
+    {"metric": "DII net cash provisional, month to date 1-29 Dec (single source)", "value": 35627.72, "change_pct": null, "as_of_ist": "2026-12-29T18:00:00+05:30", "data_type": "close", "source": "Tapetide (exchange provisional data)", "url": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"},
+    {"metric": "FII index futures net position, contracts (net short; long share 23.7%; single source, stale)", "value": -98193, "change_pct": null, "as_of_ist": "2026-12-17T15:30:00+05:30", "data_type": "close", "source": "Angel One", "url": "https://www.angelone.in/news/market-updates/fii-and-dii-cash-market-flows-and-derivatives-positioning-in-december-2026"}
+  ],
+  "india_read_through": "FII cash flow has turned modestly positive for December after heavy two-way swings (-9,430 on 21 Dec, -10,230 on 8 Dec), with DIIs absorbing most selling days. Large caps get mild support from the FII buying on 28-29 Dec, but FII index futures were still heavily net short as of 17 Dec, which limits conviction. Private banks, the main FII-owned weights, would benefit most if the buying persists. Positive FII cash flow is supportive for the rupee, but the net month-to-date figure is small.",
+  "sectors_positive": ["Private banks", "Large-cap financials"],
+  "sectors_negative": [],
+  "risks": [
+    "NSE provisional data is provisional and can be revised.",
+    "Single source (Tapetide aggregator) for cash flows; not cross-checked against NSE or NSDL directly.",
+    "FII derivatives data is stale (17 Dec) and may have changed since.",
+    "DII turned net seller on 28-29 Dec, so domestic support is fading.",
+    "Large one-day swings (21 Dec FII -9,430) make the trend noisy.",
+    "Other sources report different December FPI totals (NSDL-based press: Rs 31,958 crore month to date as of 27 Dec), which is a different measure from exchange cash data. conflict: FII December month to date +1,364 crore (Tapetide, 29 Dec) vs +31,958 crore (newsonair citing NSDL FPI, 27 Dec)."
+  ],
+  "missing_data": [
+    "FII index futures net position and change as of 29 Dec: only 17 Dec found",
+    "FII index options positioning as of 29 Dec: only 17 Dec found (2.84 lakh net long puts, 1.65 lakh net short calls), not used as evidence",
+    "Participant-wise open interest (FII, DII, Pro, Client) for latest date: not found; NSE not fetched",
+    "NSE or NSDL primary figures for 29 Dec: not retrieved, aggregator used"
+  ]
+}

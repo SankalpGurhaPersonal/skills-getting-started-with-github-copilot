@@ -1,0 +1,22 @@
+{
+  "agent": "india-earnings",
+  "generated_at_ist": "2026-12-30T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No material Nifty 50 results found for the 2026-12-30 window; it is outside results season (Q3 FY27 season starts mid-January), but no dated calendar could be opened to confirm.",
+  "evidence": [],
+  "india_read_through": "No known results catalyst for Nifty heavyweights today. Q3 FY27 season is expected to start mid-January 2027 (Equitymaster lists UltraTech on 2027-01-18), so earnings are not a driver for today's session. Direction should come from other agents.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "No dated results calendar for 2026-12-29/30 could be opened, so a small-cap or off-cycle result cannot be ruled out.",
+    "Web search snippets of NSE board meetings and Equitymaster showed no late-December Nifty 50 results, but they are not a dated calendar check."
+  ],
+  "missing_data": [
+    "trendlyne.com upcoming board meetings: HTTP 405",
+    "business-standard.com/companies/results: HTTP 403",
+    "nseindia.com and bseindia.com board meetings calendars: not retrievable by automated fetch, only as search snippets with no 2026-12-30 entries",
+    "Results announced after the 2026-12-29 close: no source found"
+  ]
+}

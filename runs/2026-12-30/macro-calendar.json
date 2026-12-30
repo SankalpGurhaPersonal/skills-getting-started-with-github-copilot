@@ -1,0 +1,55 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2026-12-30T07:45:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No high-impact scheduled event inside Indian hours; FOMC minutes land after close at 00:30 IST on 31 Dec; Nifty monthly expiry was yesterday (29 Dec).",
+  "events": [
+    {
+      "time_ist": "2026-12-31T00:30:00+05:30",
+      "region": "US",
+      "event": "FOMC minutes of the 8-9 Dec 2026 meeting (source time 14:00 ET, UTC-5, converted to IST)",
+      "impact": "medium",
+      "during_indian_hours": false,
+      "source": "TD Economics upcoming-releases table (third-party, single source; Newsquawk also lists FOMC minutes on 30 Dec)",
+      "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-24/upcoming.htm"
+    },
+    {
+      "time_ist": "2026-12-31T19:00:00+05:30",
+      "region": "US",
+      "event": "Initial jobless claims (31 Dec, 08:30 ET, converted; next day, listed for context). ActionForex lists 29 Dec, which conflicts.",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "TD Economics; Newsquawk; Financecalendar",
+      "url": "https://www.financecalendar.com/event/us-initial-jobless-claims-december-31-2026/"
+    },
+    {
+      "time_ist": "2026-12-29T15:30:00+05:30",
+      "region": "India",
+      "event": "Nifty monthly F&O expiry was Tue 29 Dec (already passed); BSE Sensex monthly expiry Thu 31 Dec. Third-party calendars, not an NSE circular.",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "Ventura Securities expiry calendar",
+      "url": "https://www.venturasecurities.com/blog/fo-expiry-dates-in-december-2026-nse-bse-and-mcx-calendar/"
+    }
+  ],
+  "high_impact_during_market_hours": false,
+  "evidence": [],
+  "india_read_through": "No confirmed high-impact scheduled event falls in 09:15-15:30 IST on 30 Dec. Post-expiry, thin year-end volumes and global holiday closures (Europe and Asia partly shut around 31 Dec) can mean low liquidity and larger moves on small flows. The FOMC minutes arrive after the Indian close (00:30 IST); a hawkish tone would weigh on the Nifty on 31 Dec through FII flows and the rupee, and a dovish tone would help. Unscheduled risks (geopolitics, FII flow, crude) were not checked.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: US initial jobless claims date 31 Dec (TD, Newsquawk, Financecalendar) vs 29 Dec (ActionForex)",
+    "Indian data releases for 30 Dec (for example fiscal deficit, core sector, RBI releases) not confirmed from a primary source",
+    "Asian and European data for 30 Dec not found; holiday-thinned liquidity likely",
+    "Search results did not confirm index rebalancing, corporate events, elections or geopolitical developments for the day"
+  ],
+  "missing_data": [
+    "NSE circular confirming expiry date and 30 Dec trading status (third-party sources only)",
+    "India data calendar for 30 Dec (MoSPI, RBI, CGA)",
+    "Asia and Europe data calendar for 30 Dec",
+    "Geopolitical and unscheduled event scan",
+    "Index rebalancing and corporate events for 30 Dec"
+  ]
+}

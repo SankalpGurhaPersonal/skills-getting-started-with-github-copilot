@@ -1,0 +1,23 @@
+{
+  "agent": "asia-markets",
+  "generated_at_ist": "2026-12-30T07:40:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No dated Asian index values for 2026-12-30 could be verified, so no signal is given.",
+  "evidence": [],
+  "india_read_through": "No read-through can be supported. Asian risk sentiment for flows into emerging markets, China-linked metals and Taiwan/Korea-linked IT and electronics could not be assessed from verified data.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Investing.com major-indices page returned a table (Nikkei 61,009.00, Kospi 5,166.80, Hang Seng 22,551.00, Shanghai 3,564.23, ASX 200 9,060.20, Taiex 38,588.50) with no date or time zone. It was not used because it could not be placed in the overnight window, and its levels disagree with other reports (e.g. Hang Seng about 26,145 and Shanghai about 4,183 in an undated AP report).",
+    "Web search returned only older or undated Asia reports (latest dated one is 2026-12-16), which are stale for this window.",
+    "CNBC's only dated item was a 2026-12-29 US futures headline, which is not Asian data. Holiday status for each market was not confirmed."
+  ],
+  "missing_data": [
+    "Nikkei 225, TOPIX, Kospi, Hang Seng, Hang Seng Tech, Shanghai Composite, CSI 300, Taiex, ASX 200, STI: no dated 2026-12-30 value found via web search, cnbc.com or investing.com",
+    "cnbc.com/quotes/.N225: page content had no price data",
+    "Exchange sites (jpx.co.jp, hkex.com.hk, krx.co.kr, sse.com.cn, twse.com.tw) not reached",
+    "Holiday and closure status not confirmed for any market"
+  ]
+}

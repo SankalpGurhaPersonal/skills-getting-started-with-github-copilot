@@ -1,0 +1,32 @@
+{
+  "agent": "commodities",
+  "generated_at_ist": "2026-12-30T07:45:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "Brent down about 1% to roughly $86.3 on single-source data, mildly supportive for India; Hormuz supply risk keeps it fragile.",
+  "evidence": [
+    {"metric": "Brent crude (single source)", "value": 86.34, "change_pct": -0.96, "as_of_ist": "2026-12-30 (time of day not stated by source)", "data_type": "delayed", "source": "Trading Economics (CFD reference price)", "url": "https://tradingeconomics.com/commodity/brent-crude-oil"},
+    {"metric": "WTI crude (single source)", "value": 78.30, "change_pct": -0.80, "as_of_ist": "2026-12-30 (time of day not stated by source)", "data_type": "delayed", "source": "Trading Economics (CFD reference price)", "url": "https://tradingeconomics.com/commodity/crude-oil"},
+    {"metric": "Natural gas USD/MMBtu (single source)", "value": 2.7927, "change_pct": 0.97, "as_of_ist": "2026-12-30 (time of day not stated by source)", "data_type": "delayed", "source": "Trading Economics (CFD/OTC reference price)", "url": "https://tradingeconomics.com/commodity/natural-gas"},
+    {"metric": "Gold USD/oz (single source)", "value": 3550.43, "change_pct": 0.19, "as_of_ist": "2026-12-30 (time of day not stated by source)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/gold"},
+    {"metric": "Silver USD/oz (single source)", "value": 41.137, "change_pct": -0.04, "as_of_ist": "2026-12-30 (time of day not stated by source)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/silver"},
+    {"metric": "Copper USD/lb (single source)", "value": 5.39, "change_pct": 0.10, "as_of_ist": "2026-12-30 (time of day not stated by source)", "data_type": "delayed", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/copper"},
+    {"metric": "Aluminium USD/tonne (single source)", "value": 2558.50, "change_pct": -1.71, "as_of_ist": "2026-12-29 (time of day not stated by source)", "data_type": "close", "source": "Trading Economics", "url": "https://tradingeconomics.com/commodity/aluminum"}
+  ],
+  "india_read_through": "Brent falling about 1% scores +1 under the guide. Softer crude eases pressure on the trade deficit, the rupee and imported inflation, but the move is small and the level (mid-80s) is still elevated. OMCs (BPCL, HPCL, IOC) gain from lower input costs and better marketing margins. Paints, tyres and aviation benefit from cheaper crude derivatives and ATF. Upstream (ONGC, Oil India) face a mild realisation headwind. Gold is little changed, which is neutral for gold financiers (Muthoot, Manappuram). Copper is steady and aluminium weaker, a neutral to slightly negative note for Hindalco, Vedanta and NALCO, and for the metal index. Natural gas is about 1% higher but is a minor factor.",
+  "sectors_positive": ["OMCs (BPCL, HPCL, IOC)", "Paints", "Aviation", "Tyres"],
+  "sectors_negative": ["Upstream oil (ONGC, Oil India)", "Aluminium producers (mild)"],
+  "risks": [
+    "Source page was internally inconsistent: Brent 86.58 (-0.68%) in its stats section vs 86.34 (-0.96%) in its header. Either figure scores +1. conflict: Brent 86.34 (Trading Economics header, 2026-12-30) vs 86.58 (Trading Economics stats, 2026-12-30)",
+    "Trading Economics headline dated 2026-12-29 says Brent settled near $87 and cites Strait of Hormuz shipping attacks and stalled US-Iran talks, so a supply shock could reverse the drop.",
+    "All values come from one aggregator that gives dates but no times, and its prices are CFD or OTC reference prices rather than exchange settlements.",
+    "The Brent change is close to the 0.5% threshold, so the score is sensitive to the data source."
+  ],
+  "missing_data": [
+    "Exchange settlement values for Brent and WTI (ICE/CME) not retrieved; search surfaced only 2025 or earlier-December 2026 articles",
+    "Time-of-day as-of stamps not given by the source for any item",
+    "LME aluminium and copper primary-source prices not retrieved; aluminium value is from 2026-12-29",
+    "A second reputable source was not found for any metric"
+  ]
+}

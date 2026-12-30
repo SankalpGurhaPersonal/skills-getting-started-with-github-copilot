@@ -1,0 +1,69 @@
+{
+  "agent": "fx-rates",
+  "generated_at_ist": "2026-12-30T07:40:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "low",
+  "headline": "Rupee near 93.57 after a ninth straight losing session, with the dollar index and US 10-year yield (5.08%) both rising, which is mildly bearish for FPI flows.",
+  "evidence": [
+    {
+      "metric": "USD/INR onshore close, 2026-12-29 (single source; Business Recorder via search summary gives 93.5725, Daily Excelsior provisional 93.60)",
+      "value": 93.57,
+      "change_pct": null,
+      "as_of_ist": "2026-12-29 (time not stated; Indian session close)",
+      "data_type": "close",
+      "source": "Marketcalls post-market report",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-29-december-2026.html"
+    },
+    {
+      "metric": "US 10-year Treasury yield, % (change in bp, single source)",
+      "value": 5.08,
+      "change_pct": null,
+      "as_of_ist": "2026-12-29 (time not stated; reported in Indian post-market wrap)",
+      "data_type": "delayed",
+      "source": "Marketcalls post-market report (up 6 bp on the day)",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-29-december-2026.html"
+    },
+    {
+      "metric": "US Dollar Index (DXY), up 0.35% on the day, single source, not fetched directly (search summary)",
+      "value": 106.79,
+      "change_pct": 0.35,
+      "as_of_ist": "2026-12-29 (US session, time not stated)",
+      "data_type": "close",
+      "source": "Babypips daily forex recap",
+      "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-29"
+    },
+    {
+      "metric": "RBI policy repo rate after Dec 2-4 MPC (hike of 50 bp from 5.50%; stance calibrated tightening; SDF 5.75%, MSF 6.25%)",
+      "value": 6.0,
+      "change_pct": null,
+      "as_of_ist": "2026-12-04",
+      "data_type": "close",
+      "source": "RBI press release / MPC minutes (via search summary)",
+      "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64220"
+    }
+  ],
+  "india_read_through": "A weak rupee (nine straight losses), a firmer dollar and US 10-year yields rising 6 bp to 5.08% pressure FPI flows into India and raise hedging costs. The RBI hiked the repo rate 50 bp to 6.00% on Dec 4, which supports the rupee but keeps borrowing costs high. Rate-sensitive sectors (banks, NBFCs, realty, autos) face pressure from higher yields and tighter policy. IT and pharma exporters benefit from the weaker rupee. Importers and oil marketers face month-end dollar demand.",
+  "sectors_positive": ["IT", "Pharma"],
+  "sectors_negative": ["Banks", "NBFCs", "Realty", "Autos", "Oil marketing companies"],
+  "risks": [
+    "conflict: DXY 106.79 (Babypips, 2026-12-29 US session) vs about 106.3 to 106.35 (Business Standard / Business Recorder via search summary, 2026-12-29 Indian session); likely a timing difference",
+    "conflict: USD/INR close 93.57 (Marketcalls, Business Recorder) vs provisional 93.60 (Daily Excelsior, 2026-12-29)",
+    "Reports say state-owned banks sold dollars, possibly for the RBI, to limit the rupee's fall; this is unconfirmed and not an official statement",
+    "Fed minutes are due early Thursday and could move the dollar and yields; Hormuz tanker incident and Brent near 88.78 are oil-related risks to the rupee",
+    "Dec 2026 policy vote details differ between RBI minutes (one dissent for 25 bp) and some media reports (unanimous); goodreturns headline of 25 bp/5.75% conflicts with RBI release and is treated as an error"
+  ],
+  "missing_data": [
+    "USD/INR percentage change: sources fetched did not give a reliable day-on-day figure",
+    "RBI reference rate and FBIL rate: not retrieved (no direct fetch attempted after Investing/search)",
+    "NDF: not found",
+    "USD/JPY: not found",
+    "USD/CNH: not found",
+    "US 2-year yield: not found; treasury.gov page showed 'Loading' with no values",
+    "India 10-year government bond yield: not found",
+    "US 10-year yield percentage change: only the bp move was available (+6 bp)",
+    "business-standard.com 403; brecorder.com 403; babypips.com 403 on direct fetch",
+    "Investing.com USD/INR page showed 93.600 with 0.00% change and no date, so it was not used as evidence",
+    "Reported RBI FX intervention: no reputable on-record confirmation found"
+  ]
+}

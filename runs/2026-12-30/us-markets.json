@@ -1,0 +1,24 @@
+{
+  "agent": "us-markets",
+  "generated_at_ist": "2026-12-30T07:40:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No verifiable 2026-12-29 US close, futures or Indian ADR data found, so no signal.",
+  "evidence": [],
+  "india_read_through": "No read-through possible from US data. Defer to other agents and GIFT Nifty.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Latest 2026 US closes found were from 2026-12-21 and 2026-12-23, which are stale and not used.",
+    "Search results for 29 Dec mostly returned 2025 articles, which were not used."
+  ],
+  "missing_data": [
+    "S&P 500, Nasdaq 100, Dow, Russell 2000 close for 2026-12-29: web search found no 2026-12-29 report",
+    "SOX close: not found",
+    "VIX close: not found",
+    "S&P, Nasdaq 100, Dow futures: no current 2026-12-30 quote found",
+    "Sector moves (tech, financials, energy): not found",
+    "INFY, WIT, HDB, IBN, RDY close: only an undated Equitymaster table found, unreliable, not used"
+  ]
+}

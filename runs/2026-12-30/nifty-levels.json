@@ -1,0 +1,72 @@
+{
+  "agent": "nifty-levels",
+  "generated_at_ist": "2026-12-30T07:55:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Official 29 Dec 2026 OHLC not found, so no pivots calculated; only a single-source Bank Nifty option OI snapshot is available.",
+  "evidence": [
+    {
+      "metric": "Bank Nifty close 29 Dec 2026 (single source; close only, no OHLC)",
+      "value": 62849.75,
+      "change_pct": null,
+      "as_of_ist": "2026-12-29 close (time not stated)",
+      "data_type": "close",
+      "source": "Arthneeti option chain page",
+      "url": "https://www.arthneeti.com/option-chain/banknifty"
+    },
+    {
+      "metric": "Bank Nifty max pain (single source; page lists expiry 25 Jan 2027, not the nearest weekly or monthly expiry)",
+      "value": 63500,
+      "change_pct": null,
+      "as_of_ist": "2026-12-29 close (time not stated)",
+      "data_type": "close",
+      "source": "Arthneeti option chain page",
+      "url": "https://www.arthneeti.com/option-chain/banknifty"
+    },
+    {
+      "metric": "Bank Nifty highest call OI strike and highest put OI strike, both 65,000 (single source; same expiry caveat, so unreliable as a support or resistance read)",
+      "value": 65000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-29 close (time not stated)",
+      "data_type": "close",
+      "source": "Arthneeti option chain page",
+      "url": "https://www.arthneeti.com/option-chain/banknifty"
+    }
+  ],
+  "india_read_through": "No usable level map for the Nifty. A likely range and the key break level cannot be given without sourced OHLC for 29 Dec 2026. Bank Nifty max pain near 63,500 sits above the last close of 62,849.75, which is only a loose reference.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: Bank Nifty close 62,977.1 (Arthneeti search snippet, 24 Dec 2026 close) vs 62,849.75 (Arthneeti page, 29 Dec 2026 close). The as-of dates differ, so this is not a true conflict.",
+    "Search results mix 2025 and 2026 sessions; 29 Dec 2025 figures (Nifty 25,942.10) were deliberately not used.",
+    "The Arthneeti OI snapshot gives the same strike (65,000) for both highest call OI and highest put OI, and its expiry (25 Jan 2027) is not the nearest, so treat the OI levels as low reliability."
+  ],
+  "missing_data": [
+    "Nifty previous session OHLC (29 Dec 2026): not found, so pivots not calculated",
+    "Bank Nifty previous session open, high and low: not found, so pivots not calculated",
+    "Nifty option OI levels and max pain: not found",
+    "Bank Nifty OI for the nearest expiry: not found (only a 25 Jan 2027 snapshot)",
+    "Swing highs and lows for 5 and 20 sessions: not found",
+    "20, 50 and 200 day moving averages: not found",
+    "GIFT Nifty last price for 30 Dec 2026: not found (latest found was 23 Dec 2026, stale)",
+    "Nifty expected open: not available"
+  ],
+  "levels": {
+    "nifty": {
+      "previous_close": null,
+      "expected_open": null,
+      "supports": [],
+      "resistances": [],
+      "pivots": {"P": null, "R1": null, "R2": null, "R3": null, "S1": null, "S2": null, "S3": null},
+      "likely_range": [null, null]
+    },
+    "banknifty": {
+      "previous_close": 62849.75,
+      "supports": [],
+      "resistances": [],
+      "pivots": {"P": null, "R1": null, "R2": null, "R3": null, "S1": null, "S2": null, "S3": null},
+      "likely_range": [null, null]
+    }
+  }
+}

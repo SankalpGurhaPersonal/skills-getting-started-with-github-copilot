@@ -1,0 +1,53 @@
+{
+  "agent": "stocks-in-focus",
+  "generated_at_ist": "2026-12-30T07:55:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Only the 29 Dec sector picture was verified (PSU Bank weakest, Pharma/Healthcare strongest); no stock-level catalyst could be confirmed from a readable source.",
+  "evidence": [
+    {
+      "metric": "Nifty 50 close 29 Dec 2026 (single source, via search summary)",
+      "value": 25274.85,
+      "change_pct": -0.46,
+      "as_of_ist": "2026-12-29T15:30:00+05:30",
+      "data_type": "close",
+      "source": "The Open Press (search snippet; page returned 403)",
+      "url": "https://theopenpress.in/article/sensex-nifty-close-december-29-2026"
+    },
+    {
+      "metric": "Sensex close 29 Dec 2026",
+      "value": 82181.98,
+      "change_pct": -0.41,
+      "as_of_ist": "2026-12-29T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Kotak Neo closing bell (search snippet; page returned 403)",
+      "url": "https://www.kotakneo.com/news/market-news/closing-bell-29-december-2026-sensex-falls-337-points-nifty-ends-lower-as-selling-hits-banking-and-it-stocks/"
+    },
+    {
+      "metric": "Best/worst NSE sector indices 29 Dec 2026: Nifty PSU Bank fell most; Nifty Pharma and Nifty Healthcare rose most (percent not retrieved)",
+      "value": null,
+      "change_pct": null,
+      "as_of_ist": "2026-12-29T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Kotak Neo closing bell (search snippet; single source)",
+      "url": "https://www.kotakneo.com/news/market-news/closing-bell-29-december-2026-sensex-falls-337-points-nifty-ends-lower-as-selling-hits-banking-and-it-stocks/"
+    }
+  ],
+  "india_read_through": "Based only on the 29 Dec close, Pharma and Healthcare held up while PSU Banks, private banks and IT led the fall, so those groups are the likely leaders and laggards early today. No single-stock news could be verified as index-moving. Treat this as a thin, low-confidence view.",
+  "sectors_positive": ["Nifty Pharma", "Nifty Healthcare"],
+  "sectors_negative": ["Nifty PSU Bank", "Nifty IT", "Nifty Bank"],
+  "risks": [
+    "conflict: Sensex fall 337 pts to 82,181.98 (Kotak Neo, close 29 Dec) vs fall of over 450 pts, below 82,000 (IndustryWired headline, 29 Dec); the 337 pt figure is used",
+    "Unconfirmed: reports of rising geopolitical tension and a US-Cuba deal were mentioned in headlines and could affect sentiment. Not verified from a readable source."
+  ],
+  "missing_data": [
+    "Top Nifty 50 gainers and losers with percent change: kotakneo.com, business-standard.com and theopenpress.in returned 403",
+    "Unusual volume, delivery, F&O build-up, 52-week highs and lows, bulk and block deals: not found",
+    "Overnight global cues (ADRs, US tech, Brent, LME metals, FDA): not searched in time or not found",
+    "Company filings, results and orders since 15:30 IST on 29 Dec; broker rating changes: no 30 Dec stocks-to-watch list found",
+    "Percent changes for sector indices"
+  ],
+  "stocks": [],
+  "india_headlines": []
+}

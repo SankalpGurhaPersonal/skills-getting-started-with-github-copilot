@@ -1,0 +1,39 @@
+{
+  "agent": "sector-rotation",
+  "generated_at_ist": "2026-12-30T07:55:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No sourced, timestamped overnight cue found for any of the 11 sectors; all marked neutral/low and nothing estimated.",
+  "evidence": [],
+  "india_read_through": "No lead or lag call is possible from sourced data. Searches returned no Dec 29 2026 US close, Brent settle, or NSE sector index moves. Treat all 11 sectors as neutral, low confidence.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "neutral/low: IT, banks, financials, auto, pharma, metals, energy, oil marketing companies, FMCG, realty, defence (no sourced cue)",
+    "conflict: GIFT Nifty 25,492.50 -2.17% vs prev close 26,058.50 (aggregator page, 00:03 IST 2026-12-30, unverified) vs 25,506.50 +0.50% (another aggregator, undated) vs 25,177.50 +0.02% (quantsapp, undated); not used as evidence"
+  ],
+  "missing_data": [
+    "Nasdaq 100, SOX, Infosys/Wipro ADRs close for 2026-12-29: not found in search",
+    "US 10-year yield, bank indices, HDFC Bank/ICICI ADRs: not found",
+    "Brent settle 2026-12-29: not found (latest dated result was Dec 11 2026, stale)",
+    "LME copper/aluminium, China news: not searched with a usable result",
+    "Dr Reddy's ADR, FDA actions: not found",
+    "NSE sector index closes for 2026-12-29 (niftyindices.com): not found; search returned Dec 29 2025 pages, which are stale",
+    "Other agents' reports in runs/2026-12-30/: not available at run time",
+    "No shell tool available to run TZ=Asia/Kolkata date; time taken from task prompt"
+  ],
+  "sector_map": [
+    {"sector": "IT", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "banks", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "financials", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "auto", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "pharma", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "metals", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "energy", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "oil marketing companies", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "FMCG", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "realty", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "defence", "cue": "no sourced cue", "direction": "neutral", "confidence": "low", "evidence_ref": null}
+  ]
+}

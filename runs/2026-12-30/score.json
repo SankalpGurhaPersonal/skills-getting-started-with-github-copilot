@@ -1,0 +1,85 @@
+{
+  "run_dir": "runs/2026-12-30",
+  "scored_at_ist": "2026-12-30T07:37:47+05:30",
+  "score": 6.45,
+  "direction": "Bullish",
+  "coverage_pct": 62.0,
+  "estimated_probability_up": 51.94,
+  "probability_label": "heuristic_uncalibrated",
+  "formula": "score = sum(weight * signal / 2) / sum(available weights) * 100",
+  "contributions": [
+    {
+      "agent": "gift-nifty-tracker",
+      "weight": 20,
+      "signal": 1,
+      "status": "partial",
+      "contribution": 16.13
+    },
+    {
+      "agent": "india-technicals",
+      "weight": 10,
+      "signal": -1,
+      "status": "partial",
+      "contribution": -8.06
+    },
+    {
+      "agent": "fx-rates",
+      "weight": 7,
+      "signal": -1,
+      "status": "partial",
+      "contribution": -5.65
+    },
+    {
+      "agent": "commodities",
+      "weight": 5,
+      "signal": 1,
+      "status": "partial",
+      "contribution": 4.03
+    },
+    {
+      "agent": "europe-markets",
+      "weight": 3,
+      "signal": 0,
+      "status": "partial",
+      "contribution": 0.0
+    },
+    {
+      "agent": "india-earnings",
+      "weight": 2,
+      "signal": 0,
+      "status": "partial",
+      "contribution": 0.0
+    },
+    {
+      "agent": "india-news-policy",
+      "weight": 3,
+      "signal": 0,
+      "status": "partial",
+      "contribution": 0.0
+    },
+    {
+      "agent": "institutional-flows",
+      "weight": 12,
+      "signal": 0,
+      "status": "partial",
+      "contribution": 0.0
+    }
+  ],
+  "excluded": [
+    {
+      "agent": "us-markets",
+      "weight": 15,
+      "reason": "failed"
+    },
+    {
+      "agent": "asia-markets",
+      "weight": 10,
+      "reason": "failed"
+    },
+    {
+      "agent": "derivatives-positioning",
+      "weight": 13,
+      "reason": "failed"
+    }
+  ]
+}

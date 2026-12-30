@@ -1,0 +1,73 @@
+{
+  "agent": "bear-advocate",
+  "generated_at_ist": null,
+  "generated_at_note": "No clock tool available to this agent, so the time is not stated rather than guessed. Written after data-verifier.json (stamped 2026-12-30T08:05:00+05:30).",
+  "status": "partial",
+  "signal": null,
+  "thesis": "The Nifty enters the session after a broad, bank-led fall on 29 Dec, with a falling rupee and rising US yields against it, while the one large bullish input, the GIFT Nifty gap, rests on a quote that looks stale. The case is weak: a genuine gap-up near the GIFT level would defeat it.",
+  "best_facts": [
+    {
+      "fact": "Selling on 29 Dec was broad: 991 NSE stocks advanced and 1,791 declined. In the same session the Nifty closed at 25,274.85 (-0.46%), just under its 25,281.87 pivot, and Bank Nifty fell more, by 0.86% to 62,849.75. The Nifty close is verified; breadth is single source.",
+      "source_file": "runs/2026-12-30/india-technicals.json",
+      "metric": "NSE advance-decline, EQ series: 991 advanced / 1,791 declined / 51 unchanged; ratio 0.55 calculated as 991/1791 (single source)",
+      "value": 0.55,
+      "as_of_ist": "2026-12-29T19:03:00+05:30"
+    },
+    {
+      "fact": "The US 10-year yield was reported at 5.08%, up 6 bp on the day. The same report file has the rupee at 93.57 per dollar after a ninth straight losing session, a mild negative for foreign flows and rate-sensitive sectors. Both values are single source and marked unverified by data-verifier.",
+      "source_file": "runs/2026-12-30/fx-rates.json",
+      "metric": "US 10-year Treasury yield, % (change in bp, single source)",
+      "value": 5.08,
+      "as_of_ist": "2026-12-29 (time not stated; reported in Indian post-market wrap)"
+    },
+    {
+      "fact": "The bullish GIFT Nifty reading may not be live. The page showed a change of 0.00 with previous close equal to last, and marked Session 1 as closed. sector-rotation.json separately records the same 25,492.50 price on an unverified aggregator page at 00:03 IST on 30 Dec, there shown as -2.17%. An unchanged price more than seven hours apart suggests a stale quote. This weakens the bull case; it is not itself evidence of a fall.",
+      "source_file": "runs/2026-12-30/gift-nifty-tracker.json",
+      "metric": "GIFT Nifty last price (single source; contract month not stated; change vs prev close shown as 0.00, so snapshot may be stale)",
+      "value": 25492.5,
+      "as_of_ist": "2026-12-30T07:35:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "Before the 09:15 IST open on 30 Dec: a confirmed live GIFT Nifty quote, with contract month stated, still near or above 25,492.50. That would remove the stale-quote argument and support a gap-up.",
+    "From 09:15 IST: the Nifty holds above the 25,281.87 pivot, then clears R1 at 25,421.93 and the prior high at 25,428.95. The technicals report says this would reverse the weak close and open 25,569.02 (R2).",
+    "From 09:15 IST: Bank Nifty reclaims its 62,971.38 pivot, which would ease the bank-led pressure. A move above 63,401.27 (R1) would be stronger disproof.",
+    "At 15:30 IST on 30 Dec: a Nifty close above 25,274.85 proves the bearish forecast wrong.",
+    "Confirmation needed for the bear case: a break below the prior low of 25,141.80 and S1 at 25,134.78, which would expose 24,994.72 (S2). If those levels hold, sellers are not in control."
+  ],
+  "counter_arguments": [
+    {
+      "bull_point": "GIFT Nifty at 25,492.50 implies a raw gap of +217.65 points (+0.86%) over the last close (gift-nifty-tracker.json, 2026-12-30T07:35:00+05:30).",
+      "why_it_matters_less": "The quote is unverified, possibly stale, has no contract month and is not adjusted for futures basis. It is still the strongest argument against this case: if real, the Nifty would have to give back the whole gap to close lower."
+    },
+    {
+      "bull_point": "FIIs bought a net Rs 4,731.02 crore in cash on 29 Dec (institutional-flows.json, 2026-12-29T18:00:00+05:30).",
+      "why_it_matters_less": "The Nifty fell 0.46% that day despite the buying, and DIIs sold a net Rs 2,094.09 crore. The figures are provisional, single source and unverified. If accurate, they directly weaken the argument that the rupee and yields are driving foreign selling."
+    },
+    {
+      "bull_point": "Brent is lower, at 86.34 (-0.96%) in commodities.json.",
+      "why_it_matters_less": "The verifier marked the level a mismatch (86.34 vs 88.78), and the report says Strait of Hormuz supply risk could reverse the fall. Both sources agree crude fell, so this remains a small positive for India."
+    },
+    {
+      "bull_point": "The deterministic score is +6.45, Bullish (score.json, 2026-12-30T07:37:47+05:30).",
+      "why_it_matters_less": "Coverage is only 62% and the estimated probability of an up close is 51.94%, close to a coin toss. GIFT Nifty adds +16.13, so without a positive GIFT signal the total would not be bullish. The score timestamp is also earlier than the generated times in the child reports, so the chief should confirm it reflects the final files."
+    },
+    {
+      "bull_point": "The Nifty looks range-bound near 25,150-25,500, which argues for neutral rather than bearish (india-technicals.json risks).",
+      "why_it_matters_less": "It only partly matters less: the close sits in the lower half of that range with weak breadth, but moving averages and RSI are missing, so no downtrend can be shown."
+    },
+    {
+      "bull_point": "The bear facts from 29 Dec may already be in the price.",
+      "why_it_matters_less": "This is a fair objection. The yield and rupee figures come from an Indian post-market wrap, so the market may have reacted to them already. No verified overnight fact adds new downside."
+    }
+  ],
+  "double_counting_notes": [
+    "The Nifty fall, Bank Nifty underperformance, weak breadth, the close below the pivot and PSU Bank weakness all describe the same 29 Dec session. Counted once.",
+    "The higher US 10-year yield, firmer dollar index and weaker rupee are treated as one dollar-and-rates cause. Counted once. It may also partly explain the 29 Dec fall in banks, so facts 1 and 2 are not fully independent.",
+    "The GIFT Nifty data-quality problem is an argument against the bull case, not a separate bearish driver.",
+    "GIFT Nifty may already reflect US and Asian moves. Both of those reports failed, so no US or Asian weakness is claimed.",
+    "FII index futures net short of 98,193 contracts is as of 2026-12-17T15:30:00+05:30, which is stale, so it is not used as a best fact.",
+    "India VIX 13.10 and PCR 0.67 in data-verifier.json are single source, and the PCR is for an expired contract. Neither is used."
+  ],
+  "case_strength": "weak"
+}

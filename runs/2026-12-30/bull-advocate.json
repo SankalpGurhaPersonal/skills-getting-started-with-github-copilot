@@ -1,0 +1,56 @@
+{
+  "agent": "bull-advocate",
+  "generated_at_ist": null,
+  "generated_at_note": "Null because this agent has no clock tool and must not type an assumed time.",
+  "status": "partial",
+  "signal": null,
+  "thesis": "If the GIFT Nifty quote of 25,492.50 is live, the Nifty opens well above its 25,274.85 close, helped by FII cash buying on 29 Dec and softer Brent. The case is weak because it rests mainly on that one unverified and possibly stale quote.",
+  "best_facts": [
+    {
+      "fact": "GIFT Nifty at 25,492.50 implies a raw gap of +217.65 points (+0.86%) over the 29 Dec Nifty close of 25,274.85, unadjusted for futures basis. The close is verified; the GIFT quote is unverified, single source and may be stale.",
+      "source_file": "runs/2026-12-30/gift-nifty-tracker.json",
+      "metric": "Implied gap, GIFT last minus prev Nifty close (unadjusted for basis; derived)",
+      "value": 217.65,
+      "as_of_ist": "2026-12-30T07:35:00+05:30"
+    },
+    {
+      "fact": "FIIs were net cash buyers of Rs 4,731.02 crore on 29 Dec (provisional, single source, unverified), even though the Nifty fell 0.46% that day.",
+      "source_file": "runs/2026-12-30/institutional-flows.json",
+      "metric": "FII/FPI net cash provisional, 29 Dec 2026 (single source)",
+      "value": 4731.02,
+      "as_of_ist": "2026-12-29T18:00:00+05:30"
+    },
+    {
+      "fact": "Brent was down 0.96% at 86.34, mildly supportive for an oil importer. The verifier flags a level mismatch (88.78, -1.52%, Marketcalls, 29 Dec) as a warning, not a critical issue; both sources show a fall.",
+      "source_file": "runs/2026-12-30/commodities.json",
+      "metric": "Brent crude (single source)",
+      "value": 86.34,
+      "as_of_ist": "2026-12-30 (time of day not stated by source)"
+    }
+  ],
+  "invalidation": [
+    "Before 09:15 IST: a fresh, timestamped GIFT Nifty quote near or below 25,274.85, or confirmation that 25,492.50 is a stale print. This removes the main support for the case.",
+    "At the 09:15 IST open: no meaningful gap-up, or an open below the previous close of 25,274.85.",
+    "During 09:15-15:30 IST: a gap-up that fades back below the pivot at 25,281.87 and the previous close at 25,274.85. A close below 25,274.85 at 15:30 IST proves the bullish call wrong.",
+    "During 09:15-15:30 IST: a break of the 29 Dec low at 25,141.80 and S1 at 25,134.78, which exposes S2 at 24,994.72.",
+    "During 09:15-15:30 IST: failure to hold above R1 at 25,421.93 and the 29 Dec high at 25,428.95 after a gap-up would be an early warning, not proof.",
+    "During 09:15-15:30 IST: Bank Nifty staying below its pivot at 62,971.38, or breaking the 29 Dec low at 62,541.50.",
+    "Any time before 15:30 IST: a Strait of Hormuz supply shock that reverses the Brent fall, or USD/INR weakening further beyond 93.57."
+  ],
+  "counter_arguments": [
+    "The GIFT quote may be stale. Its source shows a 0.00 change and Session 1 closed, and sector-rotation.json records the same 25,492.50 on an aggregator page at 00:03 IST, shown there as -2.17% against a previous close of 26,058.50. I cannot rebut this from the run files; it is the main reason the case is weak. The only mitigation is that the listed day low of 25,297.50 is also above the Nifty close, but that comes from the same source and its session is unclear.",
+    "The bullish score depends on GIFT. The total is +6.45, of which GIFT contributes +16.13; the other contributions net to -9.68 on the same weighting. Coverage is only 62.0%, and the 51.94% probability is heuristic and uncalibrated. This is a real limit, not one I can dismiss.",
+    "The 29 Dec session was weak: Nifty -0.46%, Bank Nifty -0.86%, 991 advances against 1,791 declines. It matters less if the gap is real, because an open near GIFT would already be above the pivot and R1. The technicals report also says a range reading would argue for 0 instead of -1.",
+    "The rupee closed at 93.57 after a ninth straight loss, and the US 10-year yield rose 6 bp to 5.08%. This pressures foreign flows, but reported FII cash flow was still positive on 29 Dec. Both the flow and FX figures are unverified.",
+    "FII index futures were net short 98,193 contracts and DIIs sold Rs 2,094.09 crore on 29 Dec. The futures figure is from 17 Dec and stale, and FII buying exceeded DII selling that day. However, the market still fell despite that buying.",
+    "US, Asian and derivatives data are missing, so no global confirmation of a gap-up exists. europe-markets.json also mentions reports of US indices slipping. Missing data is not bearish evidence, but it lowers confidence."
+  ],
+  "double_counting_notes": [
+    "GIFT last price, implied gap, and day high and low are one source and one signal, counted once.",
+    "US and Asian moves are not argued separately. Both reports failed, and GIFT may already reflect those moves.",
+    "Softer Brent may already be in the GIFT price, so it is a minor support, not a fully independent reason. Lower crude, rupee relief and oil marketing company gains are one cause.",
+    "FII buying on 29 Dec happened during a session whose close is already known. It is context for demand, not new overnight information. The 5-session and month-to-date FII totals include the same day and are not counted again.",
+    "Europe's small gain is scored neutral and is not used as a bullish reason."
+  ],
+  "case_strength": "weak"
+}

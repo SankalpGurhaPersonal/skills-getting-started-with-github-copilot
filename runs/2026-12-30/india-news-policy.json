@@ -1,0 +1,23 @@
+{
+  "agent": "india-news-policy",
+  "generated_at_ist": "2026-12-30T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No verifiable new RBI, SEBI, government or Nifty-constituent news found in the overnight window; default neutral.",
+  "evidence": [],
+  "india_read_through": "No dated, primary-sourced item in the 15:30 IST 29 Dec to 07:40 IST 30 Dec window was found, so no sector read-through is scored.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Absence of evidence is not evidence of absence: rbi.org.in, sebi.gov.in, pib.gov.in, NSE and BSE were not checked directly, and late filings or circulars may exist.",
+    "Year-end low-liquidity session; corporate filings may emerge after this run."
+  ],
+  "missing_data": [
+    "RBI circulars/press releases for 29-30 Dec 2026: not retrieved (web search returned only older items; primary site not queried)",
+    "SEBI circulars/orders for 29-30 Dec 2026: not retrieved (search returned no dated items)",
+    "PIB/government policy, tax, trade changes for the window: not retrieved",
+    "Nifty constituent corporate announcements, block deals, rating changes for the window: stocks-to-watch search returned only 2025 and earlier 2026 lists (latest 24 Dec 2026), outside the window",
+    "Current time not verified via TZ=Asia/Kolkata date (no shell available); 07:40 IST taken from the task message"
+  ]
+}

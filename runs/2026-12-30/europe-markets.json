@@ -1,0 +1,49 @@
+{
+  "agent": "europe-markets",
+  "generated_at_ist": "2026-12-30T07:50:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Europe edged higher in thin year-end trade (STOXX 600 about +0.2% midday Dec 29, no verified close), so the read is neutral with low confidence.",
+  "evidence": [
+    {
+      "metric": "STOXX 600 intraday level (not final close), 8th straight gain, single source",
+      "value": 663,
+      "change_pct": 0.2,
+      "as_of_ist": "2026-12-29T16:35:00+05:30",
+      "data_type": "delayed",
+      "source": "The Private Banker (article stamped 11:05 GMT, 29 Dec 2026)",
+      "url": "https://leprivatebanker.com/2026/12/29/europes-stoxx-600-extends-winning-streak-to-eight-sessions-at-663-within-about-0-2-of-its-november-record/"
+    },
+    {
+      "metric": "STOXX 600 close Mon 28 Dec (prior session, not the last close)",
+      "value": null,
+      "change_pct": 0.44,
+      "as_of_ist": "2026-12-28T23:48:00+05:30",
+      "data_type": "close",
+      "source": "Yahoo Finance (dpa), article 2:18 PM EST 28 Dec 2026",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-higher-again-191828424.html"
+    }
+  ],
+  "india_read_through": "Neutral. Europe was little changed to slightly higher with no verified final close, so it adds no directional push for Nifty. Energy was reported stronger on Strait of Hormuz concerns (unverified sector figure), which would be a mild negative for Indian oil importers and OMCs and a mild positive for upstream names. Indian banks and European-revenue exporters (IT, pharma) have no clear signal from this thin year-end session.",
+  "sectors_positive": ["energy (reported, no verified sector percent)"],
+  "sectors_negative": [],
+  "risks": [
+    "Thin year-end volumes make index moves less informative.",
+    "The US session usually supersedes Europe. Reports mention US indices slipping after US strikes on Cuba, which may outweigh this read.",
+    "Hormuz shipping concerns could push crude higher.",
+    "conflict: STOXX 600 level 663 (+0.2%, Private Banker, 29 Dec 11:05 GMT) vs 661.91 marginally higher (Panthere Group, 29 Dec 09:41), both intraday, so likely different times rather than a true conflict.",
+    "Trading Economics page (updated 30 Dec, no time given) showed unlabeled Germany +0.39%, France -0.06%, UK +0.07%. Not used because the index labels and as-of time are unconfirmed."
+  ],
+  "missing_data": [
+    "STOXX 600 final close and percent change for 29 Dec: no source with a final close found",
+    "DAX close and percent change: no labeled close found for 29 Dec",
+    "FTSE 100 close and percent change: no labeled close found for 29 Dec",
+    "CAC 40 close and percent change: no labeled close found for 29 Dec",
+    "European banks sector percent change: not reported",
+    "European energy sector percent change: only qualitative reports (energy led gains), no verified number",
+    "Euro Stoxx 50 futures: no current quote found (TradingView Dec 2026 contract is untimed and expired)",
+    "invezz.com 403",
+    "marketscreener.com page returned empty"
+  ]
+}
