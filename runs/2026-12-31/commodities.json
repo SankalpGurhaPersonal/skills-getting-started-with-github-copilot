@@ -1,0 +1,26 @@
+{
+  "agent": "commodities",
+  "generated_at_ist": "2026-12-31T07:45:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No verifiable overnight commodity prices could be retrieved, so no crude signal is given.",
+  "evidence": [],
+  "india_read_through": "Not assessed. Without a timestamped Brent change inside the overnight window, the crude rule cannot be applied and no read-through on inflation, rupee, OMCs, paints, aviation, tyres, upstream oil, metals or gold financiers is supported.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "No crude, gas, metals data verified; do not treat commodities as neutral, treat as unknown.",
+    "Search snippets for late Dec 2026 were stale, undated or contradictory (Brent about 90.63 on 2026-12-28 in one report vs 83.33 on 2026-12-15 in another), and mixed in 2025 figures. None were used."
+  ],
+  "missing_data": [
+    "Brent: no timestamped value for the overnight window found (web search returned mixed or stale results)",
+    "WTI: same as Brent",
+    "Natural gas: no verified value or timestamp found",
+    "Gold: no verified value or timestamp found",
+    "Silver: no verified value or timestamp found",
+    "Copper: no verified value or timestamp found",
+    "Aluminium: no verified value or timestamp found",
+    "tradingeconomics.com/commodities: quote table did not load (Loading...), only page date 2026-12-31 shown"
+  ]
+}

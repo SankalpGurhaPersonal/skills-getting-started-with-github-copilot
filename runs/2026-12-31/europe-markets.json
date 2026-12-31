@@ -1,0 +1,23 @@
+{
+  "agent": "europe-markets",
+  "generated_at_ist": "2026-12-31T07:50:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No verifiable 2026-12-30 European close found, so no Europe signal is given.",
+  "evidence": [],
+  "india_read_through": "No read-through is given because no in-window European data was verified. Treat Europe as neutral and rely on the US close and Asian cues.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Thin year-end holiday trading in Europe on 2026-12-30 and 2026-12-31 may distort moves.",
+    "Brent was shown +2.58% on an undated tradingeconomics.com snapshot. It is unverified and left out of evidence."
+  ],
+  "missing_data": [
+    "STOXX 600 close and percent change for 2026-12-30: no dated source found",
+    "DAX, FTSE 100 and CAC 40 close for 2026-12-30: only the 2026-12-28 close (aa.com.tr) was found, which is stale and outside the overnight window. The tradingeconomics.com index snapshot has no session time, so it was not used.",
+    "European banks sector percent change: not found",
+    "European energy sector percent change: not found",
+    "Euro Stoxx 50 futures: search results were undated and inconsistent (Dec 2026 contract expired 2026-12-18); no usable quote found"
+  ]
+}

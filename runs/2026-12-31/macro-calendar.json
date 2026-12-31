@@ -1,0 +1,64 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2026-12-31T07:50:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Light calendar for 31 Dec 2026: China NBS PMIs (pre-open) and US jobless claims (after close); no confirmed high-impact event in Indian hours; year-end thin liquidity.",
+  "events": [
+    {
+      "time_ist": "2026-12-31T07:00:00+05:30",
+      "region": "China",
+      "event": "NBS Manufacturing PMI Dec (consensus 49.3, prior 49.4); source time 01:30 GMT converted +5:30",
+      "impact": "medium",
+      "during_indian_hours": false,
+      "source": "ActionForex economic calendar (single source)",
+      "url": "https://actionforex.com/economic-calendar/665169-summary-12-28-1-1"
+    },
+    {
+      "time_ist": "2026-12-31T07:00:00+05:30",
+      "region": "China",
+      "event": "NBS Non-Manufacturing PMI Dec (consensus 49.7, prior 49.7); source time 01:30 GMT converted +5:30",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "ActionForex economic calendar (single source)",
+      "url": "https://actionforex.com/economic-calendar/665169-summary-12-28-1-1"
+    },
+    {
+      "time_ist": "2026-12-31T19:00:00+05:30",
+      "region": "US",
+      "event": "Initial Jobless Claims, week to Dec 26 (consensus 189K per ActionForex, 190K per TD; prior 181K); source time 13:30 GMT / 08:30 ET converted to IST",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "ActionForex; TD Economics",
+      "url": "https://actionforex.com/economic-calendar/665169-summary-12-28-1-1"
+    },
+    {
+      "time_ist": "2026-12-31T21:00:00+05:30",
+      "region": "US",
+      "event": "Natural Gas Storage (source time 15:30 GMT converted)",
+      "impact": "low",
+      "during_indian_hours": false,
+      "source": "ActionForex economic calendar",
+      "url": "https://actionforex.com/economic-calendar/665169-summary-12-28-1-1"
+    }
+  ],
+  "high_impact_during_market_hours": false,
+  "evidence": [],
+  "india_read_through": "No confirmed high-impact scheduled event falls within 09:15-15:30 IST. China PMIs (07:00 IST) are a pre-open cue: a beat above 50 or consensus is mildly positive for metals and Asia risk tone, a miss mildly negative. US jobless claims land after the Indian close (19:00 IST) and matter only for the next session. Year-end (31 Dec) and the New Year holiday in the US and elsewhere on 1 Jan imply thin liquidity, window dressing and possible position squaring, which can raise intraday noise. F&O expiry timing for this date and the Indian data calendar (CGA fiscal data, core sector) could not be confirmed.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Unscheduled geopolitical or policy headlines not checked beyond calendar search",
+    "Thin year-end liquidity can amplify moves",
+    "Source conflict: US claims consensus 189K (ActionForex) vs 190K (TD Economics), same-day, minor"
+  ],
+  "missing_data": [
+    "NSE F&O expiry status for 2026-12-31: not confirmed (searches returned only older articles)",
+    "Indian data releases for 2026-12-31 (CGA Nov fiscal deficit, other): not confirmed",
+    "NSE holiday status for 2027-01-01: not confirmed",
+    "Index rebalancing or major corporate events for 2026-12-31: not found",
+    "European data and central bank events: none listed on ActionForex for 31 Dec; not independently verified",
+    "Geopolitical and election scan: not completed"
+  ]
+}

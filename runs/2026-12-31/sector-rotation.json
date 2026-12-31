@@ -1,0 +1,86 @@
+{
+  "agent": "sector-rotation",
+  "generated_at_ist": "2026-12-31T07:55:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No overnight-window sector data found; only stale 28 Dec sector moves, so all 11 sectors are neutral/low confidence.",
+  "evidence": [
+    {
+      "metric": "Nifty 50 close (28 Dec 2026, STALE: outside overnight window, 29 and 30 Dec not found; single source)",
+      "value": 25390.65,
+      "change_pct": 0.44,
+      "as_of_ist": "2026-12-28T17:03:00+05:30",
+      "data_type": "close",
+      "source": "HDFC SKY sectoral snapshot",
+      "url": "https://hdfcsky.com/news/sectoral-snapshot-today-december-28-2026-banking-it-stocks-lead"
+    },
+    {
+      "metric": "Nifty IT / Nifty Realty / Nifty Bank change 28 Dec (STALE, single source)",
+      "value": "IT ~+0.9, Realty ~+0.9, Bank +0.7",
+      "change_pct": null,
+      "as_of_ist": "2026-12-28T17:03:00+05:30",
+      "data_type": "close",
+      "source": "HDFC SKY sectoral snapshot",
+      "url": "https://hdfcsky.com/news/sectoral-snapshot-today-december-28-2026-banking-it-stocks-lead"
+    },
+    {
+      "metric": "Nifty Metal 28 Dec (STALE, single source)",
+      "value": "-0.41%",
+      "change_pct": -0.41,
+      "as_of_ist": "2026-12-28T17:03:00+05:30",
+      "data_type": "close",
+      "source": "HDFC SKY sectoral snapshot",
+      "url": "https://hdfcsky.com/news/sectoral-snapshot-today-december-28-2026-banking-it-stocks-lead"
+    },
+    {
+      "metric": "Crude ~USD 91/bbl, benchmark unnamed, 28 Dec (STALE, single source)",
+      "value": 91,
+      "change_pct": null,
+      "as_of_ist": "2026-12-28T17:03:00+05:30",
+      "data_type": "close",
+      "source": "HDFC SKY sectoral snapshot",
+      "url": "https://hdfcsky.com/news/sectoral-snapshot-today-december-28-2026-banking-it-stocks-lead"
+    }
+  ],
+  "india_read_through": "Cannot name confident leaders or laggards. The Nasdaq, SOX, ADR, US 10-year, LME and Brent closes for 30 Dec were not found, and the 29-30 Dec Indian sector closes were not found either. Last visible Indian read (28 Dec, stale) had IT, realty and banks leading and metals and media lagging, with elevated crude near USD 91, a strong dollar and FII selling. Treat the sector map as unanchored for 31 Dec. Thin year-end trading and the Dec monthly F&O expiry effect are possible, unverified drivers.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "neutral/low: IT - no overnight Nasdaq/SOX/Infosys-Wipro ADR data found; 28 Dec Nifty IT ~+0.9% is stale",
+    "neutral/low: banks - no US 10Y or HDFC Bank/ICICI ADR data found; 28 Dec Nifty Bank +0.7% is stale",
+    "neutral/low: financials (NBFCs, insurers) - no cue found",
+    "neutral/low: auto - no cue found",
+    "neutral/low: pharma - no Dr Reddy's ADR or FDA data found",
+    "neutral/low: metals - no LME copper/aluminium or China data found; 28 Dec Nifty Metal -0.41% is stale",
+    "neutral/low: energy - Brent close for 30 Dec not found",
+    "neutral/low: oil marketing companies - Brent not found for the window; ~USD 91 on 28 Dec is stale",
+    "neutral/low: FMCG - no cue found",
+    "neutral/low: realty - no US 10Y found; 28 Dec Nifty Realty ~+0.9% is stale",
+    "neutral/low: defence - no cue found",
+    "conflict: Brent level 88.53 (Pluang, 28 Dec 21:02 WIB) vs ~91 unnamed crude (HDFC SKY, 28 Dec 17:03 IST); both stale, benchmarks differ",
+    "Other child reports in runs/2026-12-31/ were not read (directory read failed and no listing tool available)."
+  ],
+  "missing_data": [
+    "Nasdaq 100, SOX, Infosys/Wipro ADRs 30 Dec: not found",
+    "US 10Y yield, US/EU bank indices, HDFC Bank/ICICI ADRs: not found",
+    "LME copper/aluminium and China news: not found",
+    "Brent settle 30 Dec: not found (search returned only 28 Dec and earlier)",
+    "Dr Reddy's ADR and FDA actions: not found",
+    "NSE sector index closes for 29 and 30 Dec 2026: not found (search returned 2025 pages for 30 Dec)",
+    "niftyindices.com, Reuters, CNBC, Moneycontrol not queried directly (no shell tool; web search only)"
+  ],
+  "sector_map": [
+    {"sector": "IT", "cue": "No overnight Nasdaq/SOX/ADR data; 28 Dec Nifty IT ~+0.9% stale", "direction": "neutral", "confidence": "low", "evidence_ref": "evidence[1]"},
+    {"sector": "banks", "cue": "No US 10Y/ADR data; 28 Dec Nifty Bank +0.7% stale", "direction": "neutral", "confidence": "low", "evidence_ref": "evidence[1]"},
+    {"sector": "financials", "cue": "No cue found", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "auto", "cue": "No cue found", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "pharma", "cue": "No cue found", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "metals", "cue": "No LME/China data; 28 Dec Nifty Metal -0.41% stale", "direction": "neutral", "confidence": "low", "evidence_ref": "evidence[2]"},
+    {"sector": "energy", "cue": "Brent close not found; crude ~USD 91 on 28 Dec stale", "direction": "neutral", "confidence": "low", "evidence_ref": "evidence[3]"},
+    {"sector": "oil marketing companies", "cue": "Brent close not found; crude ~USD 91 on 28 Dec stale", "direction": "neutral", "confidence": "low", "evidence_ref": "evidence[3]"},
+    {"sector": "FMCG", "cue": "No cue found", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "realty", "cue": "No US 10Y data; 28 Dec Nifty Realty ~+0.9% stale", "direction": "neutral", "confidence": "low", "evidence_ref": "evidence[1]"},
+    {"sector": "defence", "cue": "No cue found", "direction": "neutral", "confidence": "low", "evidence_ref": null}
+  ]
+}

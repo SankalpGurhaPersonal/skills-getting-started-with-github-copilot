@@ -1,0 +1,25 @@
+{
+  "agent": "india-news-policy",
+  "generated_at_ist": "2026-12-31T07:55:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No verified market-moving RBI, SEBI, government or Nifty-constituent news found inside the 30 Dec 15:30 to 31 Dec 07:40 IST window; default neutral.",
+  "evidence": [],
+  "india_read_through": "No new in-window policy or regulatory item could be verified, so no sector effect is scored. Older items found are outside the window and presumed priced in: the Dr Reddy's CEO exit (reported 28 Dec), a proposed FPI limit increase to 49% for PSU banks (Jefferies note, per a 28 Dec headline, authority not named), and 30 Dec morning stock-specific news (Jio Allianz IRDAI licence, JK Cement Assam limestone bid, Dixon-HKC JV termination, Waaree Energies deals). These are stock-level, not index-level. Year-end sessions are thin and domestic triggers are scarce.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Search tool returned mostly 2025 or pre-window pages. Absence of in-window news may reflect poor coverage, not a quiet night.",
+    "conflict: RBI policy search snippet claimed a 50 bp repo hike on 4 Dec 2026 (dsij.in), while a Business Today 28 Dec close report listed no RBI action. This was not verified on rbi.org.in and is not used.",
+    "Business Today 28 Dec lists watch items: Q3 FY27 earnings, Union Budget expectations, US yields near 5%, Brent near 91 USD, US-China semiconductor export tension. None are dated in-window.",
+    "Unverified: any RBI or SEBI circular, or any government tax or tariff notice, issued on 30 Dec evening or 31 Dec morning."
+  ],
+  "missing_data": [
+    "rbi.org.in: not checked directly; no WebFetch of primary RBI pages was done",
+    "sebi.gov.in: one Dec 2026 PDF fetched but unreadable (binary, no date or text); no SEBI circular or order verified",
+    "pib.gov.in, nseindia.com, bseindia.com: not checked directly; no in-window filings or block deals verified",
+    "No dated 31 Dec 2026 pre-market report found; latest found was Business Today 30 Dec 07:40 IST, which is outside the window",
+    "Nifty constituent rating changes and management changes in window: none found"
+  ]
+}

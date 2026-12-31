@@ -1,0 +1,25 @@
+{
+  "agent": "india-earnings",
+  "generated_at_ist": "2026-12-31T07:50:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Could not open any results calendar for 2026-12-31; 31 Dec is outside the Q3 results season so few or no Nifty 50 results are expected, but this is unverified.",
+  "evidence": [],
+  "india_read_through": "No verified results data. Seasonally (Q3 season starts mid-January) no Nifty 50 heavyweight is expected to report, but that is an assumption, not a checked fact. Treat earnings as a neutral, unconfirmed input.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Absence of results is unverified: no dated calendar for 30-31 Dec 2026 was retrieved.",
+    "Web search returned only older-season pages (Jan/Feb 2025, Jan 2026), none dated in the window."
+  ],
+  "missing_data": [
+    "Results announced after last close (30 Dec 2026): no calendar opened",
+    "Results scheduled 31 Dec 2026: no calendar opened",
+    "moneycontrol.com results calendar: fetch refused by tool",
+    "business-standard.com: 403",
+    "trendlyne.com results calendar: 405",
+    "nseindia.com / bseindia.com: not reached (not attempted via fetch in this run)",
+    "Guidance changes and management commentary: no source found"
+  ]
+}

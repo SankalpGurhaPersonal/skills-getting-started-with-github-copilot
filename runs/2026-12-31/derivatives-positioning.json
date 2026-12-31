@@ -1,0 +1,93 @@
+{
+  "agent": "derivatives-positioning",
+  "generated_at_ist": "2026-12-31T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Nifty OI PCR is very low at 0.53 with VIX up 0.29 to 13.39 after a 0.78% fall, which is a crowded-calls reading, so positioning is mixed; strike-wise OI is missing.",
+  "evidence": [
+    {
+      "metric": "India VIX close (change +0.29 points, as shown on page; single source)",
+      "value": 13.39,
+      "change_pct": null,
+      "as_of_ist": "2026-12-30T16:10:00+05:30",
+      "data_type": "close",
+      "source": "niftytrader.in Nifty PCR page",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    },
+    {
+      "metric": "Nifty PCR by OI, 05 Jan 2027 expiry (change-in-OI PCR 0.3245; single source)",
+      "value": 0.53,
+      "change_pct": null,
+      "as_of_ist": "2026-12-30T16:10:00+05:30",
+      "data_type": "close",
+      "source": "niftytrader.in Nifty PCR page",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    },
+    {
+      "metric": "Nifty max pain, 05 Jan 2027 expiry (single source)",
+      "value": 25250,
+      "change_pct": null,
+      "as_of_ist": "2026-12-30T16:10:00+05:30",
+      "data_type": "close",
+      "source": "niftytrader.in Nifty PCR page",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    },
+    {
+      "metric": "Nifty 50 spot close (single source)",
+      "value": 25078.65,
+      "change_pct": -0.78,
+      "as_of_ist": "2026-12-30T16:10:00+05:30",
+      "data_type": "close",
+      "source": "niftytrader.in Nifty PCR page",
+      "url": "https://www.niftytrader.in/nifty-put-call-ratio"
+    },
+    {
+      "metric": "Bank Nifty PCR by OI, 25 Jan 2027 expiry (change-in-OI PCR 0.7851; single source)",
+      "value": 0.89,
+      "change_pct": null,
+      "as_of_ist": "2026-12-30T16:10:00+05:30",
+      "data_type": "close",
+      "source": "niftytrader.in Bank Nifty PCR page",
+      "url": "https://www.niftytrader.in/banknifty-put-call-ratio"
+    },
+    {
+      "metric": "Bank Nifty max pain, 25 Jan 2027 expiry (single source)",
+      "value": 63500,
+      "change_pct": null,
+      "as_of_ist": "2026-12-30T16:10:00+05:30",
+      "data_type": "close",
+      "source": "niftytrader.in Bank Nifty PCR page",
+      "url": "https://www.niftytrader.in/banknifty-put-call-ratio"
+    },
+    {
+      "metric": "Bank Nifty spot close (single source)",
+      "value": 62653.45,
+      "change_pct": -0.31,
+      "as_of_ist": "2026-12-30T16:10:00+05:30",
+      "data_type": "close",
+      "source": "niftytrader.in Bank Nifty PCR page",
+      "url": "https://www.niftytrader.in/banknifty-put-call-ratio"
+    }
+  ],
+  "india_read_through": "Nifty PCR of 0.53 means call OI is well above put OI. With spot down 0.78% and VIX up, this leans cautious. A reading this low can also mean calls are crowded, which limits conviction in either direction. Nifty closed 25,078.65, below max pain of 25,250 (about 170 points above), so expiry-related pull toward 25,250 is possible. VIX at 13.39 is moderate and implies an expected daily move of roughly 0.8% (13.39 divided by the square root of 252, calculated here, not sourced), which is about 200 points on Nifty. I could not get the highest call and put OI strikes, so I cannot give an OI-based range or support and resistance strikes. Bank Nifty PCR of 0.89 is more balanced, and its max pain of 63,500 is above spot of 62,653. The Nifty 25,250 max pain is the only sourced reference level.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Today (Thu 2026-12-31) does not appear to be a weekly or monthly expiry day. The source labels the nearest Nifty expiry as 05 Jan 2027 and the Bank Nifty expiry as 25 Jan 2027. These dates come from the page labels only, not from an NSE circular. I did not verify the December monthly expiry date or any holiday shift.",
+    "Year-end positioning and low-volume holiday trading can distort PCR and OI readings.",
+    "All evidence comes from one aggregator (niftytrader.in), with no cross-check against NSE.",
+    "The page shows VIX change as 0.29 and the Bank Nifty page labels it up, but the Nifty page does not state a direction. I treated it as up.",
+    "PCR uses the next-expiry OI chain, which may differ from an all-expiry PCR (the IIFL page shows a different, undated PCR of 0.67)."
+  ],
+  "missing_data": [
+    "nseindia.com 503 on two attempts (allIndices and option-chain-indices)",
+    "Highest call OI strike and highest put OI strike for Nifty: not shown on niftytrader.in pages; option chain and open interest pages returned 404; searches found only undated or old articles",
+    "OI change at key strikes: not found",
+    "Nifty futures premium or discount to spot: not found",
+    "Nifty futures build-up classification (long build-up, short build-up, short covering, long unwinding): not found",
+    "Bank Nifty highest call and put OI strikes: not found",
+    "India VIX percentage change: only the point change was shown, so no percentage is recorded",
+    "Official NSE expiry calendar confirmation for the nearest weekly and monthly expiry: not found"
+  ]
+}

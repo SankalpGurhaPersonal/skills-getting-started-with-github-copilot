@@ -1,0 +1,51 @@
+{
+  "agent": "asia-markets",
+  "generated_at_ist": "2026-12-31T07:40:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Only Hang Seng (about -0.6%) and Shanghai (about -0.1%) found, both from one undated aggregator page; no breadth, so a mild-negative to neutral Asia read with low confidence.",
+  "evidence": [
+    {
+      "metric": "Hang Seng (single source; page headline quote, other snapshots on same page 22,615 -0.48% and 22,595 -0.57%)",
+      "value": 22582.0,
+      "change_pct": -0.62,
+      "as_of_ist": "2026-12-31 (time of day not stated by source; page last updated Dec 31, 2026)",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/hong-kong/stock-market"
+    },
+    {
+      "metric": "Shanghai Composite (single source; CFD/OTC-based, not official exchange value; Stats section on same page shows 3,582, -0.04%)",
+      "value": 3578.86,
+      "change_pct": -0.13,
+      "as_of_ist": "2026-12-31 (time of day not stated by source)",
+      "data_type": "delayed",
+      "source": "Trading Economics",
+      "url": "https://tradingeconomics.com/china/stock-market"
+    }
+  ],
+  "india_read_through": "Data is too thin to read breadth. Hong Kong is modestly lower and mainland China is roughly flat, which points to no strong risk-on impulse for emerging-market flows into India. For Indian metals via China, a flat Shanghai gives no clear lead. IT and electronics via Taiwan and Korea cannot be assessed because no Taiex or Kospi data was found. Thin year-end holiday trading lowers the weight of any move.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "single source: Hang Seng and Shanghai come from one aggregator page with no time of day, and its snapshots disagree slightly",
+    "conflict: Hang Seng 22,582 (-0.62%) (Trading Economics headline quote, time not stated) vs 22,615 (-0.48%) and 22,595 (-0.57%) (same page, other sections, time not stated)",
+    "conflict: Shanghai Composite 3,578.86 (-0.13%) (Trading Economics table, time not stated) vs 3,582 (-0.04%) (same page Stats section, time not stated)",
+    "Year-end holiday schedules are unverified: Japan and Korea are likely closed or on special year-end schedules on Dec 31, and Hong Kong normally has a shortened session. I did not confirm any of these from an exchange calendar.",
+    "Most recent breadth reference found is from Dec 28, 2026 (Kospi -2%, Hang Seng -1.4%, Nikkei -0.5%, Shanghai about flat), which is stale for the overnight window"
+  ],
+  "missing_data": [
+    "Nikkei 225: no dated Dec 31 value found; holiday status not verified",
+    "TOPIX: no dated Dec 31 value found; holiday status not verified",
+    "Kospi: no dated Dec 31 value found; holiday status not verified",
+    "Hang Seng Tech: not found",
+    "CSI 300: not found",
+    "Taiex: not found",
+    "ASX 200: not found",
+    "Straits Times Index: not found",
+    "cnbc.com/asia-markets: index table empty in fetched page",
+    "Web search found no Dec 31, 2026 Asia market report",
+    "Exchange sites (jpx.co.jp, hkex.com.hk, krx.co.kr, sse.com.cn, twse.com.tw) not tried; Reuters, Bloomberg, MarketWatch, Investing.com, Moneycontrol and Economic Times not tried"
+  ]
+}

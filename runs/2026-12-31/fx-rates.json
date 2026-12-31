@@ -1,0 +1,27 @@
+{
+  "agent": "fx-rates",
+  "generated_at_ist": "2026-12-31T07:45:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No core FX or yield data inside the overnight window could be verified, so no signal is given.",
+  "evidence": [],
+  "india_read_through": "No signal can be supported. Unverified, stale context only (not scored): search summaries point to a weak rupee near 93.5 per dollar on Dec 28, a firm dollar and US 10-year yield near 5%, which would be a headwind for FPI flows, banks, NBFCs, realty and autos, and a mild help to IT and pharma exporters.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "stale context, not scored: search summary of PTI/Deccan Herald reports a USD/INR provisional close of 93.51 on 2026-12-28 and 93.00 on 2026-12-24; the page itself returned 403 and was not read directly",
+    "conflict: DXY about 106.2 (BabyPips, 2026-12-21, via search summary) vs about 100.4 (Kalkine, 2026-12-21, via search summary); unresolved and unverified",
+    "RBI: a search summary of the RBI press release says the MPC raised the repo rate by 50 bps to 6.00% with a calibrated tightening stance on 2026-12-04 (next meeting Feb 3-5, 2027). I could not read the release itself, and the summary's corridor rates look inconsistent, so treat it as unverified. Minutes dated 2026-12-18 reportedly say no near-term cuts. A report of state-bank dollar sales near 93 is unconfirmed."
+  ],
+  "missing_data": [
+    "USD/INR 2026-12-30 close or 2026-12-31 spot: no dated Dec 30/31 value found by search; deccanherald.com 403, fxstreet.com 403; rbi.org.in and fbil.org.in not fetched",
+    "USD/INR NDF: not found",
+    "DXY: no Dec 29-31 value found; nasdaq.com 503",
+    "USD/JPY: not found",
+    "USD/CNH: not found",
+    "US 2-year and 10-year yields: home.treasury.gov table did not load (Rows 0); no Dec 30 value found elsewhere",
+    "India 10-year yield: not searched or found (CCIL, Investing.com, Trading Economics not reached)",
+    "Reported RBI FX intervention: no reliable report found for the overnight window"
+  ]
+}

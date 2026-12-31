@@ -1,0 +1,28 @@
+{
+  "agent": "us-markets",
+  "generated_at_ist": "2026-12-31T07:40:00+05:30",
+  "status": "failed",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No US close for 2026-12-30 or live futures could be found, so no signal is supported.",
+  "evidence": [],
+  "india_read_through": "No read-through is possible. No usable US cash close, futures, VIX, SOX or Indian ADR data was found for the overnight window. Other agents should not rely on this one.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Stale-data warning: the latest 2026 US closes found were for 2026-12-23 (AP via ABC News) and 2026-12-15 (Anadolu), both outside the overnight window and not used.",
+    "Search results for 'Dec 30' mostly returned 2025 articles, which are the wrong year and were ignored.",
+    "GIFT Nifty may already reflect the US move, but it could not be verified here."
+  ],
+  "missing_data": [
+    "S&P 500 close and change for 2026-12-30: not found in search, only older or wrong-year articles",
+    "Nasdaq 100 close and change: not found",
+    "Dow Jones close and change: not found",
+    "Russell 2000 close and change: not found",
+    "SOX close and change: not found",
+    "CBOE VIX close and change: not found",
+    "S&P 500, Nasdaq 100 and Dow futures: not found, latest futures coverage located was from October 2026",
+    "Sector moves (technology, financials, energy): not found",
+    "INFY, WIT, HDB, IBN, RDY ADR closes: not found for 2026-12-30. The Investing.com INFY excerpt showed no dated close or change, and the Equitymaster ADR table was dated 2026-12-14 (stale)"
+  ]
+}
