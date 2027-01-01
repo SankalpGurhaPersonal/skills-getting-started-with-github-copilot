@@ -1,0 +1,18 @@
+{
+  "agent": "data-verifier",
+  "generated_at_ist": "2027-01-01T09:00:00+05:30",
+  "status": "complete",
+  "signal": null,
+  "critical_issues": [],
+  "warnings": [
+    {"item": "Brent crude / WTI", "owner_agent": "commodities", "issue": "mismatch", "reported_value": 90.33, "check_value": 90.33, "check_source": "Tilt (ICE/NYMEX data) and CNBC agree; no primary ICE/CME page found", "check_url": "https://tilt.now/news/story/2026-12-31-brent-surges-7-1-to-settle-at-90-33-to-close-2026-on-iran-6zsdkvrn2izlcarnpssbbsgg7", "detail": "Not a value mismatch. Caveats only: CNBC calls its figures intraday, so the settle label rests on Tilt (a secondary aggregator). Brent change (+7.13%) is measured on the March contract against an implied prior settle of 84.32, which the expired February contract does not share; the commodities report already discloses this. A web search also surfaced an undated TTNews item (Brent Feb 90.08) and a 24 Dec settle of 90.80; neither contradicts the 31 Dec figure."},
+    {"item": "US index closes", "owner_agent": "us-markets", "issue": "missing", "reported_value": null, "check_value": null, "check_source": "AP syndicated on two outlets", "check_url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12312026-nid31122026/", "detail": "Second source (La Nacion) republishes the same AP table, so it is a different publisher but not an independent origin. No Bloomberg, Reuters or exchange page for 31 Dec 2026 was found."}
+  ],
+  "checked_items": [
+    {"item": "S&P 500", "owner_agent": "us-markets", "reported_value": 7265.61, "check_value": 7265.61, "check_source": "La Nacion (AP syndication)", "check_url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12312026-nid31122026/", "as_of_ist": "2027-01-01T02:30:00+05:30", "status": "verified"},
+    {"item": "Nasdaq Composite", "owner_agent": "us-markets", "reported_value": 24493.17, "check_value": 24493.17, "check_source": "La Nacion (AP syndication)", "check_url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12312026-nid31122026/", "as_of_ist": "2027-01-01T02:30:00+05:30", "status": "verified"},
+    {"item": "Dow Jones Industrial Average", "owner_agent": "us-markets", "reported_value": 49520.78, "check_value": 49520.78, "check_source": "La Nacion (AP syndication)", "check_url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12312026-nid31122026/", "as_of_ist": "2027-01-01T02:30:00+05:30", "status": "verified"},
+    {"item": "Brent crude (ICE March settle)", "owner_agent": "commodities", "reported_value": 90.33, "check_value": 90.33, "check_source": "Tilt (ICE data); CNBC agrees at 90.33 (+7%)", "check_url": "https://tilt.now/news/story/2026-12-31-brent-surges-7-1-to-settle-at-90-33-to-close-2026-on-iran-6zsdkvrn2izlcarnpssbbsgg7", "as_of_ist": "2026-12-31 settle (time not stated)", "status": "verified"},
+    {"item": "WTI crude (NYMEX settle)", "owner_agent": "commodities", "reported_value": 80.87, "check_value": 80.87, "check_source": "Tilt (NYMEX data); CNBC agrees at 80.87 (+5.9%)", "check_url": "https://tilt.now/news/story/2026-12-31-brent-surges-7-1-to-settle-at-90-33-to-close-2026-on-iran-6zsdkvrn2izlcarnpssbbsgg7", "as_of_ist": "2026-12-31 settle (time not stated)", "status": "verified"}
+  ]
+}

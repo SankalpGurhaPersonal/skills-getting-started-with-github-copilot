@@ -1,0 +1,57 @@
+{
+  "agent": "bull-advocate",
+  "generated_at_ist": null,
+  "status": "partial",
+  "signal": null,
+  "thesis": "The bearish score rests largely on one overnight shock (Iran strike reports), and the implied gap of about -78 points is small enough for the domestic bid that closed the Nifty at its day high on 31 Dec to recover it, provided 25,133 to 25,045 holds. This is a gap-fill case against the evidence, not a case for a strong up day.",
+  "best_facts": [
+    {
+      "fact": "FIIs and DIIs were both net cash buyers on 31 Dec: FII +1,492.62 crore and DII +1,282.50 crore. The FII 5-session total for 24 to 31 Dec was +5,297.35 crore. Provisional, single source (tapetide.com), marked unverified by data-verifier.",
+      "source_file": "runs/2027-01-01/institutional-flows.json",
+      "metric": "FII/FPI net cash, provisional, 31 Dec 2026 (INR crore, single source)",
+      "value": 1492.62,
+      "as_of_ist": "2026-12-31T18:00:00+05:30"
+    },
+    {
+      "fact": "The Nifty rose 0.92% to 25,309.90, a close verified by data-verifier. nifty-levels.json also reports that it closed at its intraday high after recovering from a low of 25,045.10; the low and the close-at-high statement are single source.",
+      "source_file": "runs/2027-01-01/india-technicals.json",
+      "metric": "Nifty 50 close (single source)",
+      "value": 25309.90,
+      "as_of_ist": "2026-12-31T15:30:00+05:30"
+    },
+    {
+      "fact": "The weekly Nifty PCR (5 Jan expiry) rose to 0.76 from a prior close of 0.53, read by the child as put writing into the rally. data-verifier flags a mismatch as a warning, not a critical issue: Alphave shows 0.65. Both readings are above 0.53, so the direction holds but the size is uncertain.",
+      "source_file": "runs/2027-01-01/derivatives-positioning.json",
+      "metric": "Nifty PCR (OI), weekly expiry 5 Jan 2027 (single source; prior close 0.53)",
+      "value": 0.76,
+      "as_of_ist": "2026-12-31T15:30:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "Final test: a Nifty close at or below 25,309.90 at 15:30 IST on 1 Jan 2027 proves the bull case wrong.",
+    "Early warning: after the 09:15 IST open, a sustained break below 25,133.37 (pivot S1, near the 25,100 put OI and Angel One support) loses the base (nifty-levels.json).",
+    "Decisive: a break below 25,045.10, the 31 Dec low, turns the day bearish, with 24,956.83 (S2) next (nifty-levels.json).",
+    "Before the 09:15 IST open: GIFT Nifty falling below its session low of 25,189, against 25,232 at 07:35 IST, would mean the gap is widening (gift-nifty-tracker.json).",
+    "Any time up to 15:30 IST: confirmed US strikes on Iran, or crude trading above the 90.33 Brent settle of 31 Dec (commodities.json). No run file confirms whether crude trades on 1 Jan.",
+    "During the day, release time not recorded in the run files: December auto sales worse than previewed. Maruti is already estimated down about 20% (stocks-in-focus.json)."
+  ],
+  "counter_arguments": [
+    "GIFT Nifty at 25,232 (07:35 IST) implies a gap of -77.9 points (-0.31%). Why it may matter less: it is a single unconfirmed snapshot, it was at its session high, and the gap is well inside the roughly 210-point daily move that derivatives-positioning derives from India VIX. It still points down, and a basis adjustment would probably make the gap slightly larger.",
+    "Brent settled at 90.33, +7.13%. This is the strongest bearish argument and is only partly answered. commodities.json puts the gain at about 3.8% against the expired February contract, so contract roll inflates the headline figure, but the signal stays at -2 either way. Brent is also the open critical issue in data-verifier.json, which was written before the commodities re-run supplied this value.",
+    "US indices fell 0.9% to 1.0%, the US 10-year yield rose more than 14bp to 5.20% and DXY rose 0.41% to 107.441. Why it may matter less: these look like the same shock as crude, and US cash markets are shut on 1 Jan. Higher yields are still a real threat to foreign inflows.",
+    "FII index futures are net short 99,489 contracts, with shorts up 10,618 on 31 Dec. Why it may matter less: institutional-flows notes that part may be hedging of cash holdings. It still undercuts the FII cash-buying fact, and the 5-session FII total depends on one +4,731 crore day on 29 Dec.",
+    "All three bull facts date from 31 Dec and were recorded before the US close, so they do not show how domestic buyers will react to the full overnight move. There is no good rebuttal to this.",
+    "The Nifty has a lower-high structure, with resistance at 25,398.17 and then 25,450 to 25,500. This limits the upside, but a bullish outcome only needs a close above 25,309.90, which is below those levels."
+  ],
+  "double_counting_notes": [
+    "Bearish side, counted once: crude, US yields, the US equity fall, the firmer dollar and probably the GIFT Nifty discount are grouped as one Iran shock. CNBC, cited in us-markets.json, attributes the yield and oil jump to the Iran report; linking the equities, dollar and GIFT Nifty to it is my inference.",
+    "In score.json, gift-nifty-tracker (-10.0), us-markets (-7.5), commodities (-5.0) and fx-rates (-3.5) total -26.0 and make up every negative contribution to the -19.5 score. The overlap suggests the score may overstate the number of independent bearish reasons. It does not make the shock itself bullish.",
+    "Bullish side, counted once: the 0.92% rally, the close at the day high, the PCR rise and the 31 Dec FII and DII buying all describe the same session. Only the earlier part of the 5-session FII total is separate, so the three facts amount to roughly one and a half independent reasons."
+  ],
+  "case_strength": "weak",
+  "notes": [
+    "generated_at_ist is null because this agent had no clock or shell available, and the time was not assumed.",
+    "Status is partial because the bull facts rely on single-source or disputed inputs and no run file has post-open or live domestic data.",
+    "Timestamp inconsistency for market-chief to check: score.json is stamped 07:41:31 IST, but it includes signals from us-markets and commodities reports stamped 08:20 IST."
+  ]
+}

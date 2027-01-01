@@ -1,0 +1,84 @@
+{
+  "agent": "fx-rates",
+  "generated_at_ist": "2027-01-01T07:35:00+05:30",
+  "status": "partial",
+  "signal": -1,
+  "signal_confidence": "medium",
+  "headline": "US 10-year yield jumped 14bp to 5.20% and DXY rose about 0.4% overnight, outweighing a small rupee gain on Dec 31, so FPI-flow pressure is mildly bearish for Nifty.",
+  "evidence": [
+    {
+      "metric": "USD/INR onshore close (provisional), single source; rupee +26 paise vs 93.71 prior close",
+      "value": 93.45,
+      "change_pct": -0.28,
+      "as_of_ist": "2026-12-31T10:58:00+05:30",
+      "data_type": "close",
+      "source": "DT Next (PTI-style wire report)",
+      "url": "https://www.dtnext.in/news/business/rupee-ends-2026-at-9345us-dollar-registers-ninth-annual-drop"
+    },
+    {
+      "metric": "US Dollar Index (DXY) close, Dec 31 US session",
+      "value": 107.441,
+      "change_pct": 0.41,
+      "as_of_ist": "2027-01-01T02:30:00+05:30",
+      "data_type": "close",
+      "source": "Market wrap via web search (Futu News); Investing.com page showed 107.45, +0.42% with no date",
+      "url": "https://news.futunn.com/en/post/1008713379/us-stocks-close-the-three-major-indices-posted-a-fourth"
+    },
+    {
+      "metric": "US 10-year Treasury yield (pct), up more than 14bp",
+      "value": 5.20,
+      "change_pct": null,
+      "as_of_ist": "2027-01-01T02:30:00+05:30",
+      "data_type": "close",
+      "source": "CNBC (article time stamp Dec 31, 2026; exact reading time not stated, as-of is the US close)",
+      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+    },
+    {
+      "metric": "US 2-year Treasury yield (pct), up more than 14bp",
+      "value": 4.983,
+      "change_pct": null,
+      "as_of_ist": "2027-01-01T02:30:00+05:30",
+      "data_type": "close",
+      "source": "CNBC (exact reading time not stated, as-of is the US close)",
+      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+    },
+    {
+      "metric": "India 10-year government bond yield (pct), up about 3bp, single source",
+      "value": 7.31,
+      "change_pct": null,
+      "as_of_ist": "2026-12-31T23:59:00+05:30",
+      "data_type": "close",
+      "source": "Trading Economics (time of day not stated)",
+      "url": "https://tradingeconomics.com/india/government-bond-yield"
+    },
+    {
+      "metric": "RBI policy repo rate after Dec 2026 MPC (raised 50bp, 5-1 vote), stance calibrated tightening; next MPC Feb 3-5, 2027",
+      "value": 6.00,
+      "change_pct": null,
+      "as_of_ist": "2026-12-04T00:00:00+05:30",
+      "data_type": "close",
+      "source": "RBI press release (via search summary)",
+      "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64220"
+    }
+  ],
+  "india_read_through": "A sharp rise in US yields (10-year at 5.20%, highest year-end since 1999) plus a firmer dollar and an oil jump on Iran reports raises the hurdle for FPI inflows into Indian equities and is likely to keep foreign selling going, even though the rupee closed slightly stronger on Dec 31 (RBI was reported to be intervening, more lightly after Dec 25). Rate-sensitive sectors (banks, NBFCs, realty, autos) are pressured by higher global and domestic yields (India 10-year 7.31%) and by an RBI in a calibrated tightening stance at a 6.00% repo rate; banks face treasury mark-to-market and funding-cost pressure. Exporters (IT, pharma) gain from a rupee near 93.5, but that is a partial offset and not a Nifty-level positive. Rupee weakness may reappear at the open if the dollar strength carries over, and the year-end liquidity lull may exaggerate moves.",
+  "sectors_positive": ["IT", "Pharma"],
+  "sectors_negative": ["Banks", "NBFCs", "Realty", "Autos", "Oil marketing and import-heavy sectors"],
+  "risks": [
+    "conflict: DXY 107.441 (market wrap, Dec 31 US close) vs 106.99 (DT Next, Dec 31 morning IST); as-of times differ, so the later value is used",
+    "conflict: US 10-year 5.20% (CNBC) vs 5.21% (other outlets, Dec 31 close); difference is small",
+    "Onshore rupee close is provisional and from one secondary source; RBI reference rate not retrieved",
+    "Oil spike and Iran strike reports could push the rupee weaker and worsen India's import bill",
+    "Thin holiday liquidity on Jan 1 in global markets can exaggerate FX moves",
+    "Fed reportedly signalled further hikes in 2027, so yield pressure may persist"
+  ],
+  "missing_data": [
+    "USD/INR NDF: no reputable value found",
+    "RBI reference rate / FBIL rate for Dec 31: rbi.org.in page did not show the rate value",
+    "USD/JPY: no Dec 31 2026 value found (latest found was around 160.5 to 161.4 in mid-December, stale)",
+    "USD/CNH: no late-December 2026 value found",
+    "US Treasury par yield curve page (home.treasury.gov): table did not load, no rates shown",
+    "CNBC US10Y quote page: values not in fetched content",
+    "CCIL India 10-year yield: not fetched, Trading Economics used instead"
+  ]
+}

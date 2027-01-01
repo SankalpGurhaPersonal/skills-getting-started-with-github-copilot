@@ -1,0 +1,194 @@
+{
+  "agent": "stocks-in-focus",
+  "generated_at_ist": "2027-01-01T08:30:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Watchlist rests on 31 Dec previous-day movers and scheduled December auto sales; no post-close company filings or global-cue catalysts could be verified.",
+  "evidence": [
+    {
+      "metric": "Nifty 50 close 31 Dec 2026 (single source for exact level; Business Standard reports +0.9%)",
+      "value": 25309,
+      "change_pct": 0.92,
+      "as_of_ist": "2026-12-31T16:36:00+05:30",
+      "data_type": "close",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/market-news/stocks/markets-stage-recovery-nifty-50-crosses-25-300-and-sensex-jumps-700-pts-but-snap-decade-long-winning-streak-for-2026/article-205906/"
+    }
+  ],
+  "stocks": [
+    {
+      "rank": 1,
+      "symbol": "MARUTI",
+      "name": "Maruti Suzuki India",
+      "index": "Nifty 50",
+      "catalyst": "December 2026 auto sales are due today; a Zee Business preview published 31 Dec estimates Maruti total sales down about 20% to nearly 1.75 lakh units on production and supply problems (estimate, not actuals).",
+      "catalyst_type": "other",
+      "source": "Zee Business (preview)",
+      "url": "https://www.zeebiz.com/automobile/news-december-auto-sales-royal-enfield-mm-tata-motors-maruti-and-others-who-will-lead-the-race-407979",
+      "as_of_ist": "2026-12-31 (time not shown on page)",
+      "bias": "negative",
+      "confidence": "low"
+    },
+    {
+      "rank": 2,
+      "symbol": "BAJAJ-AUTO",
+      "name": "Bajaj Auto",
+      "index": "Nifty 50",
+      "catalyst": "Rose 4.2% on 31 Dec, among top Nifty gainers; December sales due today, with Zee Business previewing growth of about 12.5% (estimate).",
+      "catalyst_type": "previous-day move",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/market-news/stocks/markets-stage-recovery-nifty-50-crosses-25-300-and-sensex-jumps-700-pts-but-snap-decade-long-winning-streak-for-2026/article-205906/",
+      "as_of_ist": "2026-12-31T16:36:00+05:30",
+      "bias": "positive",
+      "confidence": "low"
+    },
+    {
+      "rank": 3,
+      "symbol": "TMPV",
+      "name": "Tata Motors Passenger Vehicles",
+      "index": "Nifty 50",
+      "catalyst": "Fell 1.2% on 31 Dec; December sales due today, with Zee Business previewing PV sales near 58,800 units, up about 16% (estimate).",
+      "catalyst_type": "previous-day move",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/market-news/stocks/markets-stage-recovery-nifty-50-crosses-25-300-and-sensex-jumps-700-pts-but-snap-decade-long-winning-streak-for-2026/article-205906/",
+      "as_of_ist": "2026-12-31T16:36:00+05:30",
+      "bias": "mixed",
+      "confidence": "low"
+    },
+    {
+      "rank": 4,
+      "symbol": "ULTRACEMCO",
+      "name": "UltraTech Cement",
+      "index": "Nifty 50",
+      "catalyst": "Worst Nifty 50 performer on 31 Dec, down 3.3%, with Nifty Cement down 0.8%.",
+      "catalyst_type": "previous-day move",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/market-news/stocks/markets-stage-recovery-nifty-50-crosses-25-300-and-sensex-jumps-700-pts-but-snap-decade-long-winning-streak-for-2026/article-205906/",
+      "as_of_ist": "2026-12-31T16:36:00+05:30",
+      "bias": "negative",
+      "confidence": "low"
+    },
+    {
+      "rank": 5,
+      "symbol": "SUNPHARMA",
+      "name": "Sun Pharmaceutical Industries",
+      "index": "Nifty 50",
+      "catalyst": "Fell 3.1% on 31 Dec as Nifty Pharma lost 1.0%.",
+      "catalyst_type": "previous-day move",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/market-news/stocks/markets-stage-recovery-nifty-50-crosses-25-300-and-sensex-jumps-700-pts-but-snap-decade-long-winning-streak-for-2026/article-205906/",
+      "as_of_ist": "2026-12-31T16:36:00+05:30",
+      "bias": "negative",
+      "confidence": "low"
+    },
+    {
+      "rank": 6,
+      "symbol": "HINDALCO",
+      "name": "Hindalco Industries",
+      "index": "Nifty 50",
+      "catalyst": "Rose 3.8% on 31 Dec as Nifty Metal gained about 2%, the best sector.",
+      "catalyst_type": "previous-day move",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/market-news/stocks/markets-stage-recovery-nifty-50-crosses-25-300-and-sensex-jumps-700-pts-but-snap-decade-long-winning-streak-for-2026/article-205906/",
+      "as_of_ist": "2026-12-31T16:36:00+05:30",
+      "bias": "positive",
+      "confidence": "low"
+    },
+    {
+      "rank": 7,
+      "symbol": "TCS",
+      "name": "Tata Consultancy Services",
+      "index": "Nifty 50",
+      "catalyst": "Rose 3.5% on 31 Dec, a top Nifty gainer, although Business Standard says IT lagged on AI-disruption fears.",
+      "catalyst_type": "previous-day move",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/market-news/stocks/markets-stage-recovery-nifty-50-crosses-25-300-and-sensex-jumps-700-pts-but-snap-decade-long-winning-streak-for-2026/article-205906/",
+      "as_of_ist": "2026-12-31T16:36:00+05:30",
+      "bias": "positive",
+      "confidence": "low"
+    },
+    {
+      "rank": 8,
+      "symbol": "KOTAKBANK",
+      "name": "Kotak Mahindra Bank",
+      "index": "Nifty 50",
+      "catalyst": "Rose 3.0% on 31 Dec, a top Nifty gainer; the RBI Financial Stability Report reported bank gross NPA at a multi-decade low of 1.6% (Sept 2026) but flagged stress in gold lending and household debt.",
+      "catalyst_type": "previous-day move",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/market-news/stocks/markets-stage-recovery-nifty-50-crosses-25-300-and-sensex-jumps-700-pts-but-snap-decade-long-winning-streak-for-2026/article-205906/",
+      "as_of_ist": "2026-12-31T16:36:00+05:30",
+      "bias": "positive",
+      "confidence": "low"
+    },
+    {
+      "rank": 9,
+      "symbol": "GRASIM",
+      "name": "Grasim Industries",
+      "index": "Nifty 50",
+      "catalyst": "Fell 1.7% on 31 Dec alongside UltraTech and the weak cement sector.",
+      "catalyst_type": "previous-day move",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/market-news/stocks/markets-stage-recovery-nifty-50-crosses-25-300-and-sensex-jumps-700-pts-but-snap-decade-long-winning-streak-for-2026/article-205906/",
+      "as_of_ist": "2026-12-31T16:36:00+05:30",
+      "bias": "negative",
+      "confidence": "low"
+    },
+    {
+      "rank": 10,
+      "symbol": "BSE",
+      "name": "BSE Ltd",
+      "index": "Midcap",
+      "catalyst": "Top Nifty 50 gainer per Business Standard and Upstox, up 4.6% on 31 Dec.",
+      "catalyst_type": "previous-day move",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/market-news/stocks/markets-stage-recovery-nifty-50-crosses-25-300-and-sensex-jumps-700-pts-but-snap-decade-long-winning-streak-for-2026/article-205906/",
+      "as_of_ist": "2026-12-31T16:36:00+05:30",
+      "bias": "positive",
+      "confidence": "low"
+    }
+  ],
+  "india_headlines": [
+    {
+      "headline": "Sensex, Nifty end 2026's final session about 0.9% higher but snap 10-year winning run; Nifty and Sensex down 3.2% for 2026",
+      "affects": "Nifty 50, broad market",
+      "bias": "mixed",
+      "source": "Upstox",
+      "url": "https://upstox.com/news/market-news/stocks/markets-stage-recovery-nifty-50-crosses-25-300-and-sensex-jumps-700-pts-but-snap-decade-long-winning-streak-for-2026/article-205906/",
+      "published_ist": "2026-12-31T16:36:00+05:30"
+    },
+    {
+      "headline": "RBI Financial Stability Report: bank gross NPA at multi-decade low of 1.6%, but stress rising in gold lending and household debt",
+      "affects": "Banks, NBFCs (gold loan lenders)",
+      "bias": "mixed",
+      "source": "Upstox (citing RBI FSR)",
+      "url": "https://upstox.com/news/market-news/stocks/markets-stage-recovery-nifty-50-crosses-25-300-and-sensex-jumps-700-pts-but-snap-decade-long-winning-streak-for-2026/article-205906/",
+      "published_ist": "2026-12-31T16:36:00+05:30"
+    },
+    {
+      "headline": "December auto sales preview: Maruti seen down about 20% on supply issues; M&M up about 17.5%, Tata Motors PV up about 16%, Bajaj Auto up about 12.5% (estimates)",
+      "affects": "MARUTI, M&M, TMPV, BAJAJ-AUTO, Nifty Auto",
+      "bias": "mixed",
+      "source": "Zee Business",
+      "url": "https://www.zeebiz.com/automobile/news-december-auto-sales-royal-enfield-mm-tata-motors-maruti-and-others-who-will-lead-the-race-407979",
+      "published_ist": "2026-12-31 (time not shown on page)"
+    }
+  ],
+  "india_read_through": "Metal, Realty and Auto led on 31 Dec while Pharma and Cement lagged. With GIFT Nifty indicating a soft open (about -0.31%), the auto complex is the main event today because December sales land, and Maruti's expected decline on supply problems is the single stock item most relevant to the index. Pharma and cement may stay under pressure after Sun Pharma and UltraTech led the losses. All of this is previous-day price action or estimates, not confirmed filings.",
+  "sectors_positive": ["Nifty Metal (+2% on 31 Dec)", "Nifty Realty (+1.9%)", "Nifty Auto (+1.4%; December sales due today)"],
+  "sectors_negative": ["Nifty Pharma (-1.0%)", "Nifty Cement (-0.8%)"],
+  "risks": [
+    "unconfirmed: an Upstox page sidebar headline says YES Bank fell up to 8% after Japan's SMBC agreed a Rs 69,928 crore deal to take control; a search could not confirm it, so it is not listed as a catalyst.",
+    "Zee Business December sales figures are estimates and may differ from company releases due today.",
+    "conflict: Nifty 31 Dec gain 0.92% (Upstox, 16:36 IST) vs about 0.9% (Business Standard); consistent within rounding."
+  ],
+  "missing_data": [
+    "No 'stocks to watch 1 Jan 2027' list found",
+    "No post-15:30 IST company filings, results, orders or rating changes found",
+    "Bulk and block deals, F&O build-up, 52-week highs and lows, and promoter pledge changes not found",
+    "Indian ADR moves and global peer and commodity cues not retrieved in this run",
+    "business-standard.com closing report fetch returned 403",
+    "moneylife.in 403",
+    "Actual December 2026 auto sales not yet published at run time"
+  ]
+}

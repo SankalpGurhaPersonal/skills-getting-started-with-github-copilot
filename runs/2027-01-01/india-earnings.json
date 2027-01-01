@@ -1,0 +1,22 @@
+{
+  "agent": "india-earnings",
+  "generated_at_ist": "2027-01-01T07:45:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No material results found for the 31 Dec 2026 to 1 Jan 2027 window; this is an off-season gap between Q2 and Q3 seasons, but no dated results calendar could be opened to confirm.",
+  "evidence": [],
+  "india_read_through": "No identified results catalyst for Nifty heavyweights today. Q3 FY27 season is expected to start around mid-January (by seasonal pattern, not a confirmed schedule). Earnings add no directional input to today's session.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Absence of results is unconfirmed: no dated results calendar could be read, so a small unscheduled filing or pre-season update may have been missed.",
+    "Web searches returned only 2025/2026 material, nothing dated 31 Dec 2026 or 1 Jan 2027."
+  ],
+  "missing_data": [
+    "moneycontrol.com results calendar: fetch blocked",
+    "trendlyne.com results calendar: HTTP 405",
+    "nseindia.com and bseindia.com board meetings and announcements: not reached in this run",
+    "Web search for results and stocks-to-watch on 1 Jan 2027: no relevant dated results"
+  ]
+}

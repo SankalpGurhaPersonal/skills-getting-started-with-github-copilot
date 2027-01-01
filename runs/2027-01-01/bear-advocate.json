@@ -1,0 +1,59 @@
+{
+  "agent": "bear-advocate",
+  "generated_at_ist": null,
+  "status": "partial",
+  "signal": null,
+  "thesis": "An Iran-driven oil and yield shock that hit US stocks after the Indian close argues for the Nifty giving back part of its 31 Dec rally, with FII index shorts rising and heavy call supply at 25,500 limiting any rebound. It is essentially one overnight event, possibly part priced in, so the case is weak.",
+  "best_facts": [
+    {
+      "fact": "Brent ICE March futures settled at 90.33 USD/bbl, +7.13% (prior settle 84.32), on Iran strike fears. This is negative for India's import bill, the rupee and oil marketing companies. CAUTION: data-verifier lists Brent as a critical issue (missing at its 08:10 IST run, with a conflicting 87.04, +3.23%). The commodities report stamped 08:20 IST now carries 90.33, which matches the verifier's CNBC check value, but no verifier re-check is on file. Against the expired February contract (87.03) the gain is only about 3.8%.",
+      "source_file": "runs/2027-01-01/commodities.json",
+      "metric": "Brent ICE March futures settle (USD/bbl)",
+      "value": 90.33,
+      "as_of_ist": "2026-12-31 settle (exact settle time not stated by sources; reported on 31 Dec 2026 US session)"
+    },
+    {
+      "fact": "FIIs were net short 99,489 index futures contracts, 8,876 more net short than on 30 Dec, with shorts up 10,618 and longs up 1,742. They added shorts on a day the Nifty rose 0.92%. Single source (tapetide.com), and listed by the child as possibly hedging.",
+      "source_file": "runs/2027-01-01/institutional-flows.json",
+      "metric": "FII index futures net position, contracts",
+      "value": -99489,
+      "as_of_ist": "2026-12-31T18:00:00+05:30"
+    },
+    {
+      "fact": "The highest Nifty call open interest is at 25,500 (122.1 lakh) per Alphave, in line with Angel One resistance at 25,450-25,500 and pivot R2 at 25,486.43. That leaves limited room above the 25,309.90 close. MarketCalls instead puts the highest weekly call strike at 26,500, with another large block at 25,500.",
+      "source_file": "runs/2027-01-01/derivatives-positioning.json",
+      "metric": "Nifty highest call OI strike (122.1 lakh), per Alphave",
+      "value": 25500,
+      "as_of_ist": "2026-12-31T15:30:00+05:30"
+    }
+  ],
+  "invalidation": [
+    "Forecast is wrong by definition if the Nifty closes above 25,309.90 at 15:30 IST on 2027-01-01.",
+    "Early warning: after the 09:15 IST open, the Nifty fills any gap-down and holds above 25,309.90, then clears pivot R1 at 25,398.17.",
+    "Strong invalidation: a sustained move above 25,500, which nifty-levels says would trigger short covering and open 25,663. Angel One says a sustained close above 25,450-25,500 would negate the lower-high structure.",
+    "A refreshed or second-source GIFT Nifty quote before 09:15 IST at or above 25,309.90 would remove the gap-down argument.",
+    "A denial or de-escalation of the reported Iran strike plans, or a clear reversal in crude, at any time before 15:30 IST.",
+    "Stronger-than-expected December auto sales, due on 1 Jan (release times not in the run files), or a strong India manufacturing PMI if released today (date unconfirmed).",
+    "Downside confirmation, for contrast: a break of 25,133.37 and then 25,045.10 would support the bear case. If 25,100-25,133 holds on a test, the bounce is still alive."
+  ],
+  "counter_arguments": [
+    "The oil news may be partly priced in. us-markets records the CNBC article as first published at 3:51 AM ET, which converts to 14:21 IST, before the Nifty closed +0.92% at 15:30 IST. This is a serious objection. It matters less only because the US close (S&P 500 -0.9%, 2027-01-01T02:30 IST) came after Indian trading ended.",
+    "GIFT Nifty at 25,232.0 is +0.10% on its own previous close of 25,207.5 and at its session high, so the -0.31% implied gap may reflect a basis or snapshot problem and not fresh selling. data-verifier calls the quote unconfirmed. I accept this, and so do not use GIFT Nifty as a best fact.",
+    "FII cash was +1,492.62 crore and DII cash +1,282.50 crore on 31 Dec (18:00 IST). This matters less because it predates the US close, and FIIs added index futures shorts the same day. The cash buying is still real support.",
+    "Weekly PCR rose from 0.53 to 0.76 (MarketCalls; Alphave shows 0.65) and India VIX was calm at 13.37 on 31 Dec. This matters less because both are 15:30 IST readings, the PCR sources conflict, and the derivatives report says late short covering may overstate the bullish read.",
+    "The Nifty closed at its intraday high after recovering from 25,045.10. That is genuine momentum, but it ran into the 25,450-25,500 resistance zone in thin year-end trade.",
+    "Brent's level is not new: reports cite an 89.37 settle on 29 Dec and 90.80 on 24 Dec. The bear argument rests on the speed of the move, which is smaller (about 3.8%) against the expired February contract."
+  ],
+  "double_counting_notes": [
+    "Counted once as a single Iran shock: Brent +7.13%, WTI +5.91%, US 10-year yield at 5.20% (up more than 14 bp), S&P 500 -0.9%, Nasdaq Composite -1.0% and the GIFT Nifty discount. CNBC ties the oil and yield moves to the Iran report, us-markets ties the equity fall to the same fears, and GIFT Nifty may already reflect it. The link to DXY +0.41% is my inference.",
+    "All four negative contributions in score.json come from this cluster: gift-nifty-tracker -10.0, us-markets -7.5, commodities -5.0 and fx-rates -3.5, a total of -26.0 against +6.5 from derivatives-positioning. The -19.5 score therefore probably overstates the amount of independent bearish evidence.",
+    "Resistance at 25,500 is counted once, although call OI, pivot R2 and Angel One all point to it.",
+    "FII futures shorts and call OI are separate datasets from 31 Dec, before the US close, so they are treated as independent of the overnight shock. They limit upside and do not by themselves predict a fall."
+  ],
+  "case_strength": "weak",
+  "notes": [
+    "generated_at_ist is null because this agent had no clock or shell available, and CLAUDE.md does not allow assumed times.",
+    "Status is partial because every scored child report is partial and the verifier's Brent issue has no recorded re-check.",
+    "score.json is stamped 07:41:31 IST, earlier than the us-markets and commodities reports (08:20 IST), although its signals match their current values. market-chief should confirm the score was run on the final files."
+  ]
+}

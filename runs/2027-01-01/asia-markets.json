@@ -1,0 +1,36 @@
+{
+  "agent": "asia-markets",
+  "generated_at_ist": "2027-01-01T07:35:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Asia is on New Year holiday with no live prices; only stale 30 Dec closes from secondary sources were found, so the read is neutral.",
+  "evidence": [
+    {"metric": "Nikkei 225 previous close (30 Dec 2026 session; single source; Japan closed 31 Dec and presumably 1 Jan)", "value": 61060.46, "change_pct": 0.50, "as_of_ist": "2026-12-30 session close (exact time not given)", "data_type": "close", "source": "Kopi Notes Asia substack (secondary)", "url": "https://thekopinotesasia.substack.com/p/asia-wire-2026-12-31"},
+    {"metric": "Kospi previous close (30 Dec 2026 session; single source)", "value": 5177.80, "change_pct": -1.16, "as_of_ist": "2026-12-30 session close (exact time not given)", "data_type": "close", "source": "Kopi Notes Asia substack (secondary)", "url": "https://thekopinotesasia.substack.com/p/asia-wire-2026-12-31"},
+    {"metric": "Hang Seng previous close (30 Dec 2026 session)", "value": 22723.81, "change_pct": 1.01, "as_of_ist": "2026-12-30 session close (exact time not given)", "data_type": "close", "source": "The News Strike / Kopi Notes Asia (secondary)", "url": "https://thenewsstrike.com/asian-markets-close-2026-mixed-as-hang-seng-rises-and-kospi-retreats"},
+    {"metric": "Hang Seng Tech previous close (30 Dec 2026; single source)", "value": 3525.40, "change_pct": 0.37, "as_of_ist": "2026-12-30 session close (exact time not given)", "data_type": "close", "source": "Kopi Notes Asia substack (secondary)", "url": "https://thekopinotesasia.substack.com/p/asia-wire-2026-12-31"},
+    {"metric": "Shanghai Composite previous close (30 Dec 2026; single source)", "value": 3583.57, "change_pct": 0.59, "as_of_ist": "2026-12-30 session close (exact time not given)", "data_type": "close", "source": "The News Strike (secondary)", "url": "https://thenewsstrike.com/asian-markets-close-2026-mixed-as-hang-seng-rises-and-kospi-retreats"},
+    {"metric": "Taiex previous close (30 Dec 2026)", "value": 39075.91, "change_pct": 0.78, "as_of_ist": "2026-12-30 session close (exact time not given)", "data_type": "close", "source": "Kopi Notes Asia / The News Strike (secondary)", "url": "https://thekopinotesasia.substack.com/p/asia-wire-2026-12-31"},
+    {"metric": "Straits Times Index previous close (30 Dec 2026; single source)", "value": 4858.02, "change_pct": -0.64, "as_of_ist": "2026-12-30 session close (exact time not given)", "data_type": "close", "source": "Kopi Notes Asia substack (secondary)", "url": "https://thekopinotesasia.substack.com/p/asia-wire-2026-12-31"}
+  ],
+  "india_read_through": "No live Asian signal this morning because the region is on New Year holiday, so Asia should not drive the Nifty open. The stale 30 Dec closes were mixed: Kospi -1.16% on chip weakness, Nikkei, Hang Seng and Taiex up. That is a weak read on chips and electronics (Taiwan and Korea), and it is not a basis for a view on emerging-market flows. China-linked metals have no fresh cue. Lean on US, Europe and GIFT Nifty instead.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "All values are 30 Dec closes, outside the overnight window, and none is live. Jan 1 holiday closures were not confirmed on any exchange site, because the JPX page returned 403.",
+    "Sources are secondary (a substack and a news blog), and both were published before the Jan 1 session. Treat the figures as unverified.",
+    "conflict: Nikkei 225 61060.46 (Kopi Notes Asia, 30 Dec close) vs 61060.24 (The News Strike, 30 Dec close)",
+    "conflict: Hang Seng 22723.81 (30 Dec close) vs 22773.48 (Yahoo/Investing year-end roundup, possibly the 31 Dec half-day close; as-of time not stated)",
+    "The Kospi year-end coverage is internally inconsistent (annual gain and distance from peak), so treat its narrative with caution.",
+    "Reports say Seoul and Tokyo next open Monday 4 Jan 2027. A new US chip export-control framework takes effect 1 Jan 2027 and is a possible risk for Taiwan and Korea tech."
+  ],
+  "missing_data": [
+    "Topix: not found",
+    "CSI 300: not found",
+    "ASX 200: not found",
+    "Any live or 31 Dec / 1 Jan value for all indices; Asian markets appear closed for the New Year holiday but this was not confirmed with an exchange calendar",
+    "jpx.co.jp calendar 403",
+    "Exchange sites (hkex, krx, sse, twse) not reached; no primary-source values"
+  ]
+}

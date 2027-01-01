@@ -1,0 +1,85 @@
+{
+  "agent": "india-technicals",
+  "generated_at_ist": "2027-01-01T07:35:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Nifty bounced 0.92% to 25,309.90 on year-end but sits under 25,450-25,500 resistance with a lower-high structure; DMAs, RSI, breadth and OHLC not found, so range-bound 0.",
+  "evidence": [
+    {
+      "metric": "Nifty 50 close (single source)",
+      "value": 25309.90,
+      "change_pct": 0.92,
+      "as_of_ist": "2026-12-31T15:30:00+05:30",
+      "data_type": "close",
+      "source": "BusinessToday closing bell (also reported by other outlets in search results)",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-2026-on-a-positive-note-can-earnings-growth-drive-markets-in-2027-576658-2026-12-31"
+    },
+    {
+      "metric": "Sensex close (single source)",
+      "value": 82249.19,
+      "change_pct": 0.86,
+      "as_of_ist": "2026-12-31T15:30:00+05:30",
+      "data_type": "close",
+      "source": "BusinessToday closing bell",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-2026-on-a-positive-note-can-earnings-growth-drive-markets-in-2027-576658-2026-12-31"
+    },
+    {
+      "metric": "Nifty Midcap 100 daily change (single source)",
+      "value": null,
+      "change_pct": 0.75,
+      "as_of_ist": "2026-12-31T15:30:00+05:30",
+      "data_type": "close",
+      "source": "BusinessToday closing bell (index level not given)",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-2026-on-a-positive-note-can-earnings-growth-drive-markets-in-2027-576658-2026-12-31"
+    },
+    {
+      "metric": "Nifty Smallcap daily change (single source)",
+      "value": null,
+      "change_pct": 0.33,
+      "as_of_ist": "2026-12-31T15:30:00+05:30",
+      "data_type": "close",
+      "source": "BusinessToday closing bell (index level not given)",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-2026-on-a-positive-note-can-earnings-growth-drive-markets-in-2027-576658-2026-12-31"
+    },
+    {
+      "metric": "Nifty support zone per Angel One (Osho Krishan): 25,100-25,000, then 24,800-24,750 (single source)",
+      "value": 25100,
+      "change_pct": null,
+      "as_of_ist": "2026-12-31T15:30:00+05:30",
+      "data_type": "close",
+      "source": "BusinessToday / Angel One analyst view",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-2026-on-a-positive-note-can-earnings-growth-drive-markets-in-2027-576658-2026-12-31"
+    },
+    {
+      "metric": "Nifty resistance per Angel One: 25,450-25,500 (single source)",
+      "value": 25450,
+      "change_pct": null,
+      "as_of_ist": "2026-12-31T15:30:00+05:30",
+      "data_type": "close",
+      "source": "BusinessToday / Angel One analyst view",
+      "url": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-end-2026-on-a-positive-note-can-earnings-growth-drive-markets-in-2027-576658-2026-12-31"
+    }
+  ],
+  "india_read_through": "Nifty key levels: support 25,100-25,000 (sacrosanct per Angel One), below which 24,800-24,750 is open; resistance 25,450-25,500, and a sustained close above it would negate the lower-high formation and turn the bias positive. Bank Nifty levels cannot be stated because its previous-session OHLC was not found. Pivots were not calculated because no H/L was sourced. Midcap (+0.75%) outperformed smallcap (+0.33%) on the bounce.",
+  "sectors_positive": ["Metals"],
+  "sectors_negative": ["Pharma (profit-taking)"],
+  "risks": [
+    "Data gap: no moving averages, RSI, MACD or advance-decline ratio, so the scale's moving-average and breadth conditions could not be tested. The 0 rests on the sourced range and lower-high structure only.",
+    "Nifty ended 2026 down about 3.3% with a lower-high structure per the same report; a sell-off from resistance is possible.",
+    "conflict: Nifty year-end level 25,309.90 (BusinessToday closing bell, 2026-12-31 close) vs 25,260.40 (BusinessToday year-end retrospective, 2026-12-31). Close figure used."
+  ],
+  "missing_data": [
+    "Nifty 50 previous-session open, high, low: the closing-bell articles gave close only",
+    "Bank Nifty previous-session open, high, low, close for 2026-12-31: not found; the latest found was a 62,849.75 close on 2026-12-29, which is not the previous session and was left out",
+    "Sensex open, high, low",
+    "Classic pivots (P, R1, R2, S1, S2): not calculated because no sourced H/L",
+    "20, 50, 200 DMA",
+    "RSI(14) and MACD",
+    "NSE advance-decline ratio",
+    "Nifty Midcap and Smallcap index levels and trend (only daily % change found)",
+    "nseindia.com allIndices 503",
+    "kotakneo.com 403",
+    "zeebiz.com 402"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "agent": "macro-calendar",
+  "generated_at_ist": "2027-01-01T07:35:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "New Year's Day: global markets closed and no scheduled data found for 1 Jan 2027, so scheduled event risk during Indian hours looks low, but the calendar is thin and unconfirmed.",
+  "evidence": [
+    {
+      "metric": "Global calendar for Fri 1 Jan 2027: New Year's Day, global markets closed, no data/supply/events listed, no India events listed (single source)",
+      "value": null,
+      "change_pct": null,
+      "as_of_ist": "2027-01-01T07:35:00+05:30",
+      "data_type": "close",
+      "source": "Newsquawk weekly economic calendar (page times in UTC/GMT; none given for Friday)",
+      "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+    },
+    {
+      "metric": "NSE 2027 holiday list: first weekday closure is Republic Day 26 Jan 2027, so 1 Jan is not listed as a closure (secondary sources; official circulars not read)",
+      "value": null,
+      "change_pct": null,
+      "as_of_ist": "2027-01-01T07:35:00+05:30",
+      "data_type": "close",
+      "source": "NSE circulars CMTR78111 / FAOP78112, via news summaries",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMTR78111.pdf"
+    }
+  ],
+  "events": [
+    {
+      "time_ist": null,
+      "region": "Global",
+      "event": "New Year's Day: US, European and most Asian exchanges closed; thin liquidity and no overnight US/EU cash session to give a lead",
+      "impact": "medium",
+      "during_indian_hours": false,
+      "source": "Newsquawk weekly economic calendar (UTC/GMT)",
+      "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+    }
+  ],
+  "high_impact_during_market_hours": false,
+  "india_read_through": "No scheduled high-impact event was found for Indian hours. With global cash markets shut, the Nifty likely trades on domestic flows, FII/DII activity, the new-year calendar effect and any unscheduled geopolitical or crude-oil news. Volume is likely thin. An unscheduled oil spike or Middle East/Hormuz escalation would push the Nifty down. Benign crude and steady FII buying would push it up. India December manufacturing PMI (S&P Global) timing was not confirmed; it is normally released on the first working day, and a release, if any, would be medium impact. A stronger-than-expected print is mildly positive and a weaker one mildly negative. Nothing here should lift conviction.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "Calendar coverage is thin (single aggregator). Absence of listed events is not proof that none exist.",
+    "India December manufacturing PMI date for 2027 not confirmed from a primary source.",
+    "conflict: US ISM manufacturing 1 Jan 2027 10:00 ET (financecalendar.com, low reliability, aggregator) vs no event listed and global markets closed (Newsquawk). Newsquawk treated as more reliable; ISM release on 1 Jan is unlikely.",
+    "Confirmed NSE session status only through secondary summaries of the 2027 holiday list; user states NSE is open.",
+    "Unscheduled geopolitical risk (US-Iran/Strait of Hormuz crude disruption was flagged in Sep 2026 coverage; stale, not verified for today)."
+  ],
+  "missing_data": [
+    "India PMI release date (S&P Global release calendar not confirmed)",
+    "RBI, India auctions and F&O expiry for 1 Jan 2027 not checked on primary sources",
+    "Index rebalancing or corporate events for 1 Jan 2027 not found",
+    "Asian data releases and central bank speeches for 1 Jan 2027 not found",
+    "Current geopolitical developments not verified from a current source"
+  ]
+}

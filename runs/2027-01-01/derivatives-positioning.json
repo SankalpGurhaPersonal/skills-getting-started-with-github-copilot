@@ -1,0 +1,156 @@
+{
+  "agent": "derivatives-positioning",
+  "generated_at_ist": "2027-01-01T07:35:00+05:30",
+  "status": "partial",
+  "signal": 1,
+  "signal_confidence": "low",
+  "headline": "Put writing rose into the 31 Dec rally with VIX flat near 13.4 and a call wall at 25,500 to 26,500, so positioning leans mildly bullish but capped, with PCR sources in conflict.",
+  "evidence": [
+    {
+      "metric": "India VIX close (single source for 13.37; HDFC Sky shows 13.35)",
+      "value": 13.37,
+      "change_pct": -0.15,
+      "as_of_ist": "2026-12-31T15:30:00+05:30",
+      "data_type": "close",
+      "source": "MarketCalls post-market report 31 Dec 2026",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
+    },
+    {
+      "metric": "India VIX close",
+      "value": 13.35,
+      "change_pct": -0.37,
+      "as_of_ist": "2026-12-31T15:38:00+05:30",
+      "data_type": "close",
+      "source": "HDFC Sky",
+      "url": "https://hdfcsky.com/news/india-vix-falls-0-37percent-as-banking-and-metal-gains-offset-year-end-market-uncertainty-dec-31-2026"
+    },
+    {
+      "metric": "Nifty 50 close",
+      "value": 25309.90,
+      "change_pct": 0.92,
+      "as_of_ist": "2026-12-31T15:30:00+05:30",
+      "data_type": "close",
+      "source": "MarketCalls post-market report 31 Dec 2026",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
+    },
+    {
+      "metric": "Bank Nifty close",
+      "value": 62959.55,
+      "change_pct": 0.49,
+      "as_of_ist": "2026-12-31T15:30:00+05:30",
+      "data_type": "close",
+      "source": "MarketCalls post-market report 31 Dec 2026",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
+    },
+    {
+      "metric": "Nifty PCR (OI), weekly expiry 5 Jan 2027 (single source; prior close 0.53)",
+      "value": 0.76,
+      "change_pct": null,
+      "as_of_ist": "2026-12-31T15:30:00+05:30",
+      "data_type": "close",
+      "source": "MarketCalls post-market report 31 Dec 2026",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
+    },
+    {
+      "metric": "Nifty PCR, expiry 5 Jan 2027",
+      "value": 0.65,
+      "change_pct": null,
+      "as_of_ist": "2026-12-31T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Alphave put-call ratio page",
+      "url": "https://www.alphave.in/markets/put-call-ratio"
+    },
+    {
+      "metric": "Nifty PCR, monthly expiry 25 Jan 2027 (single source; prior close 1.07)",
+      "value": 1.06,
+      "change_pct": null,
+      "as_of_ist": "2026-12-31T15:30:00+05:30",
+      "data_type": "close",
+      "source": "MarketCalls post-market report 31 Dec 2026",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
+    },
+    {
+      "metric": "Bank Nifty PCR, expiry 25 Jan 2027 (single source)",
+      "value": 0.91,
+      "change_pct": null,
+      "as_of_ist": "2026-12-31T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Alphave put-call ratio page",
+      "url": "https://www.alphave.in/markets/put-call-ratio"
+    },
+    {
+      "metric": "Nifty highest call OI strike, weekly 5 Jan 2027 (another large call block at 25,500)",
+      "value": 26500,
+      "change_pct": null,
+      "as_of_ist": "2026-12-31T15:30:00+05:30",
+      "data_type": "close",
+      "source": "MarketCalls post-market report 31 Dec 2026",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
+    },
+    {
+      "metric": "Nifty highest put OI strike, weekly 5 Jan 2027",
+      "value": 24000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-31T15:30:00+05:30",
+      "data_type": "close",
+      "source": "MarketCalls post-market report 31 Dec 2026",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
+    },
+    {
+      "metric": "Nifty highest call OI strike (122.1 lakh), per Alphave",
+      "value": 25500,
+      "change_pct": null,
+      "as_of_ist": "2026-12-31T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Alphave put-call ratio page",
+      "url": "https://www.alphave.in/markets/put-call-ratio"
+    },
+    {
+      "metric": "Nifty highest put OI strike (82.7 lakh), per Alphave",
+      "value": 25000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-31T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Alphave put-call ratio page",
+      "url": "https://www.alphave.in/markets/put-call-ratio"
+    },
+    {
+      "metric": "Nifty monthly expiry 25 Jan 2027 highest call and put OI strike (both at 25,500; next put base 25,000)",
+      "value": 25500,
+      "change_pct": null,
+      "as_of_ist": "2026-12-31T15:30:00+05:30",
+      "data_type": "close",
+      "source": "MarketCalls post-market report 31 Dec 2026",
+      "url": "https://www.marketcalls.in/futures-and-options/post-market-report-31-december-2026.html"
+    },
+    {
+      "metric": "Bank Nifty highest call and put OI strike (both 63,000), expiry 25 Jan 2027",
+      "value": 63000,
+      "change_pct": null,
+      "as_of_ist": "2026-12-31T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Alphave put-call ratio page",
+      "url": "https://www.alphave.in/markets/put-call-ratio"
+    }
+  ],
+  "india_read_through": "Option OI points to a Nifty range of roughly 25,000 to 25,500 for the session: 25,000 is the put base (highest put OI per Alphave, next put base in the monthly series) and 25,500 is the main call wall, with 26,500 the far call ceiling and 24,000 the deep put floor in the weekly series. Put writing rose on the 31 Dec rally (weekly PCR up from 0.53 per MarketCalls) and VIX was flat to slightly lower near 13.4, which leans mildly bullish but with upside capped near 25,500. VIX 13.4 implies an annualised move of about 0.84% per day (13.4/sqrt(252)), or roughly 210 points on Nifty 25,310. This is arithmetic on the VIX value, not a sourced figure. Today is not an expiry day, so the weekly expiry on 5 Jan is the nearest, and the monthly expiry is 25 Jan 2027.",
+  "sectors_positive": ["Metals", "Banking"],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: Nifty PCR 0.76 (MarketCalls, 2026-12-31 close) vs 0.65 (Alphave, 2026-12-31 15:30) for the 5 Jan expiry",
+    "conflict: Nifty highest call OI strike 26,500 (MarketCalls, 2026-12-31 close) vs 25,500 (Alphave, 2026-12-31 15:30); highest put OI 24,000 vs 25,000",
+    "conflict: India VIX 13.37 (MarketCalls, 2026-12-31 close) vs 13.35 (HDFC Sky, 2026-12-31 15:38)",
+    "Nifty rose 0.92% after trading flat until about 12:45 IST, so late short covering may overstate the bullish put-writing read",
+    "Holiday-period thin liquidity and a new series starting 1 Jan can distort OI and PCR",
+    "Strike-level OI changes and max pain were not found for the post-close period, so the OI shift is not confirmed"
+  ],
+  "missing_data": [
+    "nseindia.com option chain 503 on two attempts",
+    "niftytrader.in PCR page timed out",
+    "Open interest change at key strikes for 31 Dec close: not found in post-close sources",
+    "Max pain for 5 Jan expiry at 31 Dec close: not found. The only value found, 25,250, is from a 31 Dec morning article based on the 30 Dec close, so it is stale",
+    "Nifty futures premium or discount to spot at 31 Dec close: not found",
+    "Nifty futures build-up type (long build-up, short build-up, short covering, long unwinding): not found",
+    "Bank Nifty PCR for the weekly or nearest expiry: only the 25 Jan series was found"
+  ]
+}

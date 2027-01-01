@@ -1,0 +1,84 @@
+{
+  "agent": "commodities",
+  "generated_at_ist": "2027-01-01T08:20:00+05:30",
+  "status": "partial",
+  "signal": -2,
+  "signal_confidence": "medium",
+  "headline": "Brent jumped about 7% to settle at 90.33 dollars on Iran strike fears, a strongly bearish crude shock for India (OMCs, rupee, inflation).",
+  "evidence": [
+    {
+      "metric": "Brent ICE March futures settle (USD/bbl); +6.01 vs prior settle 84.32; corroborated by CNBC, Tilt (cites ICE) and The Circuitry (cites CrudeQuant)",
+      "value": 90.33,
+      "change_pct": 7.13,
+      "as_of_ist": "2026-12-31 settle (exact settle time not stated by sources; reported on 31 Dec 2026 US session)",
+      "data_type": "close",
+      "source": "Tilt (ICE data); CNBC (+7%, 90.33)",
+      "url": "https://tilt.now/news/story/2026-12-31-brent-surges-7-1-to-settle-at-90-33-to-close-2026-on-iran-6zsdkvrn2izlcarnpssbbsgg7"
+    },
+    {
+      "metric": "Brent per CNBC (delayed at least 15 min; article says about +7%)",
+      "value": 90.33,
+      "change_pct": 7,
+      "as_of_ist": "2026-12-31 (Thursday; exact quote time not stated)",
+      "data_type": "delayed",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
+    },
+    {
+      "metric": "WTI NYMEX February futures settle (USD/bbl); +4.51 vs prior settle 76.36",
+      "value": 80.87,
+      "change_pct": 5.91,
+      "as_of_ist": "2026-12-31 settle (exact settle time not stated by sources)",
+      "data_type": "close",
+      "source": "Tilt (NYMEX data); CNBC (80.87, +5.9%)",
+      "url": "https://tilt.now/news/story/2026-12-31-brent-surges-7-1-to-settle-at-90-33-to-close-2026-on-iran-6zsdkvrn2izlcarnpssbbsgg7"
+    },
+    {
+      "metric": "Gold spot close (USD/oz) - single source",
+      "value": 3578.07,
+      "change_pct": 1.46,
+      "as_of_ist": "2027-01-01T04:00:00+05:30",
+      "data_type": "close",
+      "source": "MetalCharts market report 31 Dec 2026",
+      "url": "https://metalcharts.org/market-report/2026-12-31"
+    },
+    {
+      "metric": "Silver spot close (USD/oz) - single source, suspect",
+      "value": 42.27,
+      "change_pct": 4.37,
+      "as_of_ist": "2027-01-01T04:00:00+05:30",
+      "data_type": "close",
+      "source": "MetalCharts market report 31 Dec 2026",
+      "url": "https://metalcharts.org/market-report/2026-12-31"
+    },
+    {
+      "metric": "Copper COMEX futures close (USD/lb) - single source, suspect",
+      "value": 6.0214,
+      "change_pct": 10.14,
+      "as_of_ist": "2027-01-01T04:00:00+05:30",
+      "data_type": "close",
+      "source": "MetalCharts market report 31 Dec 2026",
+      "url": "https://metalcharts.org/market-report/2026-12-31"
+    }
+  ],
+  "india_read_through": "Brent up more than 2% maps to -2 under the guide. Higher crude widens India's trade deficit, pressures the rupee and lifts imported inflation (fuel, transport, input costs). OMCs (BPCL, HPCL, IOC) face margin risk if retail prices are held, so they are negative. Paints (crude-linked solvents and raw materials), tyres (synthetic rubber, carbon black) and aviation (ATF cost; InterGlobe, SpiceJet) are negative. Upstream ONGC and Oil India gain from higher realisations, subject to any windfall levy or subsidy sharing. Precious metals up is mildly supportive for gold financiers (Muthoot, Manappuram), though a higher gold import bill is a minor rupee negative. If the copper and silver moves are real, they help Hindalco, Vedanta and Hindustan Copper, but this matters far less for the index than crude and is unconfirmed. Thin year-end holiday liquidity on 1 Jan could exaggerate moves.",
+  "sectors_positive": ["upstream oil (ONGC, Oil India)", "gold financiers", "metals (only if copper and silver moves are confirmed)"],
+  "sectors_negative": ["oil marketing companies (BPCL, HPCL, IOC)", "paints", "aviation", "tyres", "rupee-sensitive importers"],
+  "risks": [
+    "conflict: Brent 90.33, +7.13% (ICE March settle via Tilt, CNBC, The Circuitry; 31 Dec 2026) vs 87.04, +3.23% (DT Next as relayed by data-verifier; could not locate the article; a Norwegian quote page showed 87,04 undated) - the lower figure is likely an earlier intraday level or the expired February contract",
+    "conflict: Brent 90.33 (ICE March settle) vs 87.89, +4.23% (secondary report, likely intraday) and 87.40, +3.7% (World Today News, likely intraday); the expired February contract settled 87.03 on 30 Dec, so the move is about +3.8% against it",
+    "Contract roll: the +7.13% is measured on the March contract against its prior settle of 84.32, so part of the headline move reflects the Feb/Mar spread. Against the expired February contract the gain is about 3.8%, still above 2%, so the -2 signal holds either way",
+    "Brent settle 90.33 is close to the 24 Dec settle of 90.80 (nationthailand.com), which is odd beside a 7% jump from 84.32. It implies a sharp drop between 24 and 30 Dec. That path was not verified",
+    "Crude sources other than CNBC are secondary aggregators (Tilt, The Circuitry citing CrudeQuant); no primary ICE or NYMEX page was retrieved. Exact settle times are not stated",
+    "Copper +10.14% and silver +4.37% come from a single source (MetalCharts) and are unconfirmed; treat as suspect",
+    "Iran strike headline risk can reverse crude quickly at the 1 Jan open; thin holiday trading"
+  ],
+  "missing_data": [
+    "Natural gas: not found",
+    "Aluminium: not found (metalcharts page does not list it)",
+    "Exact ICE/NYMEX settle timestamps: not stated by any source",
+    "Primary-source (ICE, CME) Brent and WTI settle pages: not retrieved",
+    "DT Next article (87.04, +3.23%): not located",
+    "nst.com.my 403 Forbidden"
+  ]
+}

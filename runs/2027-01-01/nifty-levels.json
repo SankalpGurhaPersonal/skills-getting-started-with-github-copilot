@@ -1,0 +1,59 @@
+{
+  "agent": "nifty-levels",
+  "generated_at_ist": "2027-01-01T08:15:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "Nifty map: support 25,100-25,133 and 25,045, resistance 25,398 and 25,500; Bank Nifty OHLC not found so no Bank Nifty levels.",
+  "evidence": [
+    {"metric": "Nifty 50 close 2026-12-31 (single source)", "value": 25309.90, "change_pct": 0.92, "as_of_ist": "2026-12-31T15:30:00+05:30", "data_type": "close", "source": "Multibagg market wrap (also given by market-chief)", "url": "https://www.multibagg.ai/market-pulse/articles/sensex-nifty-yearend-market-wrap"},
+    {"metric": "Nifty 50 high 2026-12-31 (single source; article says Nifty closed at its intraday high, so high = close, no explicit figure printed)", "value": 25309.90, "change_pct": null, "as_of_ist": "2026-12-31T15:30:00+05:30", "data_type": "close", "source": "Multibagg market wrap, derived from 'closing at intraday high'", "url": "https://www.multibagg.ai/market-pulse/articles/sensex-nifty-yearend-market-wrap"},
+    {"metric": "Nifty 50 low 2026-12-31 (single source; reported intraday low recovered from)", "value": 25045.10, "change_pct": null, "as_of_ist": "2026-12-31T15:30:00+05:30", "data_type": "close", "source": "Multibagg year-end coverage", "url": "https://www.multibagg.ai/market-pulse/articles/nifty-50-2026-annual-loss"},
+    {"metric": "Nifty pivots, inputs H=25309.90 L=25045.10 C=25309.90 (single source); P=(25309.90+25045.10+25309.90)/3=25221.63; R1=2P-L=25398.17; S1=2P-H=25133.37; range=264.80; R2=P+range=25486.43; S2=P-range=24956.83; R3=H+2(P-L)=25662.97; S3=L-2(H-P)=24868.57", "value": 25221.63, "change_pct": null, "as_of_ist": "2027-01-01T08:15:00+05:30", "data_type": "close", "source": "calculated (by hand, scripts/pivots.py could not be run, no shell)", "url": ""},
+    {"metric": "Nifty max call OI strike, Jan 5 2027 expiry (25,500; 25,300 largest only within 25,000-25,300)", "value": 25500, "change_pct": null, "as_of_ist": "2026-12-30T15:45:00+05:30", "data_type": "close", "source": "Multibagg OI note", "url": "https://www.multibagg.ai/market-pulse/articles/nifty-oi-january-expiry-range"},
+    {"metric": "Nifty max put OI strike, Jan 5 2027 expiry", "value": 25100, "change_pct": null, "as_of_ist": "2026-12-31T09:56:00+05:30", "data_type": "delayed", "source": "Multibagg OI note", "url": "https://www.multibagg.ai/market-pulse/articles/nifty-oi-january-expiry-range"},
+    {"metric": "Nifty max pain (25,200 per Dec 31 summary; 25,250 per a separate feed at Dec 30 15:44)", "value": 25200, "change_pct": null, "as_of_ist": "2026-12-31T15:30:00+05:30", "data_type": "delayed", "source": "Multibagg OI note", "url": "https://www.multibagg.ai/market-pulse/articles/nifty-oi-january-expiry-range"},
+    {"metric": "Angel One levels passed by market-chief: support 25,100-25,000 and 24,800-24,750; resistance 25,450-25,500", "value": null, "change_pct": null, "as_of_ist": "2027-01-01T08:00:00+05:30", "data_type": "delayed", "source": "Angel One via market-chief brief", "url": ""}
+  ],
+  "india_read_through": "Nifty closed at its day high after recovering from 25,045, so the base is 25,100-25,133 where pivot S1, highest put OI and Angel One support agree. Upside is capped first at R1 25,398, then 25,486-25,500 (pivot R2, highest call OI, Angel One). Likely range 25,045-25,500. A hold above 25,133 keeps the bounce alive; a break below 25,045 is the level that would turn the day bearish. Bank Nifty levels are unavailable.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "single source for Nifty OHLC; high is inferred from the article statement that Nifty closed at its intraday high, and open is not found",
+    "GIFT Nifty not checked, expected_open is null; support/resistance ranking is measured against the previous close",
+    "Bank Nifty 2026-12-31 OHLC not found; sources conflict on its move (+0.49% vs -0.86%), so no Bank Nifty pivots were calculated",
+    "conflict: Nifty max pain 25,200 (Multibagg, Dec 31) vs 25,250 (Multibagg feed, Dec 30 15:44)",
+    "Pivots were computed by hand because no shell was available to run scripts/pivots.py"
+  ],
+  "missing_data": [
+    "Nifty 2026-12-31 open",
+    "Bank Nifty 2026-12-31 open, high, low, close",
+    "Bank Nifty option OI levels and max pain",
+    "GIFT Nifty last price and implied open",
+    "Swing high/low (5 and 20 sessions) for both indices",
+    "20/50/200 DMA for both indices"
+  ],
+  "levels": {
+    "nifty": {
+      "previous_close": 25309.90,
+      "expected_open": null,
+      "supports": [
+        {"level": 25133.37, "strength": "strong", "methods": ["pivot S1 25133.37", "max put OI 25100", "Angel One 25100"], "if_broken": "loses the base, opens way to 25,045"},
+        {"level": 25045.10, "strength": "strong", "methods": ["previous session low", "Angel One 25000-25100 zone edge"], "if_broken": "day turns bearish, targets 24,957 then 24,800"}
+      ],
+      "resistances": [
+        {"level": 25398.17, "strength": "normal", "methods": ["pivot R1"], "if_broken": "momentum toward 25,500"},
+        {"level": 25500, "strength": "strong", "methods": ["max call OI 25500", "pivot R2 25486.43", "Angel One 25450-25500"], "if_broken": "short covering, opens 25,663"}
+      ],
+      "pivots": {"P": 25221.63, "R1": 25398.17, "R2": 25486.43, "R3": 25662.97, "S1": 25133.37, "S2": 24956.83, "S3": 24868.57},
+      "likely_range": [25045, 25500]
+    },
+    "banknifty": {
+      "previous_close": null,
+      "supports": [],
+      "resistances": [],
+      "pivots": {"P": null, "R1": null, "R2": null, "R3": null, "S1": null, "S2": null, "S3": null},
+      "likely_range": [null, null]
+    }
+  }
+}

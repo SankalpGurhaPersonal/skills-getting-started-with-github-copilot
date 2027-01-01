@@ -1,0 +1,53 @@
+{
+  "agent": "india-news-policy",
+  "generated_at_ist": "2027-01-01T08:10:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "No new market-moving RBI/SEBI/government/corporate item found in the overnight window; only scheduled RBI FX-desk and FDI-records changes take effect 1 Jan 2027.",
+  "evidence": [
+    {
+      "metric": "Nifty 50 close, 31 Dec 2026 (+231.25 pts; first annual fall since 2015, -3.13% for 2026)",
+      "value": 25309.90,
+      "change_pct": 0.92,
+      "as_of_ist": "2026-12-31T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Daily Pioneer / Free Press Journal / Nation Press (PTI-based wraps)",
+      "url": "https://dailypioneer.com/business/sensex-jumps-703-points-nifty-gains-231-on-final-trading-day-of-2026"
+    },
+    {
+      "metric": "BSE Sensex close, 31 Dec 2026 (+702.77 pts; banks and Reliance led)",
+      "value": 82249.19,
+      "change_pct": 0.86,
+      "as_of_ist": "2026-12-31T15:30:00+05:30",
+      "data_type": "close",
+      "source": "Free Press Journal (PTI-based wrap)",
+      "url": "https://www.freepressjournal.in/business/sensex-surges-703-points-in-2026-finale-benchmark-indices-suffer-first-annual-loss-in-11-years"
+    },
+    {
+      "metric": "RBI (4 Dec 2026 policy statement): FX customer-service help desk and FDI record digitisation/e-FIA retrieval via AD banks effective 1 Jan 2027 (scheduled, operational, not a rate/liquidity action; single source, secondary mirror of RBI statement)",
+      "value": "effective 2027-01-01",
+      "change_pct": null,
+      "as_of_ist": "2027-01-01T00:00:00+05:30",
+      "data_type": "close",
+      "source": "tallyatcloud.com mirror of RBI Statement on Developmental and Regulatory Policies",
+      "url": "https://www.tallyatcloud.com/news/statement-on-developmental-and-regulatory-policies-december-4-2026"
+    }
+  ],
+  "india_read_through": "No fresh policy or corporate catalyst is identified, so no signal beyond what the 31 Dec close (+0.92%, banks and Reliance led) already reflects. The 1 Jan RBI items are administrative and were announced on 4 Dec, so they are already known; they are marginally positive for FDI and FX-related compliance but not index-moving. The 4 Dec announcements of a single access route for FPI corporate debt and bank general-purpose bonds have no effective date and are not new.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "conflict: Nifty 31 Dec close 25309.90 (Daily Pioneer/FPJ/Nation Press, 2026-12-31 15:30) vs 25260.40 (BusinessToday, 2026-12-31); 25309.90 matches the desk figure and most sources",
+    "Coverage gap: web search did not surface primary-source (rbi.org.in, sebi.gov.in, pib.gov.in, NSE/BSE) items dated 31 Dec to 1 Jan, so absence of news is not confirmed.",
+    "1 Jan is a normal trading day but with thin year-start flows; the GST collections data for December and auto sales data usually release on 1 Jan and were not checked."
+  ],
+  "missing_data": [
+    "RBI circulars 31 Dec 2026 to 1 Jan 2027: no primary-source listing found via search",
+    "SEBI circulars/orders in the overnight window: none found (search returned only Jan 2026 items)",
+    "PIB/government tax, trade, tariff notifications in the window: none found",
+    "Nifty constituent corporate filings, block deals, rating changes in the window: not found",
+    "December 2026 GST collections and monthly auto sales (expected 1 Jan): not yet published or not found",
+    "Publication time of RBI 4 Dec statement mirror: not shown on page"
+  ]
+}

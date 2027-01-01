@@ -1,0 +1,83 @@
+{
+  "agent": "sector-rotation",
+  "generated_at_ist": "2027-01-01T07:45:00+05:30",
+  "status": "partial",
+  "signal": null,
+  "signal_confidence": "low",
+  "headline": "No overnight (Dec 31 US close) data found; all 11 sectors neutral/low confidence, based only on stale Dec 28-29 snapshots.",
+  "evidence": [
+    {
+      "metric": "Nasdaq Composite close (Dec 29 2026, stale, not overnight window; single source)",
+      "value": 24936.33,
+      "change_pct": null,
+      "as_of_ist": "2026-12-30T01:30:00+05:30 (approx US close, date per article)",
+      "data_type": "close",
+      "source": "CTV News (AP wire)",
+      "url": "https://www.ctvnews.ca/business/article/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+    },
+    {
+      "metric": "Brent settle (Dec 29 2026, stale; single source)",
+      "value": 89.37,
+      "change_pct": -0.9,
+      "as_of_ist": "2026-12-30T01:30:00+05:30 (approx)",
+      "data_type": "close",
+      "source": "CTV News (AP wire)",
+      "url": "https://www.ctvnews.ca/business/article/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
+    },
+    {
+      "metric": "Nifty IT YTD 2026 level as of Dec 28 (stale; secondary blog; single source)",
+      "value": 31871.55,
+      "change_pct": -15.87,
+      "as_of_ist": "2026-12-28",
+      "data_type": "close",
+      "source": "INDmoney",
+      "url": "https://www.indmoney.com/blog/stocks/nifty-sectoral-indices-performance-2026"
+    },
+    {
+      "metric": "Nifty Bank level as of Dec 28 (stale; secondary blog; single source)",
+      "value": 63391.75,
+      "change_pct": 6.39,
+      "as_of_ist": "2026-12-28",
+      "data_type": "close",
+      "source": "INDmoney",
+      "url": "https://www.indmoney.com/blog/stocks/nifty-sectoral-indices-performance-2026"
+    }
+  ],
+  "india_read_through": "No Dec 31 2026 US close or Nifty Dec 31 sector closes could be found, so no reliable lead/lag call. Interpretation only: Brent near $89 (as of Dec 29) and weak big-tech sentiment are mild headwinds for OMCs and IT; banks have the stronger 2026 trend. Low confidence; treat as context only.",
+  "sectors_positive": [],
+  "sectors_negative": [],
+  "risks": [
+    "neutral: IT: Nasdaq -0.6% on Dec 29 (stale) vs Nifty IT -15.9% YTD trend (low)",
+    "neutral: banks: no US 10Y/ADR data in window; a 5.06% 10Y reading was reported for a Monday only (low)",
+    "neutral: financials (NBFC/insurers): no cue (low)",
+    "neutral: auto: no cue (low)",
+    "neutral: pharma: no Dr Reddy's ADR or FDA cue (low)",
+    "neutral: metals: no LME/China cue found (low)",
+    "neutral: energy: Brent $89.37 Dec 29 stale (low)",
+    "neutral: oil marketing companies: Brent high at ~$89 is a mild negative but stale (low)",
+    "neutral: FMCG: no cue (low)",
+    "neutral: realty: no cue (low)",
+    "neutral: defence: no cue (low)",
+    "Jan 1 2027 is a global holiday, so many overseas markets are closed; thin cues."
+  ],
+  "missing_data": [
+    "Wall Street Dec 31 2026 close: not found in search",
+    "Nifty sector index closes for Dec 31 2026: not found (results were 2024/2025)",
+    "US 10-year yield for Dec 29/31: not found",
+    "LME copper/aluminium, SOX, Infosys/Wipro/HDB/IBN/RDY ADRs: not searched or not found",
+    "Other agent reports in runs/2027-01-01: not checked"
+  ],
+  "sector_map": [
+    {"sector": "IT", "cue": "Nasdaq/IT ADRs: no Dec 31 data; Nasdaq 24,936.33 on Dec 29 (stale)", "direction": "neutral", "confidence": "low", "evidence_ref": "Nasdaq Composite close (Dec 29 2026)"},
+    {"sector": "banks", "cue": "US 10Y/bank ADRs not found", "direction": "neutral", "confidence": "low", "evidence_ref": "Nifty Bank level as of Dec 28"},
+    {"sector": "financials", "cue": "no cue", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "auto", "cue": "no cue", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "pharma", "cue": "no cue", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "metals", "cue": "no LME/China cue", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "energy", "cue": "Brent $89.37 Dec 29 (stale)", "direction": "neutral", "confidence": "low", "evidence_ref": "Brent settle (Dec 29 2026)"},
+    {"sector": "oil marketing companies", "cue": "Brent ~$89 (stale), no overnight move", "direction": "neutral", "confidence": "low", "evidence_ref": "Brent settle (Dec 29 2026)"},
+    {"sector": "FMCG", "cue": "no cue", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "realty", "cue": "no cue", "direction": "neutral", "confidence": "low", "evidence_ref": null},
+    {"sector": "defence", "cue": "no cue", "direction": "neutral", "confidence": "low", "evidence_ref": null}
+  ]
+}

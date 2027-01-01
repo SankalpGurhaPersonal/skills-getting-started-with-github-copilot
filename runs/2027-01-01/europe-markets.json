@@ -1,0 +1,46 @@
+{
+  "agent": "europe-markets",
+  "generated_at_ist": "2027-01-01T07:35:00+05:30",
+  "status": "partial",
+  "signal": 0,
+  "signal_confidence": "low",
+  "headline": "Europe ended 2026 flat (STOXX 600 -0.05%) in thin year-end trade, so it gives no directional read for Nifty on Jan 1.",
+  "evidence": [
+    {
+      "metric": "STOXX 600 close (Dec 31, 2026 session)",
+      "value": 662.73,
+      "change_pct": -0.05,
+      "as_of_ist": "2026-12-31T20:04:00+05:30",
+      "data_type": "close",
+      "source": "RTE (reported by Reuters-style wire); corroborated by iux24",
+      "url": "https://www.rte.ie/news/business/2026/1231/1604426-european-shares-end-2026-with-fourth-annual-gain-in-a-row/"
+    },
+    {
+      "metric": "STOXX Europe basic resources sector, day change (copper-led)",
+      "value": null,
+      "change_pct": 2.2,
+      "as_of_ist": "2026-12-31T20:04:00+05:30",
+      "data_type": "close",
+      "source": "RTE",
+      "url": "https://www.rte.ie/news/business/2026/1231/1604426-european-shares-end-2026-with-fourth-annual-gain-in-a-row/"
+    }
+  ],
+  "india_read_through": "Neutral. A flat STOXX 600 on a holiday-thinned year-end session carries little weight for Nifty on Jan 1, and Europe is a low-weight input. Banks: no daily European bank move found, so no read-through. Energy: the sector's 40.8% gain for 2026 is an annual figure, not a daily move, so it gives no read for Indian energy names. Exporters with large European revenue (IT services, pharma, auto components): no stress signal from a flat index, but volumes were thin. Basic resources rose 2.2% on copper, a mild positive for Indian metals sentiment.",
+  "sectors_positive": ["Basic resources (+2.2% on day, copper-led)"],
+  "sectors_negative": [],
+  "risks": [
+    "Thin year-end volumes and the Jan 1 European holiday make the Dec 31 close a weak guide.",
+    "The RTE page shows 'updated 14:34' with no time zone. The as-of IST value assumes UTC and is approximate.",
+    "Germany and Italy were reported closed for the New Year holiday in one source. The DAX 26,585 figure seen on the Trading Economics table could not be tied to a dated Dec 31 close, so it was excluded.",
+    "Europe was not compared against the US Dec 31 session. One headline said US stocks closed 2026 with four straight declines, but it was not verified."
+  ],
+  "missing_data": [
+    "DAX close and change for Dec 31: no dated, sourced figure found (Trading Economics table had no as-of date)",
+    "FTSE 100 close and change: sources conflict (about 10,954 vs 10,960.29) and no primary figure was fetched",
+    "CAC 40 close and daily change: only the -2.8% annual move was found",
+    "European banks sector daily change: not reported in sources found",
+    "European energy sector daily change: only the +40.8% annual figure was found",
+    "Euro Stoxx 50 futures: not found. European markets were closed Jan 1.",
+    "brecorder.com 403 Forbidden"
+  ]
+}
